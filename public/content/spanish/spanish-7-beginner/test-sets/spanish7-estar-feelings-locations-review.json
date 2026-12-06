@@ -1,0 +1,225 @@
+{
+  "id": "spanish7-estar-feelings-locations-review",
+  "testId": "spanish7-estar-feelings-locations-review",
+  "conceptId": "concept-spanish-estar-feelings-locations",
+  "title": "Estar, Feelings, and Locations Review",
+  "description": "Practice applying estar, feelings, and locations through vocabulary, sentences, and reading.",
+  "questions": [
+    {
+      "id": "spanish7-estar-feelings-locations-review-q01",
+      "type": "multiple_choice",
+      "questionText": "Complete: Ella ___ aquí.",
+      "options": [
+        "estoy",
+        "estás",
+        "estamos",
+        "está"
+      ],
+      "correctAnswer": "está",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ella takes está."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-review-q02",
+      "type": "multiple_choice",
+      "questionText": "Choose the form for nosotros.",
+      "options": [
+        "están",
+        "estamos",
+        "está",
+        "estás"
+      ],
+      "correctAnswer": "estamos",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotros takes estamos."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-review-q03",
+      "type": "multiple_choice",
+      "questionText": "What does encima de mean?",
+      "options": [
+        "Under",
+        "On top of",
+        "Far from",
+        "Next to"
+      ],
+      "correctAnswer": "On top of",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Encima de means on top of or above."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-review-q04",
+      "type": "multiple_choice",
+      "questionText": "Choose 'I am tired' said by a boy.",
+      "options": [
+        "Estoy cansada.",
+        "Están cansado.",
+        "Soy cansados.",
+        "Estoy cansado."
+      ],
+      "correctAnswer": "Estoy cansado.",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Yo uses estoy and a boy uses masculine singular cansado."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-review-q05",
+      "type": "multiple_choice",
+      "questionText": "Read: Los cuadernos están en el pupitre. Where are the notebooks?",
+      "options": [
+        "On or in the student desk",
+        "Under the backpack",
+        "Far from the class",
+        "Next to the library"
+      ],
+      "correctAnswer": "On or in the student desk",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "En el pupitre locates them at the desk; no other location is stated."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-review-q06",
+      "type": "multiple_choice",
+      "questionText": "Complete: ¿Dónde ___ tus libros?",
+      "options": [
+        "está",
+        "estoy",
+        "están",
+        "estás"
+      ],
+      "correctAnswer": "están",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Libros is plural, so use están."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-review-q07",
+      "type": "multiple_choice",
+      "questionText": "Ana and Eva are happy. Choose the sentence.",
+      "options": [
+        "Ana y Eva está contentas.",
+        "Ana y Eva están contento.",
+        "Ana y Eva están contentas.",
+        "Ana y Eva estoy contentas."
+      ],
+      "correctAnswer": "Ana y Eva están contentas.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Two girls require plural están and feminine plural contentas."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-review-q08",
+      "type": "multiple_choice",
+      "questionText": "Which sentence describes identity rather than location or feeling?",
+      "options": [
+        "Estoy aquí.",
+        "Soy estudiante.",
+        "Estoy cansado.",
+        "Estoy en clase."
+      ],
+      "correctAnswer": "Soy estudiante.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ser identifies what someone is; the others use estar."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-review-q09",
+      "type": "multiple_choice",
+      "questionText": "Read: La mochila está lejos de la mesa. Is it next to the table?",
+      "options": [
+        "No, it is far from the table.",
+        "Yes, it is beside the table.",
+        "Yes, it is under the table.",
+        "It is on top of the table."
+      ],
+      "correctAnswer": "No, it is far from the table.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Lejos de means far from, not next to."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-review-q10",
+      "type": "multiple_choice",
+      "questionText": "Repair 'Tú estoy bien.'",
+      "options": [
+        "Tú está bien.",
+        "Tú estamos bien.",
+        "Tú están bien.",
+        "Tú estás bien."
+      ],
+      "correctAnswer": "Tú estás bien.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tú takes estás."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-review-q11",
+      "type": "multiple_choice",
+      "questionText": "Which pair fits 'Mi madre ___ profesora y hoy ___ contenta'?",
+      "options": [
+        "es; está",
+        "está; es",
+        "son; están",
+        "soy; estoy"
+      ],
+      "correctAnswer": "es; está",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Profession uses ser; a feeling today uses estar."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-review-q12",
+      "type": "multiple_choice",
+      "questionText": "Read: El libro está debajo del cuaderno. Which object is above the book?",
+      "options": [
+        "The backpack",
+        "The desk",
+        "The notebook",
+        "The pencil"
+      ],
+      "correctAnswer": "The notebook",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "If the book is under the notebook, the notebook is above the book."
+    }
+  ]
+}

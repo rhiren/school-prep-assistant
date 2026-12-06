@@ -1,0 +1,369 @@
+{
+  "id": "spanish7-estar-feelings-locations-core",
+  "testId": "spanish7-estar-feelings-locations-core",
+  "conceptId": "concept-spanish-estar-feelings-locations",
+  "title": "Estar, Feelings, and Locations Core Test",
+  "description": "Practice applying estar, feelings, and locations through vocabulary, sentences, and reading.",
+  "questions": [
+    {
+      "id": "spanish7-estar-feelings-locations-core-q01",
+      "type": "multiple_choice",
+      "questionText": "Which form of estar goes with yo?",
+      "options": [
+        "estás",
+        "está",
+        "están",
+        "estoy"
+      ],
+      "correctAnswer": "estoy",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Yo uses estoy."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q02",
+      "type": "multiple_choice",
+      "questionText": "Complete: Tú ___ bien.",
+      "options": [
+        "estoy",
+        "estamos",
+        "estás",
+        "están"
+      ],
+      "correctAnswer": "estás",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tú takes estás."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q03",
+      "type": "multiple_choice",
+      "questionText": "Choose 'We are here.'",
+      "options": [
+        "Estoy aquí.",
+        "Están aquí.",
+        "Estamos aquí.",
+        "Está aquí."
+      ],
+      "correctAnswer": "Estamos aquí.",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotros or nosotras takes estamos."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q04",
+      "type": "multiple_choice",
+      "questionText": "What does cansada mean?",
+      "options": [
+        "Happy",
+        "Tired, describing a female person",
+        "Near",
+        "In front of"
+      ],
+      "correctAnswer": "Tired, describing a female person",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Cansada is the feminine singular form of tired."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q05",
+      "type": "multiple_choice",
+      "questionText": "Which phrase means next to?",
+      "options": [
+        "debajo de",
+        "encima de",
+        "lejos de",
+        "al lado de"
+      ],
+      "correctAnswer": "al lado de",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Al lado de means next to or beside."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q06",
+      "type": "multiple_choice",
+      "questionText": "Complete: El libro ___ en la mesa.",
+      "options": [
+        "están",
+        "estoy",
+        "estamos",
+        "está"
+      ],
+      "correctAnswer": "está",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A singular book takes está."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q07",
+      "type": "multiple_choice",
+      "questionText": "Choose 'The books are on the table.'",
+      "options": [
+        "Los libros está en la mesa.",
+        "Los libros están en la mesa.",
+        "Los libros estoy en la mesa.",
+        "Los libros estamos en la mesa."
+      ],
+      "correctAnswer": "Los libros están en la mesa.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Plural los libros takes están."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q08",
+      "type": "multiple_choice",
+      "questionText": "Read: Ana está contenta. Luis está cansado. Who is tired?",
+      "options": [
+        "Ana",
+        "Both",
+        "Luis",
+        "Neither"
+      ],
+      "correctAnswer": "Luis",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Cansado describes Luis; contenta describes Ana."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q09",
+      "type": "multiple_choice",
+      "questionText": "Complete for two girls: Ellas están ___. (tired)",
+      "options": [
+        "cansadas",
+        "cansado",
+        "cansada",
+        "cansados"
+      ],
+      "correctAnswer": "cansadas",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ellas is feminine plural, so cansadas agrees."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q10",
+      "type": "multiple_choice",
+      "questionText": "Choose the question asking where the pencil is.",
+      "options": [
+        "¿Dónde está el lápiz?",
+        "¿Cómo está el lápiz?",
+        "¿Quién es el lápiz?",
+        "¿Cuántos lápices hay?"
+      ],
+      "correctAnswer": "¿Dónde está el lápiz?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Dónde asks location; singular lápiz takes está."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q11",
+      "type": "multiple_choice",
+      "questionText": "Read: La carpeta está debajo de la mesa. Where is the folder?",
+      "options": [
+        "On top of the table",
+        "Under the table",
+        "Next to the table",
+        "Far from the table"
+      ],
+      "correctAnswer": "Under the table",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Debajo de means under."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q12",
+      "type": "multiple_choice",
+      "questionText": "Repair: Nosotros está en clase.",
+      "options": [
+        "Nosotros estoy en clase.",
+        "Nosotros estás en clase.",
+        "Nosotros estamos en clase.",
+        "Nosotros están en clase."
+      ],
+      "correctAnswer": "Nosotros estamos en clase.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotros takes estamos."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Choose the pair: Ana ___ estudiante y ___ cansada hoy.",
+      "options": [
+        "es; está",
+        "está; es",
+        "son; están",
+        "eres; estás"
+      ],
+      "correctAnswer": "es; está",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Use ser for identity and estar for how she feels today."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q14",
+      "type": "multiple_choice",
+      "questionText": "Read: El lápiz está en la mochila. La mochila está al lado de la mesa. Where is the pencil?",
+      "options": [
+        "In the backpack",
+        "On the table",
+        "Under the table",
+        "On top of the backpack"
+      ],
+      "correctAnswer": "In the backpack",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "The first sentence places it inside the backpack; the second locates the backpack."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q15",
+      "type": "multiple_choice",
+      "questionText": "A teacher asks ¿Cómo estás? You feel well. Which response fits?",
+      "options": [
+        "Soy bien, gracias.",
+        "Estoy bien, gracias.",
+        "Está bien, gracias.",
+        "Son bien, gracias."
+      ],
+      "correctAnswer": "Estoy bien, gracias.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The speaker uses estoy to describe their own well-being."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q16",
+      "type": "multiple_choice",
+      "questionText": "Translate 'You all are here.'",
+      "options": [
+        "Ustedes está aquí.",
+        "Ustedes estás aquí.",
+        "Ustedes están aquí.",
+        "Ustedes estamos aquí."
+      ],
+      "correctAnswer": "Ustedes están aquí.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Plural ustedes uses están."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q17",
+      "type": "multiple_choice",
+      "questionText": "Read: La biblioteca está cerca de la escuela. What relationship is stated?",
+      "options": [
+        "The library is inside the school.",
+        "The library is under the school.",
+        "The library is far from the school.",
+        "The library is near the school."
+      ],
+      "correctAnswer": "The library is near the school.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Cerca de means near; it does not necessarily mean inside."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q18",
+      "type": "multiple_choice",
+      "questionText": "Why does 'La escuela está en Madrid' use estar even if the school stays there?",
+      "options": [
+        "Estar expresses location; it is not limited to temporary facts.",
+        "Every permanent fact must use estar.",
+        "Madrid is a feeling.",
+        "Escuela is plural."
+      ],
+      "correctAnswer": "Estar expresses location; it is not limited to temporary facts.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Location of a building uses estar even when it is stable."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q19",
+      "type": "multiple_choice",
+      "questionText": "Read: Somos estudiantes. Estamos en clase. Which statement matches?",
+      "options": [
+        "They are teachers and they are at home.",
+        "I am a student and I am tired.",
+        "We are teachers and we are happy.",
+        "We are students and we are in class."
+      ],
+      "correctAnswer": "We are students and we are in class.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Somos states identity; estamos states current location."
+    },
+    {
+      "id": "spanish7-estar-feelings-locations-core-q20",
+      "type": "multiple_choice",
+      "questionText": "A learner says 'Ana es triste hoy' to describe how Ana feels today. Which correction fits that intended meaning?",
+      "options": [
+        "Ana están triste hoy.",
+        "Ana está triste hoy.",
+        "Ana estoy triste hoy.",
+        "Ana estás triste hoy."
+      ],
+      "correctAnswer": "Ana está triste hoy.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A current feeling uses está with Ana; triste has the same singular form for either gender."
+    }
+  ]
+}

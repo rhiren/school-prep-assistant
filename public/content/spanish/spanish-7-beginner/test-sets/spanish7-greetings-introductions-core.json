@@ -12,8 +12,8 @@
       "options": [
         "Buenos días.",
         "Buenas noches.",
-        "Buenas tardes.",
-        "Hasta luego."
+        "Hasta luego.",
+        "Buenas tardes."
       ],
       "correctAnswer": "Buenas tardes.",
       "difficulty": "scaffold",
@@ -31,8 +31,8 @@
       "type": "multiple_choice",
       "questionText": "What does \"¡Hola!\" mean?",
       "options": [
-        "Hello!",
         "Goodbye!",
+        "Hello!",
         "Thank you!",
         "See you tomorrow!"
       ],
@@ -53,8 +53,8 @@
       "questionText": "Which phrase asks \"How are you?\" in a familiar way?",
       "options": [
         "¿Cómo está Ud.?",
-        "¿Cómo estás?",
         "¿Cómo te llamas?",
+        "¿Cómo estás?",
         "¿De dónde eres?"
       ],
       "correctAnswer": "¿Cómo estás?",
@@ -70,57 +70,13 @@
       "explanation": "\"¿Cómo estás?\" is the familiar way to ask how someone is."
     },
     {
-      "id": "spanish7-greetings-introductions-core-q04",
-      "type": "multiple_choice",
-      "questionText": "Which phrase asks \"How are you?\" in a formal way?",
-      "options": [
-        "¿Qué pasa?",
-        "¿Y tú?",
-        "¿Cómo está Ud.?",
-        "Me llamo..."
-      ],
-      "correctAnswer": "¿Cómo está Ud.?",
-      "difficulty": "standard",
-      "answerType": "number",
-      "skillTags": [
-        "vocabulary",
-        "conceptual"
-      ],
-      "tags": [
-        "how-are-you",
-        "formal"
-      ],
-      "explanation": "\"Ud.\" stands for usted, so \"¿Cómo está Ud.?\" is formal."
-    },
-    {
-      "id": "spanish7-greetings-introductions-core-q05",
-      "type": "multiple_choice",
-      "questionText": "A person says, \"¿Cómo te llamas?\" What should you answer?",
-      "options": [
-        "Me llamo Maya.",
-        "Hasta mañana.",
-        "Muy bien.",
-        "El cuaderno."
-      ],
-      "correctAnswer": "Me llamo Maya.",
-      "difficulty": "standard",
-      "answerType": "number",
-      "skillTags": [
-        "application"
-      ],
-      "tags": [
-        "introductions"
-      ],
-      "explanation": "\"¿Cómo te llamas?\" asks your name, so \"Me llamo Maya\" answers with a name."
-    },
-    {
       "id": "spanish7-greetings-introductions-core-q06",
       "type": "multiple_choice",
       "questionText": "Which phrase means \"Pleased to meet you\"?",
       "options": [
         "Nada.",
-        "Mucho gusto.",
         "Gracias.",
+        "Mucho gusto.",
         "¿Qué tal?"
       ],
       "correctAnswer": "Mucho gusto.",
@@ -135,35 +91,14 @@
       "explanation": "\"Mucho gusto\" means pleased to meet you."
     },
     {
-      "id": "spanish7-greetings-introductions-core-q07",
-      "type": "multiple_choice",
-      "questionText": "After someone says \"Mucho gusto,\" which response means \"Likewise\"?",
-      "options": [
-        "Igualmente.",
-        "Señor.",
-        "Buenas noches.",
-        "Regular."
-      ],
-      "correctAnswer": "Igualmente.",
-      "difficulty": "standard",
-      "answerType": "number",
-      "skillTags": [
-        "application"
-      ],
-      "tags": [
-        "introductions"
-      ],
-      "explanation": "\"Igualmente\" means likewise."
-    },
-    {
       "id": "spanish7-greetings-introductions-core-q08",
       "type": "multiple_choice",
       "questionText": "What does \"¿Qué pasa?\" mean?",
       "options": [
         "What is your name?",
-        "What is happening?",
         "Where are you from?",
-        "See you later."
+        "See you later.",
+        "What is happening?"
       ],
       "correctAnswer": "What is happening?",
       "difficulty": "scaffold",
@@ -224,8 +159,8 @@
       "questionText": "Which title means \"sir\" or \"Mr.\"?",
       "options": [
         "Señorita",
-        "Señora",
         "Señor",
+        "Señora",
         "Estudiante"
       ],
       "correctAnswer": "Señor",
@@ -244,9 +179,9 @@
       "type": "multiple_choice",
       "questionText": "Which phrase means \"See you later\"?",
       "options": [
+        "Hasta luego.",
         "Hasta mañana.",
         "Nos vemos.",
-        "Hasta luego.",
         "Buenos días."
       ],
       "correctAnswer": "Hasta luego.",
@@ -261,13 +196,99 @@
       "explanation": "\"Hasta luego\" means see you later."
     },
     {
+      "id": "spanish7-greetings-introductions-core-q16",
+      "type": "multiple_choice",
+      "questionText": "Which word means \"madam\" or \"Mrs.\"?",
+      "options": [
+        "Señor",
+        "Señorita",
+        "Igualmente",
+        "Señora"
+      ],
+      "correctAnswer": "Señora",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "vocabulary"
+      ],
+      "tags": [
+        "titles"
+      ],
+      "explanation": "\"Señora\" means madam or Mrs."
+    },
+    {
+      "id": "spanish7-greetings-introductions-core-q04",
+      "type": "multiple_choice",
+      "questionText": "Which phrase asks \"How are you?\" in a formal way?",
+      "options": [
+        "¿Cómo está Ud.?",
+        "¿Qué pasa?",
+        "¿Y tú?",
+        "Me llamo..."
+      ],
+      "correctAnswer": "¿Cómo está Ud.?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "vocabulary",
+        "conceptual"
+      ],
+      "tags": [
+        "how-are-you",
+        "formal"
+      ],
+      "explanation": "\"Ud.\" stands for usted, so \"¿Cómo está Ud.?\" is formal."
+    },
+    {
+      "id": "spanish7-greetings-introductions-core-q05",
+      "type": "multiple_choice",
+      "questionText": "A person says, \"¿Cómo te llamas?\" What should you answer?",
+      "options": [
+        "Hasta mañana.",
+        "Me llamo Maya.",
+        "Muy bien.",
+        "El cuaderno."
+      ],
+      "correctAnswer": "Me llamo Maya.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "tags": [
+        "introductions"
+      ],
+      "explanation": "\"¿Cómo te llamas?\" asks your name, so \"Me llamo Maya\" answers with a name."
+    },
+    {
+      "id": "spanish7-greetings-introductions-core-q07",
+      "type": "multiple_choice",
+      "questionText": "After someone says \"Mucho gusto,\" which response means \"Likewise\"?",
+      "options": [
+        "Igualmente.",
+        "Señor.",
+        "Buenas noches.",
+        "Regular."
+      ],
+      "correctAnswer": "Igualmente.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "tags": [
+        "introductions"
+      ],
+      "explanation": "\"Igualmente\" means likewise."
+    },
+    {
       "id": "spanish7-greetings-introductions-core-q13",
       "type": "multiple_choice",
       "questionText": "Choose the best short conversation.",
       "options": [
-        "A: ¿Cómo te llamas? B: Me llamo Ana.",
         "A: ¿Cómo te llamas? B: Hasta mañana.",
         "A: ¿Cómo te llamas? B: El libro.",
+        "A: ¿Cómo te llamas? B: Me llamo Ana.",
         "A: ¿Cómo te llamas? B: Enero."
       ],
       "correctAnswer": "A: ¿Cómo te llamas? B: Me llamo Ana.",
@@ -289,8 +310,8 @@
       "questionText": "Your teacher enters class in the morning. Which greeting fits best?",
       "options": [
         "Buenas noches.",
-        "Buenos días.",
         "Hasta luego.",
+        "Buenos días.",
         "Nos vemos."
       ],
       "correctAnswer": "Buenos días.",
@@ -309,8 +330,8 @@
       "type": "multiple_choice",
       "questionText": "Which phrase would you use to ask \"And you?\" after answering how you are?",
       "options": [
-        "¿Y tú?",
         "Nada.",
+        "¿Y tú?",
         "Me llamo...",
         "¡Adiós!"
       ],
@@ -327,33 +348,12 @@
       "explanation": "\"¿Y tú?\" means and you."
     },
     {
-      "id": "spanish7-greetings-introductions-core-q16",
-      "type": "multiple_choice",
-      "questionText": "Which word means \"madam\" or \"Mrs.\"?",
-      "options": [
-        "Señor",
-        "Señora",
-        "Señorita",
-        "Igualmente"
-      ],
-      "correctAnswer": "Señora",
-      "difficulty": "scaffold",
-      "answerType": "number",
-      "skillTags": [
-        "vocabulary"
-      ],
-      "tags": [
-        "titles"
-      ],
-      "explanation": "\"Señora\" means madam or Mrs."
-    },
-    {
       "id": "spanish7-greetings-introductions-core-q17",
       "type": "multiple_choice",
       "questionText": "Which response best completes this dialogue? A: \"Mucho gusto.\" B: \"____\"",
       "options": [
-        "Igualmente.",
         "¿Qué pasa?",
+        "Igualmente.",
         "Buenas tardes.",
         "Señorita."
       ],
@@ -376,8 +376,8 @@
       "questionText": "Which sequence makes sense for meeting someone?",
       "options": [
         "Goodbye -> name question -> hello",
-        "Hello -> name question -> pleased to meet you",
         "Thank you -> month -> pencil",
+        "Hello -> name question -> pleased to meet you",
         "So-so -> see you tomorrow -> notebook"
       ],
       "correctAnswer": "Hello -> name question -> pleased to meet you",
@@ -392,6 +392,42 @@
         "introductions"
       ],
       "explanation": "A meeting usually starts with a greeting, then names, then a polite response like \"Mucho gusto.\""
+    },
+    {
+      "id": "spanish7-greetings-introductions-core-q19",
+      "type": "multiple_choice",
+      "questionText": "At 8 a.m., you greet your teacher and ask politely how she is. Choose the best pair.",
+      "options": [
+        "Buenas noches. ¿Cómo estás?",
+        "Adiós. ¿Cómo te llamas?",
+        "Hasta mañana. ¿Qué pasa?",
+        "Buenos días. ¿Cómo está usted?"
+      ],
+      "correctAnswer": "Buenos días. ¿Cómo está usted?",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Morning calls for buenos días; usted is the formal address."
+    },
+    {
+      "id": "spanish7-greetings-introductions-core-q20",
+      "type": "multiple_choice",
+      "questionText": "Read: Ana: Mucho gusto. Luis: Igualmente. What does Luis communicate?",
+      "options": [
+        "He will see Ana tomorrow.",
+        "He is asking Ana's age.",
+        "He is saying he feels unwell.",
+        "He is also pleased to meet Ana."
+      ],
+      "correctAnswer": "He is also pleased to meet Ana.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Igualmente means likewise and returns the friendly greeting."
     }
   ]
 }

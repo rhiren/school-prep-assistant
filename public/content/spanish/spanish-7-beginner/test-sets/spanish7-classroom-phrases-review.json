@@ -31,9 +31,9 @@
       "type": "multiple_choice",
       "questionText": "Which Spanish phrase means \"folder\"?",
       "options": [
-        "la carpeta",
         "el cuaderno",
         "el libro",
+        "la carpeta",
         "el pupitre"
       ],
       "correctAnswer": "la carpeta",
@@ -52,8 +52,8 @@
       "type": "multiple_choice",
       "questionText": "What does \"hay\" mean?",
       "options": [
-        "there is / there are",
         "please",
+        "there is / there are",
         "student",
         "notebook"
       ],
@@ -116,9 +116,9 @@
       "type": "multiple_choice",
       "questionText": "A teacher says, \"Lean.\" What should students do?",
       "options": [
-        "Read.",
         "Listen.",
         "Repeat.",
+        "Read.",
         "Write."
       ],
       "correctAnswer": "Read.",
@@ -137,10 +137,10 @@
       "type": "multiple_choice",
       "questionText": "Which phrase helps you ask for help?",
       "options": [
-        "No entiendo.",
         "Hasta luego.",
         "Buenos días.",
-        "El libro."
+        "El libro.",
+        "No entiendo."
       ],
       "correctAnswer": "No entiendo.",
       "difficulty": "standard",
@@ -158,8 +158,8 @@
       "type": "multiple_choice",
       "questionText": "Which word pair correctly matches Spanish to English?",
       "options": [
-        "el cuaderno = notebook",
         "el libro = pencil",
+        "el cuaderno = notebook",
         "la carpeta = teacher",
         "el pupitre = pen"
       ],
@@ -180,10 +180,10 @@
       "type": "multiple_choice",
       "questionText": "Which question word would help you ask about the number of pencils?",
       "options": [
-        "¿Cuántos?",
         "¿Cómo?",
         "¿Qué pasa?",
-        "¿Y tú?"
+        "¿Y tú?",
+        "¿Cuántos?"
       ],
       "correctAnswer": "¿Cuántos?",
       "difficulty": "standard",
@@ -203,10 +203,10 @@
       "type": "multiple_choice",
       "questionText": "Choose the best phrase if you want the teacher to repeat something politely.",
       "options": [
-        "Repita, por favor.",
         "Adiós.",
         "Me llamo...",
-        "Regular."
+        "Regular.",
+        "Repita, por favor."
       ],
       "correctAnswer": "Repita, por favor.",
       "difficulty": "standard",
@@ -225,9 +225,9 @@
       "type": "multiple_choice",
       "questionText": "Which option names a person in the classroom?",
       "options": [
-        "la estudiante",
         "la carpeta",
         "el cuaderno",
+        "la estudiante",
         "el bolígrafo"
       ],
       "correctAnswer": "la estudiante",
@@ -247,8 +247,8 @@
       "type": "multiple_choice",
       "questionText": "Which choice is most useful when you are confused during Spanish class?",
       "options": [
-        "Stay silent and guess.",
         "Use a help phrase like \"No entiendo.\"",
+        "Stay silent and guess.",
         "Only memorize the months.",
         "Say a goodbye phrase."
       ],

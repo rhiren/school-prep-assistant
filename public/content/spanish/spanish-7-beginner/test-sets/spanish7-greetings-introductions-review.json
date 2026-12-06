@@ -11,9 +11,9 @@
       "questionText": "What does \"Buenas noches\" mean?",
       "options": [
         "Good morning",
-        "Good evening",
         "Good afternoon",
-        "See you"
+        "See you",
+        "Good evening"
       ],
       "correctAnswer": "Good evening",
       "difficulty": "scaffold",
@@ -31,8 +31,8 @@
       "type": "multiple_choice",
       "questionText": "Which phrase means \"My name is...\"?",
       "options": [
-        "Me llamo...",
         "¿Qué tal?",
+        "Me llamo...",
         "Hasta luego.",
         "Nada."
       ],
@@ -48,33 +48,12 @@
       "explanation": "\"Me llamo...\" means my name is."
     },
     {
-      "id": "spanish7-greetings-introductions-review-q03",
-      "type": "multiple_choice",
-      "questionText": "A friend asks \"¿Qué tal?\" Which answer fits?",
-      "options": [
-        "Regular.",
-        "El lápiz.",
-        "Señora.",
-        "Diciembre."
-      ],
-      "correctAnswer": "Regular.",
-      "difficulty": "standard",
-      "answerType": "number",
-      "skillTags": [
-        "application"
-      ],
-      "tags": [
-        "how-are-you"
-      ],
-      "explanation": "\"¿Qué tal?\" asks how you are, and \"regular\" is an answer."
-    },
-    {
       "id": "spanish7-greetings-introductions-review-q04",
       "type": "multiple_choice",
       "questionText": "Which phrase means \"Goodbye\"?",
       "options": [
-        "Gracias.",
         "¡Adiós!",
+        "Gracias.",
         "Encantada.",
         "¿Y tú?"
       ],
@@ -94,8 +73,8 @@
       "type": "multiple_choice",
       "questionText": "Which phrase means \"See you\"?",
       "options": [
-        "Nos vemos.",
         "Buenos días.",
+        "Nos vemos.",
         "Señor.",
         "Mucho gusto."
       ],
@@ -111,13 +90,55 @@
       "explanation": "\"Nos vemos\" means see you."
     },
     {
+      "id": "spanish7-greetings-introductions-review-q07",
+      "type": "multiple_choice",
+      "questionText": "Which title means \"miss\"?",
+      "options": [
+        "Señor",
+        "Señora",
+        "Igualmente",
+        "Señorita"
+      ],
+      "correctAnswer": "Señorita",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "vocabulary"
+      ],
+      "tags": [
+        "titles"
+      ],
+      "explanation": "\"Señorita\" means miss."
+    },
+    {
+      "id": "spanish7-greetings-introductions-review-q03",
+      "type": "multiple_choice",
+      "questionText": "A friend asks \"¿Qué tal?\" Which answer fits?",
+      "options": [
+        "El lápiz.",
+        "Señora.",
+        "Diciembre.",
+        "Regular."
+      ],
+      "correctAnswer": "Regular.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "tags": [
+        "how-are-you"
+      ],
+      "explanation": "\"¿Qué tal?\" asks how you are, and \"regular\" is an answer."
+    },
+    {
       "id": "spanish7-greetings-introductions-review-q06",
       "type": "multiple_choice",
       "questionText": "Which response best completes this dialogue? A: \"¿Cómo estás?\" B: \"____\"",
       "options": [
         "Me llamo Carlos.",
-        "Muy bien, gracias.",
         "Hasta mañana.",
+        "Muy bien, gracias.",
         "La carpeta."
       ],
       "correctAnswer": "Muy bien, gracias.",
@@ -134,33 +155,12 @@
       "explanation": "\"¿Cómo estás?\" asks how you are, so \"Muy bien, gracias\" fits."
     },
     {
-      "id": "spanish7-greetings-introductions-review-q07",
-      "type": "multiple_choice",
-      "questionText": "Which title means \"miss\"?",
-      "options": [
-        "Señor",
-        "Señora",
-        "Señorita",
-        "Igualmente"
-      ],
-      "correctAnswer": "Señorita",
-      "difficulty": "scaffold",
-      "answerType": "number",
-      "skillTags": [
-        "vocabulary"
-      ],
-      "tags": [
-        "titles"
-      ],
-      "explanation": "\"Señorita\" means miss."
-    },
-    {
       "id": "spanish7-greetings-introductions-review-q08",
       "type": "multiple_choice",
       "questionText": "Which Spanish phrase asks \"What is happening?\"",
       "options": [
-        "¿Qué pasa?",
         "¿Cómo te llamas?",
+        "¿Qué pasa?",
         "Buenas tardes.",
         "Hasta luego."
       ],
@@ -180,9 +180,9 @@
       "type": "multiple_choice",
       "questionText": "Which exchange is polite after meeting someone?",
       "options": [
-        "A: Mucho gusto. B: Igualmente.",
         "A: Mucho gusto. B: El libro.",
         "A: Mucho gusto. B: Enero.",
+        "A: Mucho gusto. B: Igualmente.",
         "A: Mucho gusto. B: ¿Cuántos?"
       ],
       "correctAnswer": "A: Mucho gusto. B: Igualmente.",
@@ -225,9 +225,9 @@
       "type": "multiple_choice",
       "questionText": "Which goodbye would you use if you expect to see someone tomorrow?",
       "options": [
-        "Hasta mañana.",
         "Buenos días.",
         "¿Y tú?",
+        "Hasta mañana.",
         "Encantado."
       ],
       "correctAnswer": "Hasta mañana.",

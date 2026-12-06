@@ -9,89 +9,364 @@
       "id": "spanish7-question-words-conversations-core-q01",
       "type": "multiple_choice",
       "questionText": "Which Spanish question word means \"what\"?",
-      "options": ["¿Qué?", "¿Dónde?", "¿Cuándo?", "¿Quién?"],
+      "options": [
+        "¿Dónde?",
+        "¿Cuándo?",
+        "¿Quién?",
+        "¿Qué?"
+      ],
       "correctAnswer": "¿Qué?",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"¿Qué?\" means what?"
     },
     {
       "id": "spanish7-question-words-conversations-core-q02",
       "type": "multiple_choice",
       "questionText": "Which question word asks \"where\"?",
-      "options": ["¿Cómo?", "¿Dónde?", "¿Cuántos?", "¿Por qué?"],
+      "options": [
+        "¿Cómo?",
+        "¿Dónde?",
+        "¿Cuántos?",
+        "¿Por qué?"
+      ],
       "correctAnswer": "¿Dónde?",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"¿Dónde?\" asks where?"
     },
     {
       "id": "spanish7-question-words-conversations-core-q03",
       "type": "multiple_choice",
       "questionText": "What does \"¿Cuándo?\" ask?",
-      "options": ["when", "who", "how many", "why"],
+      "options": [
+        "when",
+        "who",
+        "how many",
+        "why"
+      ],
       "correctAnswer": "when",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"¿Cuándo?\" means when?"
     },
     {
       "id": "spanish7-question-words-conversations-core-q04",
       "type": "multiple_choice",
       "questionText": "Which phrase asks \"Where are you from?\"",
-      "options": ["¿De dónde eres?", "¿Cómo estás?", "¿Qué clase tienes?", "¿Cuántos años tienes?"],
+      "options": [
+        "¿Cómo estás?",
+        "¿De dónde eres?",
+        "¿Qué clase tienes?",
+        "¿Cuántos años tienes?"
+      ],
       "correctAnswer": "¿De dónde eres?",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary", "application"],
+      "skillTags": [
+        "vocabulary",
+        "application"
+      ],
       "explanation": "\"¿De dónde eres?\" asks where someone is from."
     },
     {
       "id": "spanish7-question-words-conversations-core-q05",
       "type": "multiple_choice",
       "questionText": "A classmate asks, \"¿Cómo te llamas?\" Which answer fits?",
-      "options": ["Me llamo Sofia.", "Tengo matemáticas.", "Soy de aquí.", "Son las tres."],
+      "options": [
+        "Tengo matemáticas.",
+        "Soy de aquí.",
+        "Son las tres.",
+        "Me llamo Sofia."
+      ],
       "correctAnswer": "Me llamo Sofia.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"¿Cómo te llamas?\" asks for your name."
     },
     {
       "id": "spanish7-question-words-conversations-core-q06",
       "type": "multiple_choice",
       "questionText": "A classmate asks, \"¿Cuántos años tienes?\" Which answer fits?",
-      "options": ["Tengo doce años.", "Me llamo Ana.", "Estoy bien.", "Hasta mañana."],
+      "options": [
+        "Me llamo Ana.",
+        "Tengo doce años.",
+        "Estoy bien.",
+        "Hasta mañana."
+      ],
       "correctAnswer": "Tengo doce años.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"¿Cuántos años tienes?\" asks how old you are."
     },
     {
       "id": "spanish7-question-words-conversations-core-q07",
       "type": "multiple_choice",
       "questionText": "Which question should you ask if you want to know someone's class?",
-      "options": ["¿Qué clase tienes?", "¿Quién es?", "¿Cuándo es tu cumpleaños?", "¿Por qué te gusta?"],
+      "options": [
+        "¿Quién es?",
+        "¿Cuándo es tu cumpleaños?",
+        "¿Por qué te gusta?",
+        "¿Qué clase tienes?"
+      ],
       "correctAnswer": "¿Qué clase tienes?",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application", "reasoning"],
+      "skillTags": [
+        "application",
+        "reasoning"
+      ],
       "explanation": "\"¿Qué clase tienes?\" asks what class someone has."
+    },
+    {
+      "id": "spanish7-question-words-conversations-core-q09",
+      "type": "multiple_choice",
+      "questionText": "Choose the missing word: ¿___ libros hay? (How many books?)",
+      "options": [
+        "Dónde",
+        "Cuántos",
+        "Quién",
+        "Cómo"
+      ],
+      "correctAnswer": "Cuántos",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Cuántos asks for a count and matches libros."
+    },
+    {
+      "id": "spanish7-question-words-conversations-core-q10",
+      "type": "multiple_choice",
+      "questionText": "Complete: ¿___ carpetas hay? (How many folders?)",
+      "options": [
+        "Cuántos",
+        "Quién",
+        "Cuántas",
+        "Dónde"
+      ],
+      "correctAnswer": "Cuántas",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Carpetas is feminine plural, so use cuántas."
+    },
+    {
+      "id": "spanish7-question-words-conversations-core-q11",
+      "type": "multiple_choice",
+      "questionText": "You need a place to answer which question?",
+      "options": [
+        "¿Quién es la profesora?",
+        "¿Cuántos libros hay?",
+        "¿Cómo te llamas?",
+        "¿Dónde está la clase?"
+      ],
+      "correctAnswer": "¿Dónde está la clase?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Dónde asks for a location."
+    },
+    {
+      "id": "spanish7-question-words-conversations-core-q12",
+      "type": "multiple_choice",
+      "questionText": "Choose the question answered by 'El 26 de agosto.'",
+      "options": [
+        "¿Cuándo es tu cumpleaños?",
+        "¿Cómo estás?",
+        "¿Quién es él?",
+        "¿De dónde eres?"
+      ],
+      "correctAnswer": "¿Cuándo es tu cumpleaños?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A birthday date answers cuándo, when."
+    },
+    {
+      "id": "spanish7-question-words-conversations-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Read: ¿Quién es? Es la profesora. What information was requested?",
+      "options": [
+        "A time",
+        "A person's identity",
+        "A number",
+        "An origin"
+      ],
+      "correctAnswer": "A person's identity",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Quién asks who."
+    },
+    {
+      "id": "spanish7-question-words-conversations-core-q14",
+      "type": "multiple_choice",
+      "questionText": "Which answer gives a reason for '¿Por qué te gusta español?'?",
+      "options": [
+        "A las nueve.",
+        "Tengo doce años.",
+        "Porque es interesante.",
+        "Me llamo Luis."
+      ],
+      "correctAnswer": "Porque es interesante.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Porque introduces a reason: because it is interesting."
+    },
+    {
+      "id": "spanish7-question-words-conversations-core-q15",
+      "type": "multiple_choice",
+      "questionText": "Ana says, 'Soy de Perú, pero vivo en California.' What answers '¿De dónde eres?'?",
+      "options": [
+        "Soy de Perú.",
+        "Vivo en California.",
+        "Tengo español.",
+        "Estoy bien."
+      ],
+      "correctAnswer": "Soy de Perú.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "De dónde eres asks origin, which Ana states as Peru."
+    },
+    {
+      "id": "spanish7-question-words-conversations-core-q16",
+      "type": "multiple_choice",
+      "questionText": "Choose the question for the answer 'Hay tres cuadernos.'",
+      "options": [
+        "¿Dónde vives?",
+        "¿Quién habla?",
+        "¿Cómo estás?",
+        "¿Cuántos cuadernos hay?"
+      ],
+      "correctAnswer": "¿Cuántos cuadernos hay?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tres gives the number of notebooks, matching cuántos."
+    },
+    {
+      "id": "spanish7-question-words-conversations-core-q17",
+      "type": "multiple_choice",
+      "questionText": "A friend asks how you are feeling. Which question fits?",
+      "options": [
+        "¿Cómo te llamas?",
+        "¿De dónde eres?",
+        "¿Cómo estás?",
+        "¿Qué clase tienes?"
+      ],
+      "correctAnswer": "¿Cómo estás?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Cómo estás asks how you are; cómo te llamas asks your name."
+    },
+    {
+      "id": "spanish7-question-words-conversations-core-q18",
+      "type": "multiple_choice",
+      "questionText": "Complete the exchange: ¿Qué clase tienes? ___ . ¿Te gusta? Sí.",
+      "options": [
+        "Tengo trece años",
+        "Soy de Guatemala",
+        "Tengo historia",
+        "Me llamo Ana"
+      ],
+      "correctAnswer": "Tengo historia",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A class name supplies the topic for the follow-up question."
     },
     {
       "id": "spanish7-question-words-conversations-core-q08",
       "type": "multiple_choice",
       "questionText": "Which short exchange is most logical?",
-      "options": ["¿De dónde eres? Soy de California.", "¿Cómo te llamas? Tengo español.", "¿Cuántos años tienes? Me gusta el lago.", "¿Qué clase tienes? Son las ocho."],
+      "options": [
+        "¿De dónde eres? Soy de California.",
+        "¿Cómo te llamas? Tengo español.",
+        "¿Cuántos años tienes? Me gusta el lago.",
+        "¿Qué clase tienes? Son las ocho."
+      ],
       "correctAnswer": "¿De dónde eres? Soy de California.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["reasoning", "application"],
+      "skillTags": [
+        "reasoning",
+        "application"
+      ],
       "explanation": "The question asks for origin, and \"Soy de California\" answers with an origin."
+    },
+    {
+      "id": "spanish7-question-words-conversations-core-q19",
+      "type": "multiple_choice",
+      "questionText": "Read: ¿Cuándo tienes arte? El lunes. Which follow-up asks for the clock time?",
+      "options": [
+        "¿De dónde?",
+        "¿Quién eres?",
+        "¿A qué hora?",
+        "¿Cuántos años tienes?"
+      ],
+      "correctAnswer": "¿A qué hora?",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "A qué hora asks at what time, narrowing the day answer."
+    },
+    {
+      "id": "spanish7-question-words-conversations-core-q20",
+      "type": "multiple_choice",
+      "questionText": "A learner answers 'Me llamo Eva' to '¿Cómo estás?' What caused the mismatch?",
+      "options": [
+        "They answered a name question instead of a feelings question.",
+        "They gave a place instead of an age.",
+        "They answered correctly.",
+        "They used a plural noun."
+      ],
+      "correctAnswer": "They answered a name question instead of a feelings question.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Cómo estás asks about well-being; me llamo gives a name."
     }
   ]
 }

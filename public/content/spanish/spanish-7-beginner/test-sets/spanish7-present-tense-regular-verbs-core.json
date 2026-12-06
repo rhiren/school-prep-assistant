@@ -9,89 +9,364 @@
       "id": "spanish7-present-tense-regular-verbs-core-q01",
       "type": "multiple_choice",
       "questionText": "What are the three common Spanish infinitive endings?",
-      "options": ["-ar, -er, -ir", "-a, -e, -i", "-o, -s, -n", "-yo, -tú, -él"],
+      "options": [
+        "-a, -e, -i",
+        "-o, -s, -n",
+        "-ar, -er, -ir",
+        "-yo, -tú, -él"
+      ],
       "correctAnswer": "-ar, -er, -ir",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary", "conceptual"],
+      "skillTags": [
+        "vocabulary",
+        "conceptual"
+      ],
       "explanation": "Spanish infinitives often end in -ar, -er, or -ir."
     },
     {
       "id": "spanish7-present-tense-regular-verbs-core-q02",
       "type": "multiple_choice",
       "questionText": "What is the stem of \"hablar\"?",
-      "options": ["habl-", "hablar-", "-ar", "lar"],
+      "options": [
+        "hablar-",
+        "-ar",
+        "habl-",
+        "lar"
+      ],
       "correctAnswer": "habl-",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "Drop -ar from hablar to get the stem habl-."
     },
     {
       "id": "spanish7-present-tense-regular-verbs-core-q03",
       "type": "multiple_choice",
       "questionText": "Which form means \"I speak\"?",
-      "options": ["yo hablo", "tú hablas", "ella habla", "ellos hablan"],
+      "options": [
+        "tú hablas",
+        "ella habla",
+        "ellos hablan",
+        "yo hablo"
+      ],
       "correctAnswer": "yo hablo",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Yo hablo\" means I speak."
     },
     {
       "id": "spanish7-present-tense-regular-verbs-core-q04",
       "type": "multiple_choice",
       "questionText": "Which form means \"you eat\" with tú?",
-      "options": ["yo como", "tú comes", "ella come", "ustedes comen"],
+      "options": [
+        "tú comes",
+        "yo como",
+        "ella come",
+        "ustedes comen"
+      ],
       "correctAnswer": "tú comes",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Tú comes\" means you eat."
     },
     {
       "id": "spanish7-present-tense-regular-verbs-core-q05",
       "type": "multiple_choice",
       "questionText": "Which form means \"we live\"?",
-      "options": ["yo vivo", "tú vives", "él vive", "nosotros vivimos"],
+      "options": [
+        "yo vivo",
+        "tú vives",
+        "él vive",
+        "nosotros vivimos"
+      ],
       "correctAnswer": "nosotros vivimos",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Nosotros vivimos\" means we live."
     },
     {
       "id": "spanish7-present-tense-regular-verbs-core-q06",
       "type": "multiple_choice",
       "questionText": "Choose the correct form: yo + estudiar",
-      "options": ["yo estudio", "yo estudias", "yo estudia", "yo estudian"],
+      "options": [
+        "yo estudias",
+        "yo estudio",
+        "yo estudia",
+        "yo estudian"
+      ],
       "correctAnswer": "yo estudio",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "The yo form of regular -ar verbs ends in -o."
     },
     {
       "id": "spanish7-present-tense-regular-verbs-core-q07",
       "type": "multiple_choice",
       "questionText": "Choose the correct form: ella + vivir",
-      "options": ["ella vivo", "ella vives", "ella vive", "ella vivimos"],
+      "options": [
+        "ella vive",
+        "ella vivo",
+        "ella vives",
+        "ella vivimos"
+      ],
       "correctAnswer": "ella vive",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application", "reasoning"],
+      "skillTags": [
+        "application",
+        "reasoning"
+      ],
       "explanation": "The él/ella/usted form of regular -ir verbs ends in -e."
+    },
+    {
+      "id": "spanish7-present-tense-regular-verbs-core-q09",
+      "type": "multiple_choice",
+      "questionText": "Complete: Nosotros ___ español. (hablar)",
+      "options": [
+        "hablan",
+        "hablo",
+        "hablas",
+        "hablamos"
+      ],
+      "correctAnswer": "hablamos",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotros takes the ar ending amos."
+    },
+    {
+      "id": "spanish7-present-tense-regular-verbs-core-q10",
+      "type": "multiple_choice",
+      "questionText": "Choose 'They eat.'",
+      "options": [
+        "Ellos comes.",
+        "Ellos como.",
+        "Ellos comen.",
+        "Ellos comemos."
+      ],
+      "correctAnswer": "Ellos comen.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ellos takes the er ending en."
+    },
+    {
+      "id": "spanish7-present-tense-regular-verbs-core-q11",
+      "type": "multiple_choice",
+      "questionText": "Choose the form of vivir for usted.",
+      "options": [
+        "vives",
+        "vive",
+        "vivo",
+        "vivimos"
+      ],
+      "correctAnswer": "vive",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Usted uses the same verb form as él and ella."
+    },
+    {
+      "id": "spanish7-present-tense-regular-verbs-core-q12",
+      "type": "multiple_choice",
+      "questionText": "Complete: Tú ___ en California. (vivir)",
+      "options": [
+        "vive",
+        "viven",
+        "vives",
+        "vivo"
+      ],
+      "correctAnswer": "vives",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tú takes vives."
+    },
+    {
+      "id": "spanish7-present-tense-regular-verbs-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Repair: Yo hablar español.",
+      "options": [
+        "Yo hablas español.",
+        "Yo hablan español.",
+        "Yo hablamos español.",
+        "Yo hablo español."
+      ],
+      "correctAnswer": "Yo hablo español.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Drop ar and add o for yo."
+    },
+    {
+      "id": "spanish7-present-tense-regular-verbs-core-q14",
+      "type": "multiple_choice",
+      "questionText": "Read: Ana estudia. Pablo y Luis hablan. Who is studying?",
+      "options": [
+        "Pablo only",
+        "Ana",
+        "Luis only",
+        "Pablo and Luis"
+      ],
+      "correctAnswer": "Ana",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Estudia describes Ana's action; hablan describes the others."
+    },
+    {
+      "id": "spanish7-present-tense-regular-verbs-core-q15",
+      "type": "multiple_choice",
+      "questionText": "Change 'Yo como' to 'We eat.'",
+      "options": [
+        "Nosotros comemos.",
+        "Nosotros comen.",
+        "Nosotros comes.",
+        "Nosotros como."
+      ],
+      "correctAnswer": "Nosotros comemos.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The nosotros form of comer is comemos."
+    },
+    {
+      "id": "spanish7-present-tense-regular-verbs-core-q16",
+      "type": "multiple_choice",
+      "questionText": "You address several classmates. Complete: Ustedes ___ español. (hablar)",
+      "options": [
+        "hablas",
+        "hablan",
+        "habla",
+        "hablamos"
+      ],
+      "correctAnswer": "hablan",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ustedes takes hablan."
+    },
+    {
+      "id": "spanish7-present-tense-regular-verbs-core-q17",
+      "type": "multiple_choice",
+      "questionText": "Which pair correctly shows the different nosotros endings for comer and vivir?",
+      "options": [
+        "comemos; vivimos",
+        "comimos; vivemos",
+        "comen; viven",
+        "como; vivo"
+      ],
+      "correctAnswer": "comemos; vivimos",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Er uses emos; ir uses imos in nosotros forms."
+    },
+    {
+      "id": "spanish7-present-tense-regular-verbs-core-q18",
+      "type": "multiple_choice",
+      "questionText": "Read: Vivo en México. Mi amiga vive en Perú. Where does the speaker live?",
+      "options": [
+        "Peru",
+        "Both countries",
+        "Mexico",
+        "The text does not say"
+      ],
+      "correctAnswer": "Mexico",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Vivo is the yo form, so the speaker lives in Mexico."
     },
     {
       "id": "spanish7-present-tense-regular-verbs-core-q08",
       "type": "multiple_choice",
       "questionText": "Which answer best describes how to conjugate a regular verb?",
-      "options": ["Drop the infinitive ending and add the subject ending.", "Keep the infinitive unchanged every time.", "Add English endings to Spanish verbs.", "Use ser for every action."],
+      "options": [
+        "Keep the infinitive unchanged every time.",
+        "Add English endings to Spanish verbs.",
+        "Use ser for every action.",
+        "Drop the infinitive ending and add the subject ending."
+      ],
       "correctAnswer": "Drop the infinitive ending and add the subject ending.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["conceptual", "reasoning"],
+      "skillTags": [
+        "conceptual",
+        "reasoning"
+      ],
       "explanation": "Regular verbs follow the pattern: drop the ending, add the matching ending."
+    },
+    {
+      "id": "spanish7-present-tense-regular-verbs-core-q19",
+      "type": "multiple_choice",
+      "questionText": "Which revision changes only the subject from tú to ella in 'Tú estudias'?",
+      "options": [
+        "Ella estudia.",
+        "Ella estudio.",
+        "Ella estudiamos.",
+        "Ella estudiar."
+      ],
+      "correctAnswer": "Ella estudia.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ella takes the ar ending a."
+    },
+    {
+      "id": "spanish7-present-tense-regular-verbs-core-q20",
+      "type": "multiple_choice",
+      "questionText": "A learner writes 'Nosotros viven.' What needs correction?",
+      "options": [
+        "Use vivo because nosotros is singular.",
+        "Use vivimos to match nosotros.",
+        "Keep viven because vivir ends in ir.",
+        "Use vivir because subjects take infinitives."
+      ],
+      "correctAnswer": "Use vivimos to match nosotros.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotros requires vivimos; viven belongs to ellos, ellas, or ustedes."
     }
   ]
 }

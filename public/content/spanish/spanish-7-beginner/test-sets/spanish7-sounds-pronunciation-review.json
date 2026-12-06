@@ -9,56 +9,218 @@
       "id": "spanish7-sounds-pronunciation-review-q01",
       "type": "multiple_choice",
       "questionText": "Which vowel sounds like the a in \"father\"?",
-      "options": ["a", "e", "i", "u"],
+      "options": [
+        "e",
+        "a",
+        "i",
+        "u"
+      ],
       "correctAnswer": "a",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "Spanish a is pronounced like the a in father."
     },
     {
       "id": "spanish7-sounds-pronunciation-review-q02",
       "type": "multiple_choice",
       "questionText": "Accent marks are best understood as...",
-      "options": ["helpful pronunciation clues", "random decoration", "English punctuation", "plural markers"],
+      "options": [
+        "helpful pronunciation clues",
+        "random decoration",
+        "English punctuation",
+        "plural markers"
+      ],
       "correctAnswer": "helpful pronunciation clues",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["conceptual"],
+      "skillTags": [
+        "conceptual"
+      ],
       "explanation": "Accent marks help show pronunciation and stress."
     },
     {
       "id": "spanish7-sounds-pronunciation-review-q03",
       "type": "multiple_choice",
       "questionText": "Which word is broken into syllables correctly?",
-      "options": ["a-mi-go", "am-ig-o", "ami-g-o", "a-mig-o"],
+      "options": [
+        "am-ig-o",
+        "ami-g-o",
+        "a-mi-go",
+        "a-mig-o"
+      ],
       "correctAnswer": "a-mi-go",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Amigo\" can be broken into a-mi-go."
-    },
-    {
-      "id": "spanish7-sounds-pronunciation-review-q04",
-      "type": "multiple_choice",
-      "questionText": "Which choice is the strongest practice strategy?",
-      "options": ["Listen, repeat, and keep vowels steady.", "Ignore vowels.", "Only read silently forever.", "Speak as fast as possible."],
-      "correctAnswer": "Listen, repeat, and keep vowels steady.",
-      "difficulty": "challenge",
-      "answerType": "number",
-      "skillTags": ["reasoning", "application"],
-      "explanation": "Pronunciation practice is listening plus speaking with clear vowel sounds."
     },
     {
       "id": "spanish7-sounds-pronunciation-review-q05",
       "type": "multiple_choice",
       "questionText": "Which sentence matches the memory anchor?",
-      "options": ["Say what you see, then check the stress.", "Translate every letter into English.", "Stress never matters.", "Accent marks are only for names."],
+      "options": [
+        "Translate every letter into English.",
+        "Say what you see, then check the stress.",
+        "Stress never matters.",
+        "Accent marks are only for names."
+      ],
       "correctAnswer": "Say what you see, then check the stress.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["conceptual"],
+      "skillTags": [
+        "conceptual"
+      ],
       "explanation": "The memory anchor is: Say what you see, then check the stress."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-review-q06",
+      "type": "multiple_choice",
+      "questionText": "Which vowel sounds approximately like ah in Spanish?",
+      "options": [
+        "i",
+        "u",
+        "a",
+        "e"
+      ],
+      "correctAnswer": "a",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Spanish a is approximately the a in father."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-review-q07",
+      "type": "multiple_choice",
+      "questionText": "Which syllable is stressed in mú-si-ca?",
+      "options": [
+        "si",
+        "mú",
+        "ca",
+        "All equally"
+      ],
+      "correctAnswer": "mú",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The accent over ú marks mú."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-review-q08",
+      "type": "multiple_choice",
+      "questionText": "Use the usual rule for li-bro. Where is the stress?",
+      "options": [
+        "bro",
+        "Both equally",
+        "Neither",
+        "li"
+      ],
+      "correctAnswer": "li",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Libro ends in a vowel and stresses the next-to-last syllable."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-review-q09",
+      "type": "multiple_choice",
+      "questionText": "Read doc-tor with the usual stress. Which syllable is stronger?",
+      "options": [
+        "doc",
+        "Both equally",
+        "tor",
+        "Neither"
+      ],
+      "correctAnswer": "tor",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Doctor ends in r, so it stresses the last syllable."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-review-q10",
+      "type": "multiple_choice",
+      "questionText": "Your partner reads a Spanish u as English you. Which sound should you model?",
+      "options": [
+        "An ee sound",
+        "A silent vowel",
+        "An ah sound",
+        "A steady oo sound"
+      ],
+      "correctAnswer": "A steady oo sound",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Spanish u is approximately oo in food."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-review-q11",
+      "type": "multiple_choice",
+      "questionText": "Compare a-mi-go and mú-si-ca. What tells you where to stress música?",
+      "options": [
+        "Its meaning",
+        "Its number of letters alone",
+        "The final a always requires si",
+        "The written accent on ú"
+      ],
+      "correctAnswer": "The written accent on ú",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The written accent marks the stressed syllable."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-review-q12",
+      "type": "multiple_choice",
+      "questionText": "Why is reading a word clearly once more useful than racing through it incorrectly?",
+      "options": [
+        "It helps you practice the intended vowels and stress.",
+        "It removes the need to listen.",
+        "It makes accent marks optional.",
+        "It changes the meaning of every word."
+      ],
+      "correctAnswer": "It helps you practice the intended vowels and stress.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Slow, accurate repetition supports pronunciation; speed alone does not."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-review-q04",
+      "type": "multiple_choice",
+      "questionText": "Which choice is the strongest practice strategy?",
+      "options": [
+        "Listen, repeat, and keep vowels steady.",
+        "Ignore vowels.",
+        "Only read silently forever.",
+        "Speak as fast as possible."
+      ],
+      "correctAnswer": "Listen, repeat, and keep vowels steady.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning",
+        "application"
+      ],
+      "explanation": "Pronunciation practice is listening plus speaking with clear vowel sounds."
     }
   ]
 }

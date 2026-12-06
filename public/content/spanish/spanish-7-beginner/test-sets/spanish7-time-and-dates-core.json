@@ -9,89 +9,364 @@
       "id": "spanish7-time-and-dates-core-q01",
       "type": "multiple_choice",
       "questionText": "What does \"la fecha\" mean?",
-      "options": ["the date", "the class", "the book", "the teacher"],
+      "options": [
+        "the class",
+        "the book",
+        "the date",
+        "the teacher"
+      ],
       "correctAnswer": "the date",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"La fecha\" means the date."
     },
     {
       "id": "spanish7-time-and-dates-core-q02",
       "type": "multiple_choice",
       "questionText": "Which month is \"agosto\"?",
-      "options": ["August", "April", "October", "January"],
+      "options": [
+        "April",
+        "October",
+        "January",
+        "August"
+      ],
       "correctAnswer": "August",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Agosto\" means August."
     },
     {
       "id": "spanish7-time-and-dates-core-q03",
       "type": "multiple_choice",
       "questionText": "What does \"hoy\" mean?",
-      "options": ["today", "tomorrow", "birthday", "schedule"],
+      "options": [
+        "tomorrow",
+        "today",
+        "birthday",
+        "schedule"
+      ],
       "correctAnswer": "today",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Hoy\" means today."
     },
     {
       "id": "spanish7-time-and-dates-core-q04",
       "type": "multiple_choice",
       "questionText": "Which question asks \"What time is it?\"",
-      "options": ["¿Qué hora es?", "¿Cuál es la fecha?", "¿Cómo te llamas?", "¿De dónde eres?"],
+      "options": [
+        "¿Cuál es la fecha?",
+        "¿Cómo te llamas?",
+        "¿De dónde eres?",
+        "¿Qué hora es?"
+      ],
       "correctAnswer": "¿Qué hora es?",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary", "application"],
+      "skillTags": [
+        "vocabulary",
+        "application"
+      ],
       "explanation": "\"¿Qué hora es?\" asks what time it is."
     },
     {
       "id": "spanish7-time-and-dates-core-q05",
       "type": "multiple_choice",
       "questionText": "Which phrase means \"It is one o'clock\"?",
-      "options": ["Es la una.", "Son las una.", "Son las dos.", "A las una."],
+      "options": [
+        "Son las una.",
+        "Son las dos.",
+        "A las una.",
+        "Es la una."
+      ],
       "correctAnswer": "Es la una.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "One o'clock uses the singular frame \"Es la una.\""
     },
     {
       "id": "spanish7-time-and-dates-core-q06",
       "type": "multiple_choice",
       "questionText": "Which phrase means \"It is four o'clock\"?",
-      "options": ["Son las cuatro.", "Es la cuatro.", "Tengo cuatro.", "El cuatro de mayo."],
+      "options": [
+        "Son las cuatro.",
+        "Es la cuatro.",
+        "Tengo cuatro.",
+        "El cuatro de mayo."
+      ],
       "correctAnswer": "Son las cuatro.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "Most times use \"Son las\" plus the hour."
     },
     {
       "id": "spanish7-time-and-dates-core-q07",
       "type": "multiple_choice",
       "questionText": "Which Spanish date means \"August 26\"?",
-      "options": ["el 26 de agosto", "agosto de 26", "el agosto 26", "veintiséis en agosto"],
+      "options": [
+        "el 26 de agosto",
+        "agosto de 26",
+        "el agosto 26",
+        "veintiséis en agosto"
+      ],
       "correctAnswer": "el 26 de agosto",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application", "reasoning"],
+      "skillTags": [
+        "application",
+        "reasoning"
+      ],
       "explanation": "Spanish dates use \"el + day + de + month.\""
+    },
+    {
+      "id": "spanish7-time-and-dates-core-q09",
+      "type": "multiple_choice",
+      "questionText": "Choose the time expressed by 'Son las tres y media.'",
+      "options": [
+        "3:00",
+        "12:30",
+        "3:30",
+        "1:30"
+      ],
+      "correctAnswer": "3:30",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Y media adds half an hour to three."
+    },
+    {
+      "id": "spanish7-time-and-dates-core-q10",
+      "type": "multiple_choice",
+      "questionText": "Choose the correct sentence for 1:30.",
+      "options": [
+        "Son las una y media.",
+        "Es la dos y media.",
+        "Son las tres y media.",
+        "Es la una y media."
+      ],
+      "correctAnswer": "Es la una y media.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The one o'clock hour uses es la, including half past one."
+    },
+    {
+      "id": "spanish7-time-and-dates-core-q11",
+      "type": "multiple_choice",
+      "questionText": "Which phrase says 'at one' for a class time?",
+      "options": [
+        "son las una",
+        "a la una",
+        "a las una",
+        "es las una"
+      ],
+      "correctAnswer": "a la una",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Use a la una for an event at one; a las for other hours."
+    },
+    {
+      "id": "spanish7-time-and-dates-core-q12",
+      "type": "multiple_choice",
+      "questionText": "A birthday is on March 12. Choose the date.",
+      "options": [
+        "el 3 de diciembre",
+        "el 12 de marzo",
+        "el 12 de mayo",
+        "el 2 de marzo"
+      ],
+      "correctAnswer": "el 12 de marzo",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Marzo is March and 12 is the day."
+    },
+    {
+      "id": "spanish7-time-and-dates-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Read: Tengo arte a las diez. Son las nueve. Has art started yet, if it starts at ten today?",
+      "options": [
+        "Yes, it started one hour ago.",
+        "Yes, it starts at nine.",
+        "No, it starts in one hour.",
+        "It starts tomorrow."
+      ],
+      "correctAnswer": "No, it starts in one hour.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Nine is one hour before the stated ten o'clock start."
+    },
+    {
+      "id": "spanish7-time-and-dates-core-q14",
+      "type": "multiple_choice",
+      "questionText": "Complete a date for the first of May using primero.",
+      "options": [
+        "el primero de marzo",
+        "el mayo de primero",
+        "el primero de mayo",
+        "las primero de mayo"
+      ],
+      "correctAnswer": "el primero de mayo",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The first day can be expressed as el primero de plus the month."
+    },
+    {
+      "id": "spanish7-time-and-dates-core-q15",
+      "type": "multiple_choice",
+      "questionText": "Which question asks the start time of a class?",
+      "options": [
+        "¿A qué hora empieza la clase?",
+        "¿Qué hora es?",
+        "¿Cuál es la fecha?",
+        "¿Cómo te llamas?"
+      ],
+      "correctAnswer": "¿A qué hora empieza la clase?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A qué hora asks when an event happens; qué hora es asks the current time."
+    },
+    {
+      "id": "spanish7-time-and-dates-core-q16",
+      "type": "multiple_choice",
+      "questionText": "Read: Hoy es el 10 de abril. Mi cumpleaños es el 12 de abril. How many days away is the birthday?",
+      "options": [
+        "Two days",
+        "One day",
+        "Ten days",
+        "Twelve days"
+      ],
+      "correctAnswer": "Two days",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Within the same month, 12 minus 10 is two days."
+    },
+    {
+      "id": "spanish7-time-and-dates-core-q17",
+      "type": "multiple_choice",
+      "questionText": "Match 'Son las ocho y cuarto' to a clock.",
+      "options": [
+        "8:30",
+        "8:45",
+        "8:15",
+        "4:08"
+      ],
+      "correctAnswer": "8:15",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Y cuarto means a quarter hour after, or fifteen minutes."
+    },
+    {
+      "id": "spanish7-time-and-dates-core-q18",
+      "type": "multiple_choice",
+      "questionText": "Choose the sentence for 6:45 using menos cuarto.",
+      "options": [
+        "Son las siete menos cuarto.",
+        "Son las seis menos cuarto.",
+        "Son las siete y cuarto.",
+        "Son las seis y media."
+      ],
+      "correctAnswer": "Son las siete menos cuarto.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A quarter before seven is 6:45."
     },
     {
       "id": "spanish7-time-and-dates-core-q08",
       "type": "multiple_choice",
       "questionText": "Which sentence best says \"I have Spanish at nine\"?",
-      "options": ["Tengo español a las nueve.", "Son las nueve español.", "Me gusta nueve español.", "Hoy es español nueve."],
+      "options": [
+        "Son las nueve español.",
+        "Tengo español a las nueve.",
+        "Me gusta nueve español.",
+        "Hoy es español nueve."
+      ],
       "correctAnswer": "Tengo español a las nueve.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["reasoning", "application"],
+      "skillTags": [
+        "reasoning",
+        "application"
+      ],
       "explanation": "\"A las nueve\" means at nine for a schedule time."
+    },
+    {
+      "id": "spanish7-time-and-dates-core-q19",
+      "type": "multiple_choice",
+      "questionText": "Read: Arte a la una; música a las dos y media. How long between their start times?",
+      "options": [
+        "Thirty minutes",
+        "Two hours",
+        "Three hours",
+        "One hour and thirty minutes"
+      ],
+      "correctAnswer": "One hour and thirty minutes",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "From 1:00 to 2:30 is an hour and a half."
+    },
+    {
+      "id": "spanish7-time-and-dates-core-q20",
+      "type": "multiple_choice",
+      "questionText": "A classmate answers 'Son las cuatro' when asked '¿Cuál es la fecha?' What is the problem?",
+      "options": [
+        "They gave a date instead of a time.",
+        "They gave a clock time instead of a calendar date.",
+        "Cuatro is not a number.",
+        "The answer uses the wrong plural form."
+      ],
+      "correctAnswer": "They gave a clock time instead of a calendar date.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Fecha asks for a date; son las cuatro tells time."
     }
   ]
 }

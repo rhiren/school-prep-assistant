@@ -9,56 +9,218 @@
       "id": "spanish7-time-and-dates-review-q01",
       "type": "multiple_choice",
       "questionText": "Which question asks \"What is the date?\"",
-      "options": ["¿Cuál es la fecha?", "¿Qué hora es?", "¿Qué clase tienes?", "¿Cómo estás?"],
+      "options": [
+        "¿Qué hora es?",
+        "¿Qué clase tienes?",
+        "¿Cuál es la fecha?",
+        "¿Cómo estás?"
+      ],
       "correctAnswer": "¿Cuál es la fecha?",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"¿Cuál es la fecha?\" asks what the date is."
     },
     {
       "id": "spanish7-time-and-dates-review-q02",
       "type": "multiple_choice",
       "questionText": "What does \"mañana\" mean?",
-      "options": ["tomorrow", "today", "month", "clock"],
+      "options": [
+        "today",
+        "month",
+        "tomorrow",
+        "clock"
+      ],
       "correctAnswer": "tomorrow",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Mañana\" means tomorrow."
     },
     {
       "id": "spanish7-time-and-dates-review-q03",
       "type": "multiple_choice",
       "questionText": "Which sentence means \"Today is September 15\"?",
-      "options": ["Hoy es el 15 de septiembre.", "Hoy son las quince de septiembre.", "Septiembre es hoy quince.", "Tengo quince septiembre."],
+      "options": [
+        "Hoy es el 15 de septiembre.",
+        "Hoy son las quince de septiembre.",
+        "Septiembre es hoy quince.",
+        "Tengo quince septiembre."
+      ],
       "correctAnswer": "Hoy es el 15 de septiembre.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "The date frame is \"Hoy es el + day + de + month.\""
     },
     {
       "id": "spanish7-time-and-dates-review-q04",
       "type": "multiple_choice",
       "questionText": "Which answer fits \"¿Qué hora es?\"",
-      "options": ["Son las dos.", "Hoy es lunes.", "Me llamo Ana.", "Tengo ciencia."],
+      "options": [
+        "Son las dos.",
+        "Hoy es lunes.",
+        "Me llamo Ana.",
+        "Tengo ciencia."
+      ],
       "correctAnswer": "Son las dos.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"¿Qué hora es?\" asks for the time."
     },
     {
       "id": "spanish7-time-and-dates-review-q05",
       "type": "multiple_choice",
       "questionText": "Why does Spanish use \"Es la una\" but \"Son las dos\"?",
-      "options": ["One o'clock is singular; most other hours are plural.", "All times use the same verb.", "Dates never use numbers.", "Months decide the verb."],
+      "options": [
+        "All times use the same verb.",
+        "One o'clock is singular; most other hours are plural.",
+        "Dates never use numbers.",
+        "Months decide the verb."
+      ],
       "correctAnswer": "One o'clock is singular; most other hours are plural.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["conceptual", "reasoning"],
+      "skillTags": [
+        "conceptual",
+        "reasoning"
+      ],
       "explanation": "\"Una\" is singular, while most other hour expressions use plural \"son las.\""
+    },
+    {
+      "id": "spanish7-time-and-dates-review-q06",
+      "type": "multiple_choice",
+      "questionText": "What time is 'Es la una y cuarto'?",
+      "options": [
+        "1:30",
+        "4:01",
+        "12:45",
+        "1:15"
+      ],
+      "correctAnswer": "1:15",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Y cuarto means fifteen minutes past the hour."
+    },
+    {
+      "id": "spanish7-time-and-dates-review-q07",
+      "type": "multiple_choice",
+      "questionText": "Choose September 21 in Spanish.",
+      "options": [
+        "el 9 de enero",
+        "el 21 de septiembre",
+        "el 12 de septiembre",
+        "el 21 de octubre"
+      ],
+      "correctAnswer": "el 21 de septiembre",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Spanish date order is day, de, month."
+    },
+    {
+      "id": "spanish7-time-and-dates-review-q08",
+      "type": "multiple_choice",
+      "questionText": "Which phrase means 'at two thirty'?",
+      "options": [
+        "son las dos y media",
+        "a la una y media",
+        "es la una",
+        "a las dos y media"
+      ],
+      "correctAnswer": "a las dos y media",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A las marks an event time; y media adds thirty minutes."
+    },
+    {
+      "id": "spanish7-time-and-dates-review-q09",
+      "type": "multiple_choice",
+      "questionText": "Read: La clase empieza a las nueve. Son las ocho y media. How long until class?",
+      "options": [
+        "One hour",
+        "Thirty minutes",
+        "Two hours",
+        "Ninety minutes"
+      ],
+      "correctAnswer": "Thirty minutes",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Eight thirty is half an hour before nine."
+    },
+    {
+      "id": "spanish7-time-and-dates-review-q10",
+      "type": "multiple_choice",
+      "questionText": "Which sentence gives a date rather than a time?",
+      "options": [
+        "Son las seis.",
+        "Es la una.",
+        "Hoy es el 6 de junio.",
+        "Son las ocho y media."
+      ],
+      "correctAnswer": "Hoy es el 6 de junio.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "El 6 de junio is June 6."
+    },
+    {
+      "id": "spanish7-time-and-dates-review-q11",
+      "type": "multiple_choice",
+      "questionText": "Choose the correct repair for an event 'a las una'.",
+      "options": [
+        "a la una",
+        "son la una",
+        "es las una",
+        "a las uno"
+      ],
+      "correctAnswer": "a la una",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "An event at one uses singular a la una."
+    },
+    {
+      "id": "spanish7-time-and-dates-review-q12",
+      "type": "multiple_choice",
+      "questionText": "Read: Mi cumpleaños es el 2 de julio. What is the month?",
+      "options": [
+        "June",
+        "January",
+        "August",
+        "July"
+      ],
+      "correctAnswer": "July",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Julio means July; junio means June."
     }
   ]
 }

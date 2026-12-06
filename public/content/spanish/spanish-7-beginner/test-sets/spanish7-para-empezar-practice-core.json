@@ -10,9 +10,9 @@
       "type": "multiple_choice",
       "questionText": "What does \"Buenos días\" mean?",
       "options": [
-        "Good morning",
         "Good afternoon",
         "Good evening",
+        "Good morning",
         "Goodbye"
       ],
       "correctAnswer": "Good morning",
@@ -31,8 +31,8 @@
       "type": "multiple_choice",
       "questionText": "Which Spanish phrase means \"What is your name?\"",
       "options": [
-        "¿Qué tal?",
         "¿Cómo te llamas?",
+        "¿Qué tal?",
         "Hasta mañana.",
         "Me llamo..."
       ],
@@ -49,35 +49,14 @@
       "explanation": "\"¿Cómo te llamas?\" asks someone what their name is."
     },
     {
-      "id": "spanish7-para-empezar-practice-core-q03",
-      "type": "multiple_choice",
-      "questionText": "A classmate asks, \"¿Cómo estás?\" Which answer from the packet fits?",
-      "options": [
-        "Hasta luego.",
-        "El lápiz.",
-        "Muy bien, gracias.",
-        "Enero."
-      ],
-      "correctAnswer": "Muy bien, gracias.",
-      "difficulty": "standard",
-      "answerType": "number",
-      "skillTags": [
-        "application"
-      ],
-      "tags": [
-        "how-are-you"
-      ],
-      "explanation": "\"¿Cómo estás?\" asks how you are, so \"Muy bien, gracias\" is a fitting response."
-    },
-    {
       "id": "spanish7-para-empezar-practice-core-q04",
       "type": "multiple_choice",
       "questionText": "Which phrase means \"See you tomorrow\"?",
       "options": [
         "Nos vemos.",
+        "Hasta mañana.",
         "Adiós.",
-        "Hasta luego.",
-        "Hasta mañana."
+        "Hasta luego."
       ],
       "correctAnswer": "Hasta mañana.",
       "difficulty": "scaffold",
@@ -96,8 +75,8 @@
       "questionText": "What does \"señorita\" mean?",
       "options": [
         "sir",
-        "madam",
         "miss",
+        "madam",
         "student"
       ],
       "correctAnswer": "miss",
@@ -117,8 +96,8 @@
       "type": "multiple_choice",
       "questionText": "Which word means \"nothing\"?",
       "options": [
-        "regular",
         "nada",
+        "regular",
         "gracias",
         "encantado"
       ],
@@ -139,9 +118,9 @@
       "questionText": "Which classroom object is \"el bolígrafo\"?",
       "options": [
         "pencil",
+        "pen",
         "folder",
-        "notebook",
-        "pen"
+        "notebook"
       ],
       "correctAnswer": "pen",
       "difficulty": "scaffold",
@@ -159,9 +138,9 @@
       "type": "multiple_choice",
       "questionText": "What does \"la carpeta\" mean?",
       "options": [
-        "folder",
         "sheet of paper",
         "desk",
+        "folder",
         "book"
       ],
       "correctAnswer": "folder",
@@ -181,9 +160,9 @@
       "questionText": "Which Spanish word means \"pencil\"?",
       "options": [
         "el libro",
-        "el lápiz",
         "el pupitre",
-        "el cuaderno"
+        "el cuaderno",
+        "el lápiz"
       ],
       "correctAnswer": "el lápiz",
       "difficulty": "scaffold",
@@ -201,10 +180,10 @@
       "type": "multiple_choice",
       "questionText": "What does \"la sala de clases\" mean?",
       "options": [
+        "classroom",
         "student desk",
         "notebook",
-        "teacher",
-        "classroom"
+        "teacher"
       ],
       "correctAnswer": "classroom",
       "difficulty": "scaffold",
@@ -239,35 +218,13 @@
       "explanation": "\"¿Cuántos, -as?\" asks how many."
     },
     {
-      "id": "spanish7-para-empezar-practice-core-q12",
-      "type": "multiple_choice",
-      "questionText": "What does \"hay\" mean?",
-      "options": [
-        "please",
-        "in",
-        "there is / there are",
-        "how many"
-      ],
-      "correctAnswer": "there is / there are",
-      "difficulty": "standard",
-      "answerType": "number",
-      "skillTags": [
-        "vocabulary",
-        "conceptual"
-      ],
-      "tags": [
-        "useful-words"
-      ],
-      "explanation": "\"Hay\" can mean there is or there are, depending on context."
-    },
-    {
       "id": "spanish7-para-empezar-practice-core-q13",
       "type": "multiple_choice",
       "questionText": "Which month is \"agosto\"?",
       "options": [
         "April",
-        "August",
         "October",
+        "August",
         "December"
       ],
       "correctAnswer": "August",
@@ -288,8 +245,8 @@
       "options": [
         "marzo",
         "abril",
-        "enero",
-        "junio"
+        "junio",
+        "enero"
       ],
       "correctAnswer": "enero",
       "difficulty": "scaffold",
@@ -308,8 +265,8 @@
       "questionText": "What number is \"dieciséis\"?",
       "options": [
         "15",
-        "17",
         "16",
+        "17",
         "26"
       ],
       "correctAnswer": "16",
@@ -349,10 +306,10 @@
       "type": "multiple_choice",
       "questionText": "In the reading, what does \"vive\" mean?",
       "options": [
+        "lives",
         "has",
         "likes",
-        "makes",
-        "lives"
+        "makes"
       ],
       "correctAnswer": "lives",
       "difficulty": "scaffold",
@@ -389,6 +346,93 @@
       "explanation": "\"Tiene\" means has."
     },
     {
+      "id": "spanish7-para-empezar-practice-core-q23",
+      "type": "multiple_choice",
+      "questionText": "In the reading, what does \"el lago\" mean?",
+      "options": [
+        "the water",
+        "the lake",
+        "the classroom",
+        "the fish"
+      ],
+      "correctAnswer": "the lake",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "vocabulary"
+      ],
+      "tags": [
+        "reading",
+        "esteban"
+      ],
+      "explanation": "\"El lago\" means the lake."
+    },
+    {
+      "id": "spanish7-para-empezar-practice-core-q29",
+      "type": "multiple_choice",
+      "questionText": "In the reading, what does \"hace\" mean?",
+      "options": [
+        "makes",
+        "visits",
+        "explains",
+        "likes"
+      ],
+      "correctAnswer": "makes",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "vocabulary"
+      ],
+      "tags": [
+        "reading",
+        "esteban"
+      ],
+      "explanation": "\"Hace\" means makes."
+    },
+    {
+      "id": "spanish7-para-empezar-practice-core-q03",
+      "type": "multiple_choice",
+      "questionText": "A classmate asks, \"¿Cómo estás?\" Which answer from the packet fits?",
+      "options": [
+        "Hasta luego.",
+        "Muy bien, gracias.",
+        "El lápiz.",
+        "Enero."
+      ],
+      "correctAnswer": "Muy bien, gracias.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "tags": [
+        "how-are-you"
+      ],
+      "explanation": "\"¿Cómo estás?\" asks how you are, so \"Muy bien, gracias\" is a fitting response."
+    },
+    {
+      "id": "spanish7-para-empezar-practice-core-q12",
+      "type": "multiple_choice",
+      "questionText": "What does \"hay\" mean?",
+      "options": [
+        "please",
+        "in",
+        "how many",
+        "there is / there are"
+      ],
+      "correctAnswer": "there is / there are",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "vocabulary",
+        "conceptual"
+      ],
+      "tags": [
+        "useful-words"
+      ],
+      "explanation": "\"Hay\" can mean there is or there are, depending on context."
+    },
+    {
       "id": "spanish7-para-empezar-practice-core-q19",
       "type": "multiple_choice",
       "questionText": "Read: \"Hay un chico. Se llama Esteban.\" What is the best meaning?",
@@ -417,8 +461,8 @@
       "questionText": "According to the Esteban reading, where is Esteban from?",
       "options": [
         "California",
-        "Guatemala",
         "Spain",
+        "Guatemala",
         "Mexico"
       ],
       "correctAnswer": "Guatemala",
@@ -440,8 +484,8 @@
       "options": [
         "junio",
         "septiembre",
-        "agosto",
-        "noviembre"
+        "noviembre",
+        "agosto"
       ],
       "correctAnswer": "agosto",
       "difficulty": "standard",
@@ -462,8 +506,8 @@
       "type": "multiple_choice",
       "questionText": "Read: \"Esteban tiene tres hermanas.\" What does this tell us?",
       "options": [
-        "Esteban has three sisters.",
         "Esteban has three pencils.",
+        "Esteban has three sisters.",
         "Esteban likes three fish.",
         "Esteban lives near three lakes."
       ],
@@ -482,36 +526,14 @@
       "explanation": "\"Tiene\" means has, \"tres\" means three, and \"hermanas\" means sisters."
     },
     {
-      "id": "spanish7-para-empezar-practice-core-q23",
-      "type": "multiple_choice",
-      "questionText": "In the reading, what does \"el lago\" mean?",
-      "options": [
-        "the water",
-        "the classroom",
-        "the fish",
-        "the lake"
-      ],
-      "correctAnswer": "the lake",
-      "difficulty": "scaffold",
-      "answerType": "number",
-      "skillTags": [
-        "vocabulary"
-      ],
-      "tags": [
-        "reading",
-        "esteban"
-      ],
-      "explanation": "\"El lago\" means the lake."
-    },
-    {
       "id": "spanish7-para-empezar-practice-core-q24",
       "type": "multiple_choice",
       "questionText": "What does \"A Esteban le gusta el lago\" mean?",
       "options": [
-        "Esteban likes the lake.",
         "Esteban has the lake.",
         "Esteban lives in the lake.",
-        "Esteban says the lake."
+        "Esteban says the lake.",
+        "Esteban likes the lake."
       ],
       "correctAnswer": "Esteban likes the lake.",
       "difficulty": "standard",
@@ -533,9 +555,9 @@
       "questionText": "Read: \"Le gusta el agua porque es azul.\" Why does he like the water?",
       "options": [
         "because it is near",
-        "because it is blue",
         "because it is new",
-        "because it is a fish"
+        "because it is a fish",
+        "because it is blue"
       ],
       "correctAnswer": "because it is blue",
       "difficulty": "standard",
@@ -554,9 +576,9 @@
       "type": "multiple_choice",
       "questionText": "Which sentence from the reading tells that there are many fish in the lake?",
       "options": [
-        "Hay muchos peces en el lago.",
         "Esteban dice hola.",
         "Tiene una familia grande.",
+        "Hay muchos peces en el lago.",
         "Deetya responde."
       ],
       "correctAnswer": "Hay muchos peces en el lago.",
@@ -577,10 +599,10 @@
       "type": "multiple_choice",
       "questionText": "In the dialogue, Esteban says, \"Hola, me llamo Esteban. ¿Cómo te llamas?\" What is he asking?",
       "options": [
+        "What is your name?",
         "Where are you from?",
         "How old are you?",
-        "What class do you have?",
-        "What is your name?"
+        "What class do you have?"
       ],
       "correctAnswer": "What is your name?",
       "difficulty": "standard",
@@ -601,10 +623,10 @@
       "type": "multiple_choice",
       "questionText": "What does \"¿De dónde eres?\" mean?",
       "options": [
-        "Where are you from?",
         "What is your name?",
         "How are you?",
-        "See you later."
+        "See you later.",
+        "Where are you from?"
       ],
       "correctAnswer": "Where are you from?",
       "difficulty": "standard",
@@ -620,35 +642,13 @@
       "explanation": "\"¿De dónde eres?\" asks where someone is from."
     },
     {
-      "id": "spanish7-para-empezar-practice-core-q29",
-      "type": "multiple_choice",
-      "questionText": "In the reading, what does \"hace\" mean?",
-      "options": [
-        "visits",
-        "explains",
-        "makes",
-        "likes"
-      ],
-      "correctAnswer": "makes",
-      "difficulty": "scaffold",
-      "answerType": "number",
-      "skillTags": [
-        "vocabulary"
-      ],
-      "tags": [
-        "reading",
-        "esteban"
-      ],
-      "explanation": "\"Hace\" means makes."
-    },
-    {
       "id": "spanish7-para-empezar-practice-core-q30",
       "type": "multiple_choice",
       "questionText": "At the end of the Esteban story, what happens?",
       "options": [
-        "Esteban makes a new friend.",
         "Esteban loses his notebook.",
         "Esteban moves to California.",
+        "Esteban makes a new friend.",
         "Esteban says goodbye to his sisters."
       ],
       "correctAnswer": "Esteban makes a new friend.",

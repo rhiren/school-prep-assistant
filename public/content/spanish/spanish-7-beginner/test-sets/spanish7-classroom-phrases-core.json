@@ -10,8 +10,8 @@
       "type": "multiple_choice",
       "questionText": "What does \"el cuaderno\" mean?",
       "options": [
-        "notebook",
         "folder",
+        "notebook",
         "pen",
         "teacher"
       ],
@@ -32,8 +32,8 @@
       "questionText": "Which Spanish word means \"book\"?",
       "options": [
         "el lápiz",
-        "la carpeta",
         "el libro",
+        "la carpeta",
         "el pupitre"
       ],
       "correctAnswer": "el libro",
@@ -52,10 +52,10 @@
       "type": "multiple_choice",
       "questionText": "What does \"la hoja de papel\" mean?",
       "options": [
-        "sheet of paper",
         "student desk",
         "classroom",
-        "pencil"
+        "pencil",
+        "sheet of paper"
       ],
       "correctAnswer": "sheet of paper",
       "difficulty": "scaffold",
@@ -73,8 +73,8 @@
       "type": "multiple_choice",
       "questionText": "Which Spanish phrase means \"student desk\"?",
       "options": [
-        "la sala de clases",
         "el pupitre",
+        "la sala de clases",
         "el profesor",
         "la estudiante"
       ],
@@ -95,8 +95,8 @@
       "questionText": "Which pair means \"teacher\"?",
       "options": [
         "el estudiante / la estudiante",
-        "el profesor / la profesora",
         "el bolígrafo / el lápiz",
+        "el profesor / la profesora",
         "el libro / el cuaderno"
       ],
       "correctAnswer": "el profesor / la profesora",
@@ -138,9 +138,9 @@
       "type": "multiple_choice",
       "questionText": "What does \"por favor\" mean?",
       "options": [
-        "please",
         "in",
         "how many",
+        "please",
         "there are"
       ],
       "correctAnswer": "please",
@@ -159,10 +159,10 @@
       "type": "multiple_choice",
       "questionText": "What does \"en\" mean?",
       "options": [
-        "in",
         "please",
         "there is",
-        "how many"
+        "how many",
+        "in"
       ],
       "correctAnswer": "in",
       "difficulty": "scaffold",
@@ -180,8 +180,8 @@
       "type": "multiple_choice",
       "questionText": "Which phrase asks \"How many?\"",
       "options": [
-        "¿Cuántos, -as?",
         "No entiendo.",
+        "¿Cuántos, -as?",
         "Tengo una pregunta.",
         "Gracias."
       ],
@@ -201,10 +201,10 @@
       "type": "multiple_choice",
       "questionText": "A teacher says, \"Escuchen.\" What should students do?",
       "options": [
-        "Listen.",
         "Write.",
         "Read.",
-        "Answer."
+        "Answer.",
+        "Listen."
       ],
       "correctAnswer": "Listen.",
       "difficulty": "standard",
@@ -223,9 +223,9 @@
       "questionText": "A teacher says, \"Escriban.\" What should students do?",
       "options": [
         "Repeat.",
-        "Write.",
         "Listen.",
-        "Ask."
+        "Ask.",
+        "Write."
       ],
       "correctAnswer": "Write.",
       "difficulty": "standard",
@@ -264,9 +264,9 @@
       "type": "multiple_choice",
       "questionText": "Which phrase asks the teacher to repeat?",
       "options": [
-        "Repita, por favor.",
         "Tengo una pregunta.",
         "¿Cuántos?",
+        "Repita, por favor.",
         "La carpeta."
       ],
       "correctAnswer": "Repita, por favor.",
@@ -307,8 +307,8 @@
       "type": "multiple_choice",
       "questionText": "Which object would you write with?",
       "options": [
-        "el bolígrafo",
         "la sala de clases",
+        "el bolígrafo",
         "el profesor",
         "la estudiante"
       ],
@@ -330,8 +330,8 @@
       "questionText": "Which word names the place where class happens?",
       "options": [
         "el cuaderno",
-        "la sala de clases",
         "la hoja de papel",
+        "la sala de clases",
         "el lápiz"
       ],
       "correctAnswer": "la sala de clases",
@@ -351,9 +351,9 @@
       "type": "multiple_choice",
       "questionText": "Choose the best classroom request if you missed the directions.",
       "options": [
-        "Repita, por favor.",
         "Buenas noches.",
         "Nos vemos.",
+        "Repita, por favor.",
         "Me llamo..."
       ],
       "correctAnswer": "Repita, por favor.",
@@ -374,10 +374,10 @@
       "type": "multiple_choice",
       "questionText": "Which answer best explains why classroom phrases matter for a beginner?",
       "options": [
-        "They help you ask for help and follow class directions.",
         "They only help you memorize months.",
         "They replace the need to listen.",
-        "They are only used after class ends."
+        "They are only used after class ends.",
+        "They help you ask for help and follow class directions."
       ],
       "correctAnswer": "They help you ask for help and follow class directions.",
       "difficulty": "challenge",
@@ -390,6 +390,42 @@
         "classroom-language"
       ],
       "explanation": "Classroom phrases help a beginner participate, ask for clarification, and understand directions."
+    },
+    {
+      "id": "spanish7-classroom-phrases-core-q19",
+      "type": "multiple_choice",
+      "questionText": "You understand the words but your teacher is speaking too fast. Which request fits?",
+      "options": [
+        "Hasta mañana.",
+        "Más despacio, por favor.",
+        "Me llamo Ana.",
+        "Soy de aquí."
+      ],
+      "correctAnswer": "Más despacio, por favor.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Más despacio asks the teacher to speak more slowly."
+    },
+    {
+      "id": "spanish7-classroom-phrases-core-q20",
+      "type": "multiple_choice",
+      "questionText": "Read the direction: Escribe tu nombre. What should you do?",
+      "options": [
+        "Write your name.",
+        "Close your book.",
+        "Listen without writing.",
+        "Stand up."
+      ],
+      "correctAnswer": "Write your name.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Escribe means write, and tu nombre is your name."
     }
   ]
 }

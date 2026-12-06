@@ -9,89 +9,365 @@
       "id": "spanish7-adjectives-agreement-core-q01",
       "type": "multiple_choice",
       "questionText": "Which phrase means \"tall boy\"?",
-      "options": ["chico alto", "chica alta", "chicos altos", "chicas altas"],
+      "options": [
+        "chica alta",
+        "chico alto",
+        "chicos altos",
+        "chicas altas"
+      ],
       "correctAnswer": "chico alto",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary", "conceptual"],
+      "skillTags": [
+        "vocabulary",
+        "conceptual"
+      ],
       "explanation": "\"Chico\" is masculine singular, so the adjective is \"alto.\""
     },
     {
       "id": "spanish7-adjectives-agreement-core-q02",
       "type": "multiple_choice",
       "questionText": "Which phrase means \"tall girl\"?",
-      "options": ["chico alto", "chica alta", "chicos altos", "chicas altas"],
+      "options": [
+        "chico alto",
+        "chicos altos",
+        "chicas altas",
+        "chica alta"
+      ],
       "correctAnswer": "chica alta",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary", "conceptual"],
+      "skillTags": [
+        "vocabulary",
+        "conceptual"
+      ],
       "explanation": "\"Chica\" is feminine singular, so the adjective is \"alta.\""
     },
     {
       "id": "spanish7-adjectives-agreement-core-q03",
       "type": "multiple_choice",
       "questionText": "Choose the matching adjective: la profesora ____.",
-      "options": ["alto", "alta", "altos", "altas"],
+      "options": [
+        "alta",
+        "alto",
+        "altos",
+        "altas"
+      ],
       "correctAnswer": "alta",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"La profesora\" is feminine singular, so use \"alta.\""
     },
     {
       "id": "spanish7-adjectives-agreement-core-q04",
       "type": "multiple_choice",
       "questionText": "Choose the matching adjective: los estudiantes ____.",
-      "options": ["inteligente", "inteligentes", "inteligenta", "inteligentas"],
+      "options": [
+        "inteligente",
+        "inteligenta",
+        "inteligentas",
+        "inteligentes"
+      ],
       "correctAnswer": "inteligentes",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Los estudiantes\" is plural, so the adjective becomes \"inteligentes.\""
     },
     {
       "id": "spanish7-adjectives-agreement-core-q05",
       "type": "multiple_choice",
       "questionText": "Which phrase means \"tall girls\"?",
-      "options": ["chica alta", "chicas altas", "chicos altos", "chico alto"],
+      "options": [
+        "chica alta",
+        "chicos altos",
+        "chico alto",
+        "chicas altas"
+      ],
       "correctAnswer": "chicas altas",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Chicas\" is feminine plural, so use \"altas.\""
     },
     {
       "id": "spanish7-adjectives-agreement-core-q06",
       "type": "multiple_choice",
       "questionText": "What does adjective agreement check?",
-      "options": ["noun gender and number", "only word length", "only the first letter", "only accent marks"],
+      "options": [
+        "noun gender and number",
+        "only word length",
+        "only the first letter",
+        "only accent marks"
+      ],
       "correctAnswer": "noun gender and number",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["conceptual"],
+      "skillTags": [
+        "conceptual"
+      ],
       "explanation": "Agreement means the adjective follows the noun's gender and number."
+    },
+    {
+      "id": "spanish7-adjectives-agreement-core-q09",
+      "type": "multiple_choice",
+      "questionText": "Complete: las profesoras ___. (tall)",
+      "options": [
+        "alto",
+        "alta",
+        "altas",
+        "altos"
+      ],
+      "correctAnswer": "altas",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Profesoras is feminine plural, so use altas."
+    },
+    {
+      "id": "spanish7-adjectives-agreement-core-q10",
+      "type": "multiple_choice",
+      "questionText": "Choose 'the intelligent girl.'",
+      "options": [
+        "la chica inteligenta",
+        "la chica inteligente",
+        "la chica inteligentes",
+        "el chica inteligente"
+      ],
+      "correctAnswer": "la chica inteligente",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Inteligente stays the same for masculine and feminine singular nouns."
+    },
+    {
+      "id": "spanish7-adjectives-agreement-core-q11",
+      "type": "multiple_choice",
+      "questionText": "Make chico simpático plural.",
+      "options": [
+        "chicos simpático",
+        "chicos simpáticos",
+        "chico simpáticos",
+        "chicas simpática"
+      ],
+      "correctAnswer": "chicos simpáticos",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Both the noun and adjective need masculine plural endings."
+    },
+    {
+      "id": "spanish7-adjectives-agreement-core-q12",
+      "type": "multiple_choice",
+      "questionText": "Describe one female friend as nice.",
+      "options": [
+        "amiga simpático",
+        "amiga simpáticas",
+        "amiga simpática",
+        "amigo simpática"
+      ],
+      "correctAnswer": "amiga simpática",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Amiga is feminine singular, so simpática agrees."
+    },
+    {
+      "id": "spanish7-adjectives-agreement-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Which phrase describes several intelligent students?",
+      "options": [
+        "estudiantes inteligente",
+        "estudiante inteligentes",
+        "estudiantes inteligentes",
+        "estudiantes inteligentas"
+      ],
+      "correctAnswer": "estudiantes inteligentes",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Inteligente becomes inteligentes in the plural."
+    },
+    {
+      "id": "spanish7-adjectives-agreement-core-q14",
+      "type": "multiple_choice",
+      "questionText": "Read: Ana es alta. Luis es alto. What differs in the adjectives?",
+      "options": [
+        "Gender agreement",
+        "The meaning of tall",
+        "The number of people in each sentence",
+        "The tense"
+      ],
+      "correctAnswer": "Gender agreement",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Alta and alto both mean tall; the ending agrees with the person described."
+    },
+    {
+      "id": "spanish7-adjectives-agreement-core-q15",
+      "type": "multiple_choice",
+      "questionText": "Repair: Las chicas son altos.",
+      "options": [
+        "Las chicas son alto.",
+        "Las chicas son alta.",
+        "Las chicas son altaes.",
+        "Las chicas son altas."
+      ],
+      "correctAnswer": "Las chicas son altas.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Chicas is feminine plural, requiring altas."
+    },
+    {
+      "id": "spanish7-adjectives-agreement-core-q16",
+      "type": "multiple_choice",
+      "questionText": "Which noun fits the adjective altas?",
+      "options": [
+        "el amigo",
+        "los amigos",
+        "la amiga",
+        "las amigas"
+      ],
+      "correctAnswer": "las amigas",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Altas agrees with a feminine plural noun."
+    },
+    {
+      "id": "spanish7-adjectives-agreement-core-q17",
+      "type": "multiple_choice",
+      "questionText": "A boy and a girl are each described as inteligente. Why is no gender change needed?",
+      "options": [
+        "All adjectives ignore gender.",
+        "Inteligente is always plural.",
+        "Inteligente uses the same singular form for either gender.",
+        "Only names can take inteligente."
+      ],
+      "correctAnswer": "Inteligente uses the same singular form for either gender.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Many adjectives ending in e do not change for gender."
+    },
+    {
+      "id": "spanish7-adjectives-agreement-core-q18",
+      "type": "multiple_choice",
+      "questionText": "Change 'la profesora alta' to describe two female teachers.",
+      "options": [
+        "las profesoras alta",
+        "las profesora altas",
+        "las profesoras altas",
+        "los profesoras altos"
+      ],
+      "correctAnswer": "las profesoras altas",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Article, noun, and adjective all become feminine plural."
     },
     {
       "id": "spanish7-adjectives-agreement-core-q07",
       "type": "multiple_choice",
       "questionText": "Which sentence is correct?",
-      "options": ["Las amigas son simpáticas.", "Las amigas son simpático.", "Las amigas son simpáticos.", "Las amigas son simpática."],
+      "options": [
+        "Las amigas son simpático.",
+        "Las amigas son simpáticas.",
+        "Las amigas son simpáticos.",
+        "Las amigas son simpática."
+      ],
       "correctAnswer": "Las amigas son simpáticas.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["reasoning", "application"],
+      "skillTags": [
+        "reasoning",
+        "application"
+      ],
       "explanation": "\"Las amigas\" is feminine plural, so use \"simpáticas.\""
     },
     {
       "id": "spanish7-adjectives-agreement-core-q08",
       "type": "multiple_choice",
       "questionText": "Which answer best explains why \"chico alto\" and \"chica alta\" are different?",
-      "options": ["The adjective changes to match masculine or feminine nouns.", "The noun is plural in both phrases.", "Spanish adjectives never change.", "The adjective must always be feminine."],
+      "options": [
+        "The adjective changes to match masculine or feminine nouns.",
+        "The noun is plural in both phrases.",
+        "Spanish adjectives never change.",
+        "The adjective must always be feminine."
+      ],
       "correctAnswer": "The adjective changes to match masculine or feminine nouns.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["conceptual", "reasoning"],
+      "skillTags": [
+        "conceptual",
+        "reasoning"
+      ],
       "explanation": "Many adjectives change endings to match the noun."
+    },
+    {
+      "id": "spanish7-adjectives-agreement-core-q19",
+      "type": "multiple_choice",
+      "questionText": "Read: Las amigas son simpáticas. El profesor es alto. Which description belongs to the friends?",
+      "options": [
+        "Tall",
+        "Nice",
+        "Both tall and nice",
+        "Neither is described"
+      ],
+      "correctAnswer": "Nice",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Simpáticas describes las amigas; alto describes el profesor."
+    },
+    {
+      "id": "spanish7-adjectives-agreement-core-q20",
+      "type": "multiple_choice",
+      "questionText": "Why is 'las estudiantes inteligentes' correct although inteligentes does not end in as?",
+      "options": [
+        "The adjective changes for number but not gender.",
+        "All feminine words end in e.",
+        "Estudiantes is singular.",
+        "Adjectives never change."
+      ],
+      "correctAnswer": "The adjective changes for number but not gender.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Inteligente takes s in the plural and keeps e for either gender."
     }
   ]
 }

@@ -9,133 +9,366 @@
       "id": "spanish7-numbers-age-origin-core-q01",
       "type": "multiple_choice",
       "questionText": "What number is \"siete\"?",
-      "options": ["7", "6", "17", "27"],
+      "options": [
+        "6",
+        "17",
+        "27",
+        "7"
+      ],
       "correctAnswer": "7",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Siete\" means 7."
     },
     {
       "id": "spanish7-numbers-age-origin-core-q02",
       "type": "multiple_choice",
       "questionText": "Which Spanish number means 14?",
-      "options": ["cuatro", "catorce", "quince", "cuarenta"],
+      "options": [
+        "cuatro",
+        "quince",
+        "cuarenta",
+        "catorce"
+      ],
       "correctAnswer": "catorce",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Catorce\" means 14."
     },
     {
       "id": "spanish7-numbers-age-origin-core-q03",
       "type": "multiple_choice",
       "questionText": "What number is \"veintidós\"?",
-      "options": ["12", "20", "22", "2"],
+      "options": [
+        "22",
+        "12",
+        "20",
+        "2"
+      ],
       "correctAnswer": "22",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Veintidós\" means 22."
     },
     {
       "id": "spanish7-numbers-age-origin-core-q04",
       "type": "multiple_choice",
       "questionText": "Which Spanish number means 30?",
-      "options": ["trece", "treinta", "veinte", "tres"],
+      "options": [
+        "treinta",
+        "trece",
+        "veinte",
+        "tres"
+      ],
       "correctAnswer": "treinta",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Treinta\" means 30."
     },
     {
       "id": "spanish7-numbers-age-origin-core-q05",
       "type": "multiple_choice",
       "questionText": "What does \"¿Cuántos años tienes?\" mean?",
-      "options": ["Where are you from?", "How old are you?", "What is your name?", "How are you?"],
+      "options": [
+        "Where are you from?",
+        "What is your name?",
+        "How old are you?",
+        "How are you?"
+      ],
       "correctAnswer": "How old are you?",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary", "application"],
+      "skillTags": [
+        "vocabulary",
+        "application"
+      ],
       "explanation": "\"¿Cuántos años tienes?\" asks how old someone is."
+    },
+    {
+      "id": "spanish7-numbers-age-origin-core-q08",
+      "type": "multiple_choice",
+      "questionText": "What does \"¿De dónde eres?\" mean?",
+      "options": [
+        "How old are you?",
+        "Where are you from?",
+        "What class do you have?",
+        "What is happening?"
+      ],
+      "correctAnswer": "Where are you from?",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "vocabulary"
+      ],
+      "explanation": "\"¿De dónde eres?\" asks where someone is from."
     },
     {
       "id": "spanish7-numbers-age-origin-core-q06",
       "type": "multiple_choice",
       "questionText": "Which sentence means \"I am twelve years old\"?",
-      "options": ["Soy doce años.", "Tengo doce años.", "Me llamo doce.", "Estoy doce años."],
+      "options": [
+        "Soy doce años.",
+        "Me llamo doce.",
+        "Tengo doce años.",
+        "Estoy doce años."
+      ],
       "correctAnswer": "Tengo doce años.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application", "conceptual"],
+      "skillTags": [
+        "application",
+        "conceptual"
+      ],
       "explanation": "Spanish uses tener for age: \"Tengo doce años.\""
     },
     {
       "id": "spanish7-numbers-age-origin-core-q07",
       "type": "multiple_choice",
       "questionText": "What does \"Tengo trece años\" mean?",
-      "options": ["I have three sisters.", "I am thirteen years old.", "I am from here.", "I am thirty years old."],
+      "options": [
+        "I have three sisters.",
+        "I am from here.",
+        "I am thirteen years old.",
+        "I am thirty years old."
+      ],
       "correctAnswer": "I am thirteen years old.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Tengo trece años\" is the Spanish pattern for saying age."
-    },
-    {
-      "id": "spanish7-numbers-age-origin-core-q08",
-      "type": "multiple_choice",
-      "questionText": "What does \"¿De dónde eres?\" mean?",
-      "options": ["How old are you?", "Where are you from?", "What class do you have?", "What is happening?"],
-      "correctAnswer": "Where are you from?",
-      "difficulty": "scaffold",
-      "answerType": "number",
-      "skillTags": ["vocabulary"],
-      "explanation": "\"¿De dónde eres?\" asks where someone is from."
     },
     {
       "id": "spanish7-numbers-age-origin-core-q09",
       "type": "multiple_choice",
       "questionText": "Which sentence means \"I am from California\"?",
-      "options": ["Soy de California.", "Tengo California.", "Me llamo California.", "Hay California."],
+      "options": [
+        "Tengo California.",
+        "Soy de California.",
+        "Me llamo California.",
+        "Hay California."
+      ],
       "correctAnswer": "Soy de California.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Soy de...\" tells where you are from."
     },
     {
       "id": "spanish7-numbers-age-origin-core-q10",
       "type": "multiple_choice",
       "questionText": "Read: \"Esteban es de Guatemala.\" What does it mean?",
-      "options": ["Esteban is from Guatemala.", "Esteban has Guatemala.", "Esteban likes Guatemala.", "Esteban is in class."],
+      "options": [
+        "Esteban is from Guatemala.",
+        "Esteban has Guatemala.",
+        "Esteban likes Guatemala.",
+        "Esteban is in class."
+      ],
       "correctAnswer": "Esteban is from Guatemala.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["reasoning", "application"],
+      "skillTags": [
+        "reasoning",
+        "application"
+      ],
       "explanation": "\"Es de\" means is from."
+    },
+    {
+      "id": "spanish7-numbers-age-origin-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Choose the number written veintidós.",
+      "options": [
+        "22",
+        "12",
+        "20",
+        "32"
+      ],
+      "correctAnswer": "22",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Veintidós means twenty-two."
+    },
+    {
+      "id": "spanish7-numbers-age-origin-core-q14",
+      "type": "multiple_choice",
+      "questionText": "What numeral matches treinta?",
+      "options": [
+        "13",
+        "30",
+        "3",
+        "23"
+      ],
+      "correctAnswer": "30",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Treinta is thirty; trece is thirteen."
+    },
+    {
+      "id": "spanish7-numbers-age-origin-core-q15",
+      "type": "multiple_choice",
+      "questionText": "Read: Tengo catorce años. Soy de Perú. How old is the speaker?",
+      "options": [
+        "4",
+        "40",
+        "13",
+        "14"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Catorce means fourteen; the second sentence gives origin."
+    },
+    {
+      "id": "spanish7-numbers-age-origin-core-q16",
+      "type": "multiple_choice",
+      "questionText": "Repair 'Soy doce años' without changing the age.",
+      "options": [
+        "Soy de doce.",
+        "Tengo dos años.",
+        "Tengo doce años.",
+        "Me llamo doce."
+      ],
+      "correctAnswer": "Tengo doce años.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Spanish age uses tener: tengo doce años."
+    },
+    {
+      "id": "spanish7-numbers-age-origin-core-q17",
+      "type": "multiple_choice",
+      "questionText": "Ana is thirteen; Luis is fifteen. Who is older?",
+      "options": [
+        "Luis",
+        "Ana",
+        "They are the same age.",
+        "Neither age is given."
+      ],
+      "correctAnswer": "Luis",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Fifteen is greater than thirteen."
+    },
+    {
+      "id": "spanish7-numbers-age-origin-core-q18",
+      "type": "multiple_choice",
+      "questionText": "Which question asks for someone's origin?",
+      "options": [
+        "¿Cuántos años tienes?",
+        "¿De dónde eres?",
+        "¿Qué hora es?",
+        "¿Cómo estás?"
+      ],
+      "correctAnswer": "¿De dónde eres?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "De dónde eres asks where you are from."
     },
     {
       "id": "spanish7-numbers-age-origin-core-q11",
       "type": "multiple_choice",
       "questionText": "A friend asks your age. Which answer fits best?",
-      "options": ["Tengo trece años.", "Soy de aquí.", "Buenos días.", "La carpeta."],
+      "options": [
+        "Soy de aquí.",
+        "Buenos días.",
+        "Tengo trece años.",
+        "La carpeta."
+      ],
       "correctAnswer": "Tengo trece años.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["reasoning", "application"],
+      "skillTags": [
+        "reasoning",
+        "application"
+      ],
       "explanation": "Age questions are answered with \"Tengo... años.\""
     },
     {
       "id": "spanish7-numbers-age-origin-core-q12",
       "type": "multiple_choice",
       "questionText": "Which pair is matched correctly?",
-      "options": ["veinticinco = 25", "diecisiete = 27", "treinta = 13", "once = 1"],
+      "options": [
+        "diecisiete = 27",
+        "veinticinco = 25",
+        "treinta = 13",
+        "once = 1"
+      ],
       "correctAnswer": "veinticinco = 25",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["reasoning", "vocabulary"],
+      "skillTags": [
+        "reasoning",
+        "vocabulary"
+      ],
       "explanation": "\"Veinticinco\" means 25."
+    },
+    {
+      "id": "spanish7-numbers-age-origin-core-q19",
+      "type": "multiple_choice",
+      "questionText": "Read: Soy de México. Vivo en California. Which statement is supported?",
+      "options": [
+        "The speaker is from California.",
+        "The speaker is thirteen.",
+        "The speaker lives in Mexico.",
+        "The speaker is from Mexico and lives in California."
+      ],
+      "correctAnswer": "The speaker is from Mexico and lives in California.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Soy de names origin; vivo en names residence."
+    },
+    {
+      "id": "spanish7-numbers-age-origin-core-q20",
+      "type": "multiple_choice",
+      "questionText": "Which answer gives both age twelve and origin Guatemala?",
+      "options": [
+        "Soy doce. Tengo Guatemala.",
+        "Tengo veinte años. Soy de Guatemala.",
+        "Tengo doce años. Soy de México.",
+        "Tengo doce años. Soy de Guatemala."
+      ],
+      "correctAnswer": "Tengo doce años. Soy de Guatemala.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Doce gives twelve; soy de Guatemala supplies the required origin."
     }
   ]
 }

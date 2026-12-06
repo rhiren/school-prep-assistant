@@ -9,55 +9,217 @@
       "id": "spanish7-subject-pronouns-ser-review-q01",
       "type": "multiple_choice",
       "questionText": "What does \"tú\" mean?",
-      "options": ["you, informal", "I", "he", "we"],
+      "options": [
+        "I",
+        "you, informal",
+        "he",
+        "we"
+      ],
       "correctAnswer": "you, informal",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Tú\" means you in an informal or familiar way."
     },
     {
       "id": "spanish7-subject-pronouns-ser-review-q02",
       "type": "multiple_choice",
       "questionText": "Which form means \"they are\"?",
-      "options": ["ellos son", "ellos somos", "ellos es", "ellos soy"],
+      "options": [
+        "ellos son",
+        "ellos somos",
+        "ellos es",
+        "ellos soy"
+      ],
       "correctAnswer": "ellos son",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Ellos son\" means they are."
     },
     {
       "id": "spanish7-subject-pronouns-ser-review-q03",
       "type": "multiple_choice",
       "questionText": "Which sentence is correct?",
-      "options": ["Usted es profesor.", "Usted eres profesor.", "Usted soy profesor.", "Usted son profesor."],
+      "options": [
+        "Usted es profesor.",
+        "Usted eres profesor.",
+        "Usted soy profesor.",
+        "Usted son profesor."
+      ],
       "correctAnswer": "Usted es profesor.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Usted\" uses \"es.\""
     },
     {
       "id": "spanish7-subject-pronouns-ser-review-q04",
       "type": "multiple_choice",
       "questionText": "Which pair is matched correctly?",
-      "options": ["yo soy = I am", "tú son = you are", "ella somos = she is", "nosotros es = we are"],
+      "options": [
+        "tú son = you are",
+        "yo soy = I am",
+        "ella somos = she is",
+        "nosotros es = we are"
+      ],
       "correctAnswer": "yo soy = I am",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["reasoning"],
+      "skillTags": [
+        "reasoning"
+      ],
       "explanation": "\"Yo soy\" means I am."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-review-q06",
+      "type": "multiple_choice",
+      "questionText": "Which pronoun refers to one boy you are talking about?",
+      "options": [
+        "ella",
+        "ellas",
+        "yo",
+        "él"
+      ],
+      "correctAnswer": "él",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Él means he."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-review-q07",
+      "type": "multiple_choice",
+      "questionText": "Choose the form for ustedes: Ustedes ___ estudiantes.",
+      "options": [
+        "somos",
+        "soy",
+        "eres",
+        "son"
+      ],
+      "correctAnswer": "son",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ustedes takes son."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-review-q08",
+      "type": "multiple_choice",
+      "questionText": "Introduce yourself: Yo ___ de Guatemala.",
+      "options": [
+        "son",
+        "es",
+        "soy",
+        "somos"
+      ],
+      "correctAnswer": "soy",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Yo takes soy."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-review-q09",
+      "type": "multiple_choice",
+      "questionText": "Marta and I speak together. Complete: Nosotras ___ amigas.",
+      "options": [
+        "somos",
+        "son",
+        "es",
+        "eres"
+      ],
+      "correctAnswer": "somos",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotras takes somos."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-review-q10",
+      "type": "multiple_choice",
+      "questionText": "Which sentence addresses one friend informally?",
+      "options": [
+        "Él es estudiante.",
+        "Ustedes son estudiantes.",
+        "Tú eres estudiante.",
+        "Ellas son estudiantes."
+      ],
+      "correctAnswer": "Tú eres estudiante.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tú is informal singular you."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-review-q11",
+      "type": "multiple_choice",
+      "questionText": "Read: Pablo es estudiante. Susana es profesora. Which statement matches?",
+      "options": [
+        "Both are students.",
+        "Pablo is a student and Susana is a teacher.",
+        "Both are teachers.",
+        "Susana is a student and Pablo is a teacher."
+      ],
+      "correctAnswer": "Pablo is a student and Susana is a teacher.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Es links each person to the identity stated."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-review-q12",
+      "type": "multiple_choice",
+      "questionText": "A classmate writes 'Yo son de aquí.' Which correction keeps the same subject?",
+      "options": [
+        "Ellos son de aquí.",
+        "Nosotros somos de aquí.",
+        "Yo soy de aquí.",
+        "Tú eres de aquí."
+      ],
+      "correctAnswer": "Yo soy de aquí.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Keep yo and change the verb to soy."
     },
     {
       "id": "spanish7-subject-pronouns-ser-review-q05",
       "type": "multiple_choice",
       "questionText": "Which sentence best completes this pattern: subject -> ser form -> description?",
-      "options": ["Nosotras somos estudiantes.", "Nosotras estudiante somos.", "Somos nosotras estudiantes.", "Estudiantes nosotras."],
+      "options": [
+        "Nosotras estudiante somos.",
+        "Somos nosotras estudiantes.",
+        "Estudiantes nosotras.",
+        "Nosotras somos estudiantes."
+      ],
       "correctAnswer": "Nosotras somos estudiantes.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["reasoning", "application"],
+      "skillTags": [
+        "reasoning",
+        "application"
+      ],
       "explanation": "The sentence matches subject, ser form, and description."
     }
   ]

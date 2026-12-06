@@ -9,133 +9,368 @@
       "id": "spanish7-likes-dislikes-gustar-core-q01",
       "type": "multiple_choice",
       "questionText": "What does \"Me gusta la música\" mean?",
-      "options": ["I like music.", "You like music.", "He likes music.", "I do not like music."],
+      "options": [
+        "You like music.",
+        "I like music.",
+        "He likes music.",
+        "I do not like music."
+      ],
       "correctAnswer": "I like music.",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary", "application"],
+      "skillTags": [
+        "vocabulary",
+        "application"
+      ],
       "explanation": "\"Me gusta\" means I like."
     },
     {
       "id": "spanish7-likes-dislikes-gustar-core-q02",
       "type": "multiple_choice",
       "questionText": "Which sentence means \"I do not like art\"?",
-      "options": ["Me gusta el arte.", "No me gusta el arte.", "¿Te gusta el arte?", "Le gusta el arte."],
+      "options": [
+        "Me gusta el arte.",
+        "¿Te gusta el arte?",
+        "Le gusta el arte.",
+        "No me gusta el arte."
+      ],
       "correctAnswer": "No me gusta el arte.",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"No me gusta\" means I do not like."
     },
     {
       "id": "spanish7-likes-dislikes-gustar-core-q03",
       "type": "multiple_choice",
       "questionText": "What does \"¿Te gusta la ciencia?\" mean?",
-      "options": ["Do you like science?", "I like science.", "Science likes you.", "He likes science."],
+      "options": [
+        "Do you like science?",
+        "I like science.",
+        "Science likes you.",
+        "He likes science."
+      ],
       "correctAnswer": "Do you like science?",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary", "application"],
+      "skillTags": [
+        "vocabulary",
+        "application"
+      ],
       "explanation": "\"¿Te gusta...?\" asks if you like something."
     },
     {
       "id": "spanish7-likes-dislikes-gustar-core-q04",
       "type": "multiple_choice",
       "questionText": "Which phrase means \"he or she likes\"?",
-      "options": ["me gusta", "no me gusta", "te gusta", "le gusta"],
+      "options": [
+        "me gusta",
+        "le gusta",
+        "no me gusta",
+        "te gusta"
+      ],
       "correctAnswer": "le gusta",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Le gusta\" means he or she likes."
     },
     {
       "id": "spanish7-likes-dislikes-gustar-core-q05",
       "type": "multiple_choice",
       "questionText": "What does \"A Esteban le gusta el lago\" mean?",
-      "options": ["Esteban likes the lake.", "Esteban has the lake.", "Esteban lives near the lake.", "Esteban makes the lake."],
+      "options": [
+        "Esteban has the lake.",
+        "Esteban lives near the lake.",
+        "Esteban makes the lake.",
+        "Esteban likes the lake."
+      ],
       "correctAnswer": "Esteban likes the lake.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application", "reasoning"],
+      "skillTags": [
+        "application",
+        "reasoning"
+      ],
       "explanation": "\"A Esteban le gusta...\" means Esteban likes."
     },
     {
       "id": "spanish7-likes-dislikes-gustar-core-q06",
       "type": "multiple_choice",
       "questionText": "Choose the correct sentence for liking one thing.",
-      "options": ["Me gustan el lago.", "Me gusta el lago.", "Me gusto el lago.", "Yo gusta el lago."],
+      "options": [
+        "Me gustan el lago.",
+        "Me gusto el lago.",
+        "Me gusta el lago.",
+        "Yo gusta el lago."
+      ],
       "correctAnswer": "Me gusta el lago.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["conceptual", "application"],
+      "skillTags": [
+        "conceptual",
+        "application"
+      ],
       "explanation": "Use \"gusta\" for one thing: \"Me gusta el lago.\""
     },
     {
       "id": "spanish7-likes-dislikes-gustar-core-q07",
       "type": "multiple_choice",
       "questionText": "Choose the correct sentence for liking plural things.",
-      "options": ["Me gusta los peces.", "Me gustan los peces.", "Me gusto los peces.", "Yo gustan los peces."],
+      "options": [
+        "Me gusta los peces.",
+        "Me gusto los peces.",
+        "Me gustan los peces.",
+        "Yo gustan los peces."
+      ],
       "correctAnswer": "Me gustan los peces.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["conceptual", "application"],
+      "skillTags": [
+        "conceptual",
+        "application"
+      ],
       "explanation": "Use \"gustan\" for plural things like \"los peces.\""
     },
     {
       "id": "spanish7-likes-dislikes-gustar-core-q08",
       "type": "multiple_choice",
       "questionText": "What does \"Me gustan las matemáticas\" mean?",
-      "options": ["I like math.", "Math likes me.", "I do not like math.", "Do you like math?"],
+      "options": [
+        "Math likes me.",
+        "I like math.",
+        "I do not like math.",
+        "Do you like math?"
+      ],
       "correctAnswer": "I like math.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Me gustan\" is used because \"las matemáticas\" is plural."
     },
     {
       "id": "spanish7-likes-dislikes-gustar-core-q09",
       "type": "multiple_choice",
       "questionText": "Which sentence means \"He does not like history\"?",
-      "options": ["Le gusta la historia.", "No le gusta la historia.", "No me gusta la historia.", "¿Te gusta la historia?"],
+      "options": [
+        "Le gusta la historia.",
+        "No me gusta la historia.",
+        "¿Te gusta la historia?",
+        "No le gusta la historia."
+      ],
       "correctAnswer": "No le gusta la historia.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"No le gusta\" means he or she does not like."
     },
     {
       "id": "spanish7-likes-dislikes-gustar-core-q10",
       "type": "multiple_choice",
       "questionText": "Read: \"Le gusta el agua porque es azul.\" What does he like?",
-      "options": ["the water", "the fish", "the book", "the class"],
+      "options": [
+        "the fish",
+        "the book",
+        "the water",
+        "the class"
+      ],
       "correctAnswer": "the water",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["reasoning"],
+      "skillTags": [
+        "reasoning"
+      ],
       "explanation": "\"El agua\" means the water."
+    },
+    {
+      "id": "spanish7-likes-dislikes-gustar-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Choose 'I do not like art.'",
+      "options": [
+        "No me gusta el arte.",
+        "Me gusta el arte.",
+        "No te gusta el arte.",
+        "Me gustan los libros."
+      ],
+      "correctAnswer": "No me gusta el arte.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "No before me gusta makes the speaker's preference negative."
+    },
+    {
+      "id": "spanish7-likes-dislikes-gustar-core-q14",
+      "type": "multiple_choice",
+      "questionText": "Complete: Me ___ los libros.",
+      "options": [
+        "gustan",
+        "gusta",
+        "gusto",
+        "gustas"
+      ],
+      "correctAnswer": "gustan",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Plural los libros takes gustan."
+    },
+    {
+      "id": "spanish7-likes-dislikes-gustar-core-q15",
+      "type": "multiple_choice",
+      "questionText": "Complete: Me ___ la música.",
+      "options": [
+        "gustan",
+        "gusta",
+        "gustas",
+        "gustamos"
+      ],
+      "correctAnswer": "gusta",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Singular la música takes gusta."
+    },
+    {
+      "id": "spanish7-likes-dislikes-gustar-core-q16",
+      "type": "multiple_choice",
+      "questionText": "A classmate asks ¿Te gusta leer? You enjoy reading. Choose your answer.",
+      "options": [
+        "Sí, te gusta leer.",
+        "No, me gusta leer.",
+        "Sí, me gusta leer.",
+        "Me gustan leer."
+      ],
+      "correctAnswer": "Sí, me gusta leer.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Answer about yourself with me gusta; an infinitive uses gusta."
+    },
+    {
+      "id": "spanish7-likes-dislikes-gustar-core-q17",
+      "type": "multiple_choice",
+      "questionText": "Read: Me gusta la ciencia, pero no me gusta el arte. What does the speaker dislike?",
+      "options": [
+        "Art",
+        "Science",
+        "Both",
+        "Neither"
+      ],
+      "correctAnswer": "Art",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "No me gusta el arte expresses the dislike."
+    },
+    {
+      "id": "spanish7-likes-dislikes-gustar-core-q18",
+      "type": "multiple_choice",
+      "questionText": "Choose the question asking a friend whether they like books.",
+      "options": [
+        "¿Me gusta el libro?",
+        "¿Cómo te llamas?",
+        "¿Cuántos libros hay?",
+        "¿Te gustan los libros?"
+      ],
+      "correctAnswer": "¿Te gustan los libros?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Use te to ask about the listener and gustan for plural books."
     },
     {
       "id": "spanish7-likes-dislikes-gustar-core-q11",
       "type": "multiple_choice",
       "questionText": "Which answer best explains when to use \"gustan\"?",
-      "options": ["Use it when the thing liked is plural.", "Use it only with names.", "Use it only for dislikes.", "Use it only for questions."],
+      "options": [
+        "Use it only with names.",
+        "Use it only for dislikes.",
+        "Use it when the thing liked is plural.",
+        "Use it only for questions."
+      ],
       "correctAnswer": "Use it when the thing liked is plural.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["conceptual", "reasoning"],
+      "skillTags": [
+        "conceptual",
+        "reasoning"
+      ],
       "explanation": "The thing liked controls \"gusta\" or \"gustan.\""
     },
     {
       "id": "spanish7-likes-dislikes-gustar-core-q12",
       "type": "multiple_choice",
       "questionText": "Which mini-dialogue makes sense?",
-      "options": ["A: ¿Te gusta el arte? B: Sí, me gusta el arte.", "A: ¿Te gusta el arte? B: Soy de arte.", "A: ¿Te gusta el arte? B: Tengo trece años.", "A: ¿Te gusta el arte? B: Hasta mañana."],
+      "options": [
+        "A: ¿Te gusta el arte? B: Soy de arte.",
+        "A: ¿Te gusta el arte? B: Sí, me gusta el arte.",
+        "A: ¿Te gusta el arte? B: Tengo trece años.",
+        "A: ¿Te gusta el arte? B: Hasta mañana."
+      ],
       "correctAnswer": "A: ¿Te gusta el arte? B: Sí, me gusta el arte.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["reasoning", "application"],
+      "skillTags": [
+        "reasoning",
+        "application"
+      ],
       "explanation": "The question asks about liking art, and the answer says yes, I like art."
+    },
+    {
+      "id": "spanish7-likes-dislikes-gustar-core-q19",
+      "type": "multiple_choice",
+      "questionText": "Why is 'Me gusta estudiar' correct even if many people study?",
+      "options": [
+        "The thing liked is the activity estudiar.",
+        "The speaker is always plural.",
+        "All verbs after gusta need s.",
+        "Estudiar is a plural noun."
+      ],
+      "correctAnswer": "The thing liked is the activity estudiar.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "An infinitive activity uses gusta."
+    },
+    {
+      "id": "spanish7-likes-dislikes-gustar-core-q20",
+      "type": "multiple_choice",
+      "questionText": "Read: Ana: Me gustan los libros. Luis: No me gustan los libros. Which conclusion is supported?",
+      "options": [
+        "Both like books.",
+        "Neither likes books.",
+        "Luis likes books; Ana does not.",
+        "Ana likes books; Luis does not."
+      ],
+      "correctAnswer": "Ana likes books; Luis does not.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Each speaker gives a different preference using me gustan and no me gustan."
     }
   ]
 }
