@@ -1,0 +1,332 @@
+{
+  "id": "science7-gas-exchange-circulation-review",
+  "testId": "science7-gas-exchange-circulation-review",
+  "conceptId": "concept-gas-exchange-circulation",
+  "title": "Gas Exchange and Circulation Review Test",
+  "description": "Trace oxygen and carbon dioxide through interacting systems, interpret delivery models, and distinguish breathing from cellular respiration.",
+  "questions": [
+    {
+      "id": "science7-gas-exchange-circulation-review-q1",
+      "type": "multiple_choice",
+      "prompt": "A model sends inhaled oxygen straight to a leg muscle with no blood pathway. What should be added?",
+      "questionText": "A model sends inhaled oxygen straight to a leg muscle with no blood pathway. What should be added?",
+      "options": [
+        "A direct airway into each muscle cell.",
+        "A step making oxygen in the stomach.",
+        "Exchange into blood and transport toward the tissue.",
+        "A step turning oxygen into sunlight."
+      ],
+      "correctAnswer": "Exchange into blood and transport toward the tissue.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "The circulatory system links lung exchange to distant tissue delivery."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-review-q2",
+      "type": "multiple_choice",
+      "prompt": "Which process occurs in many living body cells, not only in lungs?",
+      "questionText": "Which process occurs in many living body cells, not only in lungs?",
+      "options": [
+        "Air movement through the windpipe.",
+        "Exchange between alveolar air and blood.",
+        "Exhalation through the nose.",
+        "Cellular respiration."
+      ],
+      "correctAnswer": "Cellular respiration.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Cellular respiration supplies usable energy in many tissues."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-review-q3",
+      "type": "multiple_choice",
+      "prompt": "A blood batch enters a model tissue with 18 oxygen tokens and leaves with 10. What amount was delivered?",
+      "questionText": "A blood batch enters a model tissue with 18 oxygen tokens and leaves with 10. What amount was delivered?",
+      "options": [
+        "28 tokens.",
+        "18 tokens.",
+        "8 tokens.",
+        "10 tokens."
+      ],
+      "correctAnswer": "8 tokens.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Subtract the outgoing amount from the incoming amount: 18 - 10 = 8."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-review-q4",
+      "type": "multiple_choice",
+      "prompt": "Which pair directly connects gas exchange to long-distance transport?",
+      "questionText": "Which pair directly connects gas exchange to long-distance transport?",
+      "options": [
+        "Alveolar surfaces and circulating blood.",
+        "Stomach contents and exhaled air.",
+        "Skin pigment and bone length.",
+        "Airway labels and the color of a diagram."
+      ],
+      "correctAnswer": "Alveolar surfaces and circulating blood.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "The paired structures perform linked exchange and transport roles."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-review-q5",
+      "type": "multiple_choice",
+      "prompt": "A transport route runs 7 batches per minute, delivering 5 tokens per batch. What is its delivery rate?",
+      "questionText": "A transport route runs 7 batches per minute, delivering 5 tokens per batch. What is its delivery rate?",
+      "options": [
+        "12 tokens per minute.",
+        "35 tokens per minute.",
+        "2 tokens per minute.",
+        "7 tokens per minute."
+      ],
+      "correctAnswer": "35 tokens per minute.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Multiply 7 by 5; the batch unit cancels."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-review-q6",
+      "type": "multiple_choice",
+      "prompt": "Why can a lung model with thin barriers still deliver little oxygen if its pump stops?",
+      "questionText": "Why can a lung model with thin barriers still deliver little oxygen if its pump stops?",
+      "options": [
+        "Thin barriers always block oxygen.",
+        "The heart must manufacture oxygen before diffusion is possible.",
+        "All tissue cells move into the lungs when transport stops.",
+        "Exchange locally does not replace blood transport to distant tissues."
+      ],
+      "correctAnswer": "Exchange locally does not replace blood transport to distant tissues.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "Delivery requires connected functions operating together."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-review-q7",
+      "type": "multiple_choice",
+      "prompt": "A diagram labels a vessel 'vein' solely because its blood is oxygen-poor. What is the better criterion?",
+      "questionText": "A diagram labels a vessel 'vein' solely because its blood is oxygen-poor. What is the better criterion?",
+      "options": [
+        "Whether it carries blood toward the heart.",
+        "Whether it carries blood away from the heart.",
+        "Whether its blood has no oxygen at all.",
+        "Whether it is wider than every artery."
+      ],
+      "correctAnswer": "Whether it carries blood toward the heart.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Veins are defined by direction toward the heart; pulmonary veins return oxygen-rich blood."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-review-q8",
+      "type": "multiple_choice",
+      "prompt": "Why does renewing air in alveoli help support exchange?",
+      "questionText": "Why does renewing air in alveoli help support exchange?",
+      "options": [
+        "It forces blood to mix directly with inhaled air.",
+        "It supplies all the sugars used by muscle cells.",
+        "It removes the need for capillaries.",
+        "It helps maintain gas conditions that favor oxygen entry and carbon dioxide removal."
+      ],
+      "correctAnswer": "It helps maintain gas conditions that favor oxygen entry and carbon dioxide removal.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "Air renewal supports exchange conditions, while circulation and cells contribute other parts."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-review-q9",
+      "type": "multiple_choice",
+      "prompt": "Route X delivers 6 tokens per batch at 5 batches per minute; Y delivers 4 at 8 batches per minute. Which is greater?",
+      "questionText": "Route X delivers 6 tokens per batch at 5 batches per minute; Y delivers 4 at 8 batches per minute. Which is greater?",
+      "options": [
+        "X: 6 rather than 4 tokens per minute.",
+        "Y: 32 rather than 30 tokens per minute.",
+        "X: 30 rather than 12 tokens per minute.",
+        "They are equal because both include transport."
+      ],
+      "correctAnswer": "Y: 32 rather than 30 tokens per minute.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Multiply both factors for each route: X = 30 and Y = 32."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-review-q10",
+      "type": "multiple_choice",
+      "prompt": "A tissue model uses 9 oxygen tokens per round but receives 9. What can be said about its stored oxygen if there are no other flows?",
+      "questionText": "A tissue model uses 9 oxygen tokens per round but receives 9. What can be said about its stored oxygen if there are no other flows?",
+      "options": [
+        "No respiration occurs because the store is unchanged.",
+        "No oxygen is delivered because the store is unchanged.",
+        "The stored amount can stay constant while delivery and use continue.",
+        "The stored amount must rise by 18 each round."
+      ],
+      "correctAnswer": "The stored amount can stay constant while delivery and use continue.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "A stable store can reflect balanced ongoing input and use."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-review-q11",
+      "type": "multiple_choice",
+      "prompt": "A carbon dioxide store gains 7 tokens per round from tissues and loses 4 through removal. How much does it increase over three rounds?",
+      "questionText": "A carbon dioxide store gains 7 tokens per round from tissues and loses 4 through removal. How much does it increase over three rounds?",
+      "options": [
+        "21 tokens.",
+        "12 tokens.",
+        "9 tokens.",
+        "3 tokens."
+      ],
+      "correctAnswer": "9 tokens.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "The net increase is 3 per round, giving 9 over three rounds."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-review-q12",
+      "type": "multiple_choice",
+      "prompt": "A class compares tissue delivery before and after changing flow, leaving its exchange surface and other model conditions unchanged. What claim can this test?",
+      "questionText": "A class compares tissue delivery before and after changing flow, leaving its exchange surface and other model conditions unchanged. What claim can this test?",
+      "options": [
+        "Whether that flow change affects delivery in the model.",
+        "Whether every real person has the same delivery rate.",
+        "Whether food is unnecessary for respiration.",
+        "Whether lungs and blood are a single open compartment."
+      ],
+      "correctAnswer": "Whether that flow change affects delivery in the model.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "The controlled change supports a bounded model comparison."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-review-q13",
+      "type": "multiple_choice",
+      "prompt": "A model's oxygen store begins at 14 tokens, receives 5 per round, and uses 8 per round. What remains after two rounds?",
+      "questionText": "A model's oxygen store begins at 14 tokens, receives 5 per round, and uses 8 per round. What remains after two rounds?",
+      "options": [
+        "8 tokens.",
+        "20 tokens.",
+        "3 tokens.",
+        "26 tokens."
+      ],
+      "correctAnswer": "8 tokens.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "The store loses 3 per round: 14 - 2 x 3 = 8."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-review-q14",
+      "type": "multiple_choice",
+      "prompt": "A student labels carbon dioxide as waste but leaves out how it reaches exhaled air. Which evidence-based link belongs in the model?",
+      "questionText": "A student labels carbon dioxide as waste but leaves out how it reaches exhaled air. Which evidence-based link belongs in the model?",
+      "options": [
+        "Direct movement from every cell into the stomach.",
+        "Transport from tissues in blood followed by exchange into lung air spaces.",
+        "Conversion of all carbon dioxide into oxygen inside the heart.",
+        "Removal only when cells stop using energy."
+      ],
+      "correctAnswer": "Transport from tissues in blood followed by exchange into lung air spaces.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Waste production and removal are connected through circulation and lung exchange."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-review-q15",
+      "type": "multiple_choice",
+      "prompt": "A team doubles pump activity but measures no delivery gain. Which follow-up best investigates the system?",
+      "questionText": "A team doubles pump activity but measures no delivery gain. Which follow-up best investigates the system?",
+      "options": [
+        "Conclude that blood transport never matters.",
+        "Assume all measurements must be wrong because gains are guaranteed.",
+        "Remove tissue use from the explanation entirely.",
+        "Check whether air renewal, exchange capacity, or another step is limiting."
+      ],
+      "correctAnswer": "Check whether air renewal, exchange capacity, or another step is limiting.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "A failed improvement can reveal another limiting step; it does not invalidate transport as a whole."
+    }
+  ]
+}

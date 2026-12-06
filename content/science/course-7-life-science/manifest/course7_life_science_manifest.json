@@ -199,6 +199,63 @@
                 }
               ],
               "testQuestionCount": 30
+            },
+            {
+              "id": "concept-diffusion-exchange-surfaces",
+              "title": "Diffusion and Exchange Surfaces",
+              "description": "Use particle and surface models to explain exchange, distinguish total movement from net movement, and evaluate fair comparisons.",
+              "tags": [
+                "science",
+                "life-science",
+                "diffusion",
+                "exchange",
+                "surfaces",
+                "MS-LS1-2"
+              ],
+              "skillTags": [
+                "conceptual",
+                "application",
+                "reasoning",
+                "visual"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "7"
+              ],
+              "programPathways": [
+                "SRVUSD"
+              ],
+              "standardsFrameworks": [
+                "CA NGSS"
+              ],
+              "order": 4,
+              "tutorial": "./content/tutorials/concept-diffusion-exchange-surfaces.md",
+              "tests": [
+                {
+                  "id": "science7-diffusion-exchange-surfaces-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/science7-diffusion-exchange-surfaces-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "science7-diffusion-exchange-surfaces-review",
+                  "type": "review",
+                  "path": "./content/test-sets/science7-diffusion-exchange-surfaces-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                }
+              ],
+              "testQuestionCount": 30
             }
           ]
         },
@@ -374,6 +431,64 @@
                   "id": "science7-digestion-molecules-cell-fuel-review",
                   "type": "review",
                   "path": "./content/test-sets/science7-digestion-molecules-cell-fuel-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                }
+              ],
+              "testQuestionCount": 30
+            },
+            {
+              "id": "concept-gas-exchange-circulation",
+              "title": "Gas Exchange and Circulation",
+              "description": "Trace oxygen and carbon dioxide through interacting systems, interpret delivery models, and distinguish breathing from cellular respiration.",
+              "tags": [
+                "science",
+                "life-science",
+                "gas",
+                "exchange",
+                "circulation",
+                "MS-LS1-3",
+                "MS-LS1-7"
+              ],
+              "skillTags": [
+                "conceptual",
+                "application",
+                "reasoning",
+                "visual"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "7"
+              ],
+              "programPathways": [
+                "SRVUSD"
+              ],
+              "standardsFrameworks": [
+                "CA NGSS"
+              ],
+              "order": 4,
+              "tutorial": "./content/tutorials/concept-gas-exchange-circulation.md",
+              "tests": [
+                {
+                  "id": "science7-gas-exchange-circulation-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/science7-gas-exchange-circulation-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "science7-gas-exchange-circulation-review",
+                  "type": "review",
+                  "path": "./content/test-sets/science7-gas-exchange-circulation-review.json",
                   "difficultyProfile": {
                     "scaffold": true,
                     "standard": true,

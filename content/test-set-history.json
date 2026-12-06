@@ -719,6 +719,14 @@
     "addedOn": "2026-10-17",
     "updatedOn": "2026-10-17"
   },
+  "science7-diffusion-exchange-surfaces-core": {
+    "addedOn": "2026-12-06",
+    "updatedOn": "2026-12-06"
+  },
+  "science7-diffusion-exchange-surfaces-review": {
+    "addedOn": "2026-12-06",
+    "updatedOn": "2026-12-06"
+  },
   "science7-digestion-molecules-cell-fuel-core": {
     "addedOn": "2026-09-07",
     "updatedOn": "2026-09-07"
@@ -774,6 +782,14 @@
   "science7-fossil-record-rock-layer-evidence-review": {
     "addedOn": "2026-09-07",
     "updatedOn": "2026-09-07"
+  },
+  "science7-gas-exchange-circulation-core": {
+    "addedOn": "2026-12-06",
+    "updatedOn": "2026-12-06"
+  },
+  "science7-gas-exchange-circulation-review": {
+    "addedOn": "2026-12-06",
+    "updatedOn": "2026-12-06"
   },
   "science7-genetics-inheritance-variation-core": {
     "addedOn": "2026-09-06",
