@@ -11,7 +11,7 @@ describe("Spanish complete concept packs", () => {
     const repository = await createDefaultContentRepository();
     const concepts = await repository.getCourseConcepts("spanish-7-beginner");
     const engine = new DeterministicConceptTestEngine(repository, new SessionRepository(new MemoryStorageService()), new StableSelectionStrategy());
-    expect(concepts.length).toBeGreaterThanOrEqual(14);
+    expect(concepts.length).toBeGreaterThanOrEqual(15);
     const ids = new Set<string>();
     for (const concept of concepts) {
       expect(await repository.getTutorialContent(concept.id)).toBeTruthy();
@@ -48,6 +48,8 @@ describe("Spanish complete concept packs", () => {
   it("scores independently reviewed Spanish answers and rejects plausible distractors", async () => {
     const repository = await createDefaultContentRepository();
     const cases = [
+      ["spanish7-food-ordering-core-q11", "7 euros", "8 euros"],
+      ["spanish7-food-ordering-core-q18", "Leche y una manzana", "Pan y leche"],
       ["spanish7-family-possessives-core-q06", "nuestra hermana", "nuestro hermana"],
       ["spanish7-family-possessives-core-q20", "It means someone's mother, but the owner needs context.", "It can only mean his mother."],
       ["spanish7-estar-feelings-locations-core-q13", "es; está", "está; es"],

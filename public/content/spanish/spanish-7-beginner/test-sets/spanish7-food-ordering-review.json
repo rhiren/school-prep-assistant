@@ -1,0 +1,225 @@
+{
+  "id": "spanish7-food-ordering-review",
+  "testId": "spanish7-food-ordering-review",
+  "conceptId": "concept-spanish-food-ordering",
+  "title": "Food and Ordering Politely Review",
+  "description": "Read menus, express preferences, and order food politely in short conversations.",
+  "questions": [
+    {
+      "id": "spanish7-food-ordering-review-q01",
+      "type": "multiple_choice",
+      "questionText": "What does arroz mean?",
+      "options": [
+        "Bread",
+        "Rice",
+        "Juice",
+        "Milk"
+      ],
+      "correctAnswer": "Rice",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Arroz means rice."
+    },
+    {
+      "id": "spanish7-food-ordering-review-q02",
+      "type": "multiple_choice",
+      "questionText": "Choose the word for chicken as food.",
+      "options": [
+        "pan",
+        "jugo",
+        "agua",
+        "pollo"
+      ],
+      "correctAnswer": "pollo",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Pollo means chicken."
+    },
+    {
+      "id": "spanish7-food-ordering-review-q03",
+      "type": "multiple_choice",
+      "questionText": "Which word means to drink?",
+      "options": [
+        "beber",
+        "comer",
+        "vivir",
+        "hablar"
+      ],
+      "correctAnswer": "beber",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Beber means drink; comer means eat."
+    },
+    {
+      "id": "spanish7-food-ordering-review-q04",
+      "type": "multiple_choice",
+      "questionText": "Choose a polite way to get a server's attention.",
+      "options": [
+        "Hasta mañana.",
+        "Soy estudiante.",
+        "Disculpe.",
+        "Son las tres."
+      ],
+      "correctAnswer": "Disculpe.",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Disculpe can politely get attention or introduce a correction."
+    },
+    {
+      "id": "spanish7-food-ordering-review-q05",
+      "type": "multiple_choice",
+      "questionText": "Read: Quisiera un jugo y un sándwich. What drink is ordered?",
+      "options": [
+        "Juice",
+        "Milk",
+        "Water",
+        "No drink"
+      ],
+      "correctAnswer": "Juice",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Jugo is juice; the sandwich is food."
+    },
+    {
+      "id": "spanish7-food-ordering-review-q06",
+      "type": "multiple_choice",
+      "questionText": "Which reply accepts an additional item after '¿Algo más?'?",
+      "options": [
+        "No, gracias.",
+        "Sí, pan, por favor.",
+        "Me llamo Luis.",
+        "Soy de aquí."
+      ],
+      "correctAnswer": "Sí, pan, por favor.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Sí followed by an item adds it to the order."
+    },
+    {
+      "id": "spanish7-food-ordering-review-q07",
+      "type": "multiple_choice",
+      "questionText": "Complete: No me ___ el pollo.",
+      "options": [
+        "gustan",
+        "gustas",
+        "gusto",
+        "gusta"
+      ],
+      "correctAnswer": "gusta",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Singular el pollo takes gusta."
+    },
+    {
+      "id": "spanish7-food-ordering-review-q08",
+      "type": "multiple_choice",
+      "questionText": "Read: Tengo tres euros. El agua cuesta dos euros. How much remains after buying water?",
+      "options": [
+        "Two euros",
+        "Three euros",
+        "One euro",
+        "Five euros"
+      ],
+      "correctAnswer": "One euro",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Three minus two leaves one euro."
+    },
+    {
+      "id": "spanish7-food-ordering-review-q09",
+      "type": "multiple_choice",
+      "questionText": "Server: ¿Qué quieres comer? Choose the response that requests food rather than a drink.",
+      "options": [
+        "Quisiera agua.",
+        "Quisiera leche.",
+        "Quisiera arroz.",
+        "Quisiera jugo."
+      ],
+      "correctAnswer": "Quisiera arroz.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Arroz is rice; water, milk, and juice are drinks."
+    },
+    {
+      "id": "spanish7-food-ordering-review-q10",
+      "type": "multiple_choice",
+      "questionText": "Read: Quisiera pan. No quiero leche. Which item is requested?",
+      "options": [
+        "Bread",
+        "Milk",
+        "Both",
+        "Neither"
+      ],
+      "correctAnswer": "Bread",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Quisiera pan requests bread; no quiero leche declines milk."
+    },
+    {
+      "id": "spanish7-food-ordering-review-q11",
+      "type": "multiple_choice",
+      "questionText": "Which question concerns the price of a sandwich?",
+      "options": [
+        "¿Cómo te llamas?",
+        "¿Dónde vives?",
+        "¿Qué hora es?",
+        "¿Cuánto cuesta el sándwich?"
+      ],
+      "correctAnswer": "¿Cuánto cuesta el sándwich?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Cuánto cuesta asks how much it costs."
+    },
+    {
+      "id": "spanish7-food-ordering-review-q12",
+      "type": "multiple_choice",
+      "questionText": "Read: Hay arroz. No hay pan. A customer asks for bread. Which response matches the notice?",
+      "options": [
+        "Sí, hay pan.",
+        "No hay pan; hay arroz.",
+        "No hay arroz.",
+        "Solo hay leche."
+      ],
+      "correctAnswer": "No hay pan; hay arroz.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "The response preserves both facts from the notice."
+    }
+  ]
+}

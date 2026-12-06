@@ -826,6 +826,59 @@
                   }
                 }
               ]
+            },
+            {
+              "id": "concept-spanish-food-ordering",
+              "title": "Food and Ordering Politely",
+              "description": "Name common foods, read simple menus, and make polite requests.",
+              "tags": [
+                "spanish",
+                "food",
+                "conversation"
+              ],
+              "skillTags": [
+                "vocabulary",
+                "application",
+                "reasoning"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "7"
+              ],
+              "programPathways": [
+                "beginner"
+              ],
+              "standardsFrameworks": [
+                "ACTFL Communication"
+              ],
+              "order": 3,
+              "testQuestionCount": 32,
+              "tutorial": "./content/tutorials/concept-spanish-food-ordering.md",
+              "tests": [
+                {
+                  "id": "spanish7-food-ordering-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/spanish7-food-ordering-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "spanish7-food-ordering-review",
+                  "type": "review",
+                  "path": "./content/test-sets/spanish7-food-ordering-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": false
+                  }
+                }
+              ]
             }
           ]
         }

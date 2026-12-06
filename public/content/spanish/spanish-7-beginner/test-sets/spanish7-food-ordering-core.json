@@ -1,0 +1,369 @@
+{
+  "id": "spanish7-food-ordering-core",
+  "testId": "spanish7-food-ordering-core",
+  "conceptId": "concept-spanish-food-ordering",
+  "title": "Food and Ordering Politely Core Test",
+  "description": "Read menus, express preferences, and order food politely in short conversations.",
+  "questions": [
+    {
+      "id": "spanish7-food-ordering-core-q01",
+      "type": "multiple_choice",
+      "questionText": "Which word means bread?",
+      "options": [
+        "leche",
+        "agua",
+        "pan",
+        "arroz"
+      ],
+      "correctAnswer": "pan",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Pan means bread."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q02",
+      "type": "multiple_choice",
+      "questionText": "Choose the word for milk.",
+      "options": [
+        "leche",
+        "pollo",
+        "pan",
+        "manzana"
+      ],
+      "correctAnswer": "leche",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Leche means milk."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q03",
+      "type": "multiple_choice",
+      "questionText": "What does una manzana mean?",
+      "options": [
+        "A sandwich",
+        "Some rice",
+        "A juice",
+        "An apple"
+      ],
+      "correctAnswer": "An apple",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Manzana means apple."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q04",
+      "type": "multiple_choice",
+      "questionText": "Choose the polite phrase for 'I would like water.'",
+      "options": [
+        "No me gusta el agua.",
+        "Quisiera agua, por favor.",
+        "Soy agua.",
+        "Hay agua."
+      ],
+      "correctAnswer": "Quisiera agua, por favor.",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Quisiera expresses a polite request."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q05",
+      "type": "multiple_choice",
+      "questionText": "A server asks ¿Qué quieres beber? What are they asking?",
+      "options": [
+        "What your name is",
+        "What you want to drink",
+        "Where you live",
+        "How many books you have"
+      ],
+      "correctAnswer": "What you want to drink",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Beber means to drink; qué quieres asks what you want."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q06",
+      "type": "multiple_choice",
+      "questionText": "What does la cuenta mean in a restaurant?",
+      "options": [
+        "The chair",
+        "The food",
+        "The kitchen",
+        "The bill"
+      ],
+      "correctAnswer": "The bill",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "La cuenta is the bill in a restaurant."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q07",
+      "type": "multiple_choice",
+      "questionText": "Choose an appropriate answer to '¿Qué quieres comer?'",
+      "options": [
+        "Quisiera un sándwich.",
+        "Me llamo Ana.",
+        "Son las dos.",
+        "Soy de Perú."
+      ],
+      "correctAnswer": "Quisiera un sándwich.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A sandwich is something to eat; the other choices do not answer the request."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q08",
+      "type": "multiple_choice",
+      "questionText": "Complete: Me ___ las manzanas.",
+      "options": [
+        "gusta",
+        "gusto",
+        "gustan",
+        "gustas"
+      ],
+      "correctAnswer": "gustan",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Plural manzanas takes gustan."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q09",
+      "type": "multiple_choice",
+      "questionText": "Read: No como pollo. Quisiera arroz. Which food does the speaker request?",
+      "options": [
+        "Chicken",
+        "Milk",
+        "Bread",
+        "Rice"
+      ],
+      "correctAnswer": "Rice",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Arroz is rice; the speaker says they do not eat chicken."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q10",
+      "type": "multiple_choice",
+      "questionText": "Which phrase requests the bill politely?",
+      "options": [
+        "Buenos días, me llamo Ana.",
+        "¿Dónde está el libro?",
+        "La cuenta, por favor.",
+        "No me gustan las clases."
+      ],
+      "correctAnswer": "La cuenta, por favor.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "La cuenta asks for the bill; por favor adds please."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q11",
+      "type": "multiple_choice",
+      "questionText": "Menu: agua 2 euros, jugo 3 euros, sándwich 5 euros. What is the total for water and a sandwich?",
+      "options": [
+        "7 euros",
+        "8 euros",
+        "5 euros",
+        "10 euros"
+      ],
+      "correctAnswer": "7 euros",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Water costs two and the sandwich five, totaling seven euros."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q12",
+      "type": "multiple_choice",
+      "questionText": "Read: Ana quiere leche. Luis quiere agua. Who wants water?",
+      "options": [
+        "Ana",
+        "Luis",
+        "Both",
+        "Neither"
+      ],
+      "correctAnswer": "Luis",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Luis quiere agua explicitly states his drink choice."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Choose 'I like bread, but I do not like milk.'",
+      "options": [
+        "Me gusta el pan, pero no me gusta la leche.",
+        "No me gusta el pan, pero me gusta la leche.",
+        "Me gustan el pan y la leche.",
+        "Quisiera pan y leche."
+      ],
+      "correctAnswer": "Me gusta el pan, pero no me gusta la leche.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Pero contrasts the positive bread preference with the negative milk preference."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q14",
+      "type": "multiple_choice",
+      "questionText": "Server: ¿Algo más? You want nothing else. Choose your response.",
+      "options": [
+        "Sí, un jugo, por favor.",
+        "Me llamo Eva.",
+        "Tengo español.",
+        "No, gracias."
+      ],
+      "correctAnswer": "No, gracias.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "No, gracias politely declines anything more."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q15",
+      "type": "multiple_choice",
+      "questionText": "You ordered juice, but receive milk. Choose a polite correction.",
+      "options": [
+        "Gracias por la leche; es lo que quiero.",
+        "Disculpe, quisiera jugo, por favor.",
+        "Me llamo jugo.",
+        "La leche está en clase."
+      ],
+      "correctAnswer": "Disculpe, quisiera jugo, por favor.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Disculpe gets attention politely and the request states the intended drink."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q16",
+      "type": "multiple_choice",
+      "questionText": "Complete: Nosotros ___ arroz. (comer)",
+      "options": [
+        "comen",
+        "comes",
+        "comemos",
+        "como"
+      ],
+      "correctAnswer": "comemos",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotros uses comemos."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q17",
+      "type": "multiple_choice",
+      "questionText": "Read: Hay pan y arroz. No hay pollo. Which order uses only food stated as available?",
+      "options": [
+        "Pollo y arroz, por favor.",
+        "Pan y arroz, por favor.",
+        "Pollo y pan, por favor.",
+        "Solo pollo, por favor."
+      ],
+      "correctAnswer": "Pan y arroz, por favor.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "The text says bread and rice are available, but chicken is not."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q18",
+      "type": "multiple_choice",
+      "questionText": "Menu: pan 2 euros, leche 3 euros, manzana 1 euro. You have 4 euros. Which order costs exactly 4 euros?",
+      "options": [
+        "Leche y una manzana",
+        "Pan y leche",
+        "Solo una manzana",
+        "Pan, leche y una manzana"
+      ],
+      "correctAnswer": "Leche y una manzana",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Three euros plus one euro is four."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q19",
+      "type": "multiple_choice",
+      "questionText": "Read: Eva: Quisiera agua. Servidor: ¿Algo más? Eva: Sí, una manzana. What is the complete order?",
+      "options": [
+        "Water only",
+        "An apple only",
+        "Water and an apple",
+        "Milk and an apple"
+      ],
+      "correctAnswer": "Water and an apple",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "The second request adds an apple to the original water order."
+    },
+    {
+      "id": "spanish7-food-ordering-core-q20",
+      "type": "multiple_choice",
+      "questionText": "Why is 'Me gusta el arroz' less direct than 'Quisiera arroz' when placing an order?",
+      "options": [
+        "It says rice is unavailable.",
+        "It asks for the bill.",
+        "It means I dislike rice.",
+        "It states a preference rather than explicitly requesting food."
+      ],
+      "correctAnswer": "It states a preference rather than explicitly requesting food.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Liking food does not itself explicitly order it; quisiera makes the request."
+    }
+  ]
+}
