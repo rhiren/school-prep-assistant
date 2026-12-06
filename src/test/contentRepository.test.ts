@@ -487,6 +487,7 @@ describe("content repository", () => {
       "concept-decomposers-matter-cycling",
       "concept-ecosystem-disturbance-recovery",
       "concept-competition-resource-partitioning",
+      "concept-sampling-ecosystem-populations",
       "concept-genetics-inheritance-variation",
       "concept-dna-genes-chromosomes-traits",
       "concept-evolution-life-history",

@@ -1,0 +1,651 @@
+{
+  "id": "science7-sampling-ecosystem-populations-core",
+  "testId": "science7-sampling-ecosystem-populations-core",
+  "conceptId": "concept-sampling-ecosystem-populations",
+  "title": "Sampling Ecosystems and Estimating Populations Core Test",
+  "description": "Estimate plant populations from representative samples, compare density fairly, and evaluate uncertainty, detection, and resource claims.",
+  "questions": [
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q1",
+      "type": "multiple_choice",
+      "prompt": "A class counts one plant species in several small plots rather than in an entire meadow. What is it collecting?",
+      "questionText": "A class counts one plant species in several small plots rather than in an entire meadow. What is it collecting?",
+      "options": [
+        "A complete census of the meadow.",
+        "A sample of the meadow's population.",
+        "The exact number of every species in the ecosystem.",
+        "Proof that plants occur only in those plots."
+      ],
+      "correctAnswer": "A sample of the meadow's population.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "A sample observes part of a defined population; a census attempts to count the whole population."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q2",
+      "type": "multiple_choice",
+      "prompt": "What information does a quadrat's known area provide?",
+      "questionText": "What information does a quadrat's known area provide?",
+      "options": [
+        "A guarantee that every quadrat contains equal numbers.",
+        "The age of every organism inside it.",
+        "A basis for comparing counts per unit area.",
+        "Proof that the whole habitat is uniform."
+      ],
+      "correctAnswer": "A basis for comparing counts per unit area.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "A known area lets investigators calculate density and compare sampled regions."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q3",
+      "type": "multiple_choice",
+      "prompt": "Why might choosing only the greenest patches bias an estimate of meadow-wide plant density?",
+      "questionText": "Why might choosing only the greenest patches bias an estimate of meadow-wide plant density?",
+      "options": [
+        "Those patches may have higher density than the rest of the meadow.",
+        "Green patches cannot contain living plants.",
+        "Choosing visible plants automatically creates a census.",
+        "Bias disappears whenever the counting is careful."
+      ],
+      "correctAnswer": "Those patches may have higher density than the rest of the meadow.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Accurate counts from unrepresentative locations can still produce a biased estimate."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q4",
+      "type": "multiple_choice",
+      "prompt": "What is an important benefit of choosing plot locations randomly from a defined study area?",
+      "questionText": "What is an important benefit of choosing plot locations randomly from a defined study area?",
+      "options": [
+        "It reduces the observer's tendency to favor particular locations.",
+        "It guarantees each sample has exactly the population average.",
+        "It eliminates the need to identify the target species.",
+        "It makes every small sample perfectly representative."
+      ],
+      "correctAnswer": "It reduces the observer's tendency to favor particular locations.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Random selection reduces selection bias, but chance variation remains."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q5",
+      "type": "multiple_choice",
+      "prompt": "A plot contains 12 target plants in 3 square meters. What is its density?",
+      "questionText": "A plot contains 12 target plants in 3 square meters. What is its density?",
+      "options": [
+        "12 plants per square meter.",
+        "36 plants per square meter.",
+        "4 plants per square meter.",
+        "9 plants per square meter."
+      ],
+      "correctAnswer": "4 plants per square meter.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Density is count divided by area: 12/3 = 4."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q6",
+      "type": "multiple_choice",
+      "prompt": "Which organism is best suited to a simple one-time fixed-plot count for estimating local density?",
+      "questionText": "Which organism is best suited to a simple one-time fixed-plot count for estimating local density?",
+      "options": [
+        "Fast-flying birds repeatedly entering and leaving the plot.",
+        "Rooted plants that remain in place during counting.",
+        "Fish rapidly swimming through an unmarked boundary.",
+        "Insects counted without recording whether they were already seen."
+      ],
+      "correctAnswer": "Rooted plants that remain in place during counting.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Stationary organisms reduce movement and double-counting problems for this simple method."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q7",
+      "type": "multiple_choice",
+      "prompt": "Counts of one species in four 1-square-meter plots are 2, 4, 6, and 8. What is the mean count per plot?",
+      "questionText": "Counts of one species in four 1-square-meter plots are 2, 4, 6, and 8. What is the mean count per plot?",
+      "options": [
+        "20 plants.",
+        "5 plants.",
+        "4 plants.",
+        "6 plants."
+      ],
+      "correctAnswer": "5 plants.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Add the counts and divide by four: (2 + 4 + 6 + 8)/4 = 5."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q8",
+      "type": "multiple_choice",
+      "prompt": "A representative sample estimates 3 plants per square meter in a 40-square-meter meadow. What population estimate follows?",
+      "questionText": "A representative sample estimates 3 plants per square meter in a 40-square-meter meadow. What population estimate follows?",
+      "options": [
+        "43 plants.",
+        "40 plants.",
+        "13 plants.",
+        "120 plants."
+      ],
+      "correctAnswer": "120 plants.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Multiply estimated density by total area: 3 x 40 = 120. This is an estimate, not an exact census."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q9",
+      "type": "multiple_choice",
+      "prompt": "A model map has many plants near a stream and few far away. What sampling plan better represents the whole mapped area?",
+      "questionText": "A model map has many plants near a stream and few far away. What sampling plan better represents the whole mapped area?",
+      "options": [
+        "Count only streamside plots because plants are easier to find.",
+        "Choose only the emptiest plots to avoid overestimation.",
+        "Include locations across the area rather than only beside the stream.",
+        "Use one dense plot and assume every location matches it."
+      ],
+      "correctAnswer": "Include locations across the area rather than only beside the stream.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "Sampling must account for spatial variation instead of selecting one convenient patch."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q10",
+      "type": "multiple_choice",
+      "prompt": "A plot boundary runs through a plant. What improves consistency across observers?",
+      "questionText": "A plot boundary runs through a plant. What improves consistency across observers?",
+      "options": [
+        "Count the plant only when the total seems too low.",
+        "Let each observer decide differently.",
+        "Choose a clear boundary rule before counting and apply it to every plot.",
+        "Move the boundary after seeing the plants."
+      ],
+      "correctAnswer": "Choose a clear boundary rule before counting and apply it to every plot.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "A consistent rule, such as using the stem base, reduces arbitrary counting differences."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q11",
+      "type": "multiple_choice",
+      "prompt": "Why should zero-count plots remain in a randomly selected sample?",
+      "questionText": "Why should zero-count plots remain in a randomly selected sample?",
+      "options": [
+        "Zeros cannot be used in a mean.",
+        "Every zero proves the species is absent everywhere.",
+        "Only plots containing plants belong to the population.",
+        "Empty plots are part of the study area and affect average density."
+      ],
+      "correctAnswer": "Empty plots are part of the study area and affect average density.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "Removing valid zeros selectively inflates the estimate."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q12",
+      "type": "multiple_choice",
+      "prompt": "Two samples find 18 plants in 6 square meters and 20 in 10 square meters. Which has higher observed density?",
+      "questionText": "Two samples find 18 plants in 6 square meters and 20 in 10 square meters. Which has higher observed density?",
+      "options": [
+        "The second because 20 exceeds 18.",
+        "Both because they count the same species.",
+        "The first: 108 rather than 200 plants per square meter.",
+        "The first: 3 rather than 2 plants per square meter."
+      ],
+      "correctAnswer": "The first: 3 rather than 2 plants per square meter.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Divide each count by its sampled area before comparing."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q13",
+      "type": "multiple_choice",
+      "prompt": "Two fair random samples of an unchanged meadow give different estimates. What is a reasonable explanation?",
+      "questionText": "Two fair random samples of an unchanged meadow give different estimates. What is a reasonable explanation?",
+      "options": [
+        "Chance selection of different patches can cause sampling variation.",
+        "One estimate must involve dishonest counting.",
+        "Random sampling always gives identical results.",
+        "The population must have changed between every sample."
+      ],
+      "correctAnswer": "Chance selection of different patches can cause sampling variation.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "standard",
+      "explanation": "A sample estimate varies because different locations may contain different counts."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q14",
+      "type": "multiple_choice",
+      "prompt": "A team increases its number of independently selected plots across the meadow. What is a reasonable expected benefit?",
+      "questionText": "A team increases its number of independently selected plots across the meadow. What is a reasonable expected benefit?",
+      "options": [
+        "The estimate is generally less sensitive to one unusual patch.",
+        "The estimate becomes guaranteed exact.",
+        "The need for a representative selection method disappears.",
+        "All detection errors become impossible."
+      ],
+      "correctAnswer": "The estimate is generally less sensitive to one unusual patch.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "More representative coverage tends to reduce sampling variability, but cannot guarantee accuracy."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q15",
+      "type": "multiple_choice",
+      "prompt": "Why does counting the same plot ten times not replace sampling ten different locations?",
+      "questionText": "Why does counting the same plot ten times not replace sampling ten different locations?",
+      "options": [
+        "Repeated counting is always useless.",
+        "One plot contains every habitat type by definition.",
+        "It checks counting consistency but does not capture variation across the meadow.",
+        "Ten counts automatically equal ten independent locations."
+      ],
+      "correctAnswer": "It checks counting consistency but does not capture variation across the meadow.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Repeated measurements and spatial replication answer different questions."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q16",
+      "type": "multiple_choice",
+      "prompt": "A species is recorded in 6 of 10 equal-sized plots. What percentage of plots contains it?",
+      "questionText": "A species is recorded in 6 of 10 equal-sized plots. What percentage of plots contains it?",
+      "options": [
+        "60%.",
+        "6%.",
+        "40%.",
+        "160%."
+      ],
+      "correctAnswer": "60%.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Presence frequency is 6/10 x 100 = 60%; it is not the percentage of ground covered."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q17",
+      "type": "multiple_choice",
+      "prompt": "A map shows plants clustered in a few corners. Why could a small random sample miss many of them?",
+      "questionText": "A map shows plants clustered in a few corners. Why could a small random sample miss many of them?",
+      "options": [
+        "Random selection always avoids corners.",
+        "Clusters mean no sampling method can estimate abundance.",
+        "A cluster must contain a different species.",
+        "Random selection can miss clusters by chance."
+      ],
+      "correctAnswer": "Random selection can miss clusters by chance.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "Clumping increases the importance of adequate spatial coverage."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q18",
+      "type": "multiple_choice",
+      "prompt": "After watering, plant counts rise in a garden sample. Why is an unwatered comparison helpful?",
+      "questionText": "After watering, plant counts rise in a garden sample. Why is an unwatered comparison helpful?",
+      "options": [
+        "It proves water is the only possible limiting factor.",
+        "It helps assess changes that might have occurred without the watering treatment.",
+        "It prevents all differences between plots.",
+        "It removes the need for before-treatment counts."
+      ],
+      "correctAnswer": "It helps assess changes that might have occurred without the watering treatment.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "A comparison helps separate a treatment effect from background changes."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q19",
+      "type": "multiple_choice",
+      "prompt": "A field count drops from 16 visible plants to 9 after tall grass hides shorter stems. What must be considered?",
+      "questionText": "A field count drops from 16 visible plants to 9 after tall grass hides shorter stems. What must be considered?",
+      "options": [
+        "Detectability changed, so observed counts may not equal true population change.",
+        "All seven missing observations prove seven plants died.",
+        "Tall grass guarantees the true population increased.",
+        "Visibility never affects a careful survey."
+      ],
+      "correctAnswer": "Detectability changed, so observed counts may not equal true population change.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Organisms can remain present but become harder to observe."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q20",
+      "type": "multiple_choice",
+      "prompt": "Which record makes a later survey easier to compare fairly?",
+      "questionText": "Which record makes a later survey easier to compare fairly?",
+      "options": [
+        "Only the largest count from the first visit.",
+        "Species definition, plot area, selection method, date, and counting rules.",
+        "Only the name of the person who liked the site.",
+        "Only a photograph of one unmarked dense patch."
+      ],
+      "correctAnswer": "Species definition, plot area, selection method, date, and counting rules.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Comparable methods and context help interpret changes between surveys."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q21",
+      "type": "multiple_choice",
+      "prompt": "A meadow has a 20-square-meter wet zone estimated at 6 plants per square meter and an 80-square-meter dry zone at 1. What is the combined population estimate?",
+      "questionText": "A meadow has a 20-square-meter wet zone estimated at 6 plants per square meter and an 80-square-meter dry zone at 1. What is the combined population estimate?",
+      "options": [
+        "350 plants.",
+        "700 plants.",
+        "100 plants.",
+        "200 plants."
+      ],
+      "correctAnswer": "200 plants.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Estimate each zone separately: 20 x 6 + 80 x 1 = 200. A simple unweighted mean would overrepresent the small wet zone."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q22",
+      "type": "multiple_choice",
+      "prompt": "Two teams each survey 1-square-meter plots. One studies only wet ground and one only dry ground. What can their difference directly describe?",
+      "questionText": "Two teams each survey 1-square-meter plots. One studies only wet ground and one only dry ground. What can their difference directly describe?",
+      "options": [
+        "A certain counting mistake by one team.",
+        "Proof that water alone caused every difference.",
+        "The exact total population without knowing habitat areas.",
+        "A difference between the sampled habitat types, not automatically the whole meadow average."
+      ],
+      "correctAnswer": "A difference between the sampled habitat types, not automatically the whole meadow average.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "The sample boundaries determine what comparison the data support."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q23",
+      "type": "multiple_choice",
+      "prompt": "A randomly selected plot is empty, so a student moves it to a nearby patch of plants. How does this affect the design?",
+      "questionText": "A randomly selected plot is empty, so a student moves it to a nearby patch of plants. How does this affect the design?",
+      "options": [
+        "It improves randomness because more plants are counted.",
+        "It replaces random selection with a choice based on the result.",
+        "It preserves a fair sample as long as the move is short.",
+        "It has no effect on the expected estimate."
+      ],
+      "correctAnswer": "It replaces random selection with a choice based on the result.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Selecting after seeing counts favors occupied locations and can inflate density."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q24",
+      "type": "multiple_choice",
+      "prompt": "A sample of five equal plots has counts 0, 0, 5, 10, and 10. What mean must include the empty plots?",
+      "questionText": "A sample of five equal plots has counts 0, 0, 5, 10, and 10. What mean must include the empty plots?",
+      "options": [
+        "8.33 plants per plot.",
+        "10 plants per plot.",
+        "5 plants per plot.",
+        "25 plants per plot."
+      ],
+      "correctAnswer": "5 plants per plot.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "The sum is 25 across five plots, so the mean is 5. Excluding zeros changes the question."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q25",
+      "type": "multiple_choice",
+      "prompt": "One survey uses 1-square-meter plots; a later survey uses 4-square-meter plots. How should abundance comparisons begin?",
+      "questionText": "One survey uses 1-square-meter plots; a later survey uses 4-square-meter plots. How should abundance comparisons begin?",
+      "options": [
+        "Compare raw counts because both are called plots.",
+        "Convert counts to a common area basis and check other method differences.",
+        "Multiply every first-survey count by the number of observers.",
+        "Assume the population quadrupled whenever counts quadruple."
+      ],
+      "correctAnswer": "Convert counts to a common area basis and check other method differences.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Different sampling areas can change counts without a density change."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q26",
+      "type": "multiple_choice",
+      "prompt": "Two meadow samples have the same mean but very different spreads of plot counts. Why keep the individual counts?",
+      "questionText": "Two meadow samples have the same mean but very different spreads of plot counts. Why keep the individual counts?",
+      "options": [
+        "The mean proves both distributions are identical.",
+        "Individual counts are never useful once a mean exists.",
+        "A wider spread proves every count is wrong.",
+        "They reveal patchiness and variation hidden by the mean."
+      ],
+      "correctAnswer": "They reveal patchiness and variation hidden by the mean.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "challenge",
+      "explanation": "A summary can conceal important spatial variation."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q27",
+      "type": "multiple_choice",
+      "prompt": "A report finds more plants in moist plots than dry plots. Which wording fits an observational study?",
+      "questionText": "A report finds more plants in moist plots than dry plots. Which wording fits an observational study?",
+      "options": [
+        "Moister sampled plots had higher density; other site differences may also matter.",
+        "Moisture alone definitely caused the entire difference.",
+        "Every species grows better with unlimited water.",
+        "Random plot selection proves that moisture was experimentally controlled."
+      ],
+      "correctAnswer": "Moister sampled plots had higher density; other site differences may also matter.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Association does not isolate a cause without suitable controls or stronger evidence."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q28",
+      "type": "multiple_choice",
+      "prompt": "A sample estimates 4 plants per square meter across 50 square meters, but a full census finds 180. How much did the estimate exceed the census?",
+      "questionText": "A sample estimates 4 plants per square meter across 50 square meters, but a full census finds 180. How much did the estimate exceed the census?",
+      "options": [
+        "200 plants.",
+        "130 plants.",
+        "20 plants.",
+        "40 plants."
+      ],
+      "correctAnswer": "20 plants.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "The estimate is 4 x 50 = 200; 200 - 180 = 20."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q29",
+      "type": "multiple_choice",
+      "prompt": "A systematic survey samples every fifth grid square starting from a randomly chosen position. What possible limitation should be checked?",
+      "questionText": "A systematic survey samples every fifth grid square starting from a randomly chosen position. What possible limitation should be checked?",
+      "options": [
+        "Systematic spacing always samples every square.",
+        "A random start makes habitat patterns impossible.",
+        "A repeating habitat pattern might align with the spacing.",
+        "Regular spacing turns a sample into an exact census."
+      ],
+      "correctAnswer": "A repeating habitat pattern might align with the spacing.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Regular spacing can interact with spatial patterns; the design should fit the habitat."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-core-q30",
+      "type": "multiple_choice",
+      "prompt": "Which final report best matches a limited but representative sample?",
+      "questionText": "Which final report best matches a limited but representative sample?",
+      "options": [
+        "An exact population with no explanation because arithmetic was correct.",
+        "An estimated population, the sampling method, observed variability, and limits on extrapolation.",
+        "Only the densest plot's count multiplied by the full area.",
+        "A claim about all regional meadows based on one small local site."
+      ],
+      "correctAnswer": "An estimated population, the sampling method, observed variability, and limits on extrapolation.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Transparent methods and uncertainty make an estimate interpretable without overclaiming."
+    }
+  ]
+}

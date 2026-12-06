@@ -12,6 +12,7 @@ const PACKS = [
   "investigating-photosynthesis",
   "diffusion-exchange-surfaces",
   "gas-exchange-circulation",
+  "sampling-ecosystem-populations",
 ];
 
 describe("science enrichment extensions", () => {

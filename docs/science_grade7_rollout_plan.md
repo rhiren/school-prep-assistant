@@ -162,6 +162,7 @@ Target mix for a full review test:
 | Ecosystems | Decomposers and Matter Cycling | yes | yes | yes | yes | Practice ready |
 | Ecosystems | Ecosystem Disturbance and Recovery | yes | yes | yes | yes | Practice ready |
 | Ecosystems | Competition and Resource Partitioning | yes | yes | yes | yes | Practice ready |
+| Ecosystems | Sampling Ecosystems and Estimating Populations | yes | yes | yes | yes | Practice ready |
 | Genetics and Inheritance | Genetics, Inheritance, and Variation | yes | yes | yes | yes | Practice ready |
 | Genetics and Inheritance | DNA, Genes, Chromosomes, and Traits | yes | yes | yes | yes | Practice ready |
 | Evolution and Earth/Life History | Evolution Evidence and Life History | yes | yes | yes | yes | Practice ready |
@@ -173,6 +174,17 @@ Target mix for a full review test:
 | Biodiversity and Human Impact | Invasive Species and Food-Web Changes | yes | yes | yes | yes | Practice ready |
 
 ## Recommended Build Order
+
+The latest complete pack is Sampling Ecosystems and Estimating Populations:
+30 core questions, 15 fresh review questions, and a paper-meadow investigation.
+It develops the evidence skills needed to interpret resource/population patterns
+and ecosystem changes (connections to MS-LS2-1 and MS-LS2-4). Quadrat selection
+and weighted habitat estimates are supporting enrichment, not full coverage of
+either performance expectation. Preserve zero-count plots, normalize by area,
+distinguish detection from true change, and keep claims within sample boundaries.
+The home model uses dots and random numbered slips, not organism collection.
+See [NOAA's quadrat survey lesson](https://www.st.nmfs.noaa.gov/Assets/Nemo/documents/lessons/Lesson_18/Lesson_18-Teacher%27s_Guide.pdf)
+for sampling-method context.
 
 The December enrichment pair is Diffusion and Exchange Surfaces followed by
 Gas Exchange and Circulation. Each provides 30 core and 15 distinct review
