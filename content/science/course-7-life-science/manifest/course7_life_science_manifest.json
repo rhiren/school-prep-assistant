@@ -1153,6 +1153,63 @@
                 }
               ],
               "testQuestionCount": 30
+            },
+            {
+              "id": "concept-sampling-ecosystem-populations",
+              "title": "Sampling Ecosystems and Estimating Populations",
+              "description": "Estimate plant populations from representative samples, compare density fairly, and evaluate uncertainty, detection, and resource claims.",
+              "tags": [
+                "science",
+                "life-science",
+                "sampling",
+                "populations",
+                "MS-LS2-1",
+                "MS-LS2-4"
+              ],
+              "skillTags": [
+                "conceptual",
+                "application",
+                "reasoning",
+                "visual"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "7"
+              ],
+              "programPathways": [
+                "SRVUSD"
+              ],
+              "standardsFrameworks": [
+                "CA NGSS"
+              ],
+              "order": 8,
+              "tutorial": "./content/tutorials/concept-sampling-ecosystem-populations.md",
+              "tests": [
+                {
+                  "id": "science7-sampling-ecosystem-populations-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/science7-sampling-ecosystem-populations-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "science7-sampling-ecosystem-populations-review",
+                  "type": "review",
+                  "path": "./content/test-sets/science7-sampling-ecosystem-populations-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                }
+              ],
+              "testQuestionCount": 30
             }
           ]
         },

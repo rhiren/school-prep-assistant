@@ -1,0 +1,332 @@
+{
+  "id": "science7-sampling-ecosystem-populations-review",
+  "testId": "science7-sampling-ecosystem-populations-review",
+  "conceptId": "concept-sampling-ecosystem-populations",
+  "title": "Sampling Ecosystems and Estimating Populations Review Test",
+  "description": "Estimate plant populations from representative samples, compare density fairly, and evaluate uncertainty, detection, and resource claims.",
+  "questions": [
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q1",
+      "type": "multiple_choice",
+      "prompt": "A student counts every target plant in a small enclosed garden. Which method is this intended to be?",
+      "questionText": "A student counts every target plant in a small enclosed garden. Which method is this intended to be?",
+      "options": [
+        "A random sample of every garden in the city.",
+        "A census of that garden's target population.",
+        "An estimate based only on one selected plot.",
+        "A measure of the number of species worldwide."
+      ],
+      "correctAnswer": "A census of that garden's target population.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "A census attempts to count all members within the defined boundary."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q2",
+      "type": "multiple_choice",
+      "prompt": "A team samples only alongside a footpath because access is easy. Why might its meadow-wide estimate be biased?",
+      "questionText": "A team samples only alongside a footpath because access is easy. Why might its meadow-wide estimate be biased?",
+      "options": [
+        "Convenient locations are automatically random.",
+        "A path always has the same plant density as every meadow.",
+        "Pathside conditions may differ from the unsampled interior.",
+        "More careful arithmetic removes location bias."
+      ],
+      "correctAnswer": "Pathside conditions may differ from the unsampled interior.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "The choice of locations affects representativeness independently of calculation accuracy."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q3",
+      "type": "multiple_choice",
+      "prompt": "A sample contains 28 plants in 7 square meters. What density was observed?",
+      "questionText": "A sample contains 28 plants in 7 square meters. What density was observed?",
+      "options": [
+        "21 plants per square meter.",
+        "4 plants per square meter.",
+        "196 plants per square meter.",
+        "7 plants per square meter."
+      ],
+      "correctAnswer": "4 plants per square meter.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Divide count by area: 28/7 = 4."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q4",
+      "type": "multiple_choice",
+      "prompt": "Two observers use different rules for stems on plot edges. What should they do before comparing totals?",
+      "questionText": "Two observers use different rules for stems on plot edges. What should they do before comparing totals?",
+      "options": [
+        "Average their counts and assume the disagreement has vanished.",
+        "Keep only the larger counts.",
+        "Shift every plot toward the denser side.",
+        "Agree on a boundary rule and recount where necessary."
+      ],
+      "correctAnswer": "Agree on a boundary rule and recount where necessary.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Consistent definitions are necessary for comparable observations."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q5",
+      "type": "multiple_choice",
+      "prompt": "Counts in three 1-square-meter plots are 3, 6, and 9. If representative of a 30-square-meter area, what total is estimated?",
+      "questionText": "Counts in three 1-square-meter plots are 3, 6, and 9. If representative of a 30-square-meter area, what total is estimated?",
+      "options": [
+        "180 plants.",
+        "540 plants.",
+        "18 plants.",
+        "60 plants."
+      ],
+      "correctAnswer": "180 plants.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "The mean is 6 per square meter, and 6 x 30 = 180."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q6",
+      "type": "multiple_choice",
+      "prompt": "A survey detects no target plants in two selected plots. Which conclusion is too strong?",
+      "questionText": "A survey detects no target plants in two selected plots. Which conclusion is too strong?",
+      "options": [
+        "No target plants were detected in those plots.",
+        "Additional locations could improve coverage.",
+        "The species is absent from the entire meadow.",
+        "Detection and selection methods should be recorded."
+      ],
+      "correctAnswer": "The species is absent from the entire meadow.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Non-detection in a small sample does not prove absence across the whole study area."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q7",
+      "type": "multiple_choice",
+      "prompt": "A model map puts most plants in one narrow strip. What improvement could help represent its uneven habitat?",
+      "questionText": "A model map puts most plants in one narrow strip. What improvement could help represent its uneven habitat?",
+      "options": [
+        "Count only the strip and use its density everywhere.",
+        "Avoid the strip because it is unusual.",
+        "Count one point repeatedly instead of mapping the strip.",
+        "Sample both the strip and the rest, then account for their different areas."
+      ],
+      "correctAnswer": "Sample both the strip and the rest, then account for their different areas.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "Sampling habitat types and weighting by area can address marked spatial differences."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q8",
+      "type": "multiple_choice",
+      "prompt": "A species occurs in 9 of 12 plots. What percentage of plots is occupied?",
+      "questionText": "A species occurs in 9 of 12 plots. What percentage of plots is occupied?",
+      "options": [
+        "9%.",
+        "25%.",
+        "75%.",
+        "108%."
+      ],
+      "correctAnswer": "75%.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "9/12 x 100 = 75. Occupancy is distinct from number of individuals or percent cover."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q9",
+      "type": "multiple_choice",
+      "prompt": "Why might a longer search find more organisms without a true increase in population?",
+      "questionText": "Why might a longer search find more organisms without a true increase in population?",
+      "options": [
+        "Greater effort can improve detection.",
+        "Search time creates new individuals in the plot.",
+        "Any higher count proves population growth.",
+        "Time spent looking cannot affect observations."
+      ],
+      "correctAnswer": "Greater effort can improve detection.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "Compare effort and detectability as well as counts."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q10",
+      "type": "multiple_choice",
+      "prompt": "A restoration study changes irrigation and shade together. Counts improve in repeated plots. What is unresolved?",
+      "questionText": "A restoration study changes irrigation and shade together. Counts improve in repeated plots. What is unresolved?",
+      "options": [
+        "Whether both treatments were applied.",
+        "The separate effects of irrigation and shade.",
+        "Whether repeated observations were recorded.",
+        "Whether a population can be sampled."
+      ],
+      "correctAnswer": "The separate effects of irrigation and shade.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "A combined treatment does not isolate the effects of its components."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q11",
+      "type": "multiple_choice",
+      "prompt": "A site has 10 square meters at an estimated density of 8 plants per square meter and 40 square meters at 2. What total is estimated?",
+      "questionText": "A site has 10 square meters at an estimated density of 8 plants per square meter and 40 square meters at 2. What total is estimated?",
+      "options": [
+        "250 plants.",
+        "160 plants.",
+        "400 plants.",
+        "100 plants."
+      ],
+      "correctAnswer": "160 plants.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Add habitat-specific estimates: 10 x 8 + 40 x 2 = 160."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q12",
+      "type": "multiple_choice",
+      "prompt": "Two surveys have mean density 5, but one has nearly equal plot counts and the other has many zeros and a few high counts. What differs?",
+      "questionText": "Two surveys have mean density 5, but one has nearly equal plot counts and the other has many zeros and a few high counts. What differs?",
+      "options": [
+        "The mean, which cannot actually be equal.",
+        "The identity of every organism by necessity.",
+        "The total study area, which must be different.",
+        "The spatial variation represented in the samples."
+      ],
+      "correctAnswer": "The spatial variation represented in the samples.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Equal means do not imply equal distributions or patchiness."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q13",
+      "type": "multiple_choice",
+      "prompt": "A random sample has plot counts 0, 2, 4, and 6. What is the mean including all plots?",
+      "questionText": "A random sample has plot counts 0, 2, 4, and 6. What is the mean including all plots?",
+      "options": [
+        "4 plants per plot.",
+        "12 plants per plot.",
+        "6 plants per plot.",
+        "3 plants per plot."
+      ],
+      "correctAnswer": "3 plants per plot.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "The sum is 12 and there are four plots: 12/4 = 3."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q14",
+      "type": "multiple_choice",
+      "prompt": "A class estimates population from one meadow and claims the same density in a nearby forest. What is the central problem?",
+      "questionText": "A class estimates population from one meadow and claims the same density in a nearby forest. What is the central problem?",
+      "options": [
+        "The sampled meadow may not represent a different habitat.",
+        "Population estimates can never be useful.",
+        "Forests cannot contain the target species.",
+        "Correct multiplication guarantees the extrapolation."
+      ],
+      "correctAnswer": "The sampled meadow may not represent a different habitat.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "An estimate should not be extended to an unrepresented population without evidence."
+    },
+    {
+      "id": "science7-sampling-ecosystem-populations-review-q15",
+      "type": "multiple_choice",
+      "prompt": "A plant population estimate declines after drought. What would strengthen a claim linking resource shortage to the decline?",
+      "questionText": "A plant population estimate declines after drought. What would strengthen a claim linking resource shortage to the decline?",
+      "options": [
+        "Only the driest photograph from one visit.",
+        "Discarding all plots where counts increased.",
+        "Comparable repeated surveys, resource measurements, and evaluation of alternative causes.",
+        "Changing plot area between visits without adjustment."
+      ],
+      "correctAnswer": "Comparable repeated surveys, resource measurements, and evaluation of alternative causes.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Causal reasoning needs consistent observations and evidence about proposed and alternative explanations."
+    }
+  ]
+}
