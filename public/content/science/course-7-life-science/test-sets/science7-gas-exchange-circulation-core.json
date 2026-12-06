@@ -1,0 +1,651 @@
+{
+  "id": "science7-gas-exchange-circulation-core",
+  "testId": "science7-gas-exchange-circulation-core",
+  "conceptId": "concept-gas-exchange-circulation",
+  "title": "Gas Exchange and Circulation Core Test",
+  "description": "Trace oxygen and carbon dioxide through interacting systems, interpret delivery models, and distinguish breathing from cellular respiration.",
+  "questions": [
+    {
+      "id": "science7-gas-exchange-circulation-core-q1",
+      "type": "multiple_choice",
+      "prompt": "Which route best traces oxygen from inhaled air to a muscle cell?",
+      "questionText": "Which route best traces oxygen from inhaled air to a muscle cell?",
+      "options": [
+        "Lung air spaces -> stomach -> muscle cell.",
+        "Heart -> lung air spaces -> food -> muscle cell.",
+        "Lung air spaces -> blood -> tissue fluid -> muscle cell.",
+        "Muscle cell -> blood -> inhaled air."
+      ],
+      "correctAnswer": "Lung air spaces -> blood -> tissue fluid -> muscle cell.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "The respiratory system exchanges gases with blood; circulation transports oxygen toward tissues."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q2",
+      "type": "multiple_choice",
+      "prompt": "What is the main transport role of the heart in this route?",
+      "questionText": "What is the main transport role of the heart in this route?",
+      "options": [
+        "Making oxygen from carbon dioxide.",
+        "Moving food directly into lung air spaces.",
+        "Carrying out all cellular respiration for the body.",
+        "Pumping blood through vessels."
+      ],
+      "correctAnswer": "Pumping blood through vessels.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "The heart drives blood flow; it does not manufacture oxygen."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q3",
+      "type": "multiple_choice",
+      "prompt": "What are alveoli?",
+      "questionText": "What are alveoli?",
+      "options": [
+        "Large blood vessels carrying food to the stomach.",
+        "Tiny lung air spaces where gases exchange with nearby blood.",
+        "Muscle cells that manufacture inhaled oxygen.",
+        "Valves that sort air into the digestive system."
+      ],
+      "correctAnswer": "Tiny lung air spaces where gases exchange with nearby blood.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Alveoli provide exchange surfaces close to capillaries."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q4",
+      "type": "multiple_choice",
+      "prompt": "Why are thin alveolar and capillary walls useful together?",
+      "questionText": "Why are thin alveolar and capillary walls useful together?",
+      "options": [
+        "They mix all blood directly into the lung air spaces.",
+        "They provide a short pathway for gas exchange between air and blood.",
+        "They prevent carbon dioxide from leaving the body.",
+        "They make circulation unnecessary."
+      ],
+      "correctAnswer": "They provide a short pathway for gas exchange between air and blood.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Short diffusion distances support exchange while the compartments remain distinct."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q5",
+      "type": "multiple_choice",
+      "prompt": "Which statement distinguishes breathing from cellular respiration?",
+      "questionText": "Which statement distinguishes breathing from cellular respiration?",
+      "options": [
+        "Breathing releases all usable energy inside lung air spaces.",
+        "Cellular respiration is another name for inhaling.",
+        "Only lung cells carry out cellular respiration.",
+        "Breathing moves air; cellular respiration releases usable energy from food molecules in cells."
+      ],
+      "correctAnswer": "Breathing moves air; cellular respiration releases usable energy from food molecules in cells.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Air movement and cellular energy release are different but connected processes."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q6",
+      "type": "multiple_choice",
+      "prompt": "Which direction does carbon dioxide produced in body tissues normally follow toward the outside?",
+      "questionText": "Which direction does carbon dioxide produced in body tissues normally follow toward the outside?",
+      "options": [
+        "Tissues -> stomach -> inhaled air.",
+        "Lung air spaces -> blood -> tissues only.",
+        "Tissues -> blood -> lung air spaces -> exhaled air.",
+        "Heart -> food -> tissues only."
+      ],
+      "correctAnswer": "Tissues -> blood -> lung air spaces -> exhaled air.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Blood carries carbon dioxide toward the lungs for removal."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q7",
+      "type": "multiple_choice",
+      "prompt": "A model blood batch arrives at a tissue with 20 oxygen tokens and leaves with 13. How many tokens were delivered to that tissue?",
+      "questionText": "A model blood batch arrives at a tissue with 20 oxygen tokens and leaves with 13. How many tokens were delivered to that tissue?",
+      "options": [
+        "33 tokens.",
+        "20 tokens.",
+        "7 tokens.",
+        "13 tokens."
+      ],
+      "correctAnswer": "7 tokens.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "The difference, 20 - 13 = 7, represents transfer from this batch."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q8",
+      "type": "multiple_choice",
+      "prompt": "Why can normal air movement alone fail to guarantee oxygen delivery to all tissues in a model?",
+      "questionText": "Why can normal air movement alone fail to guarantee oxygen delivery to all tissues in a model?",
+      "options": [
+        "Blood flow and exchange across surfaces are also needed.",
+        "Air must enter every body cell directly through tubes.",
+        "The heart supplies oxygen independently of the lungs.",
+        "Body cells use only carbon dioxide for respiration."
+      ],
+      "correctAnswer": "Blood flow and exchange across surfaces are also needed.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "Delivery depends on connected steps, not just moving air."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q9",
+      "type": "multiple_choice",
+      "prompt": "A diagram shows lung air and blood as one open space. What correction is important?",
+      "questionText": "A diagram shows lung air and blood as one open space. What correction is important?",
+      "options": [
+        "Remove blood from the model entirely.",
+        "Show oxygen only in the heart.",
+        "Replace the lungs with a digestive organ.",
+        "Separate the spaces with a thin exchange barrier."
+      ],
+      "correctAnswer": "Separate the spaces with a thin exchange barrier.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "Gases cross a barrier; blood normally remains inside vessels."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q10",
+      "type": "multiple_choice",
+      "prompt": "Which observation best supports interaction between respiratory and circulatory systems?",
+      "questionText": "Which observation best supports interaction between respiratory and circulatory systems?",
+      "options": [
+        "The lungs and heart have different names.",
+        "The digestive tract has several organs.",
+        "Muscle tissue contains many cells.",
+        "Blood gains oxygen as it passes lung exchange surfaces and then carries it toward tissues."
+      ],
+      "correctAnswer": "Blood gains oxygen as it passes lung exchange surfaces and then carries it toward tissues.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "The observation links exchange to transport rather than listing structures."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q11",
+      "type": "multiple_choice",
+      "prompt": "A transport model moves 6 blood batches per minute, each delivering 4 oxygen tokens to tissues. What is total delivery per minute?",
+      "questionText": "A transport model moves 6 blood batches per minute, each delivering 4 oxygen tokens to tissues. What is total delivery per minute?",
+      "options": [
+        "24 tokens per minute.",
+        "10 tokens per minute.",
+        "2 tokens per minute.",
+        "6 tokens per minute."
+      ],
+      "correctAnswer": "24 tokens per minute.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Multiply batches per minute by tokens delivered per batch: 6 x 4 = 24."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q12",
+      "type": "multiple_choice",
+      "prompt": "What role do red blood cells have in oxygen transport?",
+      "questionText": "What role do red blood cells have in oxygen transport?",
+      "options": [
+        "They carry much of the blood's oxygen using hemoglobin.",
+        "They pump blood through the whole body.",
+        "They turn every oxygen molecule into food.",
+        "They form the airways that lead into lungs."
+      ],
+      "correctAnswer": "They carry much of the blood's oxygen using hemoglobin.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "standard",
+      "explanation": "Hemoglobin in red blood cells binds oxygen for transport; flow is driven by the heart."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q13",
+      "type": "multiple_choice",
+      "prompt": "A model's lung exchange works, but its blood-transport step slows. Which outcome is plausible?",
+      "questionText": "A model's lung exchange works, but its blood-transport step slows. Which outcome is plausible?",
+      "options": [
+        "Tissues receive unlimited oxygen because the lung step works.",
+        "Less oxygen reaches tissues per minute even though lung exchange surfaces remain available.",
+        "The lungs begin making all required sugars.",
+        "Oxygen delivery becomes independent of flow."
+      ],
+      "correctAnswer": "Less oxygen reaches tissues per minute even though lung exchange surfaces remain available.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "A functioning upstream step does not remove a downstream transport limit."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q14",
+      "type": "multiple_choice",
+      "prompt": "Why do many small alveoli support gas exchange better than one small smooth pocket of the same enclosing size?",
+      "questionText": "Why do many small alveoli support gas exchange better than one small smooth pocket of the same enclosing size?",
+      "options": [
+        "They let air travel inside red blood cells without crossing a barrier.",
+        "They provide a large total exchange surface near capillaries.",
+        "They eliminate the need for oxygen gradients.",
+        "They prevent any carbon dioxide from reaching the lungs."
+      ],
+      "correctAnswer": "They provide a large total exchange surface near capillaries.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "Many small exchange spaces supply substantial surface area within the organ."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q15",
+      "type": "multiple_choice",
+      "prompt": "Two model routes carry 5 and 8 batches per minute, each delivering 3 oxygen tokens. What is the difference in delivery rate?",
+      "questionText": "Two model routes carry 5 and 8 batches per minute, each delivering 3 oxygen tokens. What is the difference in delivery rate?",
+      "options": [
+        "3 tokens per minute.",
+        "13 tokens per minute.",
+        "39 tokens per minute.",
+        "9 tokens per minute."
+      ],
+      "correctAnswer": "9 tokens per minute.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "The rates are 15 and 24 tokens per minute; their difference is 9."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q16",
+      "type": "multiple_choice",
+      "prompt": "A student says all arteries carry oxygen-rich blood. What definition corrects the claim?",
+      "questionText": "A student says all arteries carry oxygen-rich blood. What definition corrects the claim?",
+      "options": [
+        "Arteries carry blood toward the heart, whatever the route.",
+        "Arteries carry blood away from the heart; oxygen content depends on the route.",
+        "Arteries are defined only by having the most oxygen.",
+        "Arteries are air tubes between the mouth and lungs."
+      ],
+      "correctAnswer": "Arteries carry blood away from the heart; oxygen content depends on the route.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Direction relative to the heart defines arteries; pulmonary arteries carry oxygen-poor blood toward the lungs."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q17",
+      "type": "multiple_choice",
+      "prompt": "Why do body cells need both a food-molecule supply and oxygen for the aerobic respiration model studied here?",
+      "questionText": "Why do body cells need both a food-molecule supply and oxygen for the aerobic respiration model studied here?",
+      "options": [
+        "Food provides stored chemical energy and oxygen participates in releasing usable energy.",
+        "Oxygen alone contains all the food energy a cell needs.",
+        "Food molecules are used only in the digestive tract.",
+        "The heart can replace both inputs by pumping faster."
+      ],
+      "correctAnswer": "Food provides stored chemical energy and oxygen participates in releasing usable energy.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "Digestion, circulation, and respiratory exchange support inputs used by cells."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q18",
+      "type": "multiple_choice",
+      "prompt": "A model tissue produces 12 carbon dioxide tokens in four minutes. What is its average production rate?",
+      "questionText": "A model tissue produces 12 carbon dioxide tokens in four minutes. What is its average production rate?",
+      "options": [
+        "8 tokens per minute.",
+        "48 tokens per minute.",
+        "3 tokens per minute.",
+        "4 tokens per minute."
+      ],
+      "correctAnswer": "3 tokens per minute.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Divide the amount produced by the interval: 12/4 = 3."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q19",
+      "type": "multiple_choice",
+      "prompt": "Which controlled model comparison best tests the effect of exchange area?",
+      "questionText": "Which controlled model comparison best tests the effect of exchange area?",
+      "options": [
+        "Change area, flow, and barrier thickness together.",
+        "Keep flow, barrier thickness, and gas conditions similar while changing exposed area.",
+        "Compare different areas over unrecorded time intervals.",
+        "Change the color of each model and assume area changed."
+      ],
+      "correctAnswer": "Keep flow, barrier thickness, and gas conditions similar while changing exposed area.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "A fair comparison isolates the exchange-area change."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q20",
+      "type": "multiple_choice",
+      "prompt": "What should a complete body-system model add after oxygen enters tissue cells?",
+      "questionText": "What should a complete body-system model add after oxygen enters tissue cells?",
+      "options": [
+        "An arrow returning all oxygen unchanged to inhaled air.",
+        "A label saying only the lungs release usable energy.",
+        "Cellular use of food and oxygen, with carbon dioxide carried away.",
+        "A claim that the oxygen route ends at the heart."
+      ],
+      "correctAnswer": "Cellular use of food and oxygen, with carbon dioxide carried away.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "A transport route should connect to cellular use and waste removal."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q21",
+      "type": "multiple_choice",
+      "prompt": "Route A delivers 4 tokens per batch at 8 batches per minute; route B delivers 7 at 4 batches per minute. Which delivers more per minute?",
+      "questionText": "Route A delivers 4 tokens per batch at 8 batches per minute; route B delivers 7 at 4 batches per minute. Which delivers more per minute?",
+      "options": [
+        "A: 32 rather than 28 tokens per minute.",
+        "B: 7 rather than 4 tokens per minute.",
+        "B: 28 rather than 12 tokens per minute.",
+        "Both: 32 tokens per minute."
+      ],
+      "correctAnswer": "A: 32 rather than 28 tokens per minute.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Total delivery depends on both rate of flow and delivery per batch, not either factor alone."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q22",
+      "type": "multiple_choice",
+      "prompt": "A model increases air renewal, but tissue delivery stays unchanged because its transport step is already at capacity. What does this illustrate?",
+      "questionText": "A model increases air renewal, but tissue delivery stays unchanged because its transport step is already at capacity. What does this illustrate?",
+      "options": [
+        "Improving one step may not help when another step limits the system.",
+        "Air renewal has no role in any oxygen-delivery system.",
+        "The tissue must no longer need oxygen.",
+        "Every step always improves equally when one step changes."
+      ],
+      "correctAnswer": "Improving one step may not help when another step limits the system.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "challenge",
+      "explanation": "A bottleneck can limit the benefit of improving a different part."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q23",
+      "type": "multiple_choice",
+      "prompt": "A class measures only breaths per minute and claims it knows exact oxygen delivery. What is missing?",
+      "questionText": "A class measures only breaths per minute and claims it knows exact oxygen delivery. What is missing?",
+      "options": [
+        "Only the total number of names on the class list.",
+        "Proof that breathing and respiration are the same process.",
+        "Air volume per breath, exchange effectiveness, and blood transport information.",
+        "A reason to ignore circulation."
+      ],
+      "correctAnswer": "Air volume per breath, exchange effectiveness, and blood transport information.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "A count of breaths alone does not quantify how much oxygen reaches cells."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q24",
+      "type": "multiple_choice",
+      "prompt": "A model adds 5 carbon dioxide tokens from tissues each round but removes only 3 through its lung step. What happens to the stored tokens over four rounds?",
+      "questionText": "A model adds 5 carbon dioxide tokens from tissues each round but removes only 3 through its lung step. What happens to the stored tokens over four rounds?",
+      "options": [
+        "They increase by 20 tokens.",
+        "They decrease by 12 tokens.",
+        "They remain unchanged.",
+        "They increase by 8 tokens."
+      ],
+      "correctAnswer": "They increase by 8 tokens.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Net accumulation is 5 - 3 = 2 per round; four rounds add 8."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q25",
+      "type": "multiple_choice",
+      "prompt": "One model has more exchange area but a much thicker barrier. Can area alone predict which model transfers more gas?",
+      "questionText": "One model has more exchange area but a much thicker barrier. Can area alone predict which model transfers more gas?",
+      "options": [
+        "Yes; larger area always determines the final rate by itself.",
+        "Yes; thickness only affects how a diagram looks.",
+        "No; both area and diffusion distance can affect transfer.",
+        "No; exchange area never influences transfer."
+      ],
+      "correctAnswer": "No; both area and diffusion distance can affect transfer.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "When factors change together, their combined effect needs evidence."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q26",
+      "type": "multiple_choice",
+      "prompt": "A model shows oxygen crossing into blood at the lungs and out toward body tissues. Why is this not a contradiction?",
+      "questionText": "A model shows oxygen crossing into blood at the lungs and out toward body tissues. Why is this not a contradiction?",
+      "options": [
+        "Local gas conditions differ at the two exchange sites.",
+        "Oxygen must move only in one fixed direction everywhere.",
+        "Blood changes oxygen into a different element between sites.",
+        "Tissue membranes cannot exchange gases."
+      ],
+      "correctAnswer": "Local gas conditions differ at the two exchange sites.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Net movement depends on local conditions, not a universal inward or outward direction."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q27",
+      "type": "multiple_choice",
+      "prompt": "Two repeated model trials change both pump speed and exchange area and deliver more oxygen. What can the result establish?",
+      "questionText": "Two repeated model trials change both pump speed and exchange area and deliver more oxygen. What can the result establish?",
+      "options": [
+        "Pump speed alone caused the full increase.",
+        "The combined change improved delivery in those trials, but the separate effects are unresolved.",
+        "Exchange area alone caused the full increase.",
+        "Repetition automatically removes the confounding variables."
+      ],
+      "correctAnswer": "The combined change improved delivery in those trials, but the separate effects are unresolved.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Repeating a combined treatment does not isolate its individual causes."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q28",
+      "type": "multiple_choice",
+      "prompt": "A model has a stored oxygen supply of 10 tokens. Each round it receives 6 and uses 8. With no other changes, what remains after three rounds?",
+      "questionText": "A model has a stored oxygen supply of 10 tokens. Each round it receives 6 and uses 8. With no other changes, what remains after three rounds?",
+      "options": [
+        "6 tokens.",
+        "16 tokens.",
+        "24 tokens.",
+        "4 tokens."
+      ],
+      "correctAnswer": "4 tokens.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "The store falls by 2 each round: 10 - 3 x 2 = 4. The tokens are a classroom model, not medical units."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q29",
+      "type": "multiple_choice",
+      "prompt": "If a model returns blood from tissues directly back to tissues without passing the lungs, what essential step is missing?",
+      "questionText": "If a model returns blood from tissues directly back to tissues without passing the lungs, what essential step is missing?",
+      "options": [
+        "Creating food inside the heart.",
+        "Changing all veins into airways.",
+        "Stopping all tissue respiration during transport.",
+        "Reloading oxygen and releasing carbon dioxide at lung exchange surfaces."
+      ],
+      "correctAnswer": "Reloading oxygen and releasing carbon dioxide at lung exchange surfaces.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "challenge",
+      "explanation": "A complete circulation model includes a lung-exchange loop as well as a body-tissue loop."
+    },
+    {
+      "id": "science7-gas-exchange-circulation-core-q30",
+      "type": "multiple_choice",
+      "prompt": "Which report best uses a transport model as evidence without overclaiming?",
+      "questionText": "Which report best uses a transport model as evidence without overclaiming?",
+      "options": [
+        "The model's token count gives a person's exact oxygen level.",
+        "Any slow token movement proves a specific illness.",
+        "The model shows how a flow limit can restrict delivery, but its token rates do not diagnose a person's health.",
+        "A paper model reproduces every feature of real lungs and blood."
+      ],
+      "correctAnswer": "The model shows how a flow limit can restrict delivery, but its token rates do not diagnose a person's health.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Models can explain relationships while omitting important biological detail."
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "id": "science7-diffusion-exchange-surfaces-review",
+  "testId": "science7-diffusion-exchange-surfaces-review",
+  "conceptId": "concept-diffusion-exchange-surfaces",
+  "title": "Diffusion and Exchange Surfaces Review Test",
+  "description": "Use particle and surface models to explain exchange, distinguish total movement from net movement, and evaluate fair comparisons.",
+  "questions": [
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q1",
+      "type": "multiple_choice",
+      "prompt": "A permeable divider separates equal concentrations of one substance. Which observation is consistent with diffusion equilibrium?",
+      "questionText": "A permeable divider separates equal concentrations of one substance. Which observation is consistent with diffusion equilibrium?",
+      "options": [
+        "Particles cross both ways while average concentrations stay equal.",
+        "Particles cross only toward the larger label.",
+        "All particles stop vibrating and moving.",
+        "One side gains particles steadily without any other process."
+      ],
+      "correctAnswer": "Particles cross both ways while average concentrations stay equal.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Equal average opposing transfers can maintain equilibrium."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q2",
+      "type": "multiple_choice",
+      "prompt": "Two tissues have similar exchange area and gradients, but one has a shorter diffusion path. What is a reasonable prediction?",
+      "questionText": "Two tissues have similar exchange area and gradients, but one has a shorter diffusion path. What is a reasonable prediction?",
+      "options": [
+        "The shorter path must stop exchange.",
+        "The shorter path can support faster exchange.",
+        "The longer path always increases transfer.",
+        "Path length cannot matter if the substance is the same."
+      ],
+      "correctAnswer": "The shorter path can support faster exchange.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Distance affects diffusion under otherwise similar conditions."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q3",
+      "type": "multiple_choice",
+      "prompt": "During an interval, 17 particles enter a compartment and 9 leave. What is its net gain?",
+      "questionText": "During an interval, 17 particles enter a compartment and 9 leave. What is its net gain?",
+      "options": [
+        "8 particles.",
+        "26 particles.",
+        "17 particles.",
+        "9 particles."
+      ],
+      "correctAnswer": "8 particles.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Subtract outward from inward crossings: 17 - 9 = 8."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q4",
+      "type": "multiple_choice",
+      "prompt": "A cell membrane lets one tracer through but not another under the tested conditions. Which claim is supported?",
+      "questionText": "A cell membrane lets one tracer through but not another under the tested conditions. Which claim is supported?",
+      "options": [
+        "The membrane blocks every material.",
+        "Both tracers must have equal passage rates.",
+        "The membrane's permeability differs for these tracers.",
+        "All membranes behave exactly like this one."
+      ],
+      "correctAnswer": "The membrane's permeability differs for these tracers.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "The conclusion should be limited to the tested substances and conditions."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q5",
+      "type": "multiple_choice",
+      "prompt": "A model has 48 area units serving 16 volume units; another has 30 serving 5. Which has more area per volume unit?",
+      "questionText": "A model has 48 area units serving 16 volume units; another has 30 serving 5. Which has more area per volume unit?",
+      "options": [
+        "The first because 48 is greater than 30.",
+        "Both have a ratio of 3.",
+        "The first: 768 rather than 150.",
+        "The second: 6 rather than 3."
+      ],
+      "correctAnswer": "The second: 6 rather than 3.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Compute 48/16 = 3 and 30/5 = 6."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q6",
+      "type": "multiple_choice",
+      "prompt": "Why might moving fluid past an exchange surface help sustain diffusion?",
+      "questionText": "Why might moving fluid past an exchange surface help sustain diffusion?",
+      "options": [
+        "It makes every boundary fully permeable.",
+        "It can replace nearby fluid and maintain a concentration difference.",
+        "It eliminates random particle motion.",
+        "It changes all dissolved substances into oxygen."
+      ],
+      "correctAnswer": "It can replace nearby fluid and maintain a concentration difference.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "Fluid transport can maintain conditions that support local diffusion."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q7",
+      "type": "multiple_choice",
+      "prompt": "An illustration shows a big cell and a small cell with no dimensions or exchange details. Can it establish their exact transfer rates?",
+      "questionText": "An illustration shows a big cell and a small cell with no dimensions or exchange details. Can it establish their exact transfer rates?",
+      "options": [
+        "Yes; the bigger drawing must have twice the rate.",
+        "Yes; both must have identical rates.",
+        "No; size alone and an unscaled drawing do not supply enough information.",
+        "No; diffusion rates can never be compared experimentally."
+      ],
+      "correctAnswer": "No; size alone and an unscaled drawing do not supply enough information.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "A qualitative illustration does not provide quantitative rates or all relevant factors."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q8",
+      "type": "multiple_choice",
+      "prompt": "Two sides contain 8 particles in 2 mL and 12 in 6 mL. Where is concentration greater?",
+      "questionText": "Two sides contain 8 particles in 2 mL and 12 in 6 mL. Where is concentration greater?",
+      "options": [
+        "The 6 mL side because it has more particles.",
+        "The 2 mL side: 4 rather than 2 particles per mL.",
+        "Neither; particle counts differ so concentration cannot differ.",
+        "The 6 mL side: 72 rather than 16 particles per mL."
+      ],
+      "correctAnswer": "The 2 mL side: 4 rather than 2 particles per mL.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Concentration is amount per volume, not total amount."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q9",
+      "type": "multiple_choice",
+      "prompt": "An accessible folded surface provides more total transfer than a flat one. Does this prove individual particles move faster on the folded surface?",
+      "questionText": "An accessible folded surface provides more total transfer than a flat one. Does this prove individual particles move faster on the folded surface?",
+      "options": [
+        "Yes; each fold accelerates every particle equally.",
+        "Yes; higher totals always imply faster individual motion.",
+        "No; folds cannot affect total exchange.",
+        "No; more area can permit more simultaneous crossings."
+      ],
+      "correctAnswer": "No; more area can permit more simultaneous crossings.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "Distinguish total throughput from individual particle motion."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q10",
+      "type": "multiple_choice",
+      "prompt": "A cell uses incoming oxygen but releases carbon dioxide. Why can net transfer directions differ?",
+      "questionText": "A cell uses incoming oxygen but releases carbon dioxide. Why can net transfer directions differ?",
+      "options": [
+        "Each substance has its own gradient across a permeable boundary.",
+        "The membrane has one fixed direction for every gas.",
+        "Carbon dioxide moves only by active pumping.",
+        "Oxygen must first become carbon dioxide at the membrane."
+      ],
+      "correctAnswer": "Each substance has its own gradient across a permeable boundary.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "The same boundary can support different net directions for different substances."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q11",
+      "type": "multiple_choice",
+      "prompt": "Equal-volume compartments begin with 15 and 3 particles. No particles enter, leave, or react, and the divider permits passage. What is the expected equilibrium count per compartment on average?",
+      "questionText": "Equal-volume compartments begin with 15 and 3 particles. No particles enter, leave, or react, and the divider permits passage. What is the expected equilibrium count per compartment on average?",
+      "options": [
+        "9 particles.",
+        "18 particles.",
+        "12 particles.",
+        "6 particles."
+      ],
+      "correctAnswer": "9 particles.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "The total of 18 is shared equally on average between equal volumes."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q12",
+      "type": "multiple_choice",
+      "prompt": "A dye experiment uses different water temperatures and different stirring rates. Which question remains unresolved?",
+      "questionText": "A dye experiment uses different water temperatures and different stirring rates. Which question remains unresolved?",
+      "options": [
+        "Whether dye was visible at all.",
+        "Whether the two containers had water.",
+        "Which changed factor caused the observed difference in spreading.",
+        "Whether a notebook can record observations."
+      ],
+      "correctAnswer": "Which changed factor caused the observed difference in spreading.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Multiple changed factors prevent isolating one cause."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q13",
+      "type": "multiple_choice",
+      "prompt": "A model's transfer doubles after its exposed area doubles, with other factors controlled. What is a well-scoped conclusion?",
+      "questionText": "A model's transfer doubles after its exposed area doubles, with other factors controlled. What is a well-scoped conclusion?",
+      "options": [
+        "All living cells always double their transfer when drawn twice as wide.",
+        "The membrane's selectivity no longer matters.",
+        "Doubling area doubled transfer in this tested model.",
+        "Internal demand must also have doubled."
+      ],
+      "correctAnswer": "Doubling area doubled transfer in this tested model.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "The evidence supports the specific model and conditions, not every biological system."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q14",
+      "type": "multiple_choice",
+      "prompt": "A surface transfers 35 units over five minutes. Another transfers 24 over three minutes. Which average total rate is higher?",
+      "questionText": "A surface transfers 35 units over five minutes. Another transfers 24 over three minutes. Which average total rate is higher?",
+      "options": [
+        "The first because 35 is larger.",
+        "Both: 5 units per minute.",
+        "The first: 175 rather than 72 units per minute.",
+        "The second: 8 rather than 7 units per minute."
+      ],
+      "correctAnswer": "The second: 8 rather than 7 units per minute.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Divide transfer by time: 35/5 = 7 and 24/3 = 8."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-review-q15",
+      "type": "multiple_choice",
+      "prompt": "A diagram ends the transport route at a blood vessel far from the cell. What would make the exchange model more useful?",
+      "questionText": "A diagram ends the transport route at a blood vessel far from the cell. What would make the exchange model more useful?",
+      "options": [
+        "Remove the cell because blood delivery completes every step.",
+        "Show the remaining pathway from nearby fluid across the cell membrane.",
+        "Show oxygen passing through every material equally.",
+        "Replace all gradients with arrows labeled 'wanted.'"
+      ],
+      "correctAnswer": "Show the remaining pathway from nearby fluid across the cell membrane.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Delivery near a tissue and crossing into its cells are distinct steps."
+    }
+  ]
+}

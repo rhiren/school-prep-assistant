@@ -10,6 +10,8 @@ const PACKS = [
   "invasive-species-food-web-changes",
   "water-transport-transpiration",
   "investigating-photosynthesis",
+  "diffusion-exchange-surfaces",
+  "gas-exchange-circulation",
 ];
 
 describe("science enrichment extensions", () => {

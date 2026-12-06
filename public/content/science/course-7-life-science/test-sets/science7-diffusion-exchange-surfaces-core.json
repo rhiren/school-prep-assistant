@@ -1,0 +1,651 @@
+{
+  "id": "science7-diffusion-exchange-surfaces-core",
+  "testId": "science7-diffusion-exchange-surfaces-core",
+  "conceptId": "concept-diffusion-exchange-surfaces",
+  "title": "Diffusion and Exchange Surfaces Core Test",
+  "description": "Use particle and surface models to explain exchange, distinguish total movement from net movement, and evaluate fair comparisons.",
+  "questions": [
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q1",
+      "type": "multiple_choice",
+      "prompt": "A dissolved substance is more concentrated on side A than side B of a permeable boundary. Which net movement is expected by diffusion?",
+      "questionText": "A dissolved substance is more concentrated on side A than side B of a permeable boundary. Which net movement is expected by diffusion?",
+      "options": [
+        "From A to B.",
+        "From B to A.",
+        "Equal net movement both ways from the start.",
+        "No movement unless a cell actively pumps it."
+      ],
+      "correctAnswer": "From A to B.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Random motion produces more crossings from the more concentrated side, creating a net movement down the gradient."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q2",
+      "type": "multiple_choice",
+      "prompt": "At diffusion equilibrium, equal concentrations are maintained on both sides of a permeable boundary. What happens to particles?",
+      "questionText": "At diffusion equilibrium, equal concentrations are maintained on both sides of a permeable boundary. What happens to particles?",
+      "options": [
+        "They stop moving completely.",
+        "They continue crossing in both directions with no overall net transfer.",
+        "They cross only from left to right.",
+        "They accumulate on one side indefinitely."
+      ],
+      "correctAnswer": "They continue crossing in both directions with no overall net transfer.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Equilibrium describes the overall balance, not a stop in particle motion."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q3",
+      "type": "multiple_choice",
+      "prompt": "Two equal-volume compartments contain 12 and 4 dissolved particles of the same kind. Which compartment has higher concentration?",
+      "questionText": "Two equal-volume compartments contain 12 and 4 dissolved particles of the same kind. Which compartment has higher concentration?",
+      "options": [
+        "The compartment with 4 particles.",
+        "They have equal concentration because the volumes match.",
+        "Concentration cannot be compared even with equal volumes.",
+        "The compartment with 12 particles."
+      ],
+      "correctAnswer": "The compartment with 12 particles.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Concentration compares amount with volume; at equal volume, more particles means higher concentration."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q4",
+      "type": "multiple_choice",
+      "prompt": "A membrane allows water through but blocks a large dissolved molecule. What feature does this illustrate?",
+      "questionText": "A membrane allows water through but blocks a large dissolved molecule. What feature does this illustrate?",
+      "options": [
+        "A completely sealed boundary.",
+        "Active pumping of every substance.",
+        "Equal passage of all materials.",
+        "Selective permeability."
+      ],
+      "correctAnswer": "Selective permeability.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "A selective membrane permits some substances more readily than others."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q5",
+      "type": "multiple_choice",
+      "prompt": "A student says particles diffuse because the cell wants food. What is the better explanation?",
+      "questionText": "A student says particles diffuse because the cell wants food. What is the better explanation?",
+      "options": [
+        "Particles detect hunger and choose a direction.",
+        "Particles move randomly; concentration differences can cause net spreading.",
+        "Every particle is pushed inward by the nucleus.",
+        "Only food particles can diffuse."
+      ],
+      "correctAnswer": "Particles move randomly; concentration differences can cause net spreading.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Diffusion is explained by motion and conditions, not intentions."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q6",
+      "type": "multiple_choice",
+      "prompt": "Why can a thin exchange barrier help materials move between two regions?",
+      "questionText": "Why can a thin exchange barrier help materials move between two regions?",
+      "options": [
+        "It reduces the distance that materials must cross.",
+        "It guarantees the same concentration on both sides.",
+        "It makes every molecule smaller.",
+        "It turns a selective boundary into an open hole."
+      ],
+      "correctAnswer": "It reduces the distance that materials must cross.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "A shorter diffusion path can support faster exchange under otherwise similar conditions."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q7",
+      "type": "multiple_choice",
+      "prompt": "A model records 14 crossings into a compartment and 6 crossings out during one minute. What is the net inward transfer?",
+      "questionText": "A model records 14 crossings into a compartment and 6 crossings out during one minute. What is the net inward transfer?",
+      "options": [
+        "8 particles.",
+        "20 particles.",
+        "14 particles.",
+        "6 particles."
+      ],
+      "correctAnswer": "8 particles.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Net inward transfer is inward crossings minus outward crossings: 14 - 6 = 8."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q8",
+      "type": "multiple_choice",
+      "prompt": "Two artificial membranes differ only in exposed area. With the same gradient, thickness, and permeability, which is expected to allow more total transfer per minute?",
+      "questionText": "Two artificial membranes differ only in exposed area. With the same gradient, thickness, and permeability, which is expected to allow more total transfer per minute?",
+      "options": [
+        "The membrane with less exposed area.",
+        "Both must transfer the same total because thickness matches.",
+        "The membrane with more exposed area.",
+        "Neither can exchange without active transport."
+      ],
+      "correctAnswer": "The membrane with more exposed area.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "More exposed area provides more places for simultaneous crossing."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q9",
+      "type": "multiple_choice",
+      "prompt": "A cell model doubles its volume but keeps the same exchange area. If material demand is proportional to volume, what problem may arise?",
+      "questionText": "A cell model doubles its volume but keeps the same exchange area. If material demand is proportional to volume, what problem may arise?",
+      "options": [
+        "Each unit of volume automatically gains more exchange area.",
+        "More internal demand must be served by the same boundary area.",
+        "The concentration gradient must disappear.",
+        "The membrane must become twice as permeable."
+      ],
+      "correctAnswer": "More internal demand must be served by the same boundary area.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "The comparison links internal demand to the available exchange surface."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q10",
+      "type": "multiple_choice",
+      "prompt": "Which comparison best tests the effect of barrier thickness on diffusion?",
+      "questionText": "Which comparison best tests the effect of barrier thickness on diffusion?",
+      "options": [
+        "Use different materials and thicknesses at once.",
+        "Use the same material, area, and concentration difference but different thicknesses.",
+        "Change thickness and measure one sample for longer.",
+        "Compare an uncovered solution with an unrelated living cell."
+      ],
+      "correctAnswer": "Use the same material, area, and concentration difference but different thicknesses.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Changing only thickness makes the proposed cause easier to isolate."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q11",
+      "type": "multiple_choice",
+      "prompt": "An artificial surface transfers 18 particles in three minutes. What is its average transfer rate?",
+      "questionText": "An artificial surface transfers 18 particles in three minutes. What is its average transfer rate?",
+      "options": [
+        "15 particles per minute.",
+        "54 particles per minute.",
+        "6 particles per minute.",
+        "3 particles per minute."
+      ],
+      "correctAnswer": "6 particles per minute.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Rate equals amount divided by time: 18/3 = 6."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q12",
+      "type": "multiple_choice",
+      "prompt": "A folded surface fits more exposed membrane into the same space. What can the folds improve?",
+      "questionText": "A folded surface fits more exposed membrane into the same space. What can the folds improve?",
+      "options": [
+        "The size of every transported molecule.",
+        "The amount of energy contained in oxygen.",
+        "Total exchange area available within that space.",
+        "The ability of every substance to cross equally."
+      ],
+      "correctAnswer": "Total exchange area available within that space.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "Folding can increase surface area, provided the surface remains accessible."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q13",
+      "type": "multiple_choice",
+      "prompt": "Outside and inside concentrations become more similar during a closed diffusion trial. What usually happens to net transfer?",
+      "questionText": "Outside and inside concentrations become more similar during a closed diffusion trial. What usually happens to net transfer?",
+      "options": [
+        "It must accelerate until one side is empty.",
+        "It stops all random particle motion.",
+        "It changes into active transport automatically.",
+        "It slows as the concentration difference decreases."
+      ],
+      "correctAnswer": "It slows as the concentration difference decreases.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "A smaller gradient generally supports a smaller net diffusion rate."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q14",
+      "type": "multiple_choice",
+      "prompt": "In a model, cells continually use a substance after it enters. How could that affect inward diffusion?",
+      "questionText": "In a model, cells continually use a substance after it enters. How could that affect inward diffusion?",
+      "options": [
+        "Use makes the membrane impermeable.",
+        "Use forces every particle to move outward.",
+        "Use removes the need for an outside supply.",
+        "Use can keep the inside concentration lower and help maintain inward net transfer."
+      ],
+      "correctAnswer": "Use can keep the inside concentration lower and help maintain inward net transfer.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "Removing a substance from the freely diffusing pool can help maintain a gradient."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q15",
+      "type": "multiple_choice",
+      "prompt": "A student compares 30 particles in 10 mL with 20 particles in 5 mL. Which is more concentrated?",
+      "questionText": "A student compares 30 particles in 10 mL with 20 particles in 5 mL. Which is more concentrated?",
+      "options": [
+        "The 10 mL sample because it contains more particles.",
+        "The 5 mL sample: 4 rather than 3 particles per mL.",
+        "They are equal because both contain particles.",
+        "The 10 mL sample: 300 rather than 100 particles per mL."
+      ],
+      "correctAnswer": "The 5 mL sample: 4 rather than 3 particles per mL.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Compare amount per volume: 30/10 = 3 and 20/5 = 4."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q16",
+      "type": "multiple_choice",
+      "prompt": "Which observation supports selectivity rather than a completely sealed membrane?",
+      "questionText": "Which observation supports selectivity rather than a completely sealed membrane?",
+      "options": [
+        "Neither tracer is measured on either side.",
+        "Both containers have matching labels.",
+        "The membrane keeps the containers physically separate.",
+        "Small tracer molecules cross while a large tracer remains on its starting side."
+      ],
+      "correctAnswer": "Small tracer molecules cross while a large tracer remains on its starting side.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Different passage for two tracers is evidence of selective permeability."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q17",
+      "type": "multiple_choice",
+      "prompt": "A model changes its label from 'oxygen' to 'carbon dioxide' but keeps the same arrow direction without checking concentrations. What is missing?",
+      "questionText": "A model changes its label from 'oxygen' to 'carbon dioxide' but keeps the same arrow direction without checking concentrations. What is missing?",
+      "options": [
+        "All gases must move in the same direction.",
+        "Carbon dioxide cannot diffuse.",
+        "Each substance needs its own concentration comparison and permeability information.",
+        "Only the outside concentration ever matters."
+      ],
+      "correctAnswer": "Each substance needs its own concentration comparison and permeability information.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Different substances can have different gradients across the same boundary."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q18",
+      "type": "multiple_choice",
+      "prompt": "An exchange surface has area 24 square units and serves volume 8 cubic units. What is its area-to-volume ratio?",
+      "questionText": "An exchange surface has area 24 square units and serves volume 8 cubic units. What is its area-to-volume ratio?",
+      "options": [
+        "3 square units per cubic unit.",
+        "8 square units per cubic unit.",
+        "16 square units per cubic unit.",
+        "192 square units per cubic unit."
+      ],
+      "correctAnswer": "3 square units per cubic unit.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Divide area by volume: 24/8 = 3."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q19",
+      "type": "multiple_choice",
+      "prompt": "A cube-shaped model has side length s, area 6s squared, and volume s cubed. If side length doubles, how do area and volume change?",
+      "questionText": "A cube-shaped model has side length s, area 6s squared, and volume s cubed. If side length doubles, how do area and volume change?",
+      "options": [
+        "Both become twice as large.",
+        "Area becomes eight times as large; volume becomes four times as large.",
+        "Both become four times as large.",
+        "Area becomes four times as large; volume becomes eight times as large."
+      ],
+      "correctAnswer": "Area becomes four times as large; volume becomes eight times as large.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "Area scales with the square of length; volume scales with the cube."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q20",
+      "type": "multiple_choice",
+      "prompt": "Why does spreading dye through a cup not establish how a real cell membrane selects molecules?",
+      "questionText": "Why does spreading dye through a cup not establish how a real cell membrane selects molecules?",
+      "options": [
+        "There is no selective membrane in the cup model.",
+        "Dye particles cannot move in water.",
+        "Visible color always measures active transport.",
+        "All cell membranes pass every dye equally."
+      ],
+      "correctAnswer": "There is no selective membrane in the cup model.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "The cup can model spreading but omits a defining feature of membrane transport."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q21",
+      "type": "multiple_choice",
+      "prompt": "Equal-volume sides begin with 10 and 2 particles. In a sealed model, only that substance crosses and none is used or created. What distribution is expected at equilibrium on average?",
+      "questionText": "Equal-volume sides begin with 10 and 2 particles. In a sealed model, only that substance crosses and none is used or created. What distribution is expected at equilibrium on average?",
+      "options": [
+        "10 particles on each side.",
+        "2 particles on each side.",
+        "6 particles on each side.",
+        "12 particles on one side and zero on the other."
+      ],
+      "correctAnswer": "6 particles on each side.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "There are 12 conserved particles; equal concentrations in equal volumes mean 6 per side on average."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q22",
+      "type": "multiple_choice",
+      "prompt": "Two samples differ in exposed area and membrane material. The larger one transfers more tracer. Which conclusion is justified?",
+      "questionText": "Two samples differ in exposed area and membrane material. The larger one transfers more tracer. Which conclusion is justified?",
+      "options": [
+        "Area alone definitely caused the entire difference.",
+        "Material cannot influence passage.",
+        "The result does not isolate area because material also changed.",
+        "The smaller surface must have a larger gradient."
+      ],
+      "correctAnswer": "The result does not isolate area because material also changed.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "The experiment contains a confound; several changes could explain the result."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q23",
+      "type": "multiple_choice",
+      "prompt": "A larger cube has more total surface area but less area per unit volume than a smaller cube. Are these claims compatible?",
+      "questionText": "A larger cube has more total surface area but less area per unit volume than a smaller cube. Are these claims compatible?",
+      "options": [
+        "Yes; volume can increase faster than area.",
+        "No; more total area always means more area per volume.",
+        "No; cubes cannot differ in area-to-volume ratio.",
+        "Yes, but only if the larger cube has less total volume."
+      ],
+      "correctAnswer": "Yes; volume can increase faster than area.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Total capacity and capacity relative to internal demand are different comparisons."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q24",
+      "type": "multiple_choice",
+      "prompt": "A membrane is impermeable to a substance. Will a larger concentration difference alone guarantee its passage by diffusion?",
+      "questionText": "A membrane is impermeable to a substance. Will a larger concentration difference alone guarantee its passage by diffusion?",
+      "options": [
+        "Yes; any gradient opens any membrane.",
+        "No; the boundary must also permit passage.",
+        "Yes; concentration changes particle identity.",
+        "No; gradients never influence diffusion."
+      ],
+      "correctAnswer": "No; the boundary must also permit passage.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "challenge",
+      "explanation": "A driving difference is not enough if the transport pathway is unavailable."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q25",
+      "type": "multiple_choice",
+      "prompt": "A folded surface transfers 40 units per minute across 20 area units; a flat one transfers 24 across 8 area units. Which has the higher transfer per area unit?",
+      "questionText": "A folded surface transfers 40 units per minute across 20 area units; a flat one transfers 24 across 8 area units. Which has the higher transfer per area unit?",
+      "options": [
+        "The flat surface: 3 rather than 2 units per minute per area unit.",
+        "The folded surface because its total transfer is greater.",
+        "Both because they are exchange surfaces.",
+        "The folded surface: 800 rather than 192 units per minute per area unit."
+      ],
+      "correctAnswer": "The flat surface: 3 rather than 2 units per minute per area unit.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Normalize by area: 40/20 = 2 and 24/8 = 3. More total transfer need not mean more per area."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q26",
+      "type": "multiple_choice",
+      "prompt": "A student stirs one dye cup but leaves the other still, then calls the difference a pure diffusion effect. What is the best criticism?",
+      "questionText": "A student stirs one dye cup but leaves the other still, then calls the difference a pure diffusion effect. What is the best criticism?",
+      "options": [
+        "Stirring stops every particle from moving.",
+        "Diffusion only occurs in living cells.",
+        "Stirring adds bulk water movement that also spreads dye.",
+        "The two cups must have equal spreading rates."
+      ],
+      "correctAnswer": "Stirring adds bulk water movement that also spreads dye.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Bulk mixing and diffusion can occur together; the observation does not isolate diffusion."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q27",
+      "type": "multiple_choice",
+      "prompt": "A model shows more oxygen outside a cell and more carbon dioxide inside; both gases can pass. Which arrows best represent net diffusion?",
+      "questionText": "A model shows more oxygen outside a cell and more carbon dioxide inside; both gases can pass. Which arrows best represent net diffusion?",
+      "options": [
+        "Both gases inward.",
+        "Both gases outward.",
+        "Oxygen outward and carbon dioxide inward.",
+        "Oxygen inward and carbon dioxide outward."
+      ],
+      "correctAnswer": "Oxygen inward and carbon dioxide outward.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Each gas follows its own gradient; their net directions can differ."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q28",
+      "type": "multiple_choice",
+      "prompt": "A thin model barrier transfers faster than a thick one in a single trial. What would strengthen the explanation?",
+      "questionText": "A thin model barrier transfers faster than a thick one in a single trial. What would strengthen the explanation?",
+      "options": [
+        "Declare that all real tissues behave identically.",
+        "Repeat matched trials and check area, material, and starting concentrations.",
+        "Repeat only the faster trial and discard the other.",
+        "Change every variable to produce a larger difference."
+      ],
+      "correctAnswer": "Repeat matched trials and check area, material, and starting concentrations.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Repetition and controlled conditions help evaluate the proposed cause without overgeneralizing."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q29",
+      "type": "multiple_choice",
+      "prompt": "A large organism has internal transport and many small cells. How can this address diffusion limits?",
+      "questionText": "A large organism has internal transport and many small cells. How can this address diffusion limits?",
+      "options": [
+        "Transport makes all membranes unnecessary.",
+        "Transport brings materials near cells so local diffusion distances stay short.",
+        "Every cell becomes as large as the whole organism.",
+        "Internal transport stops concentration differences from forming."
+      ],
+      "correctAnswer": "Transport brings materials near cells so local diffusion distances stay short.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Long-distance transport and short-distance diffusion solve different parts of the exchange problem."
+    },
+    {
+      "id": "science7-diffusion-exchange-surfaces-core-q30",
+      "type": "multiple_choice",
+      "prompt": "A report claims a high area-to-volume ratio alone guarantees sufficient exchange in every cell. Which additional information is needed?",
+      "questionText": "A report claims a high area-to-volume ratio alone guarantees sufficient exchange in every cell. Which additional information is needed?",
+      "options": [
+        "Permeability, gradients, diffusion distances, and material demand.",
+        "Only the cell's name.",
+        "Only total volume, with no information about the boundary.",
+        "Whether the model was drawn in color."
+      ],
+      "correctAnswer": "Permeability, gradients, diffusion distances, and material demand.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Area-to-volume ratio matters, but it is one factor in a system with interacting constraints."
+    }
+  ]
+}
