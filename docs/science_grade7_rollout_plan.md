@@ -146,9 +146,11 @@ Target mix for a full review test:
 | Cells and Living Systems | Cells and Living Things | yes | yes | yes | yes | Practice ready |
 | Cells and Living Systems | Cell Specialization and Microscopy Evidence | yes | yes | yes | yes | Practice ready |
 | Cells and Living Systems | Cell Membrane and Materials Movement | yes | yes | yes | yes | Practice ready |
+| Cells and Living Systems | Diffusion and Exchange Surfaces | yes | yes | yes | yes | Practice ready |
 | Body Systems and Information Processing | Body Systems and Information Processing | yes | yes | yes | yes | Practice ready |
 | Body Systems and Information Processing | Homeostasis and Feedback in Body Systems | yes | yes | yes | yes | Practice ready |
 | Body Systems and Information Processing | Digestion, Molecules, and Cell Fuel | yes | yes | yes | yes | Practice ready |
+| Body Systems and Information Processing | Gas Exchange and Circulation | yes | yes | yes | yes | Practice ready |
 | Growth and Energy Flow | Growth, Photosynthesis, and Cellular Respiration | yes | yes | yes | yes | Practice ready |
 | Growth and Energy Flow | Matter and Energy Transfer in Organisms | yes | yes | yes | yes | Practice ready |
 | Growth and Energy Flow | Water Transport and Transpiration | yes | yes | yes | yes | Practice ready |
@@ -172,7 +174,27 @@ Target mix for a full review test:
 
 ## Recommended Build Order
 
-The latest completed enrichment pair is Water Transport and Transpiration,
+The December enrichment pair is Diffusion and Exchange Surfaces followed by
+Gas Exchange and Circulation. Each provides 30 core and 15 distinct review
+questions, retrieval prompts, worked data, and a safe physical/paper model.
+The pair extends membrane structure/function (MS-LS1-2), interacting body
+systems (MS-LS1-3), and cellular energy processes (MS-LS1-7). Surface-to-volume
+calculations are supporting enrichment, not a claim that the standard requires
+memorizing a diffusion formula. Whole-system reasoning takes priority over
+detailed independent organ mechanisms.
+
+Distinguish net movement from total movement, total exchange from exchange per
+area, and breathing from cellular respiration. Body-model token values are
+invented and must not be used to assess health. The activities use toy cubes
+and paper, not breath holding, exercise challenges, or bodily samples.
+
+References:
+- [NGSS MS-LS1-2: cell structure/function models](https://www.nextgenscience.org/pe/ms-ls1-2-molecules-organisms-structures-and-processes)
+- [NGSS MS-LS1-3: interacting body subsystems](https://www.nextgenscience.org/pe/ms-ls1-3-molecules-organisms-structures-and-processes)
+- [OpenStax: passive transport](https://openstax.org/books/biology/pages/5-2-passive-transport)
+- [NHLBI: the respiratory system](https://www.nhlbi.nih.gov/health/lungs/respiratory-system)
+
+The preceding plant enrichment pair is Water Transport and Transpiration,
 followed by Investigating Photosynthesis. Each includes 30 core questions,
 15 distinct review questions, a worked data model, retrieval prompts, and a
 safe home activity. Together they connect plant water balance to carbon dioxide
