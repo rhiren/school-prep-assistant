@@ -51,6 +51,14 @@ Time frames:
 
 ## Build The Model
 
+### Minutes and Event Times
+
+**Y cuarto** adds fifteen minutes: **Son las ocho y cuarto** is 8:15. **Y media** adds thirty: **Es la una y media** is 1:30. **Menos cuarto** means fifteen minutes before the next hour: **Son las siete menos cuarto** is 6:45.
+
+Distinguish the current time from the time of an event. **¿Qué hora es?** asks the current time. **¿A qué hora empieza la clase?** asks when class starts. Answer **a la una** for an event at one, and **a las dos**, **a las nueve**, and so on for other hours.
+
+For the first day of a month, you can use **el primero de mayo**. Month names are normally lowercase. **Mañana** means tomorrow in a calendar context; **la mañana** means the morning.
+
 For dates:
 
 `el + number + de + month`

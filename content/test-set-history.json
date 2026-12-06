@@ -873,94 +873,114 @@
   },
   "spanish7-adjectives-agreement-core": {
     "addedOn": "2026-09-07",
-    "updatedOn": "2026-09-07"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-adjectives-agreement-review": {
     "addedOn": "2026-09-07",
-    "updatedOn": "2026-09-07"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-classroom-phrases-core": {
     "addedOn": "2026-09-06",
-    "updatedOn": "2026-09-06"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-classroom-phrases-review": {
     "addedOn": "2026-09-06",
-    "updatedOn": "2026-09-06"
+    "updatedOn": "2026-12-06"
+  },
+  "spanish7-estar-feelings-locations-core": {
+    "addedOn": "2026-12-06",
+    "updatedOn": "2026-12-06"
+  },
+  "spanish7-estar-feelings-locations-review": {
+    "addedOn": "2026-12-06",
+    "updatedOn": "2026-12-06"
+  },
+  "spanish7-family-possessives-core": {
+    "addedOn": "2026-12-06",
+    "updatedOn": "2026-12-06"
+  },
+  "spanish7-family-possessives-review": {
+    "addedOn": "2026-12-06",
+    "updatedOn": "2026-12-06"
   },
   "spanish7-greetings-introductions-core": {
     "addedOn": "2026-09-06",
-    "updatedOn": "2026-09-06"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-greetings-introductions-review": {
     "addedOn": "2026-09-06",
-    "updatedOn": "2026-09-06"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-likes-dislikes-gustar-core": {
     "addedOn": "2026-09-06",
-    "updatedOn": "2026-09-06"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-likes-dislikes-gustar-review": {
     "addedOn": "2026-09-06",
-    "updatedOn": "2026-09-06"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-numbers-age-origin-core": {
     "addedOn": "2026-09-06",
-    "updatedOn": "2026-09-06"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-numbers-age-origin-review": {
     "addedOn": "2026-09-06",
-    "updatedOn": "2026-09-06"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-para-empezar-practice-core": {
     "addedOn": "2026-09-06",
-    "updatedOn": "2026-09-06"
+    "updatedOn": "2026-12-06"
+  },
+  "spanish7-para-empezar-practice-review": {
+    "addedOn": "2026-12-06",
+    "updatedOn": "2026-12-06"
   },
   "spanish7-present-tense-regular-verbs-core": {
     "addedOn": "2026-09-07",
-    "updatedOn": "2026-09-07"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-present-tense-regular-verbs-review": {
     "addedOn": "2026-09-07",
-    "updatedOn": "2026-09-07"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-question-words-conversations-core": {
     "addedOn": "2026-09-07",
-    "updatedOn": "2026-09-07"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-question-words-conversations-review": {
     "addedOn": "2026-09-07",
-    "updatedOn": "2026-09-07"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-school-schedule-core": {
     "addedOn": "2026-09-06",
-    "updatedOn": "2026-09-06"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-school-schedule-review": {
     "addedOn": "2026-09-06",
-    "updatedOn": "2026-09-06"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-sounds-pronunciation-core": {
     "addedOn": "2026-09-07",
-    "updatedOn": "2026-09-07"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-sounds-pronunciation-review": {
     "addedOn": "2026-09-07",
-    "updatedOn": "2026-09-07"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-subject-pronouns-ser-core": {
     "addedOn": "2026-09-07",
-    "updatedOn": "2026-09-07"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-subject-pronouns-ser-review": {
     "addedOn": "2026-09-07",
-    "updatedOn": "2026-09-07"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-time-and-dates-core": {
     "addedOn": "2026-09-07",
-    "updatedOn": "2026-09-07"
+    "updatedOn": "2026-12-06"
   },
   "spanish7-time-and-dates-review": {
     "addedOn": "2026-09-07",
-    "updatedOn": "2026-09-07"
+    "updatedOn": "2026-12-06"
   }
 }

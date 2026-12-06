@@ -9,89 +9,364 @@
       "id": "spanish7-sounds-pronunciation-core-q01",
       "type": "multiple_choice",
       "questionText": "Which Spanish vowel is usually pronounced like \"ee\" in \"see\"?",
-      "options": ["a", "e", "i", "o"],
+      "options": [
+        "a",
+        "i",
+        "e",
+        "o"
+      ],
       "correctAnswer": "i",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "The Spanish vowel i is usually pronounced like ee in see."
     },
     {
       "id": "spanish7-sounds-pronunciation-core-q02",
       "type": "multiple_choice",
       "questionText": "Which Spanish vowel is usually pronounced like \"oo\" in \"food\"?",
-      "options": ["u", "a", "e", "i"],
+      "options": [
+        "a",
+        "u",
+        "e",
+        "i"
+      ],
       "correctAnswer": "u",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "The Spanish vowel u is usually pronounced like oo in food."
     },
     {
       "id": "spanish7-sounds-pronunciation-core-q03",
       "type": "multiple_choice",
       "questionText": "What do accent marks usually help show in Spanish?",
-      "options": ["where the stress goes", "where to add English letters", "that a word is plural", "that a word is a question"],
+      "options": [
+        "where to add English letters",
+        "that a word is plural",
+        "that a word is a question",
+        "where the stress goes"
+      ],
       "correctAnswer": "where the stress goes",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["conceptual"],
+      "skillTags": [
+        "conceptual"
+      ],
       "explanation": "Accent marks often show which syllable is stressed."
     },
     {
       "id": "spanish7-sounds-pronunciation-core-q04",
       "type": "multiple_choice",
       "questionText": "Which word has a written accent mark?",
-      "options": ["familia", "telefono", "teléfono", "amigo"],
+      "options": [
+        "familia",
+        "telefono",
+        "teléfono",
+        "amigo"
+      ],
       "correctAnswer": "teléfono",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Teléfono\" has an accent mark over the first e."
     },
     {
       "id": "spanish7-sounds-pronunciation-core-q05",
       "type": "multiple_choice",
       "questionText": "Which is the best beginner pronunciation habit?",
-      "options": ["Say Spanish vowels clearly and steadily.", "Change vowels the way English does.", "Skip accent marks.", "Try to speak fast before speaking clearly."],
+      "options": [
+        "Change vowels the way English does.",
+        "Say Spanish vowels clearly and steadily.",
+        "Skip accent marks.",
+        "Try to speak fast before speaking clearly."
+      ],
       "correctAnswer": "Say Spanish vowels clearly and steadily.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application", "conceptual"],
+      "skillTags": [
+        "application",
+        "conceptual"
+      ],
       "explanation": "Clear, steady vowels are a strong Spanish pronunciation habit."
     },
     {
       "id": "spanish7-sounds-pronunciation-core-q06",
       "type": "multiple_choice",
       "questionText": "Which routine helps you read a new Spanish word aloud?",
-      "options": ["word -> vowel sounds -> syllables -> stress -> meaning", "meaning -> guess -> skip vowels -> speed", "English spelling -> English stress -> Spanish meaning", "plural ending -> question mark -> accent"],
+      "options": [
+        "word -> vowel sounds -> syllables -> stress -> meaning",
+        "meaning -> guess -> skip vowels -> speed",
+        "English spelling -> English stress -> Spanish meaning",
+        "plural ending -> question mark -> accent"
+      ],
       "correctAnswer": "word -> vowel sounds -> syllables -> stress -> meaning",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application", "reasoning"],
+      "skillTags": [
+        "application",
+        "reasoning"
+      ],
       "explanation": "The tutorial gives this as the read-aloud routine."
     },
     {
       "id": "spanish7-sounds-pronunciation-core-q07",
       "type": "multiple_choice",
       "questionText": "Which statement is true about many Spanish letters and sounds?",
-      "options": ["They are usually more consistent than English.", "They change randomly in every word.", "They must be silent at the end of every word.", "They never use vowel sounds."],
+      "options": [
+        "They change randomly in every word.",
+        "They must be silent at the end of every word.",
+        "They are usually more consistent than English.",
+        "They never use vowel sounds."
+      ],
       "correctAnswer": "They are usually more consistent than English.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["conceptual"],
+      "skillTags": [
+        "conceptual"
+      ],
       "explanation": "Spanish pronunciation is often more consistent than English pronunciation."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-core-q09",
+      "type": "multiple_choice",
+      "questionText": "For ca-sa, which syllable is stressed by the usual vowel-ending rule?",
+      "options": [
+        "ca",
+        "sa",
+        "Both equally",
+        "Neither"
+      ],
+      "correctAnswer": "ca",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Casa ends in a vowel, so stress falls on the next-to-last syllable: ca."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-core-q10",
+      "type": "multiple_choice",
+      "questionText": "Which syllable carries the stress in te-lé-fo-no?",
+      "options": [
+        "lé",
+        "te",
+        "fo",
+        "no"
+      ],
+      "correctAnswer": "lé",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The written accent places the stress on lé."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-core-q11",
+      "type": "multiple_choice",
+      "questionText": "For pa-pel, which syllable is stressed?",
+      "options": [
+        "pa",
+        "pel",
+        "Both equally",
+        "Neither"
+      ],
+      "correctAnswer": "pel",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Papel ends in l, so the usual rule stresses the last syllable."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-core-q12",
+      "type": "multiple_choice",
+      "questionText": "Read a-mi-go. Which syllable should sound strongest?",
+      "options": [
+        "a",
+        "go",
+        "All three equally",
+        "mi"
+      ],
+      "correctAnswer": "mi",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Amigo ends in a vowel, so the next-to-last syllable mi is stressed."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Which vowel is closest to the short, steady sound in Spanish mesa?",
+      "options": [
+        "e",
+        "i",
+        "a",
+        "u"
+      ],
+      "correctAnswer": "e",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The e is approximately like e in English met, kept steady."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-core-q14",
+      "type": "multiple_choice",
+      "questionText": "A reader gives each a in casa a different English vowel sound. What should change?",
+      "options": [
+        "Make the final a silent.",
+        "Say both as ee.",
+        "Keep both a sounds steady and alike.",
+        "Stress every letter."
+      ],
+      "correctAnswer": "Keep both a sounds steady and alike.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Spanish a keeps a steady ah-like sound in both syllables."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-core-q15",
+      "type": "multiple_choice",
+      "questionText": "Where is the stress in es-pa-ñol?",
+      "options": [
+        "es",
+        "pa",
+        "All syllables equally",
+        "ñol"
+      ],
+      "correctAnswer": "ñol",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Español ends in l, so the last syllable is stressed."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-core-q16",
+      "type": "multiple_choice",
+      "questionText": "Which spelling explicitly marks stress on the first syllable of lá-piz?",
+      "options": [
+        "lapíz",
+        "lapiz",
+        "lápiz",
+        "lápíz"
+      ],
+      "correctAnswer": "lápiz",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The accent over á marks the stressed first syllable."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-core-q17",
+      "type": "multiple_choice",
+      "questionText": "Read pro-fe-sor. Apply the usual rule. Which syllable is stressed?",
+      "options": [
+        "pro",
+        "fe",
+        "sor",
+        "pro and fe"
+      ],
+      "correctAnswer": "sor",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Profesor ends in r, so stress normally falls on the last syllable."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-core-q18",
+      "type": "multiple_choice",
+      "questionText": "A word ends in s and has no written accent. Where would you normally look for stress?",
+      "options": [
+        "Always the first syllable",
+        "Always the last syllable",
+        "Every syllable",
+        "The next-to-last syllable"
+      ],
+      "correctAnswer": "The next-to-last syllable",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Words ending in a vowel, n, or s normally stress the next-to-last syllable."
     },
     {
       "id": "spanish7-sounds-pronunciation-core-q08",
       "type": "multiple_choice",
       "questionText": "Why is speaking slowly useful when practicing Spanish pronunciation?",
-      "options": ["It helps you hear vowels and stress clearly.", "It makes accent marks unnecessary.", "It changes the meaning of every word.", "It removes syllables from words."],
+      "options": [
+        "It makes accent marks unnecessary.",
+        "It changes the meaning of every word.",
+        "It removes syllables from words.",
+        "It helps you hear vowels and stress clearly."
+      ],
       "correctAnswer": "It helps you hear vowels and stress clearly.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["reasoning", "application"],
+      "skillTags": [
+        "reasoning",
+        "application"
+      ],
       "explanation": "Slower practice helps beginners control clear sounds before adding speed."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-core-q19",
+      "type": "multiple_choice",
+      "questionText": "A partner stresses fo in teléfono. What evidence corrects that reading?",
+      "options": [
+        "The accent is on é in lé.",
+        "The word has four syllables.",
+        "The last letter is o, so fo must be stressed.",
+        "Every long word stresses fo."
+      ],
+      "correctAnswer": "The accent is on é in lé.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A written accent overrides the usual stress pattern and marks lé."
+    },
+    {
+      "id": "spanish7-sounds-pronunciation-core-q20",
+      "type": "multiple_choice",
+      "questionText": "Compare ca-sa and pa-pel. Why do their usual stress positions differ?",
+      "options": [
+        "All two-syllable words stress the first syllable.",
+        "Their final letters put them under different stress rules.",
+        "All nouns stress the last syllable.",
+        "The number of vowels is the only clue."
+      ],
+      "correctAnswer": "Their final letters put them under different stress rules.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Casa ends in a vowel; papel ends in a consonant other than n or s."
     }
   ]
 }

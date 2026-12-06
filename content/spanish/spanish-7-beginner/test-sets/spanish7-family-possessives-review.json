@@ -1,0 +1,225 @@
+{
+  "id": "spanish7-family-possessives-review",
+  "testId": "spanish7-family-possessives-review",
+  "conceptId": "concept-spanish-family-possessives",
+  "title": "Family and Possessives Review",
+  "description": "Practice applying family and possessives through vocabulary, sentences, and reading.",
+  "questions": [
+    {
+      "id": "spanish7-family-possessives-review-q01",
+      "type": "multiple_choice",
+      "questionText": "Which word means grandfather?",
+      "options": [
+        "abuela",
+        "madre",
+        "abuelo",
+        "hermana"
+      ],
+      "correctAnswer": "abuelo",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Abuelo is grandfather; abuela is grandmother."
+    },
+    {
+      "id": "spanish7-family-possessives-review-q02",
+      "type": "multiple_choice",
+      "questionText": "Complete 'your sister' to one friend: ___ hermana.",
+      "options": [
+        "tus",
+        "mis",
+        "nuestros",
+        "tu"
+      ],
+      "correctAnswer": "tu",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Singular hermana takes tu."
+    },
+    {
+      "id": "spanish7-family-possessives-review-q03",
+      "type": "multiple_choice",
+      "questionText": "Choose 'our parents.'",
+      "options": [
+        "nuestros padres",
+        "nuestro padres",
+        "nuestra padres",
+        "nuestras padres"
+      ],
+      "correctAnswer": "nuestros padres",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Padres is masculine plural and takes nuestros."
+    },
+    {
+      "id": "spanish7-family-possessives-review-q04",
+      "type": "multiple_choice",
+      "questionText": "What does mi familia mean?",
+      "options": [
+        "My family",
+        "Your family",
+        "Our families",
+        "My sister"
+      ],
+      "correctAnswer": "My family",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Mi is my and familia is family."
+    },
+    {
+      "id": "spanish7-family-possessives-review-q05",
+      "type": "multiple_choice",
+      "questionText": "Read: Mi hermano se llama Leo. Who is Leo?",
+      "options": [
+        "The speaker's father",
+        "The speaker's brother",
+        "The speaker's uncle",
+        "The speaker's grandfather"
+      ],
+      "correctAnswer": "The speaker's brother",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Mi hermano means my brother."
+    },
+    {
+      "id": "spanish7-family-possessives-review-q06",
+      "type": "multiple_choice",
+      "questionText": "Choose 'my two sisters.'",
+      "options": [
+        "mi dos hermanas",
+        "mis dos hermanos",
+        "tu dos hermanas",
+        "mis dos hermanas"
+      ],
+      "correctAnswer": "mis dos hermanas",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Plural sisters requires mis and hermanas."
+    },
+    {
+      "id": "spanish7-family-possessives-review-q07",
+      "type": "multiple_choice",
+      "questionText": "Repair 'nuestro abuela' without changing the owner.",
+      "options": [
+        "mi abuela",
+        "nuestros abuelos",
+        "tu abuela",
+        "nuestra abuela"
+      ],
+      "correctAnswer": "nuestra abuela",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Abuela is feminine singular; our must be nuestra."
+    },
+    {
+      "id": "spanish7-family-possessives-review-q08",
+      "type": "multiple_choice",
+      "questionText": "Read: Eva es la hermana de Luis. Who is Luis in relation to Eva, if Luis is male?",
+      "options": [
+        "Her father",
+        "Her brother",
+        "Her grandfather",
+        "Her son"
+      ],
+      "correctAnswer": "Her brother",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "If Eva is Luis's sister, Luis is Eva's brother."
+    },
+    {
+      "id": "spanish7-family-possessives-review-q09",
+      "type": "multiple_choice",
+      "questionText": "Which phrase makes the owner explicit?",
+      "options": [
+        "el libro de Ana",
+        "su libro",
+        "un libro",
+        "el libro"
+      ],
+      "correctAnswer": "el libro de Ana",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "De Ana specifies who owns the book."
+    },
+    {
+      "id": "spanish7-family-possessives-review-q10",
+      "type": "multiple_choice",
+      "questionText": "Read: Mi familia es pequeña. Tengo una hermana. Which fact is stated?",
+      "options": [
+        "The speaker has two brothers.",
+        "The speaker has no siblings.",
+        "The speaker has one sister.",
+        "The speaker's family is large."
+      ],
+      "correctAnswer": "The speaker has one sister.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Una hermana means one sister."
+    },
+    {
+      "id": "spanish7-family-possessives-review-q11",
+      "type": "multiple_choice",
+      "questionText": "A girl and a boy each say 'my father.' Which phrase can both use?",
+      "options": [
+        "mis padre",
+        "mi padre",
+        "nuestra padre",
+        "mi padres"
+      ],
+      "correctAnswer": "mi padre",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Mi depends on the singular noun, not the speaker's gender."
+    },
+    {
+      "id": "spanish7-family-possessives-review-q12",
+      "type": "multiple_choice",
+      "questionText": "Why does 'mis libros' use mis?",
+      "options": [
+        "There is more than one owner necessarily.",
+        "The owner is female.",
+        "There is more than one book.",
+        "Libro is feminine."
+      ],
+      "correctAnswer": "There is more than one book.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Possessive number matches what is possessed."
+    }
+  ]
+}

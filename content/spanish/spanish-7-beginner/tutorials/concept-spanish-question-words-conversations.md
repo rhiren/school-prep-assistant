@@ -40,6 +40,14 @@ Useful conversation frames:
 
 ## Build The Model
 
+### Make the Answer Fit
+
+**¿Cuántos libros hay?** asks how many books there are. **¿Cuántas carpetas hay?** asks how many folders. Match cuántos or cuántas to the noun's gender. **¿Cuántas estudiantes hay?** can ask about a group of female students.
+
+**¿Por qué?** asks why, while **porque** introduces a reason: **Porque es interesante**, because it is interesting. **¿Dónde vives?** asks where you live, which may differ from **¿De dónde eres?**, where you are from. **Soy de Perú, pero vivo en California** gives Peru as origin and California as residence.
+
+**¿Cuándo tienes arte? El lunes** gives a day: Monday. **El martes** means Tuesday. To ask for the clock time next, use **¿A qué hora?** These questions narrow the information requested.
+
 Use this three-step conversation routine:
 
 1. Find the question word.

@@ -9,133 +9,367 @@
       "id": "spanish7-school-schedule-core-q01",
       "type": "multiple_choice",
       "questionText": "What does \"el español\" mean?",
-      "options": ["Spanish", "English", "history", "art"],
+      "options": [
+        "English",
+        "history",
+        "art",
+        "Spanish"
+      ],
       "correctAnswer": "Spanish",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"El español\" means Spanish."
     },
     {
       "id": "spanish7-school-schedule-core-q02",
       "type": "multiple_choice",
       "questionText": "Which Spanish class name means \"math\"?",
-      "options": ["la ciencia", "las matemáticas", "la historia", "la música"],
+      "options": [
+        "la ciencia",
+        "la historia",
+        "la música",
+        "las matemáticas"
+      ],
       "correctAnswer": "las matemáticas",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Las matemáticas\" means math."
     },
     {
       "id": "spanish7-school-schedule-core-q03",
       "type": "multiple_choice",
       "questionText": "What does \"la educación física\" mean?",
-      "options": ["physical education", "science", "technology", "lunch"],
+      "options": [
+        "physical education",
+        "science",
+        "technology",
+        "lunch"
+      ],
       "correctAnswer": "physical education",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"La educación física\" means physical education."
     },
     {
       "id": "spanish7-school-schedule-core-q04",
       "type": "multiple_choice",
       "questionText": "Which word means \"schedule\"?",
-      "options": ["el horario", "la clase", "el arte", "el inglés"],
+      "options": [
+        "la clase",
+        "el horario",
+        "el arte",
+        "el inglés"
+      ],
       "correctAnswer": "el horario",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"El horario\" means schedule."
     },
     {
       "id": "spanish7-school-schedule-core-q05",
       "type": "multiple_choice",
       "questionText": "What does \"¿Qué clase tienes?\" mean?",
-      "options": ["What class do you have?", "How old are you?", "Where are you from?", "Do you like class?"],
+      "options": [
+        "How old are you?",
+        "Where are you from?",
+        "What class do you have?",
+        "Do you like class?"
+      ],
       "correctAnswer": "What class do you have?",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary", "application"],
+      "skillTags": [
+        "vocabulary",
+        "application"
+      ],
       "explanation": "\"¿Qué clase tienes?\" asks what class someone has."
     },
     {
       "id": "spanish7-school-schedule-core-q06",
       "type": "multiple_choice",
       "questionText": "Which sentence means \"I have Spanish\"?",
-      "options": ["Tengo español.", "Soy español.", "Me llamo español.", "Hay español."],
+      "options": [
+        "Soy español.",
+        "Tengo español.",
+        "Me llamo español.",
+        "Hay español."
+      ],
       "correctAnswer": "Tengo español.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Tengo español\" means I have Spanish."
     },
     {
       "id": "spanish7-school-schedule-core-q07",
       "type": "multiple_choice",
       "questionText": "What does \"Tengo matemáticas a las nueve\" mean?",
-      "options": ["I have math at nine.", "I like math at nine.", "Math is my ninth class.", "I am from math class."],
+      "options": [
+        "I like math at nine.",
+        "I have math at nine.",
+        "Math is my ninth class.",
+        "I am from math class."
+      ],
       "correctAnswer": "I have math at nine.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application", "reasoning"],
+      "skillTags": [
+        "application",
+        "reasoning"
+      ],
       "explanation": "\"Tengo\" means I have, and \"a las nueve\" means at nine."
     },
     {
       "id": "spanish7-school-schedule-core-q08",
       "type": "multiple_choice",
       "questionText": "Which sentence means \"My favorite class is science\"?",
-      "options": ["Mi clase favorita es ciencia.", "Tengo ciencia a las nueve.", "La ciencia empieza.", "Después tengo ciencia."],
+      "options": [
+        "Mi clase favorita es ciencia.",
+        "Tengo ciencia a las nueve.",
+        "La ciencia empieza.",
+        "Después tengo ciencia."
+      ],
       "correctAnswer": "Mi clase favorita es ciencia.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Mi clase favorita es ciencia\" means my favorite class is science."
     },
     {
       "id": "spanish7-school-schedule-core-q09",
       "type": "multiple_choice",
       "questionText": "What does \"Primero tengo inglés\" mean?",
-      "options": ["First I have English.", "Afterward I have English.", "My favorite class is English.", "English starts at one."],
+      "options": [
+        "First I have English.",
+        "Afterward I have English.",
+        "My favorite class is English.",
+        "English starts at one."
+      ],
       "correctAnswer": "First I have English.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["vocabulary", "application"],
+      "skillTags": [
+        "vocabulary",
+        "application"
+      ],
       "explanation": "\"Primero\" means first."
     },
     {
       "id": "spanish7-school-schedule-core-q10",
       "type": "multiple_choice",
       "questionText": "What does \"Después tengo historia\" mean?",
-      "options": ["First I have history.", "Afterward I have history.", "History is my favorite.", "I do not have history."],
+      "options": [
+        "First I have history.",
+        "History is my favorite.",
+        "I do not have history.",
+        "Afterward I have history."
+      ],
       "correctAnswer": "Afterward I have history.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["vocabulary", "application"],
+      "skillTags": [
+        "vocabulary",
+        "application"
+      ],
       "explanation": "\"Después\" means afterward."
+    },
+    {
+      "id": "spanish7-school-schedule-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Read: Primero tengo ciencia. Después tengo arte. Which class comes first?",
+      "options": [
+        "Art",
+        "Science",
+        "Music",
+        "History"
+      ],
+      "correctAnswer": "Science",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Primero marks science as first."
+    },
+    {
+      "id": "spanish7-school-schedule-core-q14",
+      "type": "multiple_choice",
+      "questionText": "Choose the question answered by 'Tengo historia.'",
+      "options": [
+        "¿Cómo te llamas?",
+        "¿Cuántos años tienes?",
+        "¿Qué clase tienes?",
+        "¿De dónde eres?"
+      ],
+      "correctAnswer": "¿Qué clase tienes?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tengo historia names the class the speaker has."
+    },
+    {
+      "id": "spanish7-school-schedule-core-q15",
+      "type": "multiple_choice",
+      "questionText": "Which class name would you choose for music?",
+      "options": [
+        "la historia",
+        "la ciencia",
+        "la música",
+        "el arte"
+      ],
+      "correctAnswer": "la música",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Música means music."
+    },
+    {
+      "id": "spanish7-school-schedule-core-q16",
+      "type": "multiple_choice",
+      "questionText": "A schedule says inglés 8:00, matemáticas 9:00, arte 10:00. What class is at nine?",
+      "options": [
+        "Inglés",
+        "Matemáticas",
+        "Arte",
+        "Música"
+      ],
+      "correctAnswer": "Matemáticas",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The nine o'clock entry is matemáticas."
+    },
+    {
+      "id": "spanish7-school-schedule-core-q17",
+      "type": "multiple_choice",
+      "questionText": "Read: Tengo ciencia, pero mi clase favorita es arte. Which class is the favorite?",
+      "options": [
+        "Science",
+        "Both equally",
+        "Neither is stated",
+        "Art"
+      ],
+      "correctAnswer": "Art",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Mi clase favorita es arte states the preference."
+    },
+    {
+      "id": "spanish7-school-schedule-core-q18",
+      "type": "multiple_choice",
+      "questionText": "Translate 'Afterward I have physical education.'",
+      "options": [
+        "Después tengo educación física.",
+        "Primero tengo educación física.",
+        "Después tengo historia.",
+        "Tengo doce años."
+      ],
+      "correctAnswer": "Después tengo educación física.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Después means afterward, and educación física is physical education."
     },
     {
       "id": "spanish7-school-schedule-core-q11",
       "type": "multiple_choice",
       "questionText": "A classmate asks, \"¿Qué clase tienes?\" Which response fits best?",
-      "options": ["Tengo música.", "Tengo trece años.", "Soy de California.", "Mucho gusto."],
+      "options": [
+        "Tengo música.",
+        "Tengo trece años.",
+        "Soy de California.",
+        "Mucho gusto."
+      ],
       "correctAnswer": "Tengo música.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["reasoning", "application"],
+      "skillTags": [
+        "reasoning",
+        "application"
+      ],
       "explanation": "The question asks what class you have, so an answer with \"Tengo\" plus a class fits."
     },
     {
       "id": "spanish7-school-schedule-core-q12",
       "type": "multiple_choice",
       "questionText": "Which schedule order makes sense for \"first\" and \"afterward\"?",
-      "options": ["Primero tengo español. Después tengo arte.", "Después tengo español. Primero tengo arte.", "Tengo trece años. Después soy de aquí.", "Me gusta español. Primero hasta luego."],
+      "options": [
+        "Después tengo español. Primero tengo arte.",
+        "Tengo trece años. Después soy de aquí.",
+        "Primero tengo español. Después tengo arte.",
+        "Me gusta español. Primero hasta luego."
+      ],
       "correctAnswer": "Primero tengo español. Después tengo arte.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["reasoning", "application"],
+      "skillTags": [
+        "reasoning",
+        "application"
+      ],
       "explanation": "\"Primero\" sets the first class, and \"después\" tells what comes afterward."
+    },
+    {
+      "id": "spanish7-school-schedule-core-q19",
+      "type": "multiple_choice",
+      "questionText": "Read: Primero tengo música. Después tengo inglés. Choose the matching order.",
+      "options": [
+        "English, then music",
+        "Music, then art",
+        "English, then science",
+        "Music, then English"
+      ],
+      "correctAnswer": "Music, then English",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "The words primero and después establish the order."
+    },
+    {
+      "id": "spanish7-school-schedule-core-q20",
+      "type": "multiple_choice",
+      "questionText": "A friend asks what class comes after math. The schedule reads matemáticas, historia, ciencia. Which answer fits?",
+      "options": [
+        "Primero tengo matemáticas.",
+        "Mi clase favorita es ciencia.",
+        "Después tengo historia.",
+        "Tengo trece años."
+      ],
+      "correctAnswer": "Después tengo historia.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Historia follows matemáticas in the given schedule."
     }
   ]
 }

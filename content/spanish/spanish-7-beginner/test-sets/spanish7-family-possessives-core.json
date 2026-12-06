@@ -1,0 +1,369 @@
+{
+  "id": "spanish7-family-possessives-core",
+  "testId": "spanish7-family-possessives-core",
+  "conceptId": "concept-spanish-family-possessives",
+  "title": "Family and Possessives Core Test",
+  "description": "Practice applying family and possessives through vocabulary, sentences, and reading.",
+  "questions": [
+    {
+      "id": "spanish7-family-possessives-core-q01",
+      "type": "multiple_choice",
+      "questionText": "Which word means mother?",
+      "options": [
+        "padre",
+        "hermano",
+        "madre",
+        "abuelo"
+      ],
+      "correctAnswer": "madre",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Madre means mother."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q02",
+      "type": "multiple_choice",
+      "questionText": "Choose the word for a sister.",
+      "options": [
+        "hermano",
+        "hermana",
+        "padre",
+        "abuelo"
+      ],
+      "correctAnswer": "hermana",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Hermana means sister; hermano means brother."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q03",
+      "type": "multiple_choice",
+      "questionText": "What does mis hermanos mean?",
+      "options": [
+        "My siblings or brothers",
+        "Your sisters",
+        "Our mother",
+        "His grandfather"
+      ],
+      "correctAnswer": "My siblings or brothers",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Mis means my for plural possessions; hermanos can mean brothers or mixed-gender siblings."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q04",
+      "type": "multiple_choice",
+      "questionText": "Complete 'my mother': ___ madre.",
+      "options": [
+        "mis",
+        "tu",
+        "nuestros",
+        "mi"
+      ],
+      "correctAnswer": "mi",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A singular noun takes mi."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q05",
+      "type": "multiple_choice",
+      "questionText": "Complete 'my grandparents': ___ abuelos.",
+      "options": [
+        "mi",
+        "nuestra",
+        "tu",
+        "mis"
+      ],
+      "correctAnswer": "mis",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Plural abuelos takes mis."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q06",
+      "type": "multiple_choice",
+      "questionText": "Choose 'our sister.'",
+      "options": [
+        "nuestro hermana",
+        "nuestras hermana",
+        "nuestra hermana",
+        "nuestros hermana"
+      ],
+      "correctAnswer": "nuestra hermana",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nuestra agrees with feminine singular hermana."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q07",
+      "type": "multiple_choice",
+      "questionText": "Read: Ana es mi madre. Luis es mi padre. Who is Luis to the speaker?",
+      "options": [
+        "Father",
+        "Brother",
+        "Grandfather",
+        "Uncle"
+      ],
+      "correctAnswer": "Father",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Mi padre means my father."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q08",
+      "type": "multiple_choice",
+      "questionText": "Complete: Tengo dos ___. (sisters)",
+      "options": [
+        "hermana",
+        "hermanos",
+        "madre",
+        "hermanas"
+      ],
+      "correctAnswer": "hermanas",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Two sisters are dos hermanas."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q09",
+      "type": "multiple_choice",
+      "questionText": "A boy says 'my sister.' Which phrase is correct?",
+      "options": [
+        "mi hermano",
+        "mi hermana",
+        "mis hermana",
+        "nuestro hermana"
+      ],
+      "correctAnswer": "mi hermana",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Mi agrees in number with hermana; the speaker's gender does not change it."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q10",
+      "type": "multiple_choice",
+      "questionText": "Translate 'your books' when addressing one friend.",
+      "options": [
+        "tus libros",
+        "tu libros",
+        "mis libros",
+        "sus libros"
+      ],
+      "correctAnswer": "tus libros",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Informal your is tu for one item and tus for several."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q11",
+      "type": "multiple_choice",
+      "questionText": "Which pair means 'our brother; our sisters'?",
+      "options": [
+        "nuestra hermano; nuestros hermanas",
+        "nuestro hermano; nuestras hermanas",
+        "nuestros hermano; nuestra hermanas",
+        "mi hermano; tus hermanas"
+      ],
+      "correctAnswer": "nuestro hermano; nuestras hermanas",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nuestro changes for gender and number of the noun."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q12",
+      "type": "multiple_choice",
+      "questionText": "Read: Mi abuela es Rosa. Rosa tiene una hija, Ana. Ana es mi madre. Who is Rosa?",
+      "options": [
+        "The speaker's grandmother",
+        "The speaker's sister",
+        "The speaker's daughter",
+        "The speaker's cousin"
+      ],
+      "correctAnswer": "The speaker's grandmother",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Abuela directly identifies Rosa as grandmother."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Repair 'mis madre' while keeping one mother.",
+      "options": [
+        "mis madres",
+        "tu madre",
+        "nuestras madres",
+        "mi madre"
+      ],
+      "correctAnswer": "mi madre",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Singular madre needs mi; changing to madres changes the number."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q14",
+      "type": "multiple_choice",
+      "questionText": "Choose 'Ana's father' using de.",
+      "options": [
+        "Ana de el padre",
+        "la madre de Ana",
+        "el padre de Ana",
+        "el hermano de Ana"
+      ],
+      "correctAnswer": "el padre de Ana",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "El padre de Ana names Ana as the person whose father is meant."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q15",
+      "type": "multiple_choice",
+      "questionText": "Complete: Nuestra familia ___ grande.",
+      "options": [
+        "son",
+        "somos",
+        "eres",
+        "es"
+      ],
+      "correctAnswer": "es",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Familia is grammatically singular and takes es, even if it includes many people."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q16",
+      "type": "multiple_choice",
+      "questionText": "Read: Tengo un hermano y una hermana. How many siblings does the speaker have, excluding themself?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correctAnswer": "Two",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "One brother plus one sister makes two siblings."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q17",
+      "type": "multiple_choice",
+      "questionText": "Read: Ana dice: Mis hermanos son Luis y Eva. What can hermanos mean here?",
+      "options": [
+        "A brother and a sister together",
+        "Only two boys",
+        "Only two girls",
+        "Ana's parents"
+      ],
+      "correctAnswer": "A brother and a sister together",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "For a mixed-gender group, hermanos can mean siblings."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q18",
+      "type": "multiple_choice",
+      "questionText": "Why is 'nuestras hermanas' plural even if only one person is speaking for the family?",
+      "options": [
+        "The speaker's gender decides plurality.",
+        "Every possessive must be plural.",
+        "Hermanas names more than one sister.",
+        "Nuestra is always incorrect."
+      ],
+      "correctAnswer": "Hermanas names more than one sister.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The possessive agrees with the possessed noun, hermanas."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q19",
+      "type": "multiple_choice",
+      "questionText": "Read: Luis tiene dos hermanas. Ana tiene un hermano. Which statement compares them accurately?",
+      "options": [
+        "Ana has more siblings than Luis.",
+        "Luis has more siblings than Ana.",
+        "They have the same number.",
+        "Neither has siblings."
+      ],
+      "correctAnswer": "Luis has more siblings than Ana.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Luis has two siblings and Ana has one."
+    },
+    {
+      "id": "spanish7-family-possessives-core-q20",
+      "type": "multiple_choice",
+      "questionText": "A note says 'su madre' with no other context. What can you conclude?",
+      "options": [
+        "It can only mean his mother.",
+        "It can only mean her mother.",
+        "It means someone's mother, but the owner needs context.",
+        "It means my mother."
+      ],
+      "correctAnswer": "It means someone's mother, but the owner needs context.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Su can mean his, her, your formal, or their; context identifies whose."
+    }
+  ]
+}

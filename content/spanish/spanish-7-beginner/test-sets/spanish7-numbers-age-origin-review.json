@@ -9,88 +9,219 @@
       "id": "spanish7-numbers-age-origin-review-q01",
       "type": "multiple_choice",
       "questionText": "What number is \"quince\"?",
-      "options": ["5", "15", "25", "30"],
+      "options": [
+        "5",
+        "25",
+        "30",
+        "15"
+      ],
       "correctAnswer": "15",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Quince\" means 15."
     },
     {
       "id": "spanish7-numbers-age-origin-review-q02",
       "type": "multiple_choice",
       "questionText": "Which Spanish number means 18?",
-      "options": ["dieciocho", "dieciséis", "veintiocho", "ocho"],
+      "options": [
+        "dieciséis",
+        "veintiocho",
+        "ocho",
+        "dieciocho"
+      ],
       "correctAnswer": "dieciocho",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Dieciocho\" means 18."
     },
     {
       "id": "spanish7-numbers-age-origin-review-q03",
       "type": "multiple_choice",
       "questionText": "Which phrase asks how old someone is?",
-      "options": ["¿Cuántos años tienes?", "¿De dónde eres?", "¿Cómo estás?", "¿Qué clase tienes?"],
+      "options": [
+        "¿Cuántos años tienes?",
+        "¿De dónde eres?",
+        "¿Cómo estás?",
+        "¿Qué clase tienes?"
+      ],
       "correctAnswer": "¿Cuántos años tienes?",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"¿Cuántos años tienes?\" asks age."
     },
     {
       "id": "spanish7-numbers-age-origin-review-q04",
       "type": "multiple_choice",
       "questionText": "Which answer gives origin?",
-      "options": ["Soy de California.", "Tengo doce años.", "Muy bien.", "Hasta mañana."],
+      "options": [
+        "Tengo doce años.",
+        "Muy bien.",
+        "Soy de California.",
+        "Hasta mañana."
+      ],
       "correctAnswer": "Soy de California.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application", "reasoning"],
+      "skillTags": [
+        "application",
+        "reasoning"
+      ],
       "explanation": "\"Soy de California\" tells where someone is from."
     },
     {
       "id": "spanish7-numbers-age-origin-review-q05",
       "type": "multiple_choice",
       "questionText": "What does \"Soy de aquí\" mean?",
-      "options": ["I am from here.", "I am twelve.", "I have a question.", "I like it here."],
+      "options": [
+        "I am from here.",
+        "I am twelve.",
+        "I have a question.",
+        "I like it here."
+      ],
       "correctAnswer": "I am from here.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Aquí\" means here, so \"Soy de aquí\" means I am from here."
     },
     {
       "id": "spanish7-numbers-age-origin-review-q06",
       "type": "multiple_choice",
       "questionText": "Which sentence uses the correct Spanish age pattern?",
-      "options": ["Tengo catorce años.", "Soy catorce años.", "Me llamo catorce años.", "Hay catorce años."],
+      "options": [
+        "Soy catorce años.",
+        "Tengo catorce años.",
+        "Me llamo catorce años.",
+        "Hay catorce años."
+      ],
       "correctAnswer": "Tengo catorce años.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["conceptual", "application"],
+      "skillTags": [
+        "conceptual",
+        "application"
+      ],
       "explanation": "Spanish uses \"tener\" for age."
     },
     {
       "id": "spanish7-numbers-age-origin-review-q07",
       "type": "multiple_choice",
       "questionText": "Which pair is matched correctly?",
-      "options": ["doce = 12", "veinte = 30", "nueve = 19", "trece = 3"],
+      "options": [
+        "doce = 12",
+        "veinte = 30",
+        "nueve = 19",
+        "trece = 3"
+      ],
       "correctAnswer": "doce = 12",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["reasoning"],
+      "skillTags": [
+        "reasoning"
+      ],
       "explanation": "\"Doce\" means 12."
+    },
+    {
+      "id": "spanish7-numbers-age-origin-review-q09",
+      "type": "multiple_choice",
+      "questionText": "Match dieciséis to a numeral.",
+      "options": [
+        "6",
+        "26",
+        "17",
+        "16"
+      ],
+      "correctAnswer": "16",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Dieciséis means sixteen."
+    },
+    {
+      "id": "spanish7-numbers-age-origin-review-q10",
+      "type": "multiple_choice",
+      "questionText": "Read: Hay veintiocho estudiantes. How many students are there?",
+      "options": [
+        "18",
+        "20",
+        "28",
+        "8"
+      ],
+      "correctAnswer": "28",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Veintiocho means twenty-eight."
+    },
+    {
+      "id": "spanish7-numbers-age-origin-review-q11",
+      "type": "multiple_choice",
+      "questionText": "A friend asks your age. Choose 'I am eleven years old.'",
+      "options": [
+        "Soy once años.",
+        "Tengo once años.",
+        "Tengo doce años.",
+        "Son las once."
+      ],
+      "correctAnswer": "Tengo once años.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Age uses tengo plus the number and años."
+    },
+    {
+      "id": "spanish7-numbers-age-origin-review-q12",
+      "type": "multiple_choice",
+      "questionText": "Read: Elena tiene doce años. Mario tiene catorce años. How much older is Mario?",
+      "options": [
+        "One year",
+        "Four years",
+        "Two years",
+        "Twelve years"
+      ],
+      "correctAnswer": "Two years",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Fourteen minus twelve is two."
     },
     {
       "id": "spanish7-numbers-age-origin-review-q08",
       "type": "multiple_choice",
       "questionText": "A classmate asks \"¿De dónde eres?\" Which response fits?",
-      "options": ["Soy de San Ramón.", "Tengo trece años.", "Me gusta el arte.", "Hasta luego."],
+      "options": [
+        "Tengo trece años.",
+        "Soy de San Ramón.",
+        "Me gusta el arte.",
+        "Hasta luego."
+      ],
       "correctAnswer": "Soy de San Ramón.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["reasoning", "application"],
+      "skillTags": [
+        "reasoning",
+        "application"
+      ],
       "explanation": "The question asks where you are from, so an answer with \"Soy de...\" fits."
     }
   ]

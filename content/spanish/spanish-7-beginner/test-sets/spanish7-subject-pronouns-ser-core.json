@@ -9,89 +9,362 @@
       "id": "spanish7-subject-pronouns-ser-core-q01",
       "type": "multiple_choice",
       "questionText": "Which Spanish pronoun means \"I\"?",
-      "options": ["yo", "tú", "ella", "usted"],
+      "options": [
+        "tú",
+        "ella",
+        "yo",
+        "usted"
+      ],
       "correctAnswer": "yo",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Yo\" means I."
     },
     {
       "id": "spanish7-subject-pronouns-ser-core-q02",
       "type": "multiple_choice",
       "questionText": "Which Spanish pronoun means \"we\"?",
-      "options": ["ellos", "nosotros", "usted", "yo"],
+      "options": [
+        "nosotros",
+        "ellos",
+        "usted",
+        "yo"
+      ],
       "correctAnswer": "nosotros",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Nosotros\" means we."
     },
     {
       "id": "spanish7-subject-pronouns-ser-core-q03",
       "type": "multiple_choice",
       "questionText": "Which form of ser goes with \"yo\"?",
-      "options": ["soy", "eres", "es", "son"],
+      "options": [
+        "eres",
+        "es",
+        "soy",
+        "son"
+      ],
       "correctAnswer": "soy",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Yo soy\" means I am."
     },
     {
       "id": "spanish7-subject-pronouns-ser-core-q04",
       "type": "multiple_choice",
       "questionText": "Which form of ser goes with \"tú\"?",
-      "options": ["soy", "eres", "somos", "son"],
+      "options": [
+        "eres",
+        "soy",
+        "somos",
+        "son"
+      ],
       "correctAnswer": "eres",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"Tú eres\" means you are."
     },
     {
       "id": "spanish7-subject-pronouns-ser-core-q05",
       "type": "multiple_choice",
       "questionText": "Which sentence means \"She is a student\"?",
-      "options": ["Ella es estudiante.", "Ella soy estudiante.", "Ella eres estudiante.", "Ella son estudiante."],
+      "options": [
+        "Ella es estudiante.",
+        "Ella soy estudiante.",
+        "Ella eres estudiante.",
+        "Ella son estudiante."
+      ],
       "correctAnswer": "Ella es estudiante.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Ella\" uses \"es.\""
     },
     {
       "id": "spanish7-subject-pronouns-ser-core-q06",
       "type": "multiple_choice",
       "questionText": "Which sentence means \"We are students\"?",
-      "options": ["Nosotros somos estudiantes.", "Nosotros son estudiantes.", "Nosotros es estudiantes.", "Nosotros soy estudiantes."],
+      "options": [
+        "Nosotros son estudiantes.",
+        "Nosotros es estudiantes.",
+        "Nosotros soy estudiantes.",
+        "Nosotros somos estudiantes."
+      ],
       "correctAnswer": "Nosotros somos estudiantes.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Nosotros somos\" means we are."
     },
     {
       "id": "spanish7-subject-pronouns-ser-core-q07",
       "type": "multiple_choice",
       "questionText": "Which subjects use \"son\"?",
-      "options": ["ellos / ellas / ustedes", "yo / tú", "él / ella / usted", "nosotros only"],
+      "options": [
+        "yo / tú",
+        "él / ella / usted",
+        "ellos / ellas / ustedes",
+        "nosotros only"
+      ],
       "correctAnswer": "ellos / ellas / ustedes",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["conceptual"],
+      "skillTags": [
+        "conceptual"
+      ],
       "explanation": "\"Ellos,\" \"ellas,\" and \"ustedes\" use \"son.\""
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-core-q09",
+      "type": "multiple_choice",
+      "questionText": "Choose the pronoun for one girl, Ana, when talking about her.",
+      "options": [
+        "ellos",
+        "nosotros",
+        "tú",
+        "ella"
+      ],
+      "correctAnswer": "ella",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ella means she."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-core-q10",
+      "type": "multiple_choice",
+      "questionText": "Replace Ana y Lucía with a subject pronoun.",
+      "options": [
+        "ella",
+        "yo",
+        "él",
+        "ellas"
+      ],
+      "correctAnswer": "ellas",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Two girls are ellas, they."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-core-q11",
+      "type": "multiple_choice",
+      "questionText": "Complete: Nosotros ___ de California.",
+      "options": [
+        "soy",
+        "somos",
+        "es",
+        "eres"
+      ],
+      "correctAnswer": "somos",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotros takes somos."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-core-q12",
+      "type": "multiple_choice",
+      "questionText": "You address your teacher politely. Complete: Usted ___ profesora.",
+      "options": [
+        "es",
+        "eres",
+        "soy",
+        "somos"
+      ],
+      "correctAnswer": "es",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Formal usted uses es, even though it means you."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Luis and Pablo say, 'We are students.' Choose their sentence.",
+      "options": [
+        "Soy estudiante.",
+        "Son estudiantes.",
+        "Eres estudiante.",
+        "Somos estudiantes."
+      ],
+      "correctAnswer": "Somos estudiantes.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "We takes somos; son would mean they or you all are."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-core-q14",
+      "type": "multiple_choice",
+      "questionText": "Read: Ella es profesora. Nosotros somos estudiantes. Who are the students?",
+      "options": [
+        "Only the teacher",
+        "Only the person addressed",
+        "The speaker and others",
+        "Nobody"
+      ],
+      "correctAnswer": "The speaker and others",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Nosotros includes the speaker and other people."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-core-q15",
+      "type": "multiple_choice",
+      "questionText": "Repair: Ellas es de Guatemala.",
+      "options": [
+        "Ellas soy de Guatemala.",
+        "Ellas somos de Guatemala.",
+        "Ellas son de Guatemala.",
+        "Ellas eres de Guatemala."
+      ],
+      "correctAnswer": "Ellas son de Guatemala.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ellas is plural and takes son."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-core-q16",
+      "type": "multiple_choice",
+      "questionText": "Which form completes Tú ___ estudiante?",
+      "options": [
+        "soy",
+        "eres",
+        "somos",
+        "son"
+      ],
+      "correctAnswer": "eres",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The familiar singular tú takes eres."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-core-q17",
+      "type": "multiple_choice",
+      "questionText": "A speaker changes Yo soy estudiante to talk about herself and Ana together. Which sentence fits?",
+      "options": [
+        "Nosotras soy estudiantes.",
+        "Nosotras somos estudiantes.",
+        "Nosotras es estudiantes.",
+        "Nosotras eres estudiantes."
+      ],
+      "correctAnswer": "Nosotras somos estudiantes.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotras means we for an all-female group and takes somos."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-core-q18",
+      "type": "multiple_choice",
+      "questionText": "Read: Soy de Perú. Marta es de México. Which fact is supported?",
+      "options": [
+        "Marta is from Peru.",
+        "Both are from Mexico.",
+        "Neither person's origin is stated.",
+        "The speaker is from Peru."
+      ],
+      "correctAnswer": "The speaker is from Peru.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Soy refers to the speaker; Marta es introduces Marta's origin."
     },
     {
       "id": "spanish7-subject-pronouns-ser-core-q08",
       "type": "multiple_choice",
       "questionText": "Which answer best explains why Spanish has different forms of ser?",
-      "options": ["The verb form matches who the sentence is about.", "Ser only works for one person.", "Pronouns are never used in Spanish.", "Every form of ser means a different action."],
+      "options": [
+        "Ser only works for one person.",
+        "The verb form matches who the sentence is about.",
+        "Pronouns are never used in Spanish.",
+        "Every form of ser means a different action."
+      ],
       "correctAnswer": "The verb form matches who the sentence is about.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["conceptual", "reasoning"],
+      "skillTags": [
+        "conceptual",
+        "reasoning"
+      ],
       "explanation": "The subject controls the verb form."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-core-q19",
+      "type": "multiple_choice",
+      "questionText": "You speak directly to two classmates. Choose 'You all are students.'",
+      "options": [
+        "Ellos son estudiantes.",
+        "Ustedes son estudiantes.",
+        "Tú eres estudiante.",
+        "Usted es estudiante."
+      ],
+      "correctAnswer": "Ustedes son estudiantes.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ustedes addresses more than one person; ellos talks about them."
+    },
+    {
+      "id": "spanish7-subject-pronouns-ser-core-q20",
+      "type": "multiple_choice",
+      "questionText": "Why does 'Ana y yo somos estudiantes' use somos?",
+      "options": [
+        "Ana y yo is a we subject.",
+        "Every name uses somos.",
+        "The word estudiantes always requires somos.",
+        "Ana alone means we."
+      ],
+      "correctAnswer": "Ana y yo is a we subject.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A subject including the speaker and another person corresponds to nosotros or nosotras."
     }
   ]
 }

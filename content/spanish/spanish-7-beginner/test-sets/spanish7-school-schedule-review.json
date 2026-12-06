@@ -9,88 +9,217 @@
       "id": "spanish7-school-schedule-review-q01",
       "type": "multiple_choice",
       "questionText": "Which word means \"class\"?",
-      "options": ["la clase", "el horario", "la música", "el almuerzo"],
+      "options": [
+        "la clase",
+        "el horario",
+        "la música",
+        "el almuerzo"
+      ],
       "correctAnswer": "la clase",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"La clase\" means class."
     },
     {
       "id": "spanish7-school-schedule-review-q02",
       "type": "multiple_choice",
       "questionText": "What does \"la historia\" mean?",
-      "options": ["history", "science", "Spanish", "technology"],
+      "options": [
+        "science",
+        "Spanish",
+        "history",
+        "technology"
+      ],
       "correctAnswer": "history",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"La historia\" means history."
     },
     {
       "id": "spanish7-school-schedule-review-q03",
       "type": "multiple_choice",
       "questionText": "Which Spanish word means \"lunch\"?",
-      "options": ["el almuerzo", "el arte", "el inglés", "la ciencia"],
+      "options": [
+        "el almuerzo",
+        "el arte",
+        "el inglés",
+        "la ciencia"
+      ],
       "correctAnswer": "el almuerzo",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"El almuerzo\" means lunch."
     },
     {
       "id": "spanish7-school-schedule-review-q04",
       "type": "multiple_choice",
       "questionText": "Which phrase means \"at nine\"?",
-      "options": ["a las nueve", "primero", "después", "mi clase"],
+      "options": [
+        "primero",
+        "después",
+        "a las nueve",
+        "mi clase"
+      ],
       "correctAnswer": "a las nueve",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"A las nueve\" means at nine."
     },
     {
       "id": "spanish7-school-schedule-review-q05",
       "type": "multiple_choice",
       "questionText": "Which answer fits \"¿Qué clase tienes?\"",
-      "options": ["Tengo ciencia.", "Tengo doce años.", "Soy de aquí.", "Nos vemos."],
+      "options": [
+        "Tengo doce años.",
+        "Soy de aquí.",
+        "Nos vemos.",
+        "Tengo ciencia."
+      ],
       "correctAnswer": "Tengo ciencia.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Tengo ciencia\" answers what class you have."
     },
     {
       "id": "spanish7-school-schedule-review-q06",
       "type": "multiple_choice",
       "questionText": "What does \"Mi clase favorita es arte\" mean?",
-      "options": ["My favorite class is art.", "I have art first.", "Art starts at eight.", "I do not like art."],
+      "options": [
+        "My favorite class is art.",
+        "I have art first.",
+        "Art starts at eight.",
+        "I do not like art."
+      ],
       "correctAnswer": "My favorite class is art.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"Mi clase favorita\" means my favorite class."
     },
     {
       "id": "spanish7-school-schedule-review-q07",
       "type": "multiple_choice",
       "questionText": "Which pair is matched correctly?",
-      "options": ["después = afterward", "primero = lunch", "el horario = art", "la música = math"],
+      "options": [
+        "primero = lunch",
+        "después = afterward",
+        "el horario = art",
+        "la música = math"
+      ],
       "correctAnswer": "después = afterward",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["reasoning"],
+      "skillTags": [
+        "reasoning"
+      ],
       "explanation": "\"Después\" means afterward."
+    },
+    {
+      "id": "spanish7-school-schedule-review-q09",
+      "type": "multiple_choice",
+      "questionText": "What does el almuerzo mean in a schedule?",
+      "options": [
+        "Art",
+        "History",
+        "Lunch",
+        "English"
+      ],
+      "correctAnswer": "Lunch",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "El almuerzo is lunch."
+    },
+    {
+      "id": "spanish7-school-schedule-review-q10",
+      "type": "multiple_choice",
+      "questionText": "Read: Tengo español a las ocho y arte a las diez. Which class is earlier?",
+      "options": [
+        "Art",
+        "Spanish",
+        "Both begin together.",
+        "Neither has a time."
+      ],
+      "correctAnswer": "Spanish",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Eight precedes ten; Spanish is first."
+    },
+    {
+      "id": "spanish7-school-schedule-review-q11",
+      "type": "multiple_choice",
+      "questionText": "Which sentence states a preference rather than a time?",
+      "options": [
+        "Tengo música a las nueve.",
+        "La clase empieza a las ocho.",
+        "Tengo arte a las diez.",
+        "Mi clase favorita es música."
+      ],
+      "correctAnswer": "Mi clase favorita es música.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Clase favorita identifies a favorite class."
+    },
+    {
+      "id": "spanish7-school-schedule-review-q12",
+      "type": "multiple_choice",
+      "questionText": "A schedule reads ciencia, inglés, tecnología. What comes immediately after science?",
+      "options": [
+        "Technology",
+        "Science again",
+        "Lunch",
+        "English"
+      ],
+      "correctAnswer": "English",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Inglés is the entry immediately after ciencia."
     },
     {
       "id": "spanish7-school-schedule-review-q08",
       "type": "multiple_choice",
       "questionText": "Which sentence best describes a schedule?",
-      "options": ["Primero tengo inglés. Después tengo matemáticas.", "Me llamo inglés. Mucho gusto.", "Soy de matemáticas.", "No entiendo la música."],
+      "options": [
+        "Me llamo inglés. Mucho gusto.",
+        "Primero tengo inglés. Después tengo matemáticas.",
+        "Soy de matemáticas.",
+        "No entiendo la música."
+      ],
       "correctAnswer": "Primero tengo inglés. Después tengo matemáticas.",
       "difficulty": "challenge",
       "answerType": "number",
-      "skillTags": ["reasoning", "application"],
+      "skillTags": [
+        "reasoning",
+        "application"
+      ],
       "explanation": "The sentence uses first and afterward to describe a class order."
     }
   ]

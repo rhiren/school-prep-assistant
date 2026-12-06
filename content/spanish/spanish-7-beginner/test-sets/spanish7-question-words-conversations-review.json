@@ -9,56 +9,217 @@
       "id": "spanish7-question-words-conversations-review-q01",
       "type": "multiple_choice",
       "questionText": "Which question word asks \"who\"?",
-      "options": ["¿Quién?", "¿Qué?", "¿Dónde?", "¿Cuándo?"],
+      "options": [
+        "¿Qué?",
+        "¿Quién?",
+        "¿Dónde?",
+        "¿Cuándo?"
+      ],
       "correctAnswer": "¿Quién?",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"¿Quién?\" means who?"
     },
     {
       "id": "spanish7-question-words-conversations-review-q02",
       "type": "multiple_choice",
       "questionText": "What does \"¿Por qué?\" mean?",
-      "options": ["why", "where", "what", "how many"],
+      "options": [
+        "why",
+        "where",
+        "what",
+        "how many"
+      ],
       "correctAnswer": "why",
       "difficulty": "scaffold",
       "answerType": "number",
-      "skillTags": ["vocabulary"],
+      "skillTags": [
+        "vocabulary"
+      ],
       "explanation": "\"¿Por qué?\" means why?"
     },
     {
       "id": "spanish7-question-words-conversations-review-q03",
       "type": "multiple_choice",
       "questionText": "Which answer fits \"¿Te gusta la clase?\"",
-      "options": ["Sí, me gusta.", "Me llamo Luis.", "Soy de Guatemala.", "Tengo trece años."],
+      "options": [
+        "Me llamo Luis.",
+        "Soy de Guatemala.",
+        "Tengo trece años.",
+        "Sí, me gusta."
+      ],
       "correctAnswer": "Sí, me gusta.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"¿Te gusta...?\" asks if you like something."
     },
     {
       "id": "spanish7-question-words-conversations-review-q04",
       "type": "multiple_choice",
       "questionText": "Which answer fits \"¿De dónde eres?\"",
-      "options": ["Soy de California.", "Estoy regular.", "Tengo español.", "Hasta luego."],
+      "options": [
+        "Estoy regular.",
+        "Tengo español.",
+        "Soy de California.",
+        "Hasta luego."
+      ],
       "correctAnswer": "Soy de California.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["application"],
+      "skillTags": [
+        "application"
+      ],
       "explanation": "\"¿De dónde eres?\" asks for origin."
     },
     {
       "id": "spanish7-question-words-conversations-review-q05",
       "type": "multiple_choice",
       "questionText": "What is the best first step when answering a Spanish question?",
-      "options": ["Listen for the question word.", "Ignore the first word.", "Always answer with your age.", "Translate only the last word."],
+      "options": [
+        "Ignore the first word.",
+        "Always answer with your age.",
+        "Translate only the last word.",
+        "Listen for the question word."
+      ],
       "correctAnswer": "Listen for the question word.",
       "difficulty": "standard",
       "answerType": "number",
-      "skillTags": ["reasoning"],
+      "skillTags": [
+        "reasoning"
+      ],
       "explanation": "The question word tells you what kind of answer is needed."
+    },
+    {
+      "id": "spanish7-question-words-conversations-review-q06",
+      "type": "multiple_choice",
+      "questionText": "Which question asks for a number of female students?",
+      "options": [
+        "¿Dónde están las estudiantes?",
+        "¿Cuántas estudiantes hay?",
+        "¿Quién es la estudiante?",
+        "¿Cómo estás?"
+      ],
+      "correctAnswer": "¿Cuántas estudiantes hay?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Cuántas asks how many and matches the specified feminine group."
+    },
+    {
+      "id": "spanish7-question-words-conversations-review-q07",
+      "type": "multiple_choice",
+      "questionText": "Choose an answer to '¿Dónde vives?'",
+      "options": [
+        "Soy estudiante.",
+        "Vivo en México.",
+        "Tengo doce años.",
+        "Me llamo Eva."
+      ],
+      "correctAnswer": "Vivo en México.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Vivo en gives a place of residence."
+    },
+    {
+      "id": "spanish7-question-words-conversations-review-q08",
+      "type": "multiple_choice",
+      "questionText": "Which word introduces a reason in an answer?",
+      "options": [
+        "cuándo",
+        "quién",
+        "porque",
+        "dónde"
+      ],
+      "correctAnswer": "porque",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Porque means because; por qué asks why."
+    },
+    {
+      "id": "spanish7-question-words-conversations-review-q09",
+      "type": "multiple_choice",
+      "questionText": "Luis says 'Tengo música el martes.' What does 'el martes' answer?",
+      "options": [
+        "When",
+        "Who",
+        "How many",
+        "Where from"
+      ],
+      "correctAnswer": "When",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A day answers when the class happens."
+    },
+    {
+      "id": "spanish7-question-words-conversations-review-q10",
+      "type": "multiple_choice",
+      "questionText": "Which question matches 'Tengo trece años'?",
+      "options": [
+        "¿Cuántos años tienes?",
+        "¿Qué hora es?",
+        "¿Quién es tu profesor?",
+        "¿Dónde está tu libro?"
+      ],
+      "correctAnswer": "¿Cuántos años tienes?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Cuántos años tienes asks age."
+    },
+    {
+      "id": "spanish7-question-words-conversations-review-q11",
+      "type": "multiple_choice",
+      "questionText": "Choose the matching exchange.",
+      "options": [
+        "¿Cuándo es? Soy de Perú.",
+        "¿Dónde vives? Tengo doce años.",
+        "¿Cuántos libros hay? Me llamo Ana.",
+        "¿Quién es ella? Es Ana."
+      ],
+      "correctAnswer": "¿Quién es ella? Es Ana.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Quién asks a person's identity, and Es Ana supplies it."
+    },
+    {
+      "id": "spanish7-question-words-conversations-review-q12",
+      "type": "multiple_choice",
+      "questionText": "Marta: Soy de España. Vivo en Perú. Which question would she answer with 'Perú'?",
+      "options": [
+        "¿De dónde eres?",
+        "¿Cómo te llamas?",
+        "¿Dónde vives?",
+        "¿Cuántos años tienes?"
+      ],
+      "correctAnswer": "¿Dónde vives?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Residence is Peru; origin is Spain."
     }
   ]
 }

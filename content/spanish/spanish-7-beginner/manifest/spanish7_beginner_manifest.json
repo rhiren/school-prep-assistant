@@ -56,7 +56,7 @@
                 "ACTFL Comparisons"
               ],
               "order": 1,
-              "testQuestionCount": 13,
+              "testQuestionCount": 32,
               "tutorial": "./content/tutorials/concept-spanish-sounds-pronunciation.md",
               "tests": [
                 {
@@ -110,7 +110,7 @@
                 "ACTFL Communication"
               ],
               "order": 2,
-              "testQuestionCount": 30,
+              "testQuestionCount": 32,
               "tutorial": "./content/tutorials/concept-spanish-classroom-phrases.md",
               "tests": [
                 {
@@ -166,7 +166,7 @@
                 "ACTFL Cultures"
               ],
               "order": 3,
-              "testQuestionCount": 30,
+              "testQuestionCount": 32,
               "tutorial": "./content/tutorials/concept-spanish-greetings-introductions.md",
               "tests": [
                 {
@@ -224,7 +224,7 @@
                 "ACTFL Connections"
               ],
               "order": 4,
-              "testQuestionCount": 30,
+              "testQuestionCount": 42,
               "tutorial": "./content/tutorials/concept-spanish-para-empezar-practice.md",
               "tests": [
                 {
@@ -235,6 +235,16 @@
                     "scaffold": true,
                     "standard": true,
                     "challenge": true
+                  }
+                },
+                {
+                  "id": "spanish7-para-empezar-practice-review",
+                  "type": "review",
+                  "path": "./content/test-sets/spanish7-para-empezar-practice-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": false
                   }
                 }
               ]
@@ -278,7 +288,7 @@
                 "ACTFL Comparisons"
               ],
               "order": 1,
-              "testQuestionCount": 13,
+              "testQuestionCount": 32,
               "tutorial": "./content/tutorials/concept-spanish-subject-pronouns-ser.md",
               "tests": [
                 {
@@ -335,7 +345,7 @@
                 "ACTFL Comparisons"
               ],
               "order": 2,
-              "testQuestionCount": 13,
+              "testQuestionCount": 32,
               "tutorial": "./content/tutorials/concept-spanish-adjectives-agreement.md",
               "tests": [
                 {
@@ -390,7 +400,7 @@
                 "ACTFL Communication"
               ],
               "order": 3,
-              "testQuestionCount": 20,
+              "testQuestionCount": 32,
               "tutorial": "./content/tutorials/concept-spanish-numbers-age-origin.md",
               "tests": [
                 {
@@ -454,7 +464,7 @@
                 "ACTFL Connections"
               ],
               "order": 1,
-              "testQuestionCount": 20,
+              "testQuestionCount": 32,
               "tutorial": "./content/tutorials/concept-spanish-school-schedule.md",
               "tests": [
                 {
@@ -510,7 +520,7 @@
                 "ACTFL Cultures"
               ],
               "order": 2,
-              "testQuestionCount": 20,
+              "testQuestionCount": 32,
               "tutorial": "./content/tutorials/concept-spanish-likes-dislikes-gustar.md",
               "tests": [
                 {
@@ -566,7 +576,7 @@
                 "ACTFL Comparisons"
               ],
               "order": 3,
-              "testQuestionCount": 13,
+              "testQuestionCount": 32,
               "tutorial": "./content/tutorials/concept-spanish-present-tense-regular-verbs.md",
               "tests": [
                 {
@@ -622,7 +632,7 @@
                 "ACTFL Comparisons"
               ],
               "order": 4,
-              "testQuestionCount": 13,
+              "testQuestionCount": 32,
               "tutorial": "./content/tutorials/concept-spanish-question-words-conversations.md",
               "tests": [
                 {
@@ -678,7 +688,7 @@
                 "ACTFL Connections"
               ],
               "order": 5,
-              "testQuestionCount": 13,
+              "testQuestionCount": 32,
               "tutorial": "./content/tutorials/concept-spanish-time-and-dates.md",
               "tests": [
                 {
@@ -695,6 +705,120 @@
                   "id": "spanish7-time-and-dates-review",
                   "type": "review",
                   "path": "./content/test-sets/spanish7-time-and-dates-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": false
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "spanish7-unit-family-and-daily-life",
+          "title": "Family and Daily Life",
+          "description": "Describe family members, possessions, feelings, and locations.",
+          "order": 4,
+          "concepts": [
+            {
+              "id": "concept-spanish-family-possessives",
+              "title": "Family and Possessives",
+              "description": "Describe family relationships and use mi, tu, su, and nuestro with agreement.",
+              "tags": [
+                "spanish",
+                "communication",
+                "family-possessives"
+              ],
+              "skillTags": [
+                "vocabulary",
+                "application",
+                "reasoning"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "7"
+              ],
+              "programPathways": [
+                "beginner"
+              ],
+              "standardsFrameworks": [
+                "ACTFL Communication"
+              ],
+              "order": 1,
+              "testQuestionCount": 32,
+              "tutorial": "./content/tutorials/concept-spanish-family-possessives.md",
+              "tests": [
+                {
+                  "id": "spanish7-family-possessives-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/spanish7-family-possessives-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "spanish7-family-possessives-review",
+                  "type": "review",
+                  "path": "./content/test-sets/spanish7-family-possessives-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": false
+                  }
+                }
+              ]
+            },
+            {
+              "id": "concept-spanish-estar-feelings-locations",
+              "title": "Estar, Feelings, and Locations",
+              "description": "Use estar for feelings and locations and distinguish these uses from ser.",
+              "tags": [
+                "spanish",
+                "communication",
+                "estar-feelings-locations"
+              ],
+              "skillTags": [
+                "vocabulary",
+                "application",
+                "reasoning"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "7"
+              ],
+              "programPathways": [
+                "beginner"
+              ],
+              "standardsFrameworks": [
+                "ACTFL Communication"
+              ],
+              "order": 2,
+              "testQuestionCount": 32,
+              "tutorial": "./content/tutorials/concept-spanish-estar-feelings-locations.md",
+              "tests": [
+                {
+                  "id": "spanish7-estar-feelings-locations-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/spanish7-estar-feelings-locations-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "spanish7-estar-feelings-locations-review",
+                  "type": "review",
+                  "path": "./content/test-sets/spanish7-estar-feelings-locations-review.json",
                   "difficultyProfile": {
                     "scaffold": true,
                     "standard": true,

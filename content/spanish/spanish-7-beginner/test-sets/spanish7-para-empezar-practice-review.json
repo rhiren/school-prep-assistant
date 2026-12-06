@@ -1,0 +1,225 @@
+{
+  "id": "spanish7-para-empezar-practice-review",
+  "testId": "spanish7-para-empezar-practice-review",
+  "conceptId": "concept-spanish-para-empezar-practice",
+  "title": "Para Empezar Practice Review",
+  "description": "Practice applying para empezar practice through vocabulary, sentences, and reading.",
+  "questions": [
+    {
+      "id": "spanish7-para-empezar-practice-review-q01",
+      "type": "multiple_choice",
+      "questionText": "At the start of the morning, which greeting fits?",
+      "options": [
+        "Buenas noches.",
+        "Hasta mañana.",
+        "Adiós.",
+        "Buenos días."
+      ],
+      "correctAnswer": "Buenos días.",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Buenos días is the morning greeting."
+    },
+    {
+      "id": "spanish7-para-empezar-practice-review-q02",
+      "type": "multiple_choice",
+      "questionText": "Choose the reply that gives your name.",
+      "options": [
+        "Me llamo Ana.",
+        "Tengo doce años.",
+        "Soy de Perú.",
+        "Estoy bien."
+      ],
+      "correctAnswer": "Me llamo Ana.",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Me llamo introduces your name."
+    },
+    {
+      "id": "spanish7-para-empezar-practice-review-q03",
+      "type": "multiple_choice",
+      "questionText": "Which phrase politely asks an adult how they are?",
+      "options": [
+        "¿Cómo te llamas?",
+        "¿Cuántos años tienes?",
+        "¿Cómo está usted?",
+        "¿Qué clase tienes?"
+      ],
+      "correctAnswer": "¿Cómo está usted?",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Cómo está usted is the formal how-are-you question."
+    },
+    {
+      "id": "spanish7-para-empezar-practice-review-q04",
+      "type": "multiple_choice",
+      "questionText": "What does la carpeta mean?",
+      "options": [
+        "Carpet",
+        "Notebook",
+        "Folder",
+        "Desk"
+      ],
+      "correctAnswer": "Folder",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "La carpeta is a folder, not the English carpet."
+    },
+    {
+      "id": "spanish7-para-empezar-practice-review-q05",
+      "type": "multiple_choice",
+      "questionText": "Choose the word for pencil.",
+      "options": [
+        "el libro",
+        "el pupitre",
+        "la hoja de papel",
+        "el lápiz"
+      ],
+      "correctAnswer": "el lápiz",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "El lápiz means pencil."
+    },
+    {
+      "id": "spanish7-para-empezar-practice-review-q06",
+      "type": "multiple_choice",
+      "questionText": "How many are veintitrés?",
+      "options": [
+        "23",
+        "13",
+        "30",
+        "3"
+      ],
+      "correctAnswer": "23",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Veintitrés is twenty-three."
+    },
+    {
+      "id": "spanish7-para-empezar-practice-review-q07",
+      "type": "multiple_choice",
+      "questionText": "Which month is diciembre?",
+      "options": [
+        "September",
+        "December",
+        "November",
+        "October"
+      ],
+      "correctAnswer": "December",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Diciembre means December."
+    },
+    {
+      "id": "spanish7-para-empezar-practice-review-q08",
+      "type": "multiple_choice",
+      "questionText": "Read: Hay tres libros y dos lápices. How many books are there?",
+      "options": [
+        "Three",
+        "Two",
+        "Five",
+        "One"
+      ],
+      "correctAnswer": "Three",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Tres modifies libros; dos modifies lápices."
+    },
+    {
+      "id": "spanish7-para-empezar-practice-review-q09",
+      "type": "multiple_choice",
+      "questionText": "You will see your classmate tomorrow. Choose the goodbye.",
+      "options": [
+        "Mucho gusto.",
+        "Buenos días.",
+        "Hasta mañana.",
+        "Igualmente."
+      ],
+      "correctAnswer": "Hasta mañana.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Hasta mañana means see you tomorrow."
+    },
+    {
+      "id": "spanish7-para-empezar-practice-review-q10",
+      "type": "multiple_choice",
+      "questionText": "Read: Esteban vive cerca del lago. Tiene tres hermanas. What does this tell you?",
+      "options": [
+        "He lives in the lake.",
+        "He has two sisters.",
+        "He has three brothers.",
+        "He lives near the lake and has three sisters."
+      ],
+      "correctAnswer": "He lives near the lake and has three sisters.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Cerca means near; tres hermanas means three sisters."
+    },
+    {
+      "id": "spanish7-para-empezar-practice-review-q11",
+      "type": "multiple_choice",
+      "questionText": "Read: A Esteban le gusta el agua porque es azul. Why does he like the water?",
+      "options": [
+        "Because it is new",
+        "Because it is blue",
+        "Because it is near a school",
+        "Because it is a book"
+      ],
+      "correctAnswer": "Because it is blue",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Porque es azul gives the reason: because it is blue."
+    },
+    {
+      "id": "spanish7-para-empezar-practice-review-q12",
+      "type": "multiple_choice",
+      "questionText": "Read: Soy de California. ¿Y tú? What is the speaker inviting you to share?",
+      "options": [
+        "Your favorite class",
+        "Where you are from",
+        "Your age",
+        "The number of books"
+      ],
+      "correctAnswer": "Where you are from",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Y tú asks for the corresponding information after an origin statement."
+    }
+  ]
+}
