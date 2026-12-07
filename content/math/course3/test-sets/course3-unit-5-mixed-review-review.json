@@ -1,0 +1,409 @@
+{
+  "testId": "course3-unit-5-mixed-review-review",
+  "conceptId": "concept-unit-5-mixed-review",
+  "type": "review",
+  "title": "Unit 5 Mixed Review Review Test",
+  "description": "Apply the concept, check units and assumptions, and explain the reasoning.",
+  "questions": [
+    {
+      "id": "course3-unit-5-mixed-review-review-001",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A relation contains (8, 2), (8, 5), and (9, 7). Does it define y as a function of x?",
+      "correctAnswer": "No; one input is assigned two different outputs.",
+      "explanation": "Input 8 receives both 2 and 5. The function rule requires exactly one output per allowed input.",
+      "difficulty": "scaffold",
+      "options": [
+        "Yes; all outputs are different.",
+        "Yes; every relation is a function.",
+        "No; one input is assigned two different outputs.",
+        "No; functions cannot have three points."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-002",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A mapping sends inputs 1, 2, and 3 all to output 8. Is that allowed in a function?",
+      "correctAnswer": "Yes; different inputs may share one output.",
+      "explanation": "The restriction is on outputs per input, not inputs per output.",
+      "difficulty": "scaffold",
+      "options": [
+        "No; every output must be different.",
+        "No; three inputs need three output values.",
+        "Yes; an input may also have several outputs.",
+        "Yes; different inputs may share one output."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-003",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A straight function graph contains (0, 8) and (2, 16). What is the rate?",
+      "correctAnswer": "4",
+      "explanation": "The output changes 8 over an input change of 2, so the rate is 4.",
+      "difficulty": "scaffold",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-004",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For every real input, a function follows y = x^2 + 8. Is this a linear function?",
+      "correctAnswer": "No; equal input steps can have unequal output changes.",
+      "explanation": "At inputs 0, 1, 2 the outputs are 8, 9, 12, with unequal rises 1 and 3.",
+      "difficulty": "scaffold",
+      "options": [
+        "No; equal input steps can have unequal output changes.",
+        "Yes; it has one output per input.",
+        "Yes; the starting value is positive.",
+        "No; it is not a function."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-005",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylindrical container has radius 3 cm and height 8 cm. What is its exact volume in cubic centimeters, using pi?",
+      "correctAnswer": "72 pi",
+      "explanation": "V = pi * 3^2 * 8 = 72 pi cubic centimeters.",
+      "difficulty": "scaffold",
+      "options": [
+        "74 pi",
+        "144 pi",
+        "72 pi",
+        "73 pi"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-006",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A relation contains (9, 2), (9, 5), and (10, 7). Does it define y as a function of x?",
+      "correctAnswer": "No; one input is assigned two different outputs.",
+      "explanation": "Input 9 receives both 2 and 5. The function rule requires exactly one output per allowed input.",
+      "difficulty": "scaffold",
+      "options": [
+        "No; one input is assigned two different outputs.",
+        "Yes; all outputs are different.",
+        "Yes; every relation is a function.",
+        "No; functions cannot have three points."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-007",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A mapping sends inputs 1, 2, and 3 all to output 9. Is that allowed in a function?",
+      "correctAnswer": "Yes; different inputs may share one output.",
+      "explanation": "The restriction is on outputs per input, not inputs per output.",
+      "difficulty": "scaffold",
+      "options": [
+        "No; every output must be different.",
+        "Yes; different inputs may share one output.",
+        "No; three inputs need three output values.",
+        "Yes; an input may also have several outputs."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-008",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A straight function graph contains (0, 9) and (2, 17). What is the rate?",
+      "correctAnswer": "4",
+      "explanation": "The output changes 8 over an input change of 2, so the rate is 4.",
+      "difficulty": "scaffold",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "4"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-009",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear table gives (2, 14) and (5, 23). What output does the same function have at input zero?",
+      "correctAnswer": "8",
+      "explanation": "Rate = 9/3 = 3. Work backward from (2, 14): b = 14 - 3(2) = 8.",
+      "difficulty": "standard",
+      "options": [
+        "7",
+        "9",
+        "8",
+        "11"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-010",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Function A is y = 2x + 13. Function B is a straight line through (0, 8) and (2, 14). Which comparison is correct?",
+      "correctAnswer": "A has the higher initial value; B has the higher rate.",
+      "explanation": "A starts at 13 with rate 2. B starts at 8 with rate 6/2 = 3. Compare these quantities separately.",
+      "difficulty": "standard",
+      "options": [
+        "A has both the higher initial value and higher rate.",
+        "A has the higher initial value; B has the higher rate.",
+        "B has both the higher initial value and higher rate.",
+        "They have equal rates and initial values."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-011",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has diameter 16 cm and height 2 cm. What coefficient of pi gives its exact volume in cubic centimeters?",
+      "correctAnswer": "128",
+      "explanation": "The radius is 8; V = pi * 64 * 2 = 128 pi. The requested coefficient is 128.",
+      "difficulty": "standard",
+      "options": [
+        "128",
+        "127",
+        "129",
+        "131"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-012",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A graph contains an open circle at (8, 2) and a solid point at (8, 5). Every other allowed input has exactly one included point. What is the output at x = 8?",
+      "correctAnswer": "5; only the solid point is included.",
+      "explanation": "An open circle is excluded from the graph. The solid point supplies the single output.",
+      "difficulty": "standard",
+      "options": [
+        "2; open circles take priority.",
+        "Both 2 and 5.",
+        "There is no output.",
+        "5; only the solid point is included."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-013",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A service charges $8 initially plus $4 per hour. What total charge does its linear model predict for 3 hours?",
+      "correctAnswer": "20",
+      "explanation": "Total cost = 8 + 4(3) = 20 dollars.",
+      "difficulty": "standard",
+      "options": [
+        "19",
+        "20",
+        "21",
+        "23"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-014",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear table gives (2, 15) and (5, 24). What output does the same function have at input zero?",
+      "correctAnswer": "9",
+      "explanation": "Rate = 9/3 = 3. Work backward from (2, 15): b = 15 - 3(2) = 9.",
+      "difficulty": "standard",
+      "options": [
+        "9",
+        "8",
+        "10",
+        "12"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-015",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Function A is y = 2x + 14. Function B is a straight line through (0, 9) and (2, 15). Which comparison is correct?",
+      "correctAnswer": "A has the higher initial value; B has the higher rate.",
+      "explanation": "A starts at 14 with rate 2. B starts at 9 with rate 6/2 = 3. Compare these quantities separately.",
+      "difficulty": "standard",
+      "options": [
+        "A has both the higher initial value and higher rate.",
+        "B has both the higher initial value and higher rate.",
+        "A has the higher initial value; B has the higher rate.",
+        "They have equal rates and initial values."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-016",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has diameter 18 cm and height 2 cm. What coefficient of pi gives its exact volume in cubic centimeters?",
+      "correctAnswer": "162",
+      "explanation": "The radius is 9; V = pi * 81 * 2 = 162 pi. The requested coefficient is 162.",
+      "difficulty": "standard",
+      "options": [
+        "161",
+        "163",
+        "165",
+        "162"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-017",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A graph contains an open circle at (9, 2) and a solid point at (9, 5). Every other allowed input has exactly one included point. What is the output at x = 9?",
+      "correctAnswer": "5; only the solid point is included.",
+      "explanation": "An open circle is excluded from the graph. The solid point supplies the single output.",
+      "difficulty": "standard",
+      "options": [
+        "2; open circles take priority.",
+        "Both 2 and 5.",
+        "There is no output.",
+        "5; only the solid point is included."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-018",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A service charges $9 initially plus $4 per hour. What total charge does its linear model predict for 3 hours?",
+      "correctAnswer": "21",
+      "explanation": "Total cost = 9 + 4(3) = 21 dollars.",
+      "difficulty": "standard",
+      "options": [
+        "20",
+        "21",
+        "22",
+        "24"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-019",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear table gives (2, 16) and (5, 25). What output does the same function have at input zero?",
+      "correctAnswer": "10",
+      "explanation": "Rate = 9/3 = 3. Work backward from (2, 16): b = 16 - 3(2) = 10.",
+      "difficulty": "standard",
+      "options": [
+        "10",
+        "9",
+        "11",
+        "13"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-review-020",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Function A is y = 2x + 15. Function B is a straight line through (0, 10) and (2, 16). Which comparison is correct?",
+      "correctAnswer": "A has the higher initial value; B has the higher rate.",
+      "explanation": "A starts at 15 with rate 2. B starts at 10 with rate 6/2 = 3. Compare these quantities separately.",
+      "difficulty": "standard",
+      "options": [
+        "A has both the higher initial value and higher rate.",
+        "B has both the higher initial value and higher rate.",
+        "A has the higher initial value; B has the higher rate.",
+        "They have equal rates and initial values."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    }
+  ]
+}

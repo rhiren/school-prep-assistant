@@ -2845,6 +2845,272 @@
                   }
                 }
               ]
+            },
+            {
+              "id": "concept-linear-nonlinear-functions",
+              "title": "Linear and Nonlinear Functions",
+              "description": "Distinguish constant rates from changing rates using equations, tables, and situations.",
+              "tags": ["functions", "linear-models"],
+              "skillTags": ["functions", "linear-models", "reasoning"],
+              "meta": { "type": "core", "assessable": true },
+              "instructionalGrades": ["8"],
+              "programPathways": ["accelerated"],
+              "standardsFrameworks": ["8.F.3"],
+              "order": 5,
+              "testQuestionCount": 50,
+              "tutorial": "./content/tutorials/concept-linear-nonlinear-functions.md",
+              "tests": [
+                {
+                  "id": "course3-linear-nonlinear-functions-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/course3-linear-nonlinear-functions-core.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": true }
+                },
+                {
+                  "id": "course3-linear-nonlinear-functions-review",
+                  "type": "review",
+                  "path": "./content/test-sets/course3-linear-nonlinear-functions-review.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": false }
+                }
+              ]
+            },
+            {
+              "id": "concept-construct-linear-functions",
+              "title": "Construct Linear Functions",
+              "description": "Build and check linear rules using rates, points, tables, and real situations.",
+              "tags": ["functions", "linear-models"],
+              "skillTags": ["functions", "linear-models", "reasoning"],
+              "meta": { "type": "core", "assessable": true },
+              "instructionalGrades": ["8"],
+              "programPathways": ["accelerated"],
+              "standardsFrameworks": ["8.F.4"],
+              "order": 6,
+              "testQuestionCount": 50,
+              "tutorial": "./content/tutorials/concept-construct-linear-functions.md",
+              "tests": [
+                {
+                  "id": "course3-construct-linear-functions-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/course3-construct-linear-functions-core.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": true }
+                },
+                {
+                  "id": "course3-construct-linear-functions-review",
+                  "type": "review",
+                  "path": "./content/test-sets/course3-construct-linear-functions-review.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": false }
+                }
+              ]
+            },
+            {
+              "id": "concept-rate-change-initial-value",
+              "title": "Rate of Change and Initial Value",
+              "description": "Interpret rates and starting amounts with signs, units, and unlisted input zero.",
+              "tags": [
+                "functions",
+                "reasoning"
+              ],
+              "skillTags": [
+                "conceptual",
+                "reasoning"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "8"
+              ],
+              "programPathways": [
+                "accelerated"
+              ],
+              "standardsFrameworks": [
+                "8.F.4"
+              ],
+              "order": 7,
+              "testQuestionCount": 50,
+              "tutorial": "./content/tutorials/concept-rate-change-initial-value.md",
+              "tests": [
+                {
+                  "id": "course3-rate-change-initial-value-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/course3-rate-change-initial-value-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "course3-rate-change-initial-value-review",
+                  "type": "review",
+                  "path": "./content/test-sets/course3-rate-change-initial-value-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": false
+                  }
+                }
+              ]
+            },
+            {
+              "id": "concept-interpret-linear-functions-context",
+              "title": "Interpret Linear Functions in Context",
+              "description": "Interpret predictions, domains, constraints, and the limits of linear models.",
+              "tags": [
+                "functions",
+                "reasoning"
+              ],
+              "skillTags": [
+                "conceptual",
+                "reasoning"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "8"
+              ],
+              "programPathways": [
+                "accelerated"
+              ],
+              "standardsFrameworks": [
+                "8.F.4",
+                "8.F.5"
+              ],
+              "order": 8,
+              "testQuestionCount": 50,
+              "tutorial": "./content/tutorials/concept-interpret-linear-functions-context.md",
+              "tests": [
+                {
+                  "id": "course3-interpret-linear-functions-context-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/course3-interpret-linear-functions-context-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "course3-interpret-linear-functions-context-review",
+                  "type": "review",
+                  "path": "./content/test-sets/course3-interpret-linear-functions-context-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": false
+                  }
+                }
+              ]
+            },
+            {
+              "id": "concept-volume-cylinders",
+              "title": "Volume of Cylinders",
+              "description": "Find cylinder volume, missing dimensions, capacity, and effects of scaling.",
+              "tags": [
+                "geometry",
+                "volume"
+              ],
+              "skillTags": [
+                "conceptual",
+                "reasoning"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "8"
+              ],
+              "programPathways": [
+                "accelerated"
+              ],
+              "standardsFrameworks": [
+                "8.G.9"
+              ],
+              "order": 9,
+              "testQuestionCount": 50,
+              "tutorial": "./content/tutorials/concept-volume-cylinders.md",
+              "tests": [
+                {
+                  "id": "course3-volume-cylinders-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/course3-volume-cylinders-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "course3-volume-cylinders-review",
+                  "type": "review",
+                  "path": "./content/test-sets/course3-volume-cylinders-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": false
+                  }
+                }
+              ]
+            },
+            {
+              "id": "concept-unit-5-mixed-review",
+              "title": "Unit 5 Mixed Review",
+              "description": "Combine function reasoning, linear models, and cylinder volume.",
+              "tags": [
+                "functions",
+                "reasoning"
+              ],
+              "skillTags": [
+                "conceptual",
+                "reasoning"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "8"
+              ],
+              "programPathways": [
+                "accelerated"
+              ],
+              "standardsFrameworks": [
+                "8.F.1",
+                "8.F.2",
+                "8.F.3",
+                "8.F.4",
+                "8.F.5",
+                "8.G.9"
+              ],
+              "order": 10,
+              "testQuestionCount": 50,
+              "tutorial": "./content/tutorials/concept-unit-5-mixed-review.md",
+              "tests": [
+                {
+                  "id": "course3-unit-5-mixed-review-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/course3-unit-5-mixed-review-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "course3-unit-5-mixed-review-review",
+                  "type": "review",
+                  "path": "./content/test-sets/course3-unit-5-mixed-review-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": false
+                  }
+                }
+              ]
             }
           ]
         },

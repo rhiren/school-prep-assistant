@@ -1,0 +1,1009 @@
+{
+  "testId": "course3-unit-5-mixed-review-core",
+  "conceptId": "concept-unit-5-mixed-review",
+  "type": "concept",
+  "title": "Unit 5 Mixed Review Core Test",
+  "description": "Apply the concept, check units and assumptions, and explain the reasoning.",
+  "questions": [
+    {
+      "id": "course3-unit-5-mixed-review-core-001",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A relation contains (2, 2), (2, 5), and (3, 7). Does it define y as a function of x?",
+      "correctAnswer": "No; one input is assigned two different outputs.",
+      "explanation": "Input 2 receives both 2 and 5. The function rule requires exactly one output per allowed input.",
+      "difficulty": "scaffold",
+      "options": [
+        "Yes; all outputs are different.",
+        "No; one input is assigned two different outputs.",
+        "Yes; every relation is a function.",
+        "No; functions cannot have three points."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-002",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A mapping sends inputs 1, 2, and 3 all to output 2. Is that allowed in a function?",
+      "correctAnswer": "Yes; different inputs may share one output.",
+      "explanation": "The restriction is on outputs per input, not inputs per output.",
+      "difficulty": "scaffold",
+      "options": [
+        "Yes; different inputs may share one output.",
+        "No; every output must be different.",
+        "No; three inputs need three output values.",
+        "Yes; an input may also have several outputs."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-003",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A straight function graph contains (0, 2) and (2, 10). What is the rate?",
+      "correctAnswer": "4",
+      "explanation": "The output changes 8 over an input change of 2, so the rate is 4.",
+      "difficulty": "scaffold",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-004",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For every real input, a function follows y = x^2 + 2. Is this a linear function?",
+      "correctAnswer": "No; equal input steps can have unequal output changes.",
+      "explanation": "At inputs 0, 1, 2 the outputs are 2, 3, 6, with unequal rises 1 and 3.",
+      "difficulty": "scaffold",
+      "options": [
+        "Yes; it has one output per input.",
+        "Yes; the starting value is positive.",
+        "No; it is not a function.",
+        "No; equal input steps can have unequal output changes."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-005",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylindrical container has radius 3 cm and height 2 cm. What is its exact volume in cubic centimeters, using pi?",
+      "correctAnswer": "18 pi",
+      "explanation": "V = pi * 3^2 * 2 = 18 pi cubic centimeters.",
+      "difficulty": "scaffold",
+      "options": [
+        "20 pi",
+        "36 pi",
+        "18 pi",
+        "19 pi"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-006",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A relation contains (3, 2), (3, 5), and (4, 7). Does it define y as a function of x?",
+      "correctAnswer": "No; one input is assigned two different outputs.",
+      "explanation": "Input 3 receives both 2 and 5. The function rule requires exactly one output per allowed input.",
+      "difficulty": "scaffold",
+      "options": [
+        "Yes; all outputs are different.",
+        "No; one input is assigned two different outputs.",
+        "Yes; every relation is a function.",
+        "No; functions cannot have three points."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-007",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A mapping sends inputs 1, 2, and 3 all to output 3. Is that allowed in a function?",
+      "correctAnswer": "Yes; different inputs may share one output.",
+      "explanation": "The restriction is on outputs per input, not inputs per output.",
+      "difficulty": "scaffold",
+      "options": [
+        "No; every output must be different.",
+        "Yes; different inputs may share one output.",
+        "No; three inputs need three output values.",
+        "Yes; an input may also have several outputs."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-008",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A straight function graph contains (0, 3) and (2, 11). What is the rate?",
+      "correctAnswer": "4",
+      "explanation": "The output changes 8 over an input change of 2, so the rate is 4.",
+      "difficulty": "scaffold",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-009",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For every real input, a function follows y = x^2 + 3. Is this a linear function?",
+      "correctAnswer": "No; equal input steps can have unequal output changes.",
+      "explanation": "At inputs 0, 1, 2 the outputs are 3, 4, 7, with unequal rises 1 and 3.",
+      "difficulty": "scaffold",
+      "options": [
+        "Yes; it has one output per input.",
+        "Yes; the starting value is positive.",
+        "No; equal input steps can have unequal output changes.",
+        "No; it is not a function."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-010",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylindrical container has radius 3 cm and height 3 cm. What is its exact volume in cubic centimeters, using pi?",
+      "correctAnswer": "27 pi",
+      "explanation": "V = pi * 3^2 * 3 = 27 pi cubic centimeters.",
+      "difficulty": "scaffold",
+      "options": [
+        "29 pi",
+        "54 pi",
+        "28 pi",
+        "27 pi"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-011",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear table gives (2, 8) and (5, 17). What output does the same function have at input zero?",
+      "correctAnswer": "2",
+      "explanation": "Rate = 9/3 = 3. Work backward from (2, 8): b = 8 - 3(2) = 2.",
+      "difficulty": "standard",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-012",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Function A is y = 2x + 7. Function B is a straight line through (0, 2) and (2, 8). Which comparison is correct?",
+      "correctAnswer": "A has the higher initial value; B has the higher rate.",
+      "explanation": "A starts at 7 with rate 2. B starts at 2 with rate 6/2 = 3. Compare these quantities separately.",
+      "difficulty": "standard",
+      "options": [
+        "A has both the higher initial value and higher rate.",
+        "B has both the higher initial value and higher rate.",
+        "A has the higher initial value; B has the higher rate.",
+        "They have equal rates and initial values."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-013",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has diameter 4 cm and height 2 cm. What coefficient of pi gives its exact volume in cubic centimeters?",
+      "correctAnswer": "8",
+      "explanation": "The radius is 2; V = pi * 4 * 2 = 8 pi. The requested coefficient is 8.",
+      "difficulty": "standard",
+      "options": [
+        "8",
+        "7",
+        "9",
+        "11"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-014",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A graph contains an open circle at (2, 2) and a solid point at (2, 5). Every other allowed input has exactly one included point. What is the output at x = 2?",
+      "correctAnswer": "5; only the solid point is included.",
+      "explanation": "An open circle is excluded from the graph. The solid point supplies the single output.",
+      "difficulty": "standard",
+      "options": [
+        "2; open circles take priority.",
+        "Both 2 and 5.",
+        "There is no output.",
+        "5; only the solid point is included."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-015",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A service charges $2 initially plus $4 per hour. What total charge does its linear model predict for 3 hours?",
+      "correctAnswer": "14",
+      "explanation": "Total cost = 2 + 4(3) = 14 dollars.",
+      "difficulty": "standard",
+      "options": [
+        "14",
+        "13",
+        "15",
+        "17"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-016",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear table gives (2, 9) and (5, 18). What output does the same function have at input zero?",
+      "correctAnswer": "3",
+      "explanation": "Rate = 9/3 = 3. Work backward from (2, 9): b = 9 - 3(2) = 3.",
+      "difficulty": "standard",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-017",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Function A is y = 2x + 8. Function B is a straight line through (0, 3) and (2, 9). Which comparison is correct?",
+      "correctAnswer": "A has the higher initial value; B has the higher rate.",
+      "explanation": "A starts at 8 with rate 2. B starts at 3 with rate 6/2 = 3. Compare these quantities separately.",
+      "difficulty": "standard",
+      "options": [
+        "A has both the higher initial value and higher rate.",
+        "B has both the higher initial value and higher rate.",
+        "They have equal rates and initial values.",
+        "A has the higher initial value; B has the higher rate."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-018",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has diameter 6 cm and height 2 cm. What coefficient of pi gives its exact volume in cubic centimeters?",
+      "correctAnswer": "18",
+      "explanation": "The radius is 3; V = pi * 9 * 2 = 18 pi. The requested coefficient is 18.",
+      "difficulty": "standard",
+      "options": [
+        "17",
+        "18",
+        "19",
+        "21"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-019",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A graph contains an open circle at (3, 2) and a solid point at (3, 5). Every other allowed input has exactly one included point. What is the output at x = 3?",
+      "correctAnswer": "5; only the solid point is included.",
+      "explanation": "An open circle is excluded from the graph. The solid point supplies the single output.",
+      "difficulty": "standard",
+      "options": [
+        "2; open circles take priority.",
+        "Both 2 and 5.",
+        "There is no output.",
+        "5; only the solid point is included."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-020",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A service charges $3 initially plus $4 per hour. What total charge does its linear model predict for 3 hours?",
+      "correctAnswer": "15",
+      "explanation": "Total cost = 3 + 4(3) = 15 dollars.",
+      "difficulty": "standard",
+      "options": [
+        "15",
+        "14",
+        "16",
+        "18"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-021",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear table gives (2, 10) and (5, 19). What output does the same function have at input zero?",
+      "correctAnswer": "4",
+      "explanation": "Rate = 9/3 = 3. Work backward from (2, 10): b = 10 - 3(2) = 4.",
+      "difficulty": "standard",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-022",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Function A is y = 2x + 9. Function B is a straight line through (0, 4) and (2, 10). Which comparison is correct?",
+      "correctAnswer": "A has the higher initial value; B has the higher rate.",
+      "explanation": "A starts at 9 with rate 2. B starts at 4 with rate 6/2 = 3. Compare these quantities separately.",
+      "difficulty": "standard",
+      "options": [
+        "A has both the higher initial value and higher rate.",
+        "A has the higher initial value; B has the higher rate.",
+        "B has both the higher initial value and higher rate.",
+        "They have equal rates and initial values."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-023",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has diameter 8 cm and height 2 cm. What coefficient of pi gives its exact volume in cubic centimeters?",
+      "correctAnswer": "32",
+      "explanation": "The radius is 4; V = pi * 16 * 2 = 32 pi. The requested coefficient is 32.",
+      "difficulty": "standard",
+      "options": [
+        "31",
+        "33",
+        "32",
+        "35"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-024",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A graph contains an open circle at (4, 2) and a solid point at (4, 5). Every other allowed input has exactly one included point. What is the output at x = 4?",
+      "correctAnswer": "5; only the solid point is included.",
+      "explanation": "An open circle is excluded from the graph. The solid point supplies the single output.",
+      "difficulty": "standard",
+      "options": [
+        "5; only the solid point is included.",
+        "2; open circles take priority.",
+        "Both 2 and 5.",
+        "There is no output."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-025",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A service charges $4 initially plus $4 per hour. What total charge does its linear model predict for 3 hours?",
+      "correctAnswer": "16",
+      "explanation": "Total cost = 4 + 4(3) = 16 dollars.",
+      "difficulty": "standard",
+      "options": [
+        "15",
+        "17",
+        "19",
+        "16"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-026",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear table gives (2, 11) and (5, 20). What output does the same function have at input zero?",
+      "correctAnswer": "5",
+      "explanation": "Rate = 9/3 = 3. Work backward from (2, 11): b = 11 - 3(2) = 5.",
+      "difficulty": "standard",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-027",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Function A is y = 2x + 10. Function B is a straight line through (0, 5) and (2, 11). Which comparison is correct?",
+      "correctAnswer": "A has the higher initial value; B has the higher rate.",
+      "explanation": "A starts at 10 with rate 2. B starts at 5 with rate 6/2 = 3. Compare these quantities separately.",
+      "difficulty": "standard",
+      "options": [
+        "A has both the higher initial value and higher rate.",
+        "B has both the higher initial value and higher rate.",
+        "They have equal rates and initial values.",
+        "A has the higher initial value; B has the higher rate."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-028",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has diameter 10 cm and height 2 cm. What coefficient of pi gives its exact volume in cubic centimeters?",
+      "correctAnswer": "50",
+      "explanation": "The radius is 5; V = pi * 25 * 2 = 50 pi. The requested coefficient is 50.",
+      "difficulty": "standard",
+      "options": [
+        "49",
+        "51",
+        "50",
+        "53"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-029",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A graph contains an open circle at (5, 2) and a solid point at (5, 5). Every other allowed input has exactly one included point. What is the output at x = 5?",
+      "correctAnswer": "5; only the solid point is included.",
+      "explanation": "An open circle is excluded from the graph. The solid point supplies the single output.",
+      "difficulty": "standard",
+      "options": [
+        "5; only the solid point is included.",
+        "2; open circles take priority.",
+        "Both 2 and 5.",
+        "There is no output."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-030",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A service charges $5 initially plus $4 per hour. What total charge does its linear model predict for 3 hours?",
+      "correctAnswer": "17",
+      "explanation": "Total cost = 5 + 4(3) = 17 dollars.",
+      "difficulty": "standard",
+      "options": [
+        "16",
+        "17",
+        "18",
+        "20"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-031",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear table gives (2, 12) and (5, 21). What output does the same function have at input zero?",
+      "correctAnswer": "6",
+      "explanation": "Rate = 9/3 = 3. Work backward from (2, 12): b = 12 - 3(2) = 6.",
+      "difficulty": "standard",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "9"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-032",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Function A is y = 2x + 11. Function B is a straight line through (0, 6) and (2, 12). Which comparison is correct?",
+      "correctAnswer": "A has the higher initial value; B has the higher rate.",
+      "explanation": "A starts at 11 with rate 2. B starts at 6 with rate 6/2 = 3. Compare these quantities separately.",
+      "difficulty": "standard",
+      "options": [
+        "A has both the higher initial value and higher rate.",
+        "B has both the higher initial value and higher rate.",
+        "They have equal rates and initial values.",
+        "A has the higher initial value; B has the higher rate."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-033",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has diameter 12 cm and height 2 cm. What coefficient of pi gives its exact volume in cubic centimeters?",
+      "correctAnswer": "72",
+      "explanation": "The radius is 6; V = pi * 36 * 2 = 72 pi. The requested coefficient is 72.",
+      "difficulty": "standard",
+      "options": [
+        "71",
+        "72",
+        "73",
+        "75"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-034",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A graph contains an open circle at (6, 2) and a solid point at (6, 5). Every other allowed input has exactly one included point. What is the output at x = 6?",
+      "correctAnswer": "5; only the solid point is included.",
+      "explanation": "An open circle is excluded from the graph. The solid point supplies the single output.",
+      "difficulty": "standard",
+      "options": [
+        "2; open circles take priority.",
+        "Both 2 and 5.",
+        "5; only the solid point is included.",
+        "There is no output."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-035",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A service charges $6 initially plus $4 per hour. What total charge does its linear model predict for 3 hours?",
+      "correctAnswer": "18",
+      "explanation": "Total cost = 6 + 4(3) = 18 dollars.",
+      "difficulty": "standard",
+      "options": [
+        "17",
+        "18",
+        "19",
+        "21"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-036",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Measured points (0, 2), (2, 6), (4, 10) fit a line. The function's rule is unknown. Must every unmeasured point lie on that line?",
+      "correctAnswer": "No; a nonlinear function could agree at those measured inputs.",
+      "explanation": "The measurements support a linear candidate, but without a stated rule they do not determine all other inputs.",
+      "difficulty": "challenge",
+      "options": [
+        "Yes; three points prove a global linear rule.",
+        "Yes; every function is linear between measurements.",
+        "No; collinear points cannot belong to a function.",
+        "No; a nonlinear function could agree at those measured inputs."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-037",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rental plan A costs $2 plus $5 per hour. Plan B costs $14 plus $2 per hour. At what number of hours do the plans cost the same?",
+      "correctAnswer": "4",
+      "explanation": "Solve 2 + 5h = 14 + 2h. Then 3h = 12, so h = 4.",
+      "difficulty": "challenge",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-038",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylindrical tank has volume 32 pi cubic cm and height 2 cm. What is its diameter in cm?",
+      "correctAnswer": "8",
+      "explanation": "Divide by pi and height: r^2 = 16, so r = 4 cm. Diameter is twice radius: 8 cm.",
+      "difficulty": "challenge",
+      "options": [
+        "8",
+        "7",
+        "9",
+        "11"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-039",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A container drains according to V = 12 - 3t while water remains. What is a reasonable time domain in minutes?",
+      "correctAnswer": "0 <= t <= 4.",
+      "explanation": "Time begins at zero and the tank empties when 3t = 12, giving t = 4. Negative volume after that is outside the model.",
+      "difficulty": "challenge",
+      "options": [
+        "All real times, including negative times.",
+        "0 <= t <= 4.",
+        "0 <= t <= 12.",
+        "t >= 4, with no upper limit."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-040",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function contains (-1, 0) and (3, 8). Construct its rule and find the output at x = 5.",
+      "correctAnswer": "12",
+      "explanation": "Rate = 8/4 = 2. The first point gives b = 0 - 2(-1) = 2. Thus y = 2(5) + 2 = 12.",
+      "difficulty": "challenge",
+      "options": [
+        "12",
+        "11",
+        "13",
+        "15"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-041",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Measured points (0, 3), (2, 7), (4, 11) fit a line. The function's rule is unknown. Must every unmeasured point lie on that line?",
+      "correctAnswer": "No; a nonlinear function could agree at those measured inputs.",
+      "explanation": "The measurements support a linear candidate, but without a stated rule they do not determine all other inputs.",
+      "difficulty": "challenge",
+      "options": [
+        "Yes; three points prove a global linear rule.",
+        "Yes; every function is linear between measurements.",
+        "No; collinear points cannot belong to a function.",
+        "No; a nonlinear function could agree at those measured inputs."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-042",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rental plan A costs $3 plus $5 per hour. Plan B costs $15 plus $2 per hour. At what number of hours do the plans cost the same?",
+      "correctAnswer": "4",
+      "explanation": "Solve 3 + 5h = 15 + 2h. Then 3h = 12, so h = 4.",
+      "difficulty": "challenge",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-043",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylindrical tank has volume 48 pi cubic cm and height 3 cm. What is its diameter in cm?",
+      "correctAnswer": "8",
+      "explanation": "Divide by pi and height: r^2 = 16, so r = 4 cm. Diameter is twice radius: 8 cm.",
+      "difficulty": "challenge",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "11"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-044",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A container drains according to V = 15 - 3t while water remains. What is a reasonable time domain in minutes?",
+      "correctAnswer": "0 <= t <= 5.",
+      "explanation": "Time begins at zero and the tank empties when 3t = 15, giving t = 5. Negative volume after that is outside the model.",
+      "difficulty": "challenge",
+      "options": [
+        "0 <= t <= 5.",
+        "All real times, including negative times.",
+        "0 <= t <= 15.",
+        "t >= 5, with no upper limit."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-045",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function contains (-1, 1) and (3, 9). Construct its rule and find the output at x = 5.",
+      "correctAnswer": "13",
+      "explanation": "Rate = 8/4 = 2. The first point gives b = 1 - 2(-1) = 3. Thus y = 2(5) + 3 = 13.",
+      "difficulty": "challenge",
+      "options": [
+        "12",
+        "14",
+        "13",
+        "16"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-046",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Measured points (0, 4), (2, 8), (4, 12) fit a line. The function's rule is unknown. Must every unmeasured point lie on that line?",
+      "correctAnswer": "No; a nonlinear function could agree at those measured inputs.",
+      "explanation": "The measurements support a linear candidate, but without a stated rule they do not determine all other inputs.",
+      "difficulty": "challenge",
+      "options": [
+        "Yes; three points prove a global linear rule.",
+        "Yes; every function is linear between measurements.",
+        "No; collinear points cannot belong to a function.",
+        "No; a nonlinear function could agree at those measured inputs."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-047",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rental plan A costs $4 plus $5 per hour. Plan B costs $16 plus $2 per hour. At what number of hours do the plans cost the same?",
+      "correctAnswer": "4",
+      "explanation": "Solve 4 + 5h = 16 + 2h. Then 3h = 12, so h = 4.",
+      "difficulty": "challenge",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-048",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylindrical tank has volume 64 pi cubic cm and height 4 cm. What is its diameter in cm?",
+      "correctAnswer": "8",
+      "explanation": "Divide by pi and height: r^2 = 16, so r = 4 cm. Diameter is twice radius: 8 cm.",
+      "difficulty": "challenge",
+      "options": [
+        "7",
+        "9",
+        "8",
+        "11"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-049",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A container drains according to V = 18 - 3t while water remains. What is a reasonable time domain in minutes?",
+      "correctAnswer": "0 <= t <= 6.",
+      "explanation": "Time begins at zero and the tank empties when 3t = 18, giving t = 6. Negative volume after that is outside the model.",
+      "difficulty": "challenge",
+      "options": [
+        "0 <= t <= 6.",
+        "All real times, including negative times.",
+        "0 <= t <= 18.",
+        "t >= 6, with no upper limit."
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-unit-5-mixed-review-core-050",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function contains (-1, 2) and (3, 10). Construct its rule and find the output at x = 5.",
+      "correctAnswer": "14",
+      "explanation": "Rate = 8/4 = 2. The first point gives b = 2 - 2(-1) = 4. Thus y = 2(5) + 4 = 14.",
+      "difficulty": "challenge",
+      "options": [
+        "13",
+        "15",
+        "17",
+        "14"
+      ],
+      "skillTags": [
+        "functions",
+        "volume",
+        "reasoning"
+      ]
+    }
+  ]
+}
