@@ -1,6 +1,6 @@
 # Math Course 3 Concept Rollout Plan
 
-Last updated: 2026-10-17
+Last updated: 2026-12-07
 
 ## Purpose
 
@@ -305,11 +305,18 @@ Standards: `8.F.1-5`, `8.G.9`
 9. Volume of Cylinders
 10. Unit 5 Mixed Review
 
-Current status: the first four concepts are practice ready, each with a visual
-tutorial, 50-question core test, and 20-question review. Six concepts remain.
+Current status: all ten concepts are practice ready, each with a visual
+tutorial, 50-question core test, and 20-question review. Unit 5 is complete.
 Regression coverage checks answer-position blocks, fresh review prompts,
 function misconceptions, and independently calculated answers alongside the
 repository-wide difficulty, scoring, tutorial uniqueness, and variety gates.
+
+The six completion packs add 420 questions. Each core progresses through 10
+scaffold, 25 standard, and 15 challenge questions; each review progresses through
+8 scaffold and 12 standard questions. Independent checks calculate answers from
+the visible prompts and reject missing givens, swapped keys, and mismatched
+option types. All twelve new banks reject repeated answer-position blocks of
+length 2-4 in any order. No template-variety exceptions were added.
 
 ### Unit 6 — Associations in Data
 
@@ -330,6 +337,17 @@ Standards: `8.SP.1-4`
 11. Unit 6 Mixed Review
 
 Current status: not yet built in active Course 3.
+
+Execution starts with Read and Construct Scatter Plots, then Patterns of
+Association, then Clusters and Outliers. Release one complete pack at a time.
+Each pack needs a distinct visual tutorial, 50-question core, 20-question fresh
+review, increasing reasoning demand, and independent answer checks.
+
+For scatter plots, check axis labels, units, unequal scales, ordered pairs,
+multiple observations sharing an input, and preservation of paired data. Later
+association questions must distinguish direction, form, strength, and causation.
+For clusters/outliers, use visible data rather than unsupported visual claims.
+Do not enable the remaining Unit 6 roadmap before its packs pass the same gates.
 
 ### Unit 7 — Exponents and Scientific Notation
 
@@ -419,19 +437,19 @@ retained checkpoint, and the remaining reusable number/exponent assets:
 - Dilations, Similarity, and Slope: 9 learner-ready concepts
 - Proportional and Linear Relationships: 9 learner-ready concepts
 - Linear Equations and Linear Systems: 19 learner-ready concepts
-- Functions and Volume: 4 learner-ready concepts (through Compare Functions in Different Representations)
+- Functions and Volume: 10 learner-ready concepts (complete)
 - Real Numbers and Exponents: 12 learner-ready concepts
 
-Total active Course 3 concepts: 63.
+Total active Course 3 concepts: 69.
 
 These should be treated as reusable content assets during the transition, not
 as discarded work.
 
 ## Next Build Target
 
-The next Course 3 build target is book Unit 5:
+The next Course 3 build target is book Unit 6:
 
-- Linear and Nonlinear Functions
+- Read and Construct Scatter Plots
 
 ## Definition of Ready
 

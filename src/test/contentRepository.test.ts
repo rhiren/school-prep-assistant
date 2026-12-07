@@ -1006,6 +1006,9 @@ describe("content repository", () => {
     expect(course?.units[4]?.concepts.map(concept => concept.id)).toEqual([
       "concept-understand-functions", "concept-functions-tables-mapping-diagrams",
       "concept-functions-on-graphs", "concept-compare-functions-representations",
+      "concept-linear-nonlinear-functions", "concept-construct-linear-functions",
+      "concept-rate-change-initial-value", "concept-interpret-linear-functions-context",
+      "concept-volume-cylinders", "concept-unit-5-mixed-review",
     ]);
     expect(course?.units[5]?.id).toBe("course3-unit-real-numbers-exponents");
     expect(course?.units[5]?.concepts).toHaveLength(12);

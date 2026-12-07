@@ -367,14 +367,14 @@ and tutorial paths when moving them into book-aligned units so existing local
 progress, Firebase sync, export/import, and parent reporting continue to attach
 to the same skills.
 
-The current active Course 3 manifest contains 63 learner-ready concepts:
+The current active Course 3 manifest contains 69 learner-ready concepts:
 
 - Rigid Transformations and Congruence: 10 concepts
 - Dilations, Similarity, and Slope: 9 concepts
 - Proportional and Linear Relationships: 9 concepts
 - Linear Equations and Linear Systems: 19 concepts (18 planned plus the retained
   Linear Equations Checkpoint)
-- Functions and Volume: 4 concepts (through Compare Functions in Different Representations)
+- Functions and Volume: 10 concepts (complete, including Unit 5 Mixed Review)
 - Real Numbers and Exponents: 12 concepts
 
 The current book-aligned learner-ready sequence begins with:
@@ -416,7 +416,7 @@ word problems, and the full Unit 4 mixed review.
 
 The next Course 3 build target is:
 
-- `Linear and Nonlinear Functions` in Unit 5, `Functions and Volume`
+- `Read and Construct Scatter Plots` in Unit 6, `Associations in Data`
 
 Course 3 multiple-choice answer choices must remain position-balanced. Do not
 author or generate test banks where the correct answer repeatedly appears in

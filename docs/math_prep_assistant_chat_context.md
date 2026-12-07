@@ -474,6 +474,16 @@ These were explicitly left alone on purpose:
 
 ## Known Caveats Mentioned In Chat
 
+### December 7, 2026: Unit 5 Completion
+
+Finished the six remaining Functions and Volume packs, from Linear and Nonlinear
+Functions through Unit 5 Mixed Review. The unit now has ten complete packs and
+Course 3 has 69 active concepts. The release adds 420 questions, concept-specific
+visual tutorials, independent prompt-derived checks, and negative answer-key
+fixtures. Existing answer-position, template variety, difficulty progression,
+tutorial uniqueness, and scoring gates remain unchanged. The next build is
+Read and Construct Scatter Plots in Unit 6; see the rollout plan.
+
 ### December 7, 2026: Reliable Cross-Device Sync
 
 Added per-profile Sync now controls on Progress and hidden admin, separate

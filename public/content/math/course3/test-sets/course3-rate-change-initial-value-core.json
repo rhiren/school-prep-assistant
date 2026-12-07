@@ -1,0 +1,1009 @@
+{
+  "testId": "course3-rate-change-initial-value-core",
+  "conceptId": "concept-rate-change-initial-value",
+  "type": "concept",
+  "title": "Rate of Change and Initial Value Core Test",
+  "description": "Apply the concept, check units and assumptions, and explain the reasoning.",
+  "questions": [
+    {
+      "id": "course3-rate-change-initial-value-core-001",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "In y = 2x + 12, what is the rate of change?",
+      "correctAnswer": "2",
+      "explanation": "The coefficient of x is 2. Each input increase of 1 changes the output by 2; 12 is the initial value.",
+      "difficulty": "scaffold",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "5"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-002",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A savings model is S = 4w + 12, with w in weeks and S in dollars. How many dollars were saved at week zero?",
+      "correctAnswer": "12",
+      "explanation": "Substitute w = 0: S = 4(0) + 12 = 12.",
+      "difficulty": "scaffold",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "15"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-003",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A tank model is V = 32 - 3t, with V in liters and t in minutes. What does -3 mean?",
+      "correctAnswer": "The volume decreases by 3 liters each minute.",
+      "explanation": "The coefficient multiplies time, so its units are liters per minute. Its negative sign indicates a decrease.",
+      "difficulty": "scaffold",
+      "options": [
+        "The tank starts with -3 liters.",
+        "The tank loses 3 minutes per liter.",
+        "The volume increases by 3 liters each minute.",
+        "The volume decreases by 3 liters each minute."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-004",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A straight graph passes through (0, 2) and (1, 7). What is the rate of change?",
+      "correctAnswer": "5",
+      "explanation": "Rise/run = (7 - 2)/(1 - 0) = 5.",
+      "difficulty": "scaffold",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "8"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-005",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Every input of a function gives output 2. Which rate and initial value describe it?",
+      "correctAnswer": "Rate 0; initial value 2.",
+      "explanation": "The output never changes, so the rate is zero. At input zero, the output is still 2.",
+      "difficulty": "scaffold",
+      "options": [
+        "Rate 2; initial value 0.",
+        "Rate 0; initial value 2.",
+        "Rate 1; initial value 2.",
+        "Neither can be determined."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-006",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "In y = 3x + 12, what is the rate of change?",
+      "correctAnswer": "3",
+      "explanation": "The coefficient of x is 3. Each input increase of 1 changes the output by 3; 12 is the initial value.",
+      "difficulty": "scaffold",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "6"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-007",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A savings model is S = 4w + 13, with w in weeks and S in dollars. How many dollars were saved at week zero?",
+      "correctAnswer": "13",
+      "explanation": "Substitute w = 0: S = 4(0) + 13 = 13.",
+      "difficulty": "scaffold",
+      "options": [
+        "13",
+        "12",
+        "14",
+        "16"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-008",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A tank model is V = 33 - 3t, with V in liters and t in minutes. What does -3 mean?",
+      "correctAnswer": "The volume decreases by 3 liters each minute.",
+      "explanation": "The coefficient multiplies time, so its units are liters per minute. Its negative sign indicates a decrease.",
+      "difficulty": "scaffold",
+      "options": [
+        "The tank starts with -3 liters.",
+        "The tank loses 3 minutes per liter.",
+        "The volume decreases by 3 liters each minute.",
+        "The volume increases by 3 liters each minute."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-009",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A straight graph passes through (0, 3) and (1, 8). What is the rate of change?",
+      "correctAnswer": "5",
+      "explanation": "Rise/run = (8 - 3)/(1 - 0) = 5.",
+      "difficulty": "scaffold",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-010",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Every input of a function gives output 3. Which rate and initial value describe it?",
+      "correctAnswer": "Rate 0; initial value 3.",
+      "explanation": "The output never changes, so the rate is zero. At input zero, the output is still 3.",
+      "difficulty": "scaffold",
+      "options": [
+        "Rate 3; initial value 0.",
+        "Rate 1; initial value 3.",
+        "Neither can be determined.",
+        "Rate 0; initial value 3."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-011",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear table contains (2, 10) and (5, 22). What is its rate of change?",
+      "correctAnswer": "4",
+      "explanation": "The output rises 12 across an input increase of 3, so the rate is 12/3 = 4.",
+      "difficulty": "standard",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-012",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has rate 3 and output 14 at input 4. What is its initial value?",
+      "correctAnswer": "2",
+      "explanation": "Work back four input units: 14 - 3(4) = 2.",
+      "difficulty": "standard",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "5"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-013",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A line contains (2, 20) and (6, 8). What is its signed rate of change?",
+      "correctAnswer": "-3",
+      "explanation": "The change is -12 over 4 input units. A decrease gives a negative signed rate: -12/4 = -3.",
+      "difficulty": "standard",
+      "options": [
+        "-4",
+        "-2",
+        "0",
+        "-3"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-014",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rental has equation C = 2h + 9, with hours h and dollars C. Which units belong to the rate and initial value?",
+      "correctAnswer": "Rate: dollars per hour; initial value: dollars.",
+      "explanation": "The rate converts hours to dollars through multiplication. The initial fee is already an amount of money.",
+      "difficulty": "standard",
+      "options": [
+        "Rate: hours per dollar; initial value: hours.",
+        "Rate: dollars per hour; initial value: dollars.",
+        "Both are dollars per hour.",
+        "Rate: dollars; initial value: dollars per hour."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-015",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A pump adds 12 liters every 3 minutes at a constant rate. How many liters per minute does it add?",
+      "correctAnswer": "4",
+      "explanation": "Divide the total volume change by the time change: 12/3 = 4 liters per minute.",
+      "difficulty": "standard",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-016",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear table contains (2, 11) and (5, 23). What is its rate of change?",
+      "correctAnswer": "4",
+      "explanation": "The output rises 12 across an input increase of 3, so the rate is 12/3 = 4.",
+      "difficulty": "standard",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-017",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has rate 3 and output 15 at input 4. What is its initial value?",
+      "correctAnswer": "3",
+      "explanation": "Work back four input units: 15 - 3(4) = 3.",
+      "difficulty": "standard",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "6"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-018",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A line contains (2, 21) and (6, 9). What is its signed rate of change?",
+      "correctAnswer": "-3",
+      "explanation": "The change is -12 over 4 input units. A decrease gives a negative signed rate: -12/4 = -3.",
+      "difficulty": "standard",
+      "options": [
+        "-4",
+        "-2",
+        "0",
+        "-3"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-019",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rental has equation C = 3h + 9, with hours h and dollars C. Which units belong to the rate and initial value?",
+      "correctAnswer": "Rate: dollars per hour; initial value: dollars.",
+      "explanation": "The rate converts hours to dollars through multiplication. The initial fee is already an amount of money.",
+      "difficulty": "standard",
+      "options": [
+        "Rate: hours per dollar; initial value: hours.",
+        "Both are dollars per hour.",
+        "Rate: dollars; initial value: dollars per hour.",
+        "Rate: dollars per hour; initial value: dollars."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-020",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A pump adds 18 liters every 3 minutes at a constant rate. How many liters per minute does it add?",
+      "correctAnswer": "6",
+      "explanation": "Divide the total volume change by the time change: 18/3 = 6 liters per minute.",
+      "difficulty": "standard",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "9"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-021",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear table contains (2, 12) and (5, 24). What is its rate of change?",
+      "correctAnswer": "4",
+      "explanation": "The output rises 12 across an input increase of 3, so the rate is 12/3 = 4.",
+      "difficulty": "standard",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-022",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has rate 3 and output 16 at input 4. What is its initial value?",
+      "correctAnswer": "4",
+      "explanation": "Work back four input units: 16 - 3(4) = 4.",
+      "difficulty": "standard",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-023",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A line contains (2, 22) and (6, 10). What is its signed rate of change?",
+      "correctAnswer": "-3",
+      "explanation": "The change is -12 over 4 input units. A decrease gives a negative signed rate: -12/4 = -3.",
+      "difficulty": "standard",
+      "options": [
+        "-4",
+        "-3",
+        "-2",
+        "0"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-024",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rental has equation C = 4h + 9, with hours h and dollars C. Which units belong to the rate and initial value?",
+      "correctAnswer": "Rate: dollars per hour; initial value: dollars.",
+      "explanation": "The rate converts hours to dollars through multiplication. The initial fee is already an amount of money.",
+      "difficulty": "standard",
+      "options": [
+        "Rate: hours per dollar; initial value: hours.",
+        "Both are dollars per hour.",
+        "Rate: dollars; initial value: dollars per hour.",
+        "Rate: dollars per hour; initial value: dollars."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-025",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A pump adds 24 liters every 3 minutes at a constant rate. How many liters per minute does it add?",
+      "correctAnswer": "8",
+      "explanation": "Divide the total volume change by the time change: 24/3 = 8 liters per minute.",
+      "difficulty": "standard",
+      "options": [
+        "7",
+        "9",
+        "8",
+        "11"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-026",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear table contains (2, 13) and (5, 25). What is its rate of change?",
+      "correctAnswer": "4",
+      "explanation": "The output rises 12 across an input increase of 3, so the rate is 12/3 = 4.",
+      "difficulty": "standard",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-027",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has rate 3 and output 17 at input 4. What is its initial value?",
+      "correctAnswer": "5",
+      "explanation": "Work back four input units: 17 - 3(4) = 5.",
+      "difficulty": "standard",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "8"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-028",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A line contains (2, 23) and (6, 11). What is its signed rate of change?",
+      "correctAnswer": "-3",
+      "explanation": "The change is -12 over 4 input units. A decrease gives a negative signed rate: -12/4 = -3.",
+      "difficulty": "standard",
+      "options": [
+        "-4",
+        "-3",
+        "-2",
+        "0"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-029",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rental has equation C = 5h + 9, with hours h and dollars C. Which units belong to the rate and initial value?",
+      "correctAnswer": "Rate: dollars per hour; initial value: dollars.",
+      "explanation": "The rate converts hours to dollars through multiplication. The initial fee is already an amount of money.",
+      "difficulty": "standard",
+      "options": [
+        "Rate: dollars per hour; initial value: dollars.",
+        "Rate: hours per dollar; initial value: hours.",
+        "Both are dollars per hour.",
+        "Rate: dollars; initial value: dollars per hour."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-030",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A pump adds 30 liters every 3 minutes at a constant rate. How many liters per minute does it add?",
+      "correctAnswer": "10",
+      "explanation": "Divide the total volume change by the time change: 30/3 = 10 liters per minute.",
+      "difficulty": "standard",
+      "options": [
+        "9",
+        "11",
+        "13",
+        "10"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-031",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear table contains (2, 14) and (5, 26). What is its rate of change?",
+      "correctAnswer": "4",
+      "explanation": "The output rises 12 across an input increase of 3, so the rate is 12/3 = 4.",
+      "difficulty": "standard",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-032",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has rate 3 and output 18 at input 4. What is its initial value?",
+      "correctAnswer": "6",
+      "explanation": "Work back four input units: 18 - 3(4) = 6.",
+      "difficulty": "standard",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "9"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-033",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A line contains (2, 24) and (6, 12). What is its signed rate of change?",
+      "correctAnswer": "-3",
+      "explanation": "The change is -12 over 4 input units. A decrease gives a negative signed rate: -12/4 = -3.",
+      "difficulty": "standard",
+      "options": [
+        "-4",
+        "-2",
+        "-3",
+        "0"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-034",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rental has equation C = 6h + 9, with hours h and dollars C. Which units belong to the rate and initial value?",
+      "correctAnswer": "Rate: dollars per hour; initial value: dollars.",
+      "explanation": "The rate converts hours to dollars through multiplication. The initial fee is already an amount of money.",
+      "difficulty": "standard",
+      "options": [
+        "Rate: hours per dollar; initial value: hours.",
+        "Both are dollars per hour.",
+        "Rate: dollars; initial value: dollars per hour.",
+        "Rate: dollars per hour; initial value: dollars."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-035",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A pump adds 36 liters every 3 minutes at a constant rate. How many liters per minute does it add?",
+      "correctAnswer": "12",
+      "explanation": "Divide the total volume change by the time change: 36/3 = 12 liters per minute.",
+      "difficulty": "standard",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "15"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-036",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A steady drain leaves 26 liters at minute 2 and 14 liters at minute 6. How many liters were in the tank at minute 0?",
+      "correctAnswer": "32",
+      "explanation": "The rate is -12/4 = -3 liters per minute. Work backward 2 minutes: 26 + 6 = 32.",
+      "difficulty": "challenge",
+      "options": [
+        "31",
+        "33",
+        "32",
+        "35"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-037",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A sensor records a linear temperature model T = -2t + 22, but recordings began at t = 5. What does 22 represent?",
+      "correctAnswer": "The modeled temperature at t = 0, not necessarily the first recorded temperature.",
+      "explanation": "Initial value means input zero. The first recorded value would be 22 - 2(5) = 12, so it is different.",
+      "difficulty": "challenge",
+      "options": [
+        "The modeled temperature at t = 0, not necessarily the first recorded temperature.",
+        "The first recorded temperature at t = 5.",
+        "The temperature drop per minute.",
+        "The final temperature after all recordings."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-038",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A machine produces 120 parts in 2 minutes at a constant rate. A graph uses seconds on its input axis. What slope, in parts per second, should that graph have?",
+      "correctAnswer": "1",
+      "explanation": "Two minutes is 120 seconds. The slope is 120/120 = 1 parts per second.",
+      "difficulty": "challenge",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "1"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-039",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Plan A charges $2 per session plus $20 initially. Plan B charges $4 per session plus $5 initially. Which statement compares rate and initial value correctly?",
+      "correctAnswer": "A has the smaller rate but the larger initial value.",
+      "explanation": "Compare 2 with 4 separately from 20 with 5. A starts higher but grows more slowly.",
+      "difficulty": "challenge",
+      "options": [
+        "A has both the larger rate and larger initial value.",
+        "A has the smaller rate but the larger initial value.",
+        "B has both the smaller rate and smaller initial value.",
+        "Equal initial values mean equal rates."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-040",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear model has output 3 at x = -2 and output 12 at x = 4. What is its output at x = 0?",
+      "correctAnswer": "6",
+      "explanation": "The rate is 9/6 = 1.5. From input -2 to 0 is a step of 2, so add 3 to 3: 6.",
+      "difficulty": "challenge",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "9"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-041",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A steady drain leaves 27 liters at minute 2 and 15 liters at minute 6. How many liters were in the tank at minute 0?",
+      "correctAnswer": "33",
+      "explanation": "The rate is -12/4 = -3 liters per minute. Work backward 2 minutes: 27 + 6 = 33.",
+      "difficulty": "challenge",
+      "options": [
+        "32",
+        "34",
+        "33",
+        "36"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-042",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A sensor records a linear temperature model T = -2t + 23, but recordings began at t = 5. What does 23 represent?",
+      "correctAnswer": "The modeled temperature at t = 0, not necessarily the first recorded temperature.",
+      "explanation": "Initial value means input zero. The first recorded value would be 23 - 2(5) = 13, so it is different.",
+      "difficulty": "challenge",
+      "options": [
+        "The first recorded temperature at t = 5.",
+        "The temperature drop per minute.",
+        "The final temperature after all recordings.",
+        "The modeled temperature at t = 0, not necessarily the first recorded temperature."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-043",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A machine produces 180 parts in 2 minutes at a constant rate. A graph uses seconds on its input axis. What slope, in parts per second, should that graph have?",
+      "correctAnswer": "1.5",
+      "explanation": "Two minutes is 120 seconds. The slope is 180/120 = 1.5 parts per second.",
+      "difficulty": "challenge",
+      "options": [
+        "0.5",
+        "1.5",
+        "2.5",
+        "4.5"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-044",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Plan A charges $3 per session plus $20 initially. Plan B charges $5 per session plus $5 initially. Which statement compares rate and initial value correctly?",
+      "correctAnswer": "A has the smaller rate but the larger initial value.",
+      "explanation": "Compare 3 with 5 separately from 20 with 5. A starts higher but grows more slowly.",
+      "difficulty": "challenge",
+      "options": [
+        "A has the smaller rate but the larger initial value.",
+        "A has both the larger rate and larger initial value.",
+        "B has both the smaller rate and smaller initial value.",
+        "Equal initial values mean equal rates."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-045",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear model has output 4 at x = -2 and output 13 at x = 4. What is its output at x = 0?",
+      "correctAnswer": "7",
+      "explanation": "The rate is 9/6 = 1.5. From input -2 to 0 is a step of 2, so add 3 to 4: 7.",
+      "difficulty": "challenge",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "7"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-046",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A steady drain leaves 28 liters at minute 2 and 16 liters at minute 6. How many liters were in the tank at minute 0?",
+      "correctAnswer": "34",
+      "explanation": "The rate is -12/4 = -3 liters per minute. Work backward 2 minutes: 28 + 6 = 34.",
+      "difficulty": "challenge",
+      "options": [
+        "34",
+        "33",
+        "35",
+        "37"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-047",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A sensor records a linear temperature model T = -2t + 24, but recordings began at t = 5. What does 24 represent?",
+      "correctAnswer": "The modeled temperature at t = 0, not necessarily the first recorded temperature.",
+      "explanation": "Initial value means input zero. The first recorded value would be 24 - 2(5) = 14, so it is different.",
+      "difficulty": "challenge",
+      "options": [
+        "The modeled temperature at t = 0, not necessarily the first recorded temperature.",
+        "The first recorded temperature at t = 5.",
+        "The temperature drop per minute.",
+        "The final temperature after all recordings."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-048",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A machine produces 240 parts in 2 minutes at a constant rate. A graph uses seconds on its input axis. What slope, in parts per second, should that graph have?",
+      "correctAnswer": "2",
+      "explanation": "Two minutes is 120 seconds. The slope is 240/120 = 2 parts per second.",
+      "difficulty": "challenge",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "5"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-049",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Plan A charges $4 per session plus $20 initially. Plan B charges $6 per session plus $5 initially. Which statement compares rate and initial value correctly?",
+      "correctAnswer": "A has the smaller rate but the larger initial value.",
+      "explanation": "Compare 4 with 6 separately from 20 with 5. A starts higher but grows more slowly.",
+      "difficulty": "challenge",
+      "options": [
+        "A has both the larger rate and larger initial value.",
+        "A has the smaller rate but the larger initial value.",
+        "B has both the smaller rate and smaller initial value.",
+        "Equal initial values mean equal rates."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-rate-change-initial-value-core-050",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear model has output 5 at x = -2 and output 14 at x = 4. What is its output at x = 0?",
+      "correctAnswer": "8",
+      "explanation": "The rate is 9/6 = 1.5. From input -2 to 0 is a step of 2, so add 3 to 5: 8.",
+      "difficulty": "challenge",
+      "options": [
+        "7",
+        "9",
+        "11",
+        "8"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    }
+  ]
+}

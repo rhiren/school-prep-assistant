@@ -1,0 +1,409 @@
+{
+  "testId": "course3-interpret-linear-functions-context-review",
+  "conceptId": "concept-interpret-linear-functions-context",
+  "type": "review",
+  "title": "Interpret Linear Functions in Context Review Test",
+  "description": "Apply the concept, check units and assumptions, and explain the reasoning.",
+  "questions": [
+    {
+      "id": "course3-interpret-linear-functions-context-review-001",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A taxi fare is C = 3d + 8, with d in miles and C in dollars. What does 8 represent?",
+      "correctAnswer": "The fixed charge before distance is added.",
+      "explanation": "At d = 0, C = 8. The 3d term accounts separately for distance.",
+      "difficulty": "scaffold",
+      "options": [
+        "The fixed charge before distance is added.",
+        "The number of miles traveled.",
+        "The cost per mile.",
+        "The total cost of every ride."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-002",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A notebook order costs C = 2b + 8, where b is the number of notebooks. What is the total cost for 4 notebooks?",
+      "correctAnswer": "16",
+      "explanation": "Replace b by 4: C = 2(4) + 8 = 16.",
+      "difficulty": "scaffold",
+      "options": [
+        "15",
+        "17",
+        "19",
+        "16"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-003",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A club charges $8 per meeting plus a $6 enrollment fee. Which input values make sense for the number of meetings attended?",
+      "correctAnswer": "Nonnegative whole numbers.",
+      "explanation": "Meetings attended are counted in whole numbers, and a count cannot be negative.",
+      "difficulty": "scaffold",
+      "options": [
+        "All negative numbers.",
+        "Only fractions between 0 and 1.",
+        "Nonnegative whole numbers.",
+        "Every real number, including negative values."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-004",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A candle has height H = 20 - 2t while burning, with t in hours. Which statement describes the graph?",
+      "correctAnswer": "It slopes downward because the height decreases over time.",
+      "explanation": "An increasing input can have a decreasing output. The rate is -2 centimeters per hour if height is measured in centimeters.",
+      "difficulty": "scaffold",
+      "options": [
+        "It slopes upward because time increases.",
+        "It slopes downward because the height decreases over time.",
+        "It is horizontal because 2 is constant.",
+        "It is vertical because there is one candle."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-005",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A walk is modeled by D = 3t + 8, with time t in hours and distance D in kilometers from a landmark. What distance does the model give at t = 0?",
+      "correctAnswer": "8",
+      "explanation": "At time zero, D = 3(0) + 8 = 8 kilometers. This may mean the walk starts away from the landmark.",
+      "difficulty": "scaffold",
+      "options": [
+        "7",
+        "9",
+        "8",
+        "11"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-006",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A taxi fare is C = 3d + 9, with d in miles and C in dollars. What does 9 represent?",
+      "correctAnswer": "The fixed charge before distance is added.",
+      "explanation": "At d = 0, C = 9. The 3d term accounts separately for distance.",
+      "difficulty": "scaffold",
+      "options": [
+        "The fixed charge before distance is added.",
+        "The number of miles traveled.",
+        "The cost per mile.",
+        "The total cost of every ride."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-007",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A notebook order costs C = 2b + 9, where b is the number of notebooks. What is the total cost for 4 notebooks?",
+      "correctAnswer": "17",
+      "explanation": "Replace b by 4: C = 2(4) + 9 = 17.",
+      "difficulty": "scaffold",
+      "options": [
+        "16",
+        "17",
+        "18",
+        "20"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-008",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A club charges $9 per meeting plus a $6 enrollment fee. Which input values make sense for the number of meetings attended?",
+      "correctAnswer": "Nonnegative whole numbers.",
+      "explanation": "Meetings attended are counted in whole numbers, and a count cannot be negative.",
+      "difficulty": "scaffold",
+      "options": [
+        "All negative numbers.",
+        "Only fractions between 0 and 1.",
+        "Every real number, including negative values.",
+        "Nonnegative whole numbers."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-009",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A water tank holds 44 liters and drains 4 liters per minute. After how many minutes does the linear draining model reach zero?",
+      "correctAnswer": "11",
+      "explanation": "Solve 0 = 44 - 4t. Dividing the initial volume by 4 gives 11 minutes.",
+      "difficulty": "standard",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "11"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-010",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A tank model is V = 18 - 2t until empty. A prediction gives V = -4 liters. How should it be interpreted?",
+      "correctAnswer": "The prediction is outside the physical domain of the draining model.",
+      "explanation": "The formula can be evaluated beyond empty, but the physical draining situation cannot have negative volume.",
+      "difficulty": "standard",
+      "options": [
+        "The tank contains negative water.",
+        "The prediction is outside the physical domain of the draining model.",
+        "The tank must have refilled itself.",
+        "The negative answer proves every earlier prediction was wrong."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-011",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rental charges a $8 setup fee and $3 per hour. A bill totals $23. How many hours were rented?",
+      "correctAnswer": "5",
+      "explanation": "Subtract the setup fee first, leaving 15 dollars for time. Then divide by 3 dollars per hour: 5 hours.",
+      "difficulty": "standard",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "8"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-012",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A distance graph uses hours horizontally and kilometers vertically. A straight segment joins (1, 12) and (3, 20). What does its slope describe?",
+      "correctAnswer": "A distance increase of 4 kilometers per hour.",
+      "explanation": "The rise is 8 kilometers over a run of 2 hours. Rate = 8/2 = 4 kilometers per hour.",
+      "difficulty": "standard",
+      "options": [
+        "A distance increase of 4 kilometers per hour.",
+        "An initial distance of 4 kilometers.",
+        "A time increase of 4 hours per kilometer.",
+        "A distance increase of 8 kilometers per hour."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-013",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A parking charge is C = 2h + 8 for any duration h from 0 to 5 hours, including fractional hours. Which graph matches the stated model?",
+      "correctAnswer": "A continuous line segment over inputs 0 through 5.",
+      "explanation": "Fractional durations are allowed, so all inputs in the interval belong. The stated domain does not include times outside 0 through 5.",
+      "difficulty": "standard",
+      "options": [
+        "A continuous line segment over inputs 0 through 5.",
+        "Only six isolated points at whole-number hours.",
+        "An entire line extending to negative parking times.",
+        "A vertical line at h = 5."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-014",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A water tank holds 48 liters and drains 4 liters per minute. After how many minutes does the linear draining model reach zero?",
+      "correctAnswer": "12",
+      "explanation": "Solve 0 = 48 - 4t. Dividing the initial volume by 4 gives 12 minutes.",
+      "difficulty": "standard",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "15"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-015",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A tank model is V = 19 - 2t until empty. A prediction gives V = -4 liters. How should it be interpreted?",
+      "correctAnswer": "The prediction is outside the physical domain of the draining model.",
+      "explanation": "The formula can be evaluated beyond empty, but the physical draining situation cannot have negative volume.",
+      "difficulty": "standard",
+      "options": [
+        "The tank contains negative water.",
+        "The tank must have refilled itself.",
+        "The negative answer proves every earlier prediction was wrong.",
+        "The prediction is outside the physical domain of the draining model."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-016",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rental charges a $9 setup fee and $3 per hour. A bill totals $24. How many hours were rented?",
+      "correctAnswer": "5",
+      "explanation": "Subtract the setup fee first, leaving 15 dollars for time. Then divide by 3 dollars per hour: 5 hours.",
+      "difficulty": "standard",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "8"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-017",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A distance graph uses hours horizontally and kilometers vertically. A straight segment joins (1, 13) and (3, 21). What does its slope describe?",
+      "correctAnswer": "A distance increase of 4 kilometers per hour.",
+      "explanation": "The rise is 8 kilometers over a run of 2 hours. Rate = 8/2 = 4 kilometers per hour.",
+      "difficulty": "standard",
+      "options": [
+        "An initial distance of 4 kilometers.",
+        "A time increase of 4 hours per kilometer.",
+        "A distance increase of 4 kilometers per hour.",
+        "A distance increase of 8 kilometers per hour."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-018",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A parking charge is C = 2h + 9 for any duration h from 0 to 5 hours, including fractional hours. Which graph matches the stated model?",
+      "correctAnswer": "A continuous line segment over inputs 0 through 5.",
+      "explanation": "Fractional durations are allowed, so all inputs in the interval belong. The stated domain does not include times outside 0 through 5.",
+      "difficulty": "standard",
+      "options": [
+        "A continuous line segment over inputs 0 through 5.",
+        "Only six isolated points at whole-number hours.",
+        "An entire line extending to negative parking times.",
+        "A vertical line at h = 5."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-019",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A water tank holds 52 liters and drains 4 liters per minute. After how many minutes does the linear draining model reach zero?",
+      "correctAnswer": "13",
+      "explanation": "Solve 0 = 52 - 4t. Dividing the initial volume by 4 gives 13 minutes.",
+      "difficulty": "standard",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "13"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-interpret-linear-functions-context-review-020",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A tank model is V = 20 - 2t until empty. A prediction gives V = -4 liters. How should it be interpreted?",
+      "correctAnswer": "The prediction is outside the physical domain of the draining model.",
+      "explanation": "The formula can be evaluated beyond empty, but the physical draining situation cannot have negative volume.",
+      "difficulty": "standard",
+      "options": [
+        "The tank contains negative water.",
+        "The prediction is outside the physical domain of the draining model.",
+        "The tank must have refilled itself.",
+        "The negative answer proves every earlier prediction was wrong."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1009 @@
+{
+  "testId": "course3-construct-linear-functions-core",
+  "conceptId": "concept-construct-linear-functions",
+  "type": "concept",
+  "title": "Construct Linear Functions Core Test",
+  "description": "Build and check linear rules using rates, points, tables, and real situations.",
+  "questions": [
+    {
+      "id": "course3-construct-linear-functions-core-001",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has rate 2 and output 5 when x = 0. Which equation defines it?",
+      "correctAnswer": "y = 2x + 5",
+      "explanation": "Use y = mx + b with m = 2 and b = 5. Check that input 0 gives 5.",
+      "difficulty": "scaffold",
+      "options": [
+        "y = 2x + 5",
+        "y = -2x + 5",
+        "y = 2x + 7",
+        "y = 3x + 5"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-002",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A function is linear. Its table contains (0, 2), (1, 5), (2, 8). Which equation fits all rows?",
+      "correctAnswer": "y = 3x + 2",
+      "explanation": "The rise is 3 for each run of 1, and the output at zero is 2. Thus y = 3x + 2.",
+      "difficulty": "scaffold",
+      "options": [
+        "y = -3x + 2",
+        "y = 3x + 2",
+        "y = 3x + 4",
+        "y = 4x + 2"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-003",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rental costs $2 before any hours are used, then $4 per hour. Let x be hours and y total dollars. Which rule models the cost?",
+      "correctAnswer": "y = 4x + 2",
+      "explanation": "The starting fee is 2, not the rate. Add 4x dollars for x hours: y = 4x + 2.",
+      "difficulty": "scaffold",
+      "options": [
+        "y = 4x + 2",
+        "y = -4x + 2",
+        "y = 4x + 4",
+        "y = 5x + 2"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-004",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A straight graph crosses the y-axis at (0, 2) and falls 2 units for each unit to the right. Which equation describes it?",
+      "correctAnswer": "y = -2x + 2",
+      "explanation": "Falling as x increases means slope -2. The y-intercept is 2, so y = -2x + 2.",
+      "difficulty": "scaffold",
+      "options": [
+        "y = 2x + 2",
+        "y = -2x + 4",
+        "y = -1x + 2",
+        "y = -2x + 2"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-005",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A machine outputs 2 for every real input x. Which linear rule describes this machine?",
+      "correctAnswer": "y = 2",
+      "explanation": "Its slope is zero: y = 0x + 2. The output is fixed, while inputs are unrestricted.",
+      "difficulty": "scaffold",
+      "options": [
+        "y = 2x",
+        "y = 2",
+        "y = x + 2",
+        "x = 2"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-006",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has rate 3 and output 5 when x = 0. Which equation defines it?",
+      "correctAnswer": "y = 3x + 5",
+      "explanation": "Use y = mx + b with m = 3 and b = 5. Check that input 0 gives 5.",
+      "difficulty": "scaffold",
+      "options": [
+        "y = -3x + 5",
+        "y = 3x + 7",
+        "y = 3x + 5",
+        "y = 4x + 5"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-007",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A function is linear. Its table contains (0, 3), (1, 6), (2, 9). Which equation fits all rows?",
+      "correctAnswer": "y = 3x + 3",
+      "explanation": "The rise is 3 for each run of 1, and the output at zero is 3. Thus y = 3x + 3.",
+      "difficulty": "scaffold",
+      "options": [
+        "y = 3x + 3",
+        "y = -3x + 3",
+        "y = 3x + 5",
+        "y = 4x + 3"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-008",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rental costs $3 before any hours are used, then $4 per hour. Let x be hours and y total dollars. Which rule models the cost?",
+      "correctAnswer": "y = 4x + 3",
+      "explanation": "The starting fee is 3, not the rate. Add 4x dollars for x hours: y = 4x + 3.",
+      "difficulty": "scaffold",
+      "options": [
+        "y = -4x + 3",
+        "y = 4x + 3",
+        "y = 4x + 5",
+        "y = 5x + 3"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-009",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A straight graph crosses the y-axis at (0, 3) and falls 2 units for each unit to the right. Which equation describes it?",
+      "correctAnswer": "y = -2x + 3",
+      "explanation": "Falling as x increases means slope -2. The y-intercept is 3, so y = -2x + 3.",
+      "difficulty": "scaffold",
+      "options": [
+        "y = 2x + 3",
+        "y = -2x + 5",
+        "y = -1x + 3",
+        "y = -2x + 3"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-010",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A machine outputs 3 for every real input x. Which linear rule describes this machine?",
+      "correctAnswer": "y = 3",
+      "explanation": "Its slope is zero: y = 0x + 3. The output is fixed, while inputs are unrestricted.",
+      "difficulty": "scaffold",
+      "options": [
+        "y = 3x",
+        "y = x + 3",
+        "y = 3",
+        "x = 3"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-011",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function passes through (2, 8) and (5, 17). Which equation fits it?",
+      "correctAnswer": "y = 3x + 2",
+      "explanation": "The rate is (17 - 8)/(5 - 2) = 3. Then b = 8 - 3(2) = 2.",
+      "difficulty": "standard",
+      "options": [
+        "y = 3x + 2",
+        "y = -3x + 2",
+        "y = 3x + 4",
+        "y = 4x + 2"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-012",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The points (1, 10) and (4, 4) lie on a line. Which function has this graph?",
+      "correctAnswer": "y = -2x + 12",
+      "explanation": "The output changes -6 over an input change of 3, giving m = -2. From 10 = -2(1) + b, b = 12.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 12",
+        "y = -2x + 14",
+        "y = -1x + 12",
+        "y = -2x + 12"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-013",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Construct the linear rule for the table (0, 2), (2, 6), (5, 12). Which equation works?",
+      "correctAnswer": "y = 2x + 2",
+      "explanation": "Compute both rates: 4/2 = 2 and 6/3 = 2. The row at zero gives b = 2.",
+      "difficulty": "standard",
+      "options": [
+        "y = -2x + 2",
+        "y = 2x + 2",
+        "y = 2x + 4",
+        "y = 3x + 2"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-014",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has slope 0.5 and passes through (4, 4). Which equation fits?",
+      "correctAnswer": "y = 0.5x + 2",
+      "explanation": "Substitute the point: 4 = 0.5(4) + b. Subtract 2 to find b = 2. Check by replacing x with 4.",
+      "difficulty": "standard",
+      "options": [
+        "y = -0.5x + 2",
+        "y = 0.5x + 4",
+        "y = 0.5x + 2",
+        "y = 1.5x + 2"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-015",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A tank drains at a constant rate. At t = 3 minutes it holds 14 liters; at t = 7 it holds 6 liters. With x = minutes and y = liters, which rule models times 0 through 7?",
+      "correctAnswer": "y = -2x + 20",
+      "explanation": "The rate is (6 - 14)/(7 - 3) = -2. Working back 3 minutes adds 6 liters, giving 20 initially.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 20",
+        "y = -2x + 22",
+        "y = -2x + 20",
+        "y = -1x + 20"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-016",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function passes through (2, 9) and (5, 18). Which equation fits it?",
+      "correctAnswer": "y = 3x + 3",
+      "explanation": "The rate is (18 - 9)/(5 - 2) = 3. Then b = 9 - 3(2) = 3.",
+      "difficulty": "standard",
+      "options": [
+        "y = -3x + 3",
+        "y = 3x + 5",
+        "y = 4x + 3",
+        "y = 3x + 3"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-017",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The points (1, 11) and (4, 5) lie on a line. Which function has this graph?",
+      "correctAnswer": "y = -2x + 13",
+      "explanation": "The output changes -6 over an input change of 3, giving m = -2. From 11 = -2(1) + b, b = 13.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 13",
+        "y = -2x + 13",
+        "y = -2x + 15",
+        "y = -1x + 13"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-018",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Construct the linear rule for the table (0, 3), (2, 7), (5, 13). Which equation works?",
+      "correctAnswer": "y = 2x + 3",
+      "explanation": "Compute both rates: 4/2 = 2 and 6/3 = 2. The row at zero gives b = 3.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 3",
+        "y = -2x + 3",
+        "y = 2x + 5",
+        "y = 3x + 3"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-019",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has slope 0.5 and passes through (4, 5). Which equation fits?",
+      "correctAnswer": "y = 0.5x + 3",
+      "explanation": "Substitute the point: 5 = 0.5(4) + b. Subtract 2 to find b = 3. Check by replacing x with 4.",
+      "difficulty": "standard",
+      "options": [
+        "y = 0.5x + 3",
+        "y = -0.5x + 3",
+        "y = 0.5x + 5",
+        "y = 1.5x + 3"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-020",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A tank drains at a constant rate. At t = 3 minutes it holds 15 liters; at t = 7 it holds 7 liters. With x = minutes and y = liters, which rule models times 0 through 7?",
+      "correctAnswer": "y = -2x + 21",
+      "explanation": "The rate is (7 - 15)/(7 - 3) = -2. Working back 3 minutes adds 6 liters, giving 21 initially.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 21",
+        "y = -2x + 21",
+        "y = -2x + 23",
+        "y = -1x + 21"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-021",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function passes through (2, 10) and (5, 19). Which equation fits it?",
+      "correctAnswer": "y = 3x + 4",
+      "explanation": "The rate is (19 - 10)/(5 - 2) = 3. Then b = 10 - 3(2) = 4.",
+      "difficulty": "standard",
+      "options": [
+        "y = -3x + 4",
+        "y = 3x + 6",
+        "y = 4x + 4",
+        "y = 3x + 4"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-022",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The points (1, 12) and (4, 6) lie on a line. Which function has this graph?",
+      "correctAnswer": "y = -2x + 14",
+      "explanation": "The output changes -6 over an input change of 3, giving m = -2. From 12 = -2(1) + b, b = 14.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 14",
+        "y = -2x + 16",
+        "y = -2x + 14",
+        "y = -1x + 14"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-023",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Construct the linear rule for the table (0, 4), (2, 8), (5, 14). Which equation works?",
+      "correctAnswer": "y = 2x + 4",
+      "explanation": "Compute both rates: 4/2 = 2 and 6/3 = 2. The row at zero gives b = 4.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 4",
+        "y = -2x + 4",
+        "y = 2x + 6",
+        "y = 3x + 4"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-024",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has slope 0.5 and passes through (4, 6). Which equation fits?",
+      "correctAnswer": "y = 0.5x + 4",
+      "explanation": "Substitute the point: 6 = 0.5(4) + b. Subtract 2 to find b = 4. Check by replacing x with 4.",
+      "difficulty": "standard",
+      "options": [
+        "y = -0.5x + 4",
+        "y = 0.5x + 4",
+        "y = 0.5x + 6",
+        "y = 1.5x + 4"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-025",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A tank drains at a constant rate. At t = 3 minutes it holds 16 liters; at t = 7 it holds 8 liters. With x = minutes and y = liters, which rule models times 0 through 7?",
+      "correctAnswer": "y = -2x + 22",
+      "explanation": "The rate is (8 - 16)/(7 - 3) = -2. Working back 3 minutes adds 6 liters, giving 22 initially.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 22",
+        "y = -2x + 24",
+        "y = -1x + 22",
+        "y = -2x + 22"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-026",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function passes through (2, 11) and (5, 20). Which equation fits it?",
+      "correctAnswer": "y = 3x + 5",
+      "explanation": "The rate is (20 - 11)/(5 - 2) = 3. Then b = 11 - 3(2) = 5.",
+      "difficulty": "standard",
+      "options": [
+        "y = 3x + 5",
+        "y = -3x + 5",
+        "y = 3x + 7",
+        "y = 4x + 5"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-027",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The points (1, 13) and (4, 7) lie on a line. Which function has this graph?",
+      "correctAnswer": "y = -2x + 15",
+      "explanation": "The output changes -6 over an input change of 3, giving m = -2. From 13 = -2(1) + b, b = 15.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 15",
+        "y = -2x + 17",
+        "y = -2x + 15",
+        "y = -1x + 15"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-028",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Construct the linear rule for the table (0, 5), (2, 9), (5, 15). Which equation works?",
+      "correctAnswer": "y = 2x + 5",
+      "explanation": "Compute both rates: 4/2 = 2 and 6/3 = 2. The row at zero gives b = 5.",
+      "difficulty": "standard",
+      "options": [
+        "y = -2x + 5",
+        "y = 2x + 5",
+        "y = 2x + 7",
+        "y = 3x + 5"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-029",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has slope 0.5 and passes through (4, 7). Which equation fits?",
+      "correctAnswer": "y = 0.5x + 5",
+      "explanation": "Substitute the point: 7 = 0.5(4) + b. Subtract 2 to find b = 5. Check by replacing x with 4.",
+      "difficulty": "standard",
+      "options": [
+        "y = -0.5x + 5",
+        "y = 0.5x + 7",
+        "y = 0.5x + 5",
+        "y = 1.5x + 5"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-030",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A tank drains at a constant rate. At t = 3 minutes it holds 17 liters; at t = 7 it holds 9 liters. With x = minutes and y = liters, which rule models times 0 through 7?",
+      "correctAnswer": "y = -2x + 23",
+      "explanation": "The rate is (9 - 17)/(7 - 3) = -2. Working back 3 minutes adds 6 liters, giving 23 initially.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 23",
+        "y = -2x + 25",
+        "y = -2x + 23",
+        "y = -1x + 23"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-031",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function passes through (2, 12) and (5, 21). Which equation fits it?",
+      "correctAnswer": "y = 3x + 6",
+      "explanation": "The rate is (21 - 12)/(5 - 2) = 3. Then b = 12 - 3(2) = 6.",
+      "difficulty": "standard",
+      "options": [
+        "y = -3x + 6",
+        "y = 3x + 8",
+        "y = 4x + 6",
+        "y = 3x + 6"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-032",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The points (1, 14) and (4, 8) lie on a line. Which function has this graph?",
+      "correctAnswer": "y = -2x + 16",
+      "explanation": "The output changes -6 over an input change of 3, giving m = -2. From 14 = -2(1) + b, b = 16.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 16",
+        "y = -2x + 16",
+        "y = -2x + 18",
+        "y = -1x + 16"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-033",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Construct the linear rule for the table (0, 6), (2, 10), (5, 16). Which equation works?",
+      "correctAnswer": "y = 2x + 6",
+      "explanation": "Compute both rates: 4/2 = 2 and 6/3 = 2. The row at zero gives b = 6.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 6",
+        "y = -2x + 6",
+        "y = 2x + 8",
+        "y = 3x + 6"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-034",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has slope 0.5 and passes through (4, 8). Which equation fits?",
+      "correctAnswer": "y = 0.5x + 6",
+      "explanation": "Substitute the point: 8 = 0.5(4) + b. Subtract 2 to find b = 6. Check by replacing x with 4.",
+      "difficulty": "standard",
+      "options": [
+        "y = -0.5x + 6",
+        "y = 0.5x + 8",
+        "y = 1.5x + 6",
+        "y = 0.5x + 6"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-035",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A tank drains at a constant rate. At t = 3 minutes it holds 18 liters; at t = 7 it holds 10 liters. With x = minutes and y = liters, which rule models times 0 through 7?",
+      "correctAnswer": "y = -2x + 24",
+      "explanation": "The rate is (10 - 18)/(7 - 3) = -2. Working back 3 minutes adds 6 liters, giving 24 initially.",
+      "difficulty": "standard",
+      "options": [
+        "y = -2x + 24",
+        "y = 2x + 24",
+        "y = -2x + 26",
+        "y = -1x + 24"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-036",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A table gives (0, 2), (2, 6), (3, 9). A student wants one linear rule for all rows. What should they conclude?",
+      "correctAnswer": "No linear rule fits all rows; the rates are 2 and 3.",
+      "explanation": "The first interval rises 4 over 2; the second rises 3 over 1. Because these rates differ, the requested single linear model is impossible.",
+      "difficulty": "challenge",
+      "options": [
+        "Use the first two rows and ignore the third.",
+        "Use y = 2x plus the first output; every row will fit.",
+        "No linear rule fits all rows; the rates are 2 and 3.",
+        "Any increasing table has a linear rule."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-037",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function passes through (-2, -4) and (4, 14). After constructing its rule, what output does it predict at x = 6?",
+      "correctAnswer": "20",
+      "explanation": "Slope = 18/6 = 3. From the first point, b = -4 - 3(-2) = 2. Then y = 3(6) + 2 = 20.",
+      "difficulty": "challenge",
+      "options": [
+        "19",
+        "21",
+        "23",
+        "20"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-038",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rectangle has fixed length 5 cm and variable width x cm. Let y be its perimeter in cm. Which linear function models y for x > 0?",
+      "correctAnswer": "y = 2x + 10",
+      "explanation": "Perimeter counts two lengths and two widths: y = 2x + 2(5) = 2x + 10. Area would be a different quantity.",
+      "difficulty": "challenge",
+      "options": [
+        "y = -2x + 10",
+        "y = 2x + 10",
+        "y = 2x + 12",
+        "y = 3x + 10"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-039",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has rate 2 and contains (2, 9). Sam writes y = 2(x + 5). Which correction is justified?",
+      "correctAnswer": "Use y = 2x + 5; Sam multiplied the initial value by 2.",
+      "explanation": "Compute b = 9 - 2(2) = 5. Sam's rule has intercept 10, so it does not fit the given point.",
+      "difficulty": "challenge",
+      "options": [
+        "Keep Sam's rule; parentheses never change an equation.",
+        "Use y = 2x + 5; Sam multiplied the initial value by 2.",
+        "Use y = 5x + 2; exchange the rate and initial value.",
+        "Use y = 2x; the point's output is irrelevant."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-040",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A taxi charges a fixed fee per ride plus a constant amount per mile. A 2-mile ride costs $8; a 5-mile ride costs $17. What is the total cost of TWO separate 7-mile rides, each with its own fixed fee?",
+      "correctAnswer": "46",
+      "explanation": "The per-mile rate is 9/3 = 3 and the fee is 8 - 3(2) = 2. Each 7-mile ride costs 3(7) + 2 = 23; two separate rides cost 46, with the fee paid twice.",
+      "difficulty": "challenge",
+      "options": [
+        "46",
+        "45",
+        "47",
+        "49"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-041",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A table gives (0, 3), (2, 7), (3, 10). A student wants one linear rule for all rows. What should they conclude?",
+      "correctAnswer": "No linear rule fits all rows; the rates are 2 and 3.",
+      "explanation": "The first interval rises 4 over 2; the second rises 3 over 1. Because these rates differ, the requested single linear model is impossible.",
+      "difficulty": "challenge",
+      "options": [
+        "Use the first two rows and ignore the third.",
+        "Use y = 2x plus the first output; every row will fit.",
+        "No linear rule fits all rows; the rates are 2 and 3.",
+        "Any increasing table has a linear rule."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-042",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function passes through (-2, -3) and (4, 15). After constructing its rule, what output does it predict at x = 6?",
+      "correctAnswer": "21",
+      "explanation": "Slope = 18/6 = 3. From the first point, b = -3 - 3(-2) = 3. Then y = 3(6) + 3 = 21.",
+      "difficulty": "challenge",
+      "options": [
+        "20",
+        "22",
+        "24",
+        "21"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-043",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rectangle has fixed length 6 cm and variable width x cm. Let y be its perimeter in cm. Which linear function models y for x > 0?",
+      "correctAnswer": "y = 2x + 12",
+      "explanation": "Perimeter counts two lengths and two widths: y = 2x + 2(6) = 2x + 12. Area would be a different quantity.",
+      "difficulty": "challenge",
+      "options": [
+        "y = -2x + 12",
+        "y = 2x + 14",
+        "y = 2x + 12",
+        "y = 3x + 12"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-044",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has rate 3 and contains (2, 11). Sam writes y = 3(x + 5). Which correction is justified?",
+      "correctAnswer": "Use y = 3x + 5; Sam multiplied the initial value by 3.",
+      "explanation": "Compute b = 11 - 3(2) = 5. Sam's rule has intercept 15, so it does not fit the given point.",
+      "difficulty": "challenge",
+      "options": [
+        "Keep Sam's rule; parentheses never change an equation.",
+        "Use y = 3x + 5; Sam multiplied the initial value by 3.",
+        "Use y = 5x + 3; exchange the rate and initial value.",
+        "Use y = 3x; the point's output is irrelevant."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-045",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A taxi charges a fixed fee per ride plus a constant amount per mile. A 2-mile ride costs $9; a 5-mile ride costs $18. What is the total cost of TWO separate 7-mile rides, each with its own fixed fee?",
+      "correctAnswer": "48",
+      "explanation": "The per-mile rate is 9/3 = 3 and the fee is 9 - 3(2) = 3. Each 7-mile ride costs 3(7) + 3 = 24; two separate rides cost 48, with the fee paid twice.",
+      "difficulty": "challenge",
+      "options": [
+        "47",
+        "49",
+        "51",
+        "48"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-046",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A table gives (0, 4), (2, 8), (3, 11). A student wants one linear rule for all rows. What should they conclude?",
+      "correctAnswer": "No linear rule fits all rows; the rates are 2 and 3.",
+      "explanation": "The first interval rises 4 over 2; the second rises 3 over 1. Because these rates differ, the requested single linear model is impossible.",
+      "difficulty": "challenge",
+      "options": [
+        "No linear rule fits all rows; the rates are 2 and 3.",
+        "Use the first two rows and ignore the third.",
+        "Use y = 2x plus the first output; every row will fit.",
+        "Any increasing table has a linear rule."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-047",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function passes through (-2, -2) and (4, 16). After constructing its rule, what output does it predict at x = 6?",
+      "correctAnswer": "22",
+      "explanation": "Slope = 18/6 = 3. From the first point, b = -2 - 3(-2) = 4. Then y = 3(6) + 4 = 22.",
+      "difficulty": "challenge",
+      "options": [
+        "21",
+        "23",
+        "25",
+        "22"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-048",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A rectangle has fixed length 7 cm and variable width x cm. Let y be its perimeter in cm. Which linear function models y for x > 0?",
+      "correctAnswer": "y = 2x + 14",
+      "explanation": "Perimeter counts two lengths and two widths: y = 2x + 2(7) = 2x + 14. Area would be a different quantity.",
+      "difficulty": "challenge",
+      "options": [
+        "y = -2x + 14",
+        "y = 2x + 16",
+        "y = 2x + 14",
+        "y = 3x + 14"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-049",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A linear function has rate 4 and contains (2, 13). Sam writes y = 4(x + 5). Which correction is justified?",
+      "correctAnswer": "Use y = 4x + 5; Sam multiplied the initial value by 4.",
+      "explanation": "Compute b = 13 - 4(2) = 5. Sam's rule has intercept 20, so it does not fit the given point.",
+      "difficulty": "challenge",
+      "options": [
+        "Keep Sam's rule; parentheses never change an equation.",
+        "Use y = 4x + 5; Sam multiplied the initial value by 4.",
+        "Use y = 5x + 4; exchange the rate and initial value.",
+        "Use y = 4x; the point's output is irrelevant."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-construct-linear-functions-core-050",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A taxi charges a fixed fee per ride plus a constant amount per mile. A 2-mile ride costs $10; a 5-mile ride costs $19. What is the total cost of TWO separate 7-mile rides, each with its own fixed fee?",
+      "correctAnswer": "50",
+      "explanation": "The per-mile rate is 9/3 = 3 and the fee is 10 - 3(2) = 4. Each 7-mile ride costs 3(7) + 4 = 25; two separate rides cost 50, with the fee paid twice.",
+      "difficulty": "challenge",
+      "options": [
+        "50",
+        "49",
+        "51",
+        "53"
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    }
+  ]
+}

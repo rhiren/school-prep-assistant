@@ -1,0 +1,409 @@
+{
+  "testId": "course3-linear-nonlinear-functions-review",
+  "conceptId": "concept-linear-nonlinear-functions",
+  "type": "review",
+  "title": "Linear and Nonlinear Functions Review Test",
+  "description": "Distinguish constant rates from changing rates using equations, tables, and situations.",
+  "questions": [
+    {
+      "id": "course3-linear-nonlinear-functions-review-001",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For all real x, a function has rule y = 8x + 5. How should it be classified?",
+      "correctAnswer": "Linear; its rate of change is constant.",
+      "explanation": "Increasing x by 1 always adds 8 to y. A nonzero starting value does not prevent linearity.",
+      "difficulty": "scaffold",
+      "options": [
+        "Nonlinear; its starting value is not zero.",
+        "Linear; its rate of change is constant.",
+        "Not a function; outputs can repeat.",
+        "Nonlinear; x is a variable."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-002",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A function table lists (0, 8), (1, 11), (2, 14). Could these points lie on one straight line?",
+      "correctAnswer": "Yes; the output rises 3 for each input increase of 1.",
+      "explanation": "The two adjacent rates are both 3. The listed points are consistent with a line; a finite table alone does not specify every unlisted value.",
+      "difficulty": "scaffold",
+      "options": [
+        "No; none of the outputs is zero.",
+        "Yes; any three points lie on one line.",
+        "No; all outputs must be equal.",
+        "Yes; the output rises 3 for each input increase of 1."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-003",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For every real x, y = x^2 + 8. Why is this function nonlinear?",
+      "correctAnswer": "Equal input steps do not give equal output changes.",
+      "explanation": "At x = 0, 1, 2 the outputs are 8, 9, 12. The changes are 1 and 3, not equal.",
+      "difficulty": "scaffold",
+      "options": [
+        "Equal input steps do not give equal output changes.",
+        "It has one output for each input.",
+        "It contains a constant term.",
+        "Its outputs must always decrease."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-004",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A graph is the entire horizontal line y = 8. Is it a linear function of x?",
+      "correctAnswer": "Yes; its constant rate is zero.",
+      "explanation": "Every x has output 8. The change in output is zero over every nonzero input interval, so y = 0x + 8.",
+      "difficulty": "scaffold",
+      "options": [
+        "No; a linear function must increase.",
+        "No; repeated outputs break the function rule.",
+        "Yes; its constant rate is zero.",
+        "Yes; its rate equals its height."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-005",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A square has side length s centimeters and area A = s^2. Its side changes from 8 to 9 to 10. Is area a linear function of side length?",
+      "correctAnswer": "No; successive one-centimeter steps add different areas.",
+      "explanation": "The area increases by 17, then 19 square centimeters. Increasing does not mean constant rate.",
+      "difficulty": "scaffold",
+      "options": [
+        "Yes; the area always increases.",
+        "Yes; both quantities are measured with numbers.",
+        "No; area is not a function at all.",
+        "No; successive one-centimeter steps add different areas."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-006",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For all real x, a function has rule y = 9x + 5. How should it be classified?",
+      "correctAnswer": "Linear; its rate of change is constant.",
+      "explanation": "Increasing x by 1 always adds 9 to y. A nonzero starting value does not prevent linearity.",
+      "difficulty": "scaffold",
+      "options": [
+        "Nonlinear; its starting value is not zero.",
+        "Linear; its rate of change is constant.",
+        "Not a function; outputs can repeat.",
+        "Nonlinear; x is a variable."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-007",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A function table lists (0, 9), (1, 12), (2, 15). Could these points lie on one straight line?",
+      "correctAnswer": "Yes; the output rises 3 for each input increase of 1.",
+      "explanation": "The two adjacent rates are both 3. The listed points are consistent with a line; a finite table alone does not specify every unlisted value.",
+      "difficulty": "scaffold",
+      "options": [
+        "Yes; the output rises 3 for each input increase of 1.",
+        "No; none of the outputs is zero.",
+        "Yes; any three points lie on one line.",
+        "No; all outputs must be equal."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-008",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For every real x, y = x^2 + 9. Why is this function nonlinear?",
+      "correctAnswer": "Equal input steps do not give equal output changes.",
+      "explanation": "At x = 0, 1, 2 the outputs are 9, 10, 13. The changes are 1 and 3, not equal.",
+      "difficulty": "scaffold",
+      "options": [
+        "It has one output for each input.",
+        "It contains a constant term.",
+        "Equal input steps do not give equal output changes.",
+        "Its outputs must always decrease."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-009",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A table gives (0, 8), (2, 14), (5, 23). The output changes are 6 and 9. Are these points consistent with a linear function?",
+      "correctAnswer": "Yes; dividing by input changes gives 3 in both intervals.",
+      "explanation": "The input steps differ: 2 then 3. Compare 6/2 and 9/3, both 3, rather than comparing the raw rises.",
+      "difficulty": "standard",
+      "options": [
+        "No; unequal output changes always mean nonlinear.",
+        "Yes; the rate is 6 in both intervals.",
+        "No; inputs must increase by 1.",
+        "Yes; dividing by input changes gives 3 in both intervals."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-010",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A table lists (0, 8), (2, 12), (5, 16). Why can no linear function fit all three rows?",
+      "correctAnswer": "The adjacent rates are 2 and 4/3, which differ.",
+      "explanation": "The equal output jumps occur over different input intervals. One unequal pair of rates rules out a single line through all rows.",
+      "difficulty": "standard",
+      "options": [
+        "The outputs rise by 4 each time, so the rate is constant.",
+        "All outputs are positive, so it cannot be linear.",
+        "The adjacent rates are 2 and 4/3, which differ.",
+        "There are only three rows, so no conclusion is possible."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-011",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For all real x, y = 8(x + 2). A student calls it nonlinear because x is inside parentheses. Which correction is valid?",
+      "correctAnswer": "It expands to y = 8x + 16, so it is linear.",
+      "explanation": "Distribute 8 across both terms. The expression has constant rate 8 and initial value 16.",
+      "difficulty": "standard",
+      "options": [
+        "Parentheses always make a function nonlinear.",
+        "It expands to y = 8x + 16, so it is linear.",
+        "It expands to y = x^2, so it is nonlinear.",
+        "A function is linear only when its starting value is zero."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-012",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A tank starts with 38 liters and loses 2 liters each minute until empty. Is its volume a linear function of time on that interval?",
+      "correctAnswer": "Yes; the constant rate is -2 liters per minute.",
+      "explanation": "V = 38 - 2t on the stated interval. A negative constant rate is still constant; extending the rule past empty would not model the tank.",
+      "difficulty": "standard",
+      "options": [
+        "Yes; the constant rate is -2 liters per minute.",
+        "No; decreasing functions cannot be linear.",
+        "No; liters and minutes are different units.",
+        "Yes; the rate is the initial volume."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-013",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A population starts at 8 and doubles each day: 8, 16, 32, 64. Why is this not linear growth?",
+      "correctAnswer": "A constant multiplier produces different additive changes.",
+      "explanation": "Daily increases are 8, 16, and 32. A constant ratio is not a constant rate of additive change.",
+      "difficulty": "standard",
+      "options": [
+        "Any predictable pattern is linear.",
+        "Doubling means a constant additive rate of 2.",
+        "A constant multiplier produces different additive changes.",
+        "The initial population is too small to be linear."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-014",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A table gives (0, 9), (2, 15), (5, 24). The output changes are 6 and 9. Are these points consistent with a linear function?",
+      "correctAnswer": "Yes; dividing by input changes gives 3 in both intervals.",
+      "explanation": "The input steps differ: 2 then 3. Compare 6/2 and 9/3, both 3, rather than comparing the raw rises.",
+      "difficulty": "standard",
+      "options": [
+        "Yes; dividing by input changes gives 3 in both intervals.",
+        "No; unequal output changes always mean nonlinear.",
+        "Yes; the rate is 6 in both intervals.",
+        "No; inputs must increase by 1."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-015",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A table lists (0, 9), (2, 13), (5, 17). Why can no linear function fit all three rows?",
+      "correctAnswer": "The adjacent rates are 2 and 4/3, which differ.",
+      "explanation": "The equal output jumps occur over different input intervals. One unequal pair of rates rules out a single line through all rows.",
+      "difficulty": "standard",
+      "options": [
+        "The outputs rise by 4 each time, so the rate is constant.",
+        "The adjacent rates are 2 and 4/3, which differ.",
+        "All outputs are positive, so it cannot be linear.",
+        "There are only three rows, so no conclusion is possible."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-016",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For all real x, y = 9(x + 2). A student calls it nonlinear because x is inside parentheses. Which correction is valid?",
+      "correctAnswer": "It expands to y = 9x + 18, so it is linear.",
+      "explanation": "Distribute 9 across both terms. The expression has constant rate 9 and initial value 18.",
+      "difficulty": "standard",
+      "options": [
+        "Parentheses always make a function nonlinear.",
+        "It expands to y = x^2, so it is nonlinear.",
+        "A function is linear only when its starting value is zero.",
+        "It expands to y = 9x + 18, so it is linear."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-017",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A tank starts with 39 liters and loses 2 liters each minute until empty. Is its volume a linear function of time on that interval?",
+      "correctAnswer": "Yes; the constant rate is -2 liters per minute.",
+      "explanation": "V = 39 - 2t on the stated interval. A negative constant rate is still constant; extending the rule past empty would not model the tank.",
+      "difficulty": "standard",
+      "options": [
+        "Yes; the constant rate is -2 liters per minute.",
+        "No; decreasing functions cannot be linear.",
+        "No; liters and minutes are different units.",
+        "Yes; the rate is the initial volume."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-018",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A population starts at 9 and doubles each day: 9, 18, 36, 72. Why is this not linear growth?",
+      "correctAnswer": "A constant multiplier produces different additive changes.",
+      "explanation": "Daily increases are 9, 18, and 36. A constant ratio is not a constant rate of additive change.",
+      "difficulty": "standard",
+      "options": [
+        "Any predictable pattern is linear.",
+        "Doubling means a constant additive rate of 2.",
+        "A constant multiplier produces different additive changes.",
+        "The initial population is too small to be linear."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-019",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A table gives (0, 10), (2, 16), (5, 25). The output changes are 6 and 9. Are these points consistent with a linear function?",
+      "correctAnswer": "Yes; dividing by input changes gives 3 in both intervals.",
+      "explanation": "The input steps differ: 2 then 3. Compare 6/2 and 9/3, both 3, rather than comparing the raw rises.",
+      "difficulty": "standard",
+      "options": [
+        "No; unequal output changes always mean nonlinear.",
+        "Yes; the rate is 6 in both intervals.",
+        "No; inputs must increase by 1.",
+        "Yes; dividing by input changes gives 3 in both intervals."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-linear-nonlinear-functions-review-020",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A table lists (0, 10), (2, 14), (5, 18). Why can no linear function fit all three rows?",
+      "correctAnswer": "The adjacent rates are 2 and 4/3, which differ.",
+      "explanation": "The equal output jumps occur over different input intervals. One unequal pair of rates rules out a single line through all rows.",
+      "difficulty": "standard",
+      "options": [
+        "The outputs rise by 4 each time, so the rate is constant.",
+        "The adjacent rates are 2 and 4/3, which differ.",
+        "All outputs are positive, so it cannot be linear.",
+        "There are only three rows, so no conclusion is possible."
+      ],
+      "skillTags": [
+        "functions",
+        "linear-models",
+        "reasoning"
+      ]
+    }
+  ]
+}

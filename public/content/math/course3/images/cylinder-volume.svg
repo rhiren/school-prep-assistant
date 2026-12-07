@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 390" role="img" aria-labelledby="title desc">
+<title id="title">Cylinder radius, diameter, and height</title><desc id="desc">Radius runs from center to rim. Diameter crosses the whole base. Height runs vertically between the circular bases. Volume is pi times radius squared times height.</desc>
+<rect width="560" height="390" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="18" fill="#263b40">
+<path d="M130 100V290A120 40 0 0 0 370 290V100" fill="#e5f3f3" stroke="#086878" stroke-width="2"/>
+<ellipse cx="250" cy="100" rx="120" ry="40" fill="#f2fafa" stroke="#086878" stroke-width="2"/>
+<path d="M130 290A120 40 0 0 1 370 290" fill="none" stroke="#086878" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="250" cy="100" r="4" fill="#a32959"/>
+<path d="M250 100H370" stroke="#a32959" stroke-width="3"/>
+<text x="310" y="88" text-anchor="middle" fill="#a32959">radius r</text>
+<path d="M130 45H370M130 40V50M370 40V50" stroke="#263b40"/>
+<text x="250" y="28" text-anchor="middle">diameter = 2r</text>
+<path d="M400 100V290M394 100H406M394 290H406" stroke="#263b40"/>
+<text x="416" y="200">height h</text>
+<text x="250" y="210" text-anchor="middle">Base area = pi r^2</text>
+<text x="280" y="370" text-anchor="middle" font-weight="bold">Volume = base area times height = pi r^2 h</text>
+</g></svg>

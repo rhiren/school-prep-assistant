@@ -1,0 +1,409 @@
+{
+  "testId": "course3-volume-cylinders-review",
+  "conceptId": "concept-volume-cylinders",
+  "type": "review",
+  "title": "Volume of Cylinders Review Test",
+  "description": "Apply the concept, check units and assumptions, and explain the reasoning.",
+  "questions": [
+    {
+      "id": "course3-volume-cylinders-review-001",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has radius 8 cm and height 3 cm. Give its exact volume in cubic centimeters, using pi.",
+      "correctAnswer": "192 pi",
+      "explanation": "V = pi r^2 h = pi(8)^2(3) = 192 pi cubic centimeters.",
+      "difficulty": "scaffold",
+      "options": [
+        "194 pi",
+        "384 pi",
+        "193 pi",
+        "192 pi"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-002",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder is 8 cm tall with circular base radius 4 cm. Which expression gives its volume?",
+      "correctAnswer": "pi * 4^2 * 8",
+      "explanation": "Volume is base area times height. The circular base area is pi times radius squared; circumference is not base area.",
+      "difficulty": "scaffold",
+      "options": [
+        "2 * pi * 4 * 8",
+        "pi * 4 * 8",
+        "pi * 4^2 * 8",
+        "pi * 8^2 * 4"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-003",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has diameter 16 meters. What radius, in meters, belongs in V = pi r^2 h?",
+      "correctAnswer": "8",
+      "explanation": "The radius is half the diameter: 16/2 = 8.",
+      "difficulty": "scaffold",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "11"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-004",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylindrical box has radius 8 cm and height 5 cm. Which units should describe its volume?",
+      "correctAnswer": "Cubic centimeters.",
+      "explanation": "Base area has square units. Multiplying by height adds a third length factor, giving cubic units.",
+      "difficulty": "scaffold",
+      "options": [
+        "Cubic centimeters.",
+        "Square centimeters.",
+        "Centimeters.",
+        "Centimeters per second."
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-005",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has base area 40 square meters and height 4 meters. What is its volume in cubic meters?",
+      "correctAnswer": "160",
+      "explanation": "Multiply the already-given base area by height: 40 * 4 = 160. Do not multiply by pi again.",
+      "difficulty": "scaffold",
+      "options": [
+        "159",
+        "160",
+        "161",
+        "163"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-006",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has radius 9 cm and height 3 cm. Give its exact volume in cubic centimeters, using pi.",
+      "correctAnswer": "243 pi",
+      "explanation": "V = pi r^2 h = pi(9)^2(3) = 243 pi cubic centimeters.",
+      "difficulty": "scaffold",
+      "options": [
+        "245 pi",
+        "486 pi",
+        "244 pi",
+        "243 pi"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-007",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder is 9 cm tall with circular base radius 4 cm. Which expression gives its volume?",
+      "correctAnswer": "pi * 4^2 * 9",
+      "explanation": "Volume is base area times height. The circular base area is pi times radius squared; circumference is not base area.",
+      "difficulty": "scaffold",
+      "options": [
+        "2 * pi * 4 * 9",
+        "pi * 4 * 9",
+        "pi * 4^2 * 9",
+        "pi * 9^2 * 4"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-008",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has diameter 18 meters. What radius, in meters, belongs in V = pi r^2 h?",
+      "correctAnswer": "9",
+      "explanation": "The radius is half the diameter: 18/2 = 9.",
+      "difficulty": "scaffold",
+      "options": [
+        "9",
+        "8",
+        "10",
+        "12"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-009",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A can has diameter 16 cm and height 5 cm. What is its exact volume in cubic centimeters, using pi?",
+      "correctAnswer": "320 pi",
+      "explanation": "First find radius 8 cm. Then V = pi(8)^2(5) = 320 pi cubic centimeters.",
+      "difficulty": "standard",
+      "options": [
+        "322 pi",
+        "640 pi",
+        "320 pi",
+        "321 pi"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-010",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has radius 2 cm and height 8 cm. Use pi = 3.14. What is its volume in cubic centimeters?",
+      "correctAnswer": "100.48",
+      "explanation": "V = 3.14 * 2^2 * 8 = 100.48 cubic centimeters. Square 2 before multiplying.",
+      "difficulty": "standard",
+      "options": [
+        "99.48",
+        "100.48",
+        "101.48",
+        "103.48"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-011",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has volume 72 pi cubic cm and radius 3 cm. What is its height in cm?",
+      "correctAnswer": "8",
+      "explanation": "From 72 pi = pi * 9 * h, cancel pi and divide by 9 to get h = 8.",
+      "difficulty": "standard",
+      "options": [
+        "8",
+        "7",
+        "9",
+        "11"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-012",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has volume 320 pi cubic cm and height 5 cm. What is its positive radius in cm?",
+      "correctAnswer": "8",
+      "explanation": "Divide by 5 pi to find r^2 = 64. The positive square root is 8; a physical radius is positive.",
+      "difficulty": "standard",
+      "options": [
+        "7",
+        "9",
+        "11",
+        "8"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-013",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A vertical cylindrical tank has radius 8 meters and total height 8 meters. Water fills it to depth 3 meters. What is the water volume in cubic meters, using pi?",
+      "correctAnswer": "192 pi",
+      "explanation": "Use the water depth, not the full tank height: V = pi(8)^2(3) = 192 pi.",
+      "difficulty": "standard",
+      "options": [
+        "192 pi",
+        "194 pi",
+        "384 pi",
+        "193 pi"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-014",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A can has diameter 18 cm and height 5 cm. What is its exact volume in cubic centimeters, using pi?",
+      "correctAnswer": "405 pi",
+      "explanation": "First find radius 9 cm. Then V = pi(9)^2(5) = 405 pi cubic centimeters.",
+      "difficulty": "standard",
+      "options": [
+        "407 pi",
+        "810 pi",
+        "405 pi",
+        "406 pi"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-015",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has radius 2 cm and height 9 cm. Use pi = 3.14. What is its volume in cubic centimeters?",
+      "correctAnswer": "113.04",
+      "explanation": "V = 3.14 * 2^2 * 9 = 113.04 cubic centimeters. Square 2 before multiplying.",
+      "difficulty": "standard",
+      "options": [
+        "112.04",
+        "113.04",
+        "114.04",
+        "116.04"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-016",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has volume 81 pi cubic cm and radius 3 cm. What is its height in cm?",
+      "correctAnswer": "9",
+      "explanation": "From 81 pi = pi * 9 * h, cancel pi and divide by 9 to get h = 9.",
+      "difficulty": "standard",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "9"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-017",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has volume 405 pi cubic cm and height 5 cm. What is its positive radius in cm?",
+      "correctAnswer": "9",
+      "explanation": "Divide by 5 pi to find r^2 = 81. The positive square root is 9; a physical radius is positive.",
+      "difficulty": "standard",
+      "options": [
+        "8",
+        "10",
+        "9",
+        "12"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-018",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A vertical cylindrical tank has radius 9 meters and total height 8 meters. Water fills it to depth 3 meters. What is the water volume in cubic meters, using pi?",
+      "correctAnswer": "243 pi",
+      "explanation": "Use the water depth, not the full tank height: V = pi(9)^2(3) = 243 pi.",
+      "difficulty": "standard",
+      "options": [
+        "245 pi",
+        "243 pi",
+        "486 pi",
+        "244 pi"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-019",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A can has diameter 20 cm and height 5 cm. What is its exact volume in cubic centimeters, using pi?",
+      "correctAnswer": "500 pi",
+      "explanation": "First find radius 10 cm. Then V = pi(10)^2(5) = 500 pi cubic centimeters.",
+      "difficulty": "standard",
+      "options": [
+        "500 pi",
+        "502 pi",
+        "1000 pi",
+        "501 pi"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "course3-volume-cylinders-review-020",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cylinder has radius 2 cm and height 10 cm. Use pi = 3.14. What is its volume in cubic centimeters?",
+      "correctAnswer": "125.6",
+      "explanation": "V = 3.14 * 2^2 * 10 = 125.60 cubic centimeters. Square 2 before multiplying.",
+      "difficulty": "standard",
+      "options": [
+        "124.6",
+        "126.6",
+        "128.6",
+        "125.6"
+      ],
+      "skillTags": [
+        "geometry",
+        "volume",
+        "reasoning"
+      ]
+    }
+  ]
+}
