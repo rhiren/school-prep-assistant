@@ -2,11 +2,19 @@ rules_version = '2';
 
 service cloud.firestore {
   match /databases/{database}/documents {
+    function deleted(studentId) {
+      return exists(/databases/$(database)/documents/sync/student_roster)
+        && studentId in get(/databases/$(database)/documents/sync/student_roster).data.get('deletedStudentIds', []);
+    }
     // Current no-auth architecture stores only per-student sync documents in Firestore.
     // Allow those specific documents for any generated studentId so profiles and progress
     // can sync across devices without hardcoded student ids.
     match /sync/{documentId} {
-      allow read, write: if documentId == "student_roster";
+      allow read: if documentId == "student_roster";
+      // Tombstones may only grow; an old browser cannot erase deletion history.
+      allow create: if documentId == "student_roster";
+      allow update: if documentId == "student_roster"
+        && request.resource.data.get('deletedStudentIds', []).hasAll(resource.data.get('deletedStudentIds', []));
     }
 
     match /sync_diagnostics/{deviceId} {
@@ -14,11 +22,13 @@ service cloud.firestore {
     }
 
     match /students/{studentId}/progress/{documentId} {
-      allow read, write: if documentId == "current";
+      allow read, delete: if documentId == "current";
+      allow create, update: if documentId == "current" && !deleted(studentId);
     }
 
     match /students/{studentId}/profile/{documentId} {
-      allow read, write: if documentId == "current";
+      allow read, delete: if documentId == "current";
+      allow create, update: if documentId == "current" && !deleted(studentId);
     }
 
     match /{document=**} {

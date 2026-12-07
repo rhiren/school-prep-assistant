@@ -574,6 +574,11 @@ When changing student switching or startup hydration behavior, preserve the
 expectation that cloud progress hydration should complete before the learner
 experience implies that no resumable work exists for the active student.
 
+Preserve per-record sync merges, atomic local session updates, server read-back
+confirmation, durable retry intent, and deletion tombstones. Sync timestamps
+must remain distinct from learning activity timestamps. See
+`docs/progress_sync.md` for compatibility and release requirements.
+
 ---
 
 ### 8. Preserve GitHub Pages deployment assumptions

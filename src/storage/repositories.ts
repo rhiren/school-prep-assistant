@@ -1,6 +1,7 @@
 import type { ProgressRecord, StudentProfile, TestAttempt, TestSession } from "../domain/models";
 import type { StorageService } from "./storageService";
 import type { StudentProfileService } from "../services/contracts";
+import { mergeSession } from "../services/progressMerge";
 
 export const STORE_NAMES = {
   sessions: "sessions",
@@ -39,10 +40,10 @@ export class SessionRepository {
   }
 
   async save(session: TestSession): Promise<void> {
-    await this.store.set(
+    await this.store.update<TestSession>(
       STORE_NAMES.sessions,
       getStudentScopedKey(session.studentId, session.id),
-      session,
+      current => mergeSession(current, session),
     );
   }
 }

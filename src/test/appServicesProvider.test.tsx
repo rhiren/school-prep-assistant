@@ -81,6 +81,8 @@ describe("AppServicesProvider", () => {
       dataTransferService: {} as AppServices["dataTransferService"],
       studentProfileService,
       progressSyncManager: {
+        dispose: vi.fn(),
+        syncNow: vi.fn(async () => undefined),
         getStatus: () => "synced",
         subscribe: () => () => undefined,
         initialize: vi.fn(

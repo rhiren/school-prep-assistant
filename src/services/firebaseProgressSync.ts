@@ -4,9 +4,11 @@ import {
   deleteDoc,
   doc,
   getDoc,
+  getDocFromServer,
   getDocs,
   serverTimestamp,
   setDoc,
+  runTransaction,
   type Firestore,
 } from "firebase/firestore";
 import type {
@@ -22,6 +24,9 @@ import {
   validateProgressSnapshot,
 } from "./dataTransferService";
 import type { StudentProfile } from "../domain/models";
+import { mergeProgressSnapshots } from "./progressMerge";
+import { decodeProgress, encodeProgress } from "./syncCodec";
+import type { StorageService } from "../storage/storageService";
 import { db } from "./firebase";
 import { normalizeStudentProfile } from "./studentProfileService";
 import {
@@ -32,7 +37,7 @@ import {
 const LEGACY_PROGRESS_SYNC_USER_ID = "daughter-1";
 const STUDENT_ROSTER_SYNC_PATH = ["sync", "student_roster"] as const;
 
-export type ProgressSyncStatus = "offline" | "syncing" | "synced";
+export type ProgressSyncStatus = "offline" | "pending" | "error" | "syncing" | "synced";
 
 export interface CloudProgressDocument {
   appVersion: string;
@@ -65,6 +70,7 @@ export interface ProgressSyncClient {
 }
 
 export interface StudentProfileSyncClient {
+  getDeletedStudentIds?(): Promise<string[]>;
   isReady(): boolean;
   listProfilesFromCloud(): Promise<StudentProfile[]>;
   saveProfileToCloud(profile: StudentProfile): Promise<void>;
@@ -132,6 +138,13 @@ function isCloudProgressDocument(value: unknown): value is CloudProgressDocument
 }
 
 function parseCloudProgressDocument(value: unknown): CloudProgressDocument | null {
+  const encoded = value as { encoding?: string; payload?: string; snapshot?: unknown; appVersion?: string; lastModified?: string; syncedAt?: string } | null;
+  if (encoded?.encoding === "gzip-base64-v1" && typeof encoded.payload === "string") {
+    let snapshot = decodeProgress(encoded.payload);
+    // Older app versions may append a legacy snapshot. Preserve its unique work too.
+    if (encoded.snapshot) snapshot = mergeProgressSnapshots(snapshot, validateProgressSnapshot(encoded.snapshot), snapshot.student!.studentId);
+    return { appVersion: encoded.appVersion ?? snapshot.appVersion, lastModified: getProgressSnapshotLastModified(snapshot), syncedAt: encoded.syncedAt ?? snapshot.exportedAt, snapshot };
+  }
   if (!isCloudProgressDocument(value)) {
     return null;
   }
@@ -173,6 +186,7 @@ function isCloudStudentProfileDocument(value: unknown): value is CloudStudentPro
 }
 
 function parseCloudStudentProfileDocument(value: unknown): StudentProfile | null {
+  if (value && typeof value === "object" && "deletedAt" in value) return null;
   if (!isCloudStudentProfileDocument(value)) {
     return null;
   }
@@ -305,18 +319,21 @@ export class FirestoreProgressSyncClient implements ProgressSyncClient {
       attemptCount: snapshot.data.attempts.length,
       progressCount: snapshot.data.progress.length,
     });
-    await setDoc(
-      documentRef,
-      {
-        appVersion: snapshot.appVersion,
-        debugCliWrite: deleteField(),
-        lastModified: getProgressSnapshotLastModified(snapshot),
-        syncedAt: new Date().toISOString(),
-        snapshot,
+    await runTransaction(this.firestore, async transaction => {
+      const roster = await transaction.get(doc(this.firestore!, ...STUDENT_ROSTER_SYNC_PATH));
+      if ((roster.data()?.deletedStudentIds ?? []).includes(studentId)) throw new Error("This profile was deleted. Its local work is preserved; select another profile.");
+      const current = await transaction.get(documentRef);
+      const cloud = current.exists() ? parseCloudProgressDocument(current.data()) : null;
+      if (current.exists() && !cloud) throw new Error("Cloud progress could not be read safely. Local work is preserved.");
+      const merged = cloud ? mergeProgressSnapshots(snapshot, cloud.snapshot, studentId) : snapshot;
+      mergeProgressSnapshots(merged, merged, studentId);
+      transaction.set(documentRef, {
+        appVersion: merged.appVersion, debugCliWrite: deleteField(),
+        lastModified: getProgressSnapshotLastModified(merged), syncedAt: new Date().toISOString(),
+        snapshot: deleteField(), encoding: "gzip-base64-v1", payload: encodeProgress(merged),
         serverUpdatedAt: serverTimestamp(),
-      },
-      { merge: true },
-    );
+      }, { merge: true });
+    });
     recordProgressSyncInfo("Firestore progress write succeeded.", {
       studentId,
       lastModified: getProgressSnapshotLastModified(snapshot),
@@ -330,11 +347,13 @@ export class FirestoreProgressSyncClient implements ProgressSyncClient {
 
     const documentRef = doc(this.firestore, "students", studentId, "progress", "current");
     recordProgressSyncInfo("Loading cloud progress document.", { studentId });
-    const snapshot = await getDoc(documentRef);
+    const snapshot = await getDocFromServer(documentRef);
 
     if (snapshot.exists()) {
       recordProgressSyncInfo("Loaded cloud progress document.", { studentId });
-      return parseCloudProgressDocument(snapshot.data());
+      const parsed = parseCloudProgressDocument(snapshot.data());
+      if (!parsed) throw new Error("Cloud progress could not be read safely. Local work is preserved.");
+      return parsed;
     }
 
     if (studentId !== "student-1") {
@@ -342,7 +361,7 @@ export class FirestoreProgressSyncClient implements ProgressSyncClient {
     }
 
     const legacyDocumentRef = doc(this.firestore, "progress", LEGACY_PROGRESS_SYNC_USER_ID);
-    const legacySnapshot = await getDoc(legacyDocumentRef);
+    const legacySnapshot = await getDocFromServer(legacyDocumentRef);
     if (!legacySnapshot.exists()) {
       return null;
     }
@@ -362,14 +381,21 @@ export class FirestoreStudentProfileSyncClient implements StudentProfileSyncClie
     return this.firestore !== null;
   }
 
+  async getDeletedStudentIds(): Promise<string[]> {
+    if (!this.firestore) throw new Error("Firebase sync is not configured.");
+    const roster = await getDocFromServer(doc(this.firestore, ...STUDENT_ROSTER_SYNC_PATH));
+    return (roster.data()?.deletedStudentIds ?? []).filter((id: unknown): id is string => typeof id === "string");
+  }
+
   async listProfilesFromCloud(): Promise<StudentProfile[]> {
     if (!this.firestore) {
       throw new Error("Firebase sync is not configured.");
     }
 
     try {
-      const rosterProfiles = await this.loadProfilesFromRoster();
-      if (rosterProfiles.length > 0) {
+      const deleted = new Set(await this.getDeletedStudentIds());
+      const rosterProfiles = (await this.loadProfilesFromRoster()).filter(profile => !deleted.has(profile.studentId));
+      if (rosterProfiles.length > 0 || deleted.size > 0) {
         return rosterProfiles;
       }
       recordProfileSyncInfo("Cloud student roster is empty. Falling back to legacy discovery.");
@@ -394,16 +420,16 @@ export class FirestoreStudentProfileSyncClient implements StudentProfileSyncClie
       displayName: profile.displayName,
       profileType: profile.profileType ?? "production",
     });
-    await this.saveProfileToRoster(profile);
-    await setDoc(
-      doc(this.firestore, "students", profile.studentId, "profile", "current"),
-      {
-        ...sanitizeProgressSnapshotForCloud(buildCloudStudentProfileDocument(profile)),
-        syncedAt: new Date().toISOString(),
-        serverUpdatedAt: serverTimestamp(),
-      },
-      { merge: true },
-    );
+    await runTransaction(this.firestore, async transaction => {
+      const ref = doc(this.firestore!, ...STUDENT_ROSTER_SYNC_PATH);
+      const roster = await transaction.get(ref);
+      const deletedStudentIds: string[] = roster.data()?.deletedStudentIds ?? [];
+      if (deletedStudentIds.includes(profile.studentId)) return;
+      const profiles = parseCloudStudentRosterDocument(roster.data()).filter(p => p.studentId !== profile.studentId && !deletedStudentIds.includes(p.studentId));
+      const value = sanitizeProgressSnapshotForCloud(buildCloudStudentProfileDocument(profile));
+      transaction.set(ref, { profiles: [...profiles.map(buildCloudStudentProfileDocument), value].map(sanitizeProgressSnapshotForCloud), deletedStudentIds, syncedAt: new Date().toISOString(), serverUpdatedAt: serverTimestamp() }, { merge: true });
+      transaction.set(doc(this.firestore!, "students", profile.studentId, "profile", "current"), { ...value, syncedAt: new Date().toISOString(), serverUpdatedAt: serverTimestamp() }, { merge: true });
+    });
     recordProfileSyncInfo("Cloud student profile sync succeeded.", {
       studentId: profile.studentId,
       displayName: profile.displayName,
@@ -416,11 +442,17 @@ export class FirestoreStudentProfileSyncClient implements StudentProfileSyncClie
     }
 
     recordProfileSyncInfo("Deleting cloud student profile.", { studentId });
-    await this.removeProfileFromRoster(studentId);
-    await Promise.all([
-      deleteDoc(doc(this.firestore, "students", studentId, "profile", "current")),
-      deleteDoc(doc(this.firestore, "students", studentId, "progress", "current")),
-    ]);
+    await runTransaction(this.firestore, async transaction => {
+      const ref = doc(this.firestore!, ...STUDENT_ROSTER_SYNC_PATH);
+      const roster = await transaction.get(ref);
+      const deletedStudentIds = [...new Set<string>([...(roster.data()?.deletedStudentIds ?? []), studentId])];
+      transaction.set(ref, {
+        profiles: parseCloudStudentRosterDocument(roster.data()).filter(p => !deletedStudentIds.includes(p.studentId)).map(p => sanitizeProgressSnapshotForCloud(buildCloudStudentProfileDocument(p))),
+        deletedStudentIds, syncedAt: new Date().toISOString(), serverUpdatedAt: serverTimestamp(),
+      }, { merge: true });
+      transaction.delete(doc(this.firestore!, "students", studentId, "profile", "current"));
+      transaction.delete(doc(this.firestore!, "students", studentId, "progress", "current"));
+    });
     recordProfileSyncInfo("Cloud student profile deleted.", { studentId });
   }
 
@@ -432,7 +464,7 @@ export class FirestoreStudentProfileSyncClient implements StudentProfileSyncClie
     recordProfileSyncInfo("Loading shared student roster.", {
       path: STUDENT_ROSTER_SYNC_PATH.join("/"),
     });
-    const rosterSnapshot = await getDoc(doc(this.firestore, ...STUDENT_ROSTER_SYNC_PATH));
+    const rosterSnapshot = await getDocFromServer(doc(this.firestore, ...STUDENT_ROSTER_SYNC_PATH));
     if (!rosterSnapshot.exists()) {
       recordProfileSyncInfo("Shared student roster not found.", {
         path: STUDENT_ROSTER_SYNC_PATH.join("/"),
@@ -550,16 +582,70 @@ export class FirestoreStudentProfileSyncClient implements StudentProfileSyncClie
   }
 }
 
+export interface ProgressSyncDetails {
+  studentId: string;
+  status: ProgressSyncStatus;
+  pending: boolean;
+  confirmedAt?: string;
+  latestActivityAt?: string;
+  completedTests?: number;
+  answeredQuestions?: number;
+  error?: string;
+}
+
+function stableData(value: unknown): string {
+  if (Array.isArray(value)) return `[${value.map(stableData).join(",")}]`;
+  if (value && typeof value === "object") return `{${Object.entries(value).filter(([,v])=>v!==undefined).sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>`${JSON.stringify(k)}:${stableData(v)}`).join(",")}}`;
+  return JSON.stringify(value);
+}
+
+function includesProgress(cloud: ProgressSnapshot, local: ProgressSnapshot, id: string): boolean {
+  return stableData(mergeProgressSnapshots(cloud, local, id).data) === stableData(mergeProgressSnapshots(cloud, cloud, id).data);
+}
+
+async function bounded<T>(operation: Promise<T>): Promise<T> {
+  let timer: ReturnType<typeof setTimeout>;
+  try {
+    return await Promise.race([operation, new Promise<never>((_, reject) => {
+      timer = setTimeout(() => reject(new Error("Cloud confirmation timed out. Local work is safe; sync will retry.")), 20000);
+    })]);
+  } finally { clearTimeout(timer!); }
+}
+
 export class ProgressSyncManager {
   private readonly listeners = new Set<ProgressSyncListener>();
   private queuedSync: Promise<void> = Promise.resolve();
   private status: ProgressSyncStatus = "offline";
+  private readonly targets = new Set<string>();
+  private readonly details = new Map<string, ProgressSyncDetails>();
+  private retryTimer?: ReturnType<typeof setTimeout>;
+  private retryDelay = 2000;
+  private disposed = false;
 
   constructor(
     private readonly client: ProgressSyncClient,
     private readonly dataTransferService: DataTransferServiceContract,
     private readonly getActiveStudentId: () => Promise<string>,
+    private readonly storage?: StorageService,
   ) {}
+
+  getDetails(studentId: string): ProgressSyncDetails {
+    if (!this.details.has(studentId)) {
+      try {
+        const saved = JSON.parse(localStorage.getItem(`school-prep:sync:${studentId}`) ?? "null");
+        if (saved?.studentId === studentId) this.details.set(studentId, { ...saved, status: "pending", pending: true });
+      } catch { /* Storage may be unavailable in private browsing. */ }
+    }
+    return this.details.get(studentId) ?? { studentId, status: "pending", pending: true };
+  }
+
+  private record(details: ProgressSyncDetails): void {
+    this.details.set(details.studentId, details);
+    try { localStorage.setItem(`school-prep:sync:${details.studentId}`, JSON.stringify(details)); } catch { /* IndexedDB remains the work store. */ }
+    this.setStatus(details.status);
+  }
+
+  dispose(): void { this.disposed = true; clearTimeout(this.retryTimer); }
 
   getStatus(): ProgressSyncStatus {
     return this.status;
@@ -574,74 +660,92 @@ export class ProgressSyncManager {
   }
 
   async initialize(): Promise<void> {
-    if (!this.client.isReady()) {
-      this.setStatus("offline");
-      return;
-    }
-
-    await this.runSync();
+    const activeId = await this.getActiveStudentId();
+    await this.syncNow(activeId);
+    // Revisit pending work for profiles that are not currently selected.
+    try {
+      for (let i = 0; i < localStorage.length; i++) {
+        const key = localStorage.key(i);
+        if (!key?.startsWith("school-prep:sync:")) continue;
+        const saved = JSON.parse(localStorage.getItem(key) ?? "null");
+        if (saved?.pending && saved.studentId !== activeId && !/deleted|no longer exists/.test(saved.error ?? "")) {
+          this.syncInBackground(saved.studentId);
+        }
+      }
+    } catch { /* Local work remains available when browser preferences are blocked. */ }
   }
 
-  syncInBackground(): void {
-    if (!this.client.isReady()) {
-      this.setStatus("offline");
-      return;
-    }
+  syncInBackground(studentId?: string): void {
+    void this.syncNow(studentId);
+  }
 
-    this.queuedSync = this.queuedSync
-      .catch(() => undefined)
-      .then(async () => {
-        await this.runSync();
-      });
+  async syncNow(studentId?: string): Promise<void> {
+    this.disposed = false;
+    const id = studentId ?? await this.getActiveStudentId();
+    this.record({ ...this.getDetails(id), pending: true, status: "pending", error: undefined });
+    this.targets.add(id);
+    this.queuedSync = this.queuedSync.catch(() => undefined).then(async () => {
+      if (!this.targets.delete(id)) return;
+      await this.runSync(id);
+    });
+    await this.queuedSync;
   }
 
   waitForIdle(): Promise<void> {
     return this.queuedSync.catch(() => undefined);
   }
 
-  private async runSync(): Promise<void> {
-    this.setStatus("syncing");
+  private async localSnapshot(studentId: string): Promise<ProgressSnapshot> {
+    const profile = await this.storage?.get<StudentProfile>("students", studentId);
+    if (this.storage && !profile) throw new Error("Profile no longer exists on this device.");
+    const snapshot = profile ? await this.dataTransferService.exportProgressForStudent(profile) : await this.dataTransferService.exportProgress();
+    mergeProgressSnapshots(snapshot, snapshot, studentId);
+    return snapshot;
+  }
 
-    let studentId: string | null = null;
+  private async runSync(studentId: string): Promise<void> {
+    this.record({ ...this.getDetails(studentId), status: "syncing", pending: true });
     try {
-      studentId = await this.getActiveStudentId();
+      if (!this.client.isReady()) throw new Error("Cloud sync is not configured on this device.");
       recordProgressSyncInfo("Starting background progress sync.", { studentId });
-      const localSnapshot = await this.dataTransferService.exportProgress();
-      const localLastModified = getProgressSnapshotLastModified(localSnapshot);
-      const cloudDocument = await this.client.loadProgressFromCloud(studentId);
-
+      const localSnapshot = await this.localSnapshot(studentId);
+      const cloudDocument = await bounded(this.client.loadProgressFromCloud(studentId));
       if (cloudDocument) {
-        const cloudLastModified = cloudDocument.lastModified;
-        if (shouldPreferCloudSnapshot(localSnapshot, cloudDocument.snapshot)) {
-          await this.dataTransferService.importProgress(cloudDocument.snapshot);
-          recordProgressSyncInfo("Imported newer cloud progress snapshot.", {
-            studentId,
-            cloudLastModified,
-            localLastModified,
-            cloudAnsweredResponses: getAnsweredResponseCount(cloudDocument.snapshot),
-            localAnsweredResponses: getAnsweredResponseCount(localSnapshot),
-          });
-          this.setStatus("synced");
-          return;
-        }
+        await this.dataTransferService.mergeSyncedProgress(mergeProgressSnapshots(localSnapshot, cloudDocument.snapshot, studentId), studentId);
       }
-
-      if (hasSnapshotData(localSnapshot) || cloudDocument !== null) {
-        await this.client.saveProgressToCloud(studentId, localSnapshot);
-      }
-
-      recordProgressSyncInfo("Background progress sync completed.", {
-        studentId,
-        localLastModified,
-        wroteCloudSnapshot: hasSnapshotData(localSnapshot) || cloudDocument !== null,
-      });
-      this.setStatus("synced");
+      const outgoing = await this.localSnapshot(studentId);
+      await bounded(this.client.saveProgressToCloud(studentId, outgoing));
+      const confirmed = await bounded(this.client.loadProgressFromCloud(studentId));
+      if (!confirmed || !includesProgress(confirmed.snapshot, outgoing, studentId)) throw new Error("Cloud confirmation does not include all local work. Sync will retry.");
+      await this.dataTransferService.mergeSyncedProgress(confirmed.snapshot, studentId);
+      const current = await this.localSnapshot(studentId);
+      const pending = !includesProgress(confirmed.snapshot, current, studentId);
+      this.record({ studentId, status: pending ? "pending" : "synced", pending,
+        confirmedAt: new Date().toISOString(), latestActivityAt: getProgressSnapshotLastModified(confirmed.snapshot),
+        completedTests: confirmed.snapshot.data.attempts.length, answeredQuestions: getAnsweredResponseCount(confirmed.snapshot) });
+      this.retryDelay = 2000;
+      if (pending) this.scheduleRetry(studentId);
     } catch (error) {
       recordProgressSyncError("Background progress sync failed.", error, {
-        studentId: studentId ?? undefined,
+        studentId,
       });
-      this.setStatus("offline");
+      const offline = typeof navigator !== "undefined" && !navigator.onLine;
+      const message = error instanceof Error ? error.message : "Cloud sync failed. Local work is safe.";
+      this.record({ ...this.getDetails(studentId), pending: true, status: offline ? "offline" : "error", error: message });
+      if (this.client.isReady() && !message.includes("deleted") && !message.includes("no longer exists")) this.scheduleRetry(studentId);
     }
+  }
+
+  private scheduleRetry(studentId: string): void {
+    clearTimeout(this.retryTimer);
+    if (this.disposed) return;
+    this.retryTimer = setTimeout(() => {
+      // Retry every pending profile, not just the last selected student.
+      for (const details of this.details.values()) {
+        if (details.pending && !/deleted|no longer exists/.test(details.error ?? "")) this.syncInBackground(details.studentId);
+      }
+    }, this.retryDelay);
+    this.retryDelay = Math.min(this.retryDelay * 2, 60000);
   }
 
   private setStatus(status: ProgressSyncStatus): void {
@@ -668,13 +772,15 @@ export class SyncingSessionService implements SessionService {
     sessionId: string,
     answer: Parameters<SessionService["saveAnswer"]>[1],
   ): Promise<void> {
+    const session = await this.delegate.getSession(sessionId);
     await this.delegate.saveAnswer(sessionId, answer);
-    this.syncManager.syncInBackground();
+    this.syncManager.syncInBackground(session?.studentId);
   }
 
   async setCurrentQuestionIndex(sessionId: string, index: number): Promise<void> {
+    const session = await this.delegate.getSession(sessionId);
     await this.delegate.setCurrentQuestionIndex(sessionId, index);
-    this.syncManager.syncInBackground();
+    this.syncManager.syncInBackground(session?.studentId);
   }
 
   submitSession(sessionId: string, support?: "independent" | "help") {
@@ -706,7 +812,7 @@ export class SyncingProgressService implements ProgressService {
 
   async updateFromAttempt(attempt: Parameters<ProgressService["updateFromAttempt"]>[0]): Promise<void> {
     await this.delegate.updateFromAttempt(attempt);
-    this.syncManager.syncInBackground();
+    this.syncManager.syncInBackground(attempt.studentId);
   }
 }
 
@@ -724,6 +830,10 @@ export class SyncingDataTransferService implements DataTransferServiceContract {
     return this.delegate.exportProgressForStudent(student);
   }
 
+  mergeSyncedProgress(value: unknown, studentId: string) {
+    return this.delegate.mergeSyncedProgress(value, studentId);
+  }
+
   async importProgress(value: unknown) {
     const snapshot = await this.delegate.importProgress(value);
     this.syncManager.syncInBackground();
@@ -734,6 +844,18 @@ export class SyncingDataTransferService implements DataTransferServiceContract {
 export class SyncingStudentProfileService implements StudentProfileService {
   private mergedCloudProfiles = false;
   private queuedSync: Promise<void> = Promise.resolve();
+  private merging?: Promise<void>;
+  private readonly deleted = new Set<string>(this.readIds("school-prep:deleted-profiles"));
+
+  private readIds(key: string): string[] {
+    try { return JSON.parse(localStorage.getItem(key) ?? "[]").filter((id: unknown) => typeof id === "string"); }
+    catch { return []; }
+  }
+
+  async refreshCloudProfiles(): Promise<void> {
+    this.mergedCloudProfiles = false;
+    await this.ensureCloudProfilesMerged();
+  }
 
   constructor(
     private readonly delegate: StudentProfileService & {
@@ -745,12 +867,16 @@ export class SyncingStudentProfileService implements StudentProfileService {
 
   async listProfiles(): Promise<StudentProfile[]> {
     await this.ensureCloudProfilesMerged();
-    return this.delegate.listProfiles();
+    return (await this.delegate.listProfiles()).filter(profile => !this.deleted.has(profile.studentId));
   }
 
   async getActiveProfile(): Promise<StudentProfile> {
     await this.ensureCloudProfilesMerged();
-    return this.delegate.getActiveProfile();
+    const current = await this.delegate.getActiveProfile();
+    if (!this.deleted.has(current.studentId)) return current;
+    const available = (await this.delegate.listProfiles()).filter(p => !this.deleted.has(p.studentId));
+    const next = available[0] ?? await this.delegate.createProfile("Student");
+    return this.delegate.setActiveStudent(next.studentId);
   }
 
   async getActiveStudentId(): Promise<string> {
@@ -759,6 +885,7 @@ export class SyncingStudentProfileService implements StudentProfileService {
 
   async setActiveStudent(studentId: string): Promise<StudentProfile> {
     await this.ensureCloudProfilesMerged();
+    if (this.deleted.has(studentId)) throw new Error("This profile was deleted. Select another profile.");
     const profile = await this.delegate.setActiveStudent(studentId);
     this.queueProfileSync(profile);
     return profile;
@@ -859,14 +986,19 @@ export class SyncingStudentProfileService implements StudentProfileService {
 
   async deleteProfile(studentId: string): Promise<void> {
     await this.ensureCloudProfilesMerged();
+    const pending = [...new Set([...this.readIds("school-prep:pending-profile-deletes"), studentId])];
+    // Persist deletion intent before removing local data, so offline deletion survives restart.
+    localStorage.setItem("school-prep:pending-profile-deletes", JSON.stringify(pending));
+    this.deleted.add(studentId);
+    localStorage.setItem("school-prep:deleted-profiles", JSON.stringify([...this.deleted]));
     await this.delegate.deleteProfile(studentId);
     this.queueDeleteProfile(studentId);
   }
 
   async deleteTestProfile(studentId: string): Promise<void> {
-    await this.ensureCloudProfilesMerged();
-    await this.delegate.deleteTestProfile(studentId);
-    this.queueDeleteProfile(studentId);
+    const profile = (await this.listProfiles()).find(p => p.studentId === studentId);
+    if (profile?.profileType !== "test") throw new Error("Only test student profiles can be deleted.");
+    await this.deleteProfile(studentId);
   }
 
   waitForIdle(): Promise<void> {
@@ -874,18 +1006,30 @@ export class SyncingStudentProfileService implements StudentProfileService {
   }
 
   private async ensureCloudProfilesMerged(): Promise<void> {
+    if (this.merging) return this.merging;
+    this.merging = this.mergeProfiles().finally(() => { this.merging = undefined; });
+    return this.merging;
+  }
+
+  private async mergeProfiles(): Promise<void> {
     if (this.mergedCloudProfiles || !this.syncClient.isReady()) {
-      this.mergedCloudProfiles = true;
       return;
     }
 
     try {
+      for (const id of this.readIds("school-prep:pending-profile-deletes")) {
+        await this.syncClient.deleteProfileFromCloud(id);
+        localStorage.setItem("school-prep:pending-profile-deletes", JSON.stringify(this.readIds("school-prep:pending-profile-deletes").filter(value => value !== id)));
+      }
+      for (const id of await this.syncClient.getDeletedStudentIds?.() ?? []) this.deleted.add(id);
+      try { localStorage.setItem("school-prep:deleted-profiles", JSON.stringify([...this.deleted])); } catch { /* Keep the in-memory deletion filter. */ }
       const localProfiles = await this.delegate.listProfiles();
-      const cloudProfiles = await this.syncClient.listProfilesFromCloud();
+      const cloudProfiles = (await this.syncClient.listProfilesFromCloud()).filter(p => !this.deleted.has(p.studentId));
       const localProfilesById = new Map(localProfiles.map((profile) => [profile.studentId, profile]));
 
       await this.mergeCloudProfilesIntoLocal(localProfilesById, cloudProfiles);
-      await this.syncProfilesNow(await this.delegate.listProfiles());
+      await this.syncProfilesNow((await this.delegate.listProfiles()).filter(p => !this.deleted.has(p.studentId)));
+      this.mergedCloudProfiles = true;
       recordProfileSyncInfo("Completed cloud profile merge.", {
         localProfileCount: localProfiles.length,
         cloudProfileCount: cloudProfiles.length,
@@ -896,8 +1040,6 @@ export class SyncingStudentProfileService implements StudentProfileService {
         error,
       );
       // Keep local-first behavior if Firebase is unavailable.
-    } finally {
-      this.mergedCloudProfiles = true;
     }
   }
 
@@ -947,7 +1089,7 @@ export class SyncingStudentProfileService implements StudentProfileService {
   }
 
   private queueProfileSync(profile: StudentProfile): void {
-    if (!this.syncClient.isReady()) {
+    if (!this.syncClient.isReady() || this.deleted.has(profile.studentId)) {
       return;
     }
 
@@ -972,6 +1114,7 @@ export class SyncingStudentProfileService implements StudentProfileService {
       .catch(() => undefined)
       .then(async () => {
         await this.syncClient.deleteProfileFromCloud(studentId);
+        localStorage.setItem("school-prep:pending-profile-deletes", JSON.stringify(this.readIds("school-prep:pending-profile-deletes").filter(id => id !== studentId)));
       })
       .catch((error) => {
         recordProfileSyncError("Queued student profile delete failed.", error, {

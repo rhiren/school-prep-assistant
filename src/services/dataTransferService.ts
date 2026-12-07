@@ -11,6 +11,7 @@ import type {
 } from "../domain/models";
 import type { ContentRepository, StudentProfileService } from "./contracts";
 import { getStudentScopedKey, STORE_NAMES } from "../storage/repositories";
+import { mergeAttempt, mergeProgress, mergeProgressSnapshots, mergeSession } from "./progressMerge";
 import type { StorageService } from "../storage/storageService";
 import {
   buildProgressRecordFromAttempts,
@@ -322,6 +323,27 @@ export class DataTransferService {
         })),
       },
     };
+  }
+
+  async mergeSyncedProgress(value: unknown, studentId: string): Promise<void> {
+    const snapshot = await this.repairSnapshot(validateProgressSnapshot(value));
+    // Validate identity before touching storage. Sync never uses destructive import.
+    mergeProgressSnapshots(snapshot, snapshot, studentId);
+    for (const session of snapshot.data.sessions) {
+      await this.storage.update<TestSession>(STORE_NAMES.sessions, getStudentScopedKey(studentId, session.id),
+        current => mergeSession(current, session));
+    }
+    for (const attempt of snapshot.data.attempts) {
+      await this.storage.update<TestAttempt>(STORE_NAMES.attempts, getStudentScopedKey(studentId, attempt.attemptId),
+        current => mergeAttempt(current, attempt));
+    }
+    // Rebuild derived progress from the union of attempts, including concurrent local writes.
+    const attempts = (await this.storage.getAll<TestAttempt>(STORE_NAMES.attempts)).filter(a => a.studentId === studentId);
+    for (const record of snapshot.data.progress) {
+      const rebuilt = buildProgressRecordFromAttempts(record.conceptId, attempts) ?? record;
+      await this.storage.update<ProgressRecord>(STORE_NAMES.progress, getStudentScopedKey(studentId, record.conceptId),
+        current => mergeProgress(current, rebuilt));
+    }
   }
 
   private async repairSnapshot(snapshot: ProgressSnapshot): Promise<ProgressSnapshot> {

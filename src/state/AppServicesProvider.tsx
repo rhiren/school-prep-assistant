@@ -191,6 +191,7 @@ async function createDefaultAppServices(): Promise<AppServices> {
     new FirestoreProgressSyncClient(),
     new DataTransferService(store, studentProfileServiceWithStorage, contentRepository),
     () => studentProfileServiceWithStorage.getActiveStudentId(),
+    store,
   );
   const remoteDiagnosticsManager = new RemoteDiagnosticsManager(
     new FirestoreRemoteDiagnosticsClient(),
@@ -255,6 +256,35 @@ export function AppServicesProvider({
     }
 
     return services.progressSyncManager.subscribe(setSyncStatus);
+  }, [services]);
+
+  useEffect(() => {
+    if (!services?.progressSyncManager) return;
+    let live = true;
+    const refresh = async () => {
+      if (document.visibilityState === "hidden") return;
+      await services.studentProfileService.refreshCloudProfiles?.();
+      const profile = await services.studentProfileService.getActiveProfile();
+      // Cloud hydration must finish before a changed profile is exposed to the learner.
+      await services.progressSyncManager!.syncNow(profile.studentId);
+      if (live && (await services.studentProfileService.getActiveProfile()).studentId === profile.studentId) {
+        setProfiles(await services.studentProfileService.listProfiles());
+        setActiveProfile(profile);
+      }
+    };
+    const trigger = () => { void refresh().catch(() => undefined); };
+    window.addEventListener("online", trigger);
+    window.addEventListener("focus", trigger);
+    document.addEventListener("visibilitychange", trigger);
+    const timer = window.setInterval(trigger, 60000);
+    return () => {
+      live = false;
+      clearInterval(timer);
+      window.removeEventListener("online", trigger);
+      window.removeEventListener("focus", trigger);
+      document.removeEventListener("visibilitychange", trigger);
+      services.progressSyncManager?.dispose();
+    };
   }, [services]);
 
   useEffect(() => {

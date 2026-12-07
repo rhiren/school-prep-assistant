@@ -474,6 +474,17 @@ These were explicitly left alone on purpose:
 
 ## Known Caveats Mentioned In Chat
 
+### December 7, 2026: Reliable Cross-Device Sync
+
+Added per-profile Sync now controls on Progress and hidden admin, separate
+cloud confirmation/activity timestamps, retry on reconnect/focus and visible
+minute intervals, transactional per-record merges, and compressed cloud storage.
+Server read-back is required for a successful status. Deletion tombstones stop
+stale devices from recreating removed profiles; remotely hidden profiles retain
+their local data for recovery. Reports refresh after sync. See
+`docs/progress_sync.md` for release instructions and old-client compatibility.
+This release is separate from the unfinished Unit 5 content in the workspace.
+
 ### November 8, 2026: Test Dates and New Check Highlight
 
 Concept-page test cards show Added and (when different) Updated dates. These are

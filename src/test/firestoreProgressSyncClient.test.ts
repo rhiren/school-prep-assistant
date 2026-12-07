@@ -32,6 +32,8 @@ vi.mock("firebase/firestore", () => ({
   deleteDoc: (reference: unknown) => deleteDocMock(reference),
   doc: docMock,
   getDoc: getDocMock,
+  getDocFromServer: getDocMock,
+  runTransaction: async (_: unknown, work: (transaction: unknown) => Promise<unknown>) => work({ get: getDocMock, set: setDocMock, delete: deleteDocMock }),
   getDocs: (query: unknown) => getDocsMock(query),
   serverTimestamp: () => serverTimestampMock(),
   setDoc: setDocMock,
@@ -41,6 +43,7 @@ import {
   FirestoreProgressSyncClient,
   FirestoreStudentProfileSyncClient,
 } from "../services/firebaseProgressSync";
+import { decodeProgress } from "../services/syncCodec";
 
 function buildSnapshot(): ProgressSnapshot {
   return {
@@ -100,13 +103,29 @@ describe("FirestoreProgressSyncClient", () => {
     deleteFieldMock.mockClear();
     deleteDocMock.mockClear();
     docMock.mockClear();
-    getDocMock.mockReset();
+    getDocMock.mockReset().mockResolvedValue({ exists: () => false, data: () => undefined });
     getDocsMock.mockReset();
     serverTimestampMock.mockClear();
     setDocMock.mockReset();
   });
 
-  it("ignores invalid cloud documents instead of treating them as fatal", async () => {
+  it("blocks progress writes for a deleted profile", async () => {
+    getDocMock.mockResolvedValueOnce({ exists: () => true, data: () => ({ deletedStudentIds: ["student-1"] }) });
+    await expect(new FirestoreProgressSyncClient({} as never).saveProgressToCloud("student-1", buildSnapshot())).rejects.toThrow("deleted");
+    expect(setDocMock).not.toHaveBeenCalled();
+  });
+
+  it("merges unique work already on the server inside the write transaction", async () => {
+    const remote = buildSnapshot();
+    remote.data.sessions[0].id = "other-device-session";
+    getDocMock.mockResolvedValueOnce({ exists: () => false, data: () => undefined });
+    getDocMock.mockResolvedValueOnce({ exists: () => true, data: () => ({ snapshot: remote, appVersion: remote.appVersion, syncedAt: remote.exportedAt, lastModified: remote.exportedAt }) });
+    await new FirestoreProgressSyncClient({} as never).saveProgressToCloud("student-1", buildSnapshot());
+    const saved = decodeProgress(setDocMock.mock.calls[0][1].payload);
+    expect(saved.data.sessions.map(s => s.id)).toEqual(["other-device-session", "session-1"]);
+  });
+
+  it("refuses to overwrite an unreadable cloud document", async () => {
     getDocMock.mockResolvedValue({
       exists: () => true,
       data: () => ({
@@ -116,7 +135,7 @@ describe("FirestoreProgressSyncClient", () => {
 
     const client = new FirestoreProgressSyncClient({} as never);
 
-    await expect(client.loadProgressFromCloud("student-1")).resolves.toBeNull();
+    await expect(client.loadProgressFromCloud("student-1")).rejects.toThrow("could not be read safely");
   });
 
   it("removes stale debug payloads while writing real progress snapshots", async () => {
@@ -131,32 +150,15 @@ describe("FirestoreProgressSyncClient", () => {
       expect.objectContaining({
         appVersion: snapshot.appVersion,
         debugCliWrite: "__DELETE_FIELD__",
-        snapshot: expect.objectContaining({
-          appVersion: snapshot.appVersion,
-          student: {
-            studentId: "student-1",
-            displayName: "Student 1",
-            homeGrade: "6",
-            placementProfile: {
-              overall: {
-                instructionalGrade: "7",
-                programPathway: "accelerated",
-              },
-              subjects: {
-                math: {
-                  instructionalGrade: "7",
-                  programPathway: "accelerated",
-                },
-              },
-            },
-          },
-        }),
+        snapshot: "__DELETE_FIELD__",
+        encoding: "gzip-base64-v1",
+        payload: expect.any(String),
         serverUpdatedAt: "__SERVER_TIMESTAMP__",
       }),
       { merge: true },
     );
 
-    const writtenSnapshot = setDocMock.mock.calls[0]?.[1]?.snapshot as ProgressSnapshot;
+    const writtenSnapshot = decodeProgress(setDocMock.mock.calls[0]?.[1]?.payload);
     expect(writtenSnapshot.student).not.toHaveProperty("gradeLevel");
     expect(writtenSnapshot.data.sessions[0]).not.toHaveProperty("testSetId");
   });
@@ -169,7 +171,7 @@ describe("FirestoreProgressSyncClient", () => {
     session.understandingCheck = {priorPracticeAt:"2026-04-01T12:00:00Z",support:"help"};
     session.answerHistory = {"question-1":[{questionId:"question-1",response:"42",answeredAt:"2026-04-19T18:01:00Z",inputMethod:"text",committed:true,previousResponse:null}]};
     await client.saveProgressToCloud("student-1",snapshot);
-    const written = setDocMock.mock.calls[0][1];
+    const { snapshot: _deleted, ...written } = setDocMock.mock.calls[0][1];
     getDocMock.mockResolvedValue({exists:()=>true,data:()=>written});
     const loaded = await client.loadProgressFromCloud("student-1");
     expect(loaded?.snapshot.data.sessions[0].understandingCheck).toEqual(session.understandingCheck);
@@ -258,6 +260,7 @@ describe("FirestoreProgressSyncClient", () => {
     getDocMock
       .mockResolvedValueOnce({
         exists: () => false,
+        data: () => undefined,
       })
       .mockResolvedValueOnce({
         exists: () => true,
@@ -301,6 +304,7 @@ describe("FirestoreProgressSyncClient", () => {
         ],
         serverUpdatedAt: "__SERVER_TIMESTAMP__",
       }),
+      { merge: true },
     );
 
     expect(setDocMock).toHaveBeenNthCalledWith(
@@ -322,8 +326,10 @@ describe("FirestoreProgressSyncClient", () => {
       { path: "sync/student_roster" },
       expect.objectContaining({
         profiles: [],
+        deletedStudentIds: ["student-2"],
         serverUpdatedAt: "__SERVER_TIMESTAMP__",
       }),
+      { merge: true },
     );
 
     expect(deleteDocMock).toHaveBeenCalledTimes(2);

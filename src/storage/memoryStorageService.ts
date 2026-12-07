@@ -9,6 +9,10 @@ export class MemoryStorageService implements StorageService {
   };
   private version: string | null = null;
 
+  async update<T>(storeName: StoreName, key: string, change: (current: T | null) => T): Promise<void> {
+    this.stores[storeName].set(key, change((this.stores[storeName].get(key) as T | undefined) ?? null));
+  }
+
   async get<T>(storeName: StoreName, key: string): Promise<T | null> {
     return (this.stores[storeName].get(key) as T | undefined) ?? null;
   }

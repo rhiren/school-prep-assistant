@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
 import type { Question, StudentProfile, TestAttempt } from "../domain/models";
-import { useAppServices } from "../state/AppServicesProvider";
+import { useAppServices, useProgressSyncStatus } from "../state/AppServicesProvider";
 import { summarizeUnderstandingCheck } from "../services/understandingChecks";
 
 export function UnderstandingCheckReport({ student }: { student: StudentProfile }) {
   const { dataTransferService, contentRepository } = useAppServices();
+  const syncStatus = useProgressSyncStatus();
   const [rows, setRows] = useState<{ attempt: TestAttempt; title: string; questions: Question[] }[]>([]);
   const [status, setStatus] = useState("Loading checks...");
   useEffect(() => {
@@ -21,7 +22,7 @@ export function UnderstandingCheckReport({ student }: { student: StudentProfile 
       if (active) { setRows(loaded.sort((a,b) => b.attempt.submittedAt.localeCompare(a.attempt.submittedAt))); setStatus(loaded.length ? "" : "No understanding checks recorded for this student yet."); }
     })().catch(() => { if(active) setStatus("Unable to load checks. Try reopening the admin console."); });
     return () => { active = false; };
-  }, [student.studentId, contentRepository, dataTransferService]);
+  }, [student.studentId, contentRepository, dataTransferService, syncStatus]);
   return <section className="border-t border-stone-200 py-4 sm:col-span-2">
     <h3 className="font-semibold">Understanding Checks: {student.displayName}</h3>
     <p className="mt-2 text-sm text-stone-600">First answers reflect recorded choices or committed entries, not keystrokes. Missing history is unavailable. Help is self-reported; these short checks are evidence, not a mastery verdict.</p>

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { MasteryBadge } from "../components/MasteryBadge";
+import { ProgressSyncPanel } from "../components/ProgressSyncPanel";
 import type { Course, ProgressRecord } from "../domain/models";
 import {
   useAppServices,
@@ -62,7 +63,7 @@ export function ProgressPage() {
     if (typeof window !== "undefined") {
       setLastBackupAt(window.localStorage.getItem(getLastBackupStorageKey(activeProfile?.studentId)));
     }
-  }, [activeProfile?.studentId, contentRepository, mixedTestService, progressService]);
+  }, [activeProfile?.studentId, contentRepository, mixedTestService, progressService, syncStatus]);
 
   const handleDownload = async () => {
     const snapshot = await dataTransferService.exportProgress();
@@ -162,14 +163,7 @@ export function ProgressPage() {
         <p className="mt-3 text-sm text-stone-600">
           Last backup: {getLastBackupLabel(lastBackupAt)}
         </p>
-        <p className="mt-1 text-sm text-stone-600">
-          Sync status:{" "}
-          {syncStatus === "synced"
-            ? "Synced"
-            : syncStatus === "syncing"
-              ? "Syncing"
-              : "Offline (using local progress)"}
-        </p>
+        <ProgressSyncPanel />
         {transferMessage ? (
           <p className="mt-3 text-sm text-stone-600">{transferMessage}</p>
         ) : null}

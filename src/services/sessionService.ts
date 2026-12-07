@@ -47,6 +47,8 @@ export class LocalSessionService implements SessionService {
   private async persistAnswer(sessionId: string, answer: AnswerRecord): Promise<void> {
     const session = await this.requireMutableSession(sessionId);
     const previousAnswer = session.answers[answer.questionId];
+    // Preserve local edit order even when several inputs share one clock tick.
+    answer = { ...answer, answeredAt: new Date(Math.max(Date.parse(answer.answeredAt), (Date.parse(previousAnswer?.answeredAt ?? "") || 0) + 1)).toISOString() };
     const history = session.answerHistory?.[answer.questionId] ?? [];
     const previousResponse = answer.inputMethod === "text" && answer.committed
       ? history[history.length - 1]?.response ?? (previousAnswer?.committed === false ? null : previousAnswer?.response ?? null)
@@ -66,7 +68,7 @@ export class LocalSessionService implements SessionService {
         ],
       };
     }
-    session.updatedAt = new Date().toISOString();
+    session.updatedAt = new Date(Math.max(Date.now(), Date.parse(session.updatedAt) + 1)).toISOString();
     await this.sessionRepository.save(session);
   }
 
@@ -78,7 +80,7 @@ export class LocalSessionService implements SessionService {
     const session = await this.requireMutableSession(sessionId);
 
     session.currentQuestionIndex = index;
-    session.updatedAt = new Date().toISOString();
+    session.updatedAt = new Date(Math.max(Date.now(), Date.parse(session.updatedAt) + 1)).toISOString();
     await this.sessionRepository.save(session);
   }
 
@@ -106,7 +108,7 @@ export class LocalSessionService implements SessionService {
     }
 
     session.status = "submitted";
-    session.updatedAt = new Date().toISOString();
+    session.updatedAt = new Date(Math.max(Date.now(), Date.parse(session.updatedAt) + 1)).toISOString();
 
     await this.attemptRepository.append(attempt);
     await this.sessionRepository.save(session);

@@ -103,6 +103,7 @@ class FakeProgressSyncClient implements ProgressSyncClient {
     }
 
     this.savedSnapshots.push(progressData);
+    this.options.cloudSnapshot = progressData;
   }
 
   async loadProgressFromCloud(_userId: string) {
@@ -160,7 +161,8 @@ describe("ProgressSyncManager", () => {
 
     const progress = await storage.getAll<ProgressRecord>(STORE_NAMES.progress);
     expect(progress[0]?.latestScore).toBe(70);
-    expect(manager.getStatus()).toBe("offline");
+    expect(manager.getStatus()).toBe("error");
+    manager.dispose();
   });
 
   it("prefers richer cloud in-progress work over a newer empty local session", async () => {
@@ -184,7 +186,8 @@ describe("ProgressSyncManager", () => {
     await manager.initialize();
 
     const sessions = await storage.getAll<TestSession>(STORE_NAMES.sessions);
-    const restoredSession = sessions[0];
+    const restoredSession = sessions.find(s => s.id === cloudSnapshot.data.sessions[0].id);
+    expect(sessions.some(s => s.id === localSnapshot.data.sessions[0].id)).toBe(true);
 
     expect(restoredSession).toBeDefined();
     expect(Object.keys(restoredSession?.answers ?? {})).toHaveLength(3);

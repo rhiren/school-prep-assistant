@@ -52,6 +52,7 @@ export interface ProgressService {
 }
 
 export interface DataTransferServiceContract {
+  mergeSyncedProgress(value: unknown, studentId: string): Promise<void>;
   exportProgress(): Promise<{
     appVersion: string;
     exportedAt: string;
@@ -131,6 +132,7 @@ export interface MixedTestService {
 }
 
 export interface StudentProfileService {
+  refreshCloudProfiles?(): Promise<void>;
   listProfiles(): Promise<StudentProfile[]>;
   getActiveProfile(): Promise<StudentProfile>;
   getActiveStudentId(): Promise<string>;

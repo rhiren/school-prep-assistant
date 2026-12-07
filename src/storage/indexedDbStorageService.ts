@@ -89,6 +89,13 @@ export class IndexedDBStorageService implements StorageService {
     return ((await this.db.get(storeName, key)) as T | undefined) ?? null;
   }
 
+  async update<T>(storeName: StoreName, key: string, change: (current: T | null) => T): Promise<void> {
+    const transaction = this.db.transaction(storeName, "readwrite");
+    const current = (await transaction.store.get(key) as T | undefined) ?? null;
+    await transaction.store.put(change(current) as MathPrepDb[StoreName]["value"], key);
+    await transaction.done;
+  }
+
   async getAll<T>(storeName: StoreName): Promise<T[]> {
     return (await this.db.getAll(storeName)) as T[];
   }

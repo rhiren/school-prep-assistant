@@ -20,8 +20,10 @@ export function summarizeUnderstandingCheck(attempt: TestAttempt, questions: Que
   for (const question of questions) {
     const entries = attempt.answerHistory?.[question.id] ?? [];
     const first = entries.find(e => e.response.trim() && (e.inputMethod === "choice" || e.committed === true));
+    const starts = entries.filter(e => e.response.trim() && (e.inputMethod === "choice" || e.committed === true)
+      && (e.previousResponse === null || e.previousResponse === ""));
     // A history starting mid-answer is incomplete, not evidence of a first response.
-    if (first && (first.previousResponse === null || first.previousResponse === "")) {
+    if (first && starts.length === 1 && (first.previousResponse === null || first.previousResponse === "")) {
       observed++;
       if (compareQuestionAnswer(question, first.response).isCorrect) firstCorrect++;
     }
