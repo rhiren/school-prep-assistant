@@ -855,6 +855,14 @@
     "addedOn": "2026-09-06",
     "updatedOn": "2026-09-06"
   },
+  "science7-habitat-fragmentation-corridors-core": {
+    "addedOn": "2026-12-08",
+    "updatedOn": "2026-12-08"
+  },
+  "science7-habitat-fragmentation-corridors-review": {
+    "addedOn": "2026-12-08",
+    "updatedOn": "2026-12-08"
+  },
   "science7-homeostasis-feedback-body-systems-core": {
     "addedOn": "2026-09-06",
     "updatedOn": "2026-09-06"
@@ -902,6 +910,14 @@
   "science7-natural-selection-adaptation-review": {
     "addedOn": "2026-09-06",
     "updatedOn": "2026-09-06"
+  },
+  "science7-nutrient-runoff-aquatic-oxygen-core": {
+    "addedOn": "2026-12-08",
+    "updatedOn": "2026-12-08"
+  },
+  "science7-nutrient-runoff-aquatic-oxygen-review": {
+    "addedOn": "2026-12-08",
+    "updatedOn": "2026-12-08"
   },
   "science7-population-data-ecosystem-stability-core": {
     "addedOn": "2026-09-06",

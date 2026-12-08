@@ -1,0 +1,332 @@
+{
+  "id": "science7-habitat-fragmentation-corridors-review",
+  "testId": "science7-habitat-fragmentation-corridors-review",
+  "conceptId": "concept-habitat-fragmentation-corridors",
+  "title": "Habitat Fragmentation and Wildlife Corridors Review Test",
+  "description": "Use habitat networks and movement evidence to distinguish area, quality, and connectivity, then compare corridor designs under constraints.",
+  "questions": [
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q1",
+      "type": "multiple_choice",
+      "prompt": "A road separates a habitat into patches without removing all of it. Which statement fits?",
+      "questionText": "A road separates a habitat into patches without removing all of it. Which statement fits?",
+      "options": [
+        "Fragmentation means every organism immediately disappears.",
+        "Remaining area alone fully describes connectivity.",
+        "A road must affect all species identically.",
+        "Fragmentation can occur without complete habitat loss."
+      ],
+      "correctAnswer": "Fragmentation can occur without complete habitat loss.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Habitat arrangement can change even while some habitat remains."
+    },
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q2",
+      "type": "multiple_choice",
+      "prompt": "A mapped strip connects woodlands, but the target species avoids its dry, exposed conditions. What does this reveal?",
+      "questionText": "A mapped strip connects woodlands, but the target species avoids its dry, exposed conditions. What does this reveal?",
+      "options": [
+        "A drawn connection may not be a usable biological connection.",
+        "Maps can never help conservation.",
+        "The species has no habitat requirements.",
+        "Any strip guarantees equal movement for every species."
+      ],
+      "correctAnswer": "A drawn connection may not be a usable biological connection.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Connectivity depends on the organism and route conditions."
+    },
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q3",
+      "type": "multiple_choice",
+      "prompt": "A habitat area changes from 48 hectares to 36. How much area was lost?",
+      "questionText": "A habitat area changes from 48 hectares to 36. How much area was lost?",
+      "options": [
+        "84 hectares.",
+        "36 hectares.",
+        "12 hectares.",
+        "25 hectares."
+      ],
+      "correctAnswer": "12 hectares.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "48 - 36 = 12 hectares."
+    },
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q4",
+      "type": "multiple_choice",
+      "prompt": "Why does a single image of a finished bridge not establish wildlife benefit?",
+      "questionText": "Why does a single image of a finished bridge not establish wildlife benefit?",
+      "options": [
+        "Bridges cannot ever support wildlife movement.",
+        "Construction evidence does not show use or ecological outcomes.",
+        "Photographs cannot document anything.",
+        "Only the color of the bridge determines use."
+      ],
+      "correctAnswer": "Construction evidence does not show use or ecological outcomes.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "The relevant outcome needs evidence beyond completion of construction."
+    },
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q5",
+      "type": "multiple_choice",
+      "prompt": "A network has links P-Q and Q-R. If both are usable, what route connects P to R?",
+      "questionText": "A network has links P-Q and Q-R. If both are usable, what route connects P to R?",
+      "options": [
+        "P -> R only, because indirect routes never count.",
+        "Q -> P only.",
+        "No route is possible.",
+        "P -> Q -> R."
+      ],
+      "correctAnswer": "P -> Q -> R.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "An intermediate patch can connect two patches without a direct edge."
+    },
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q6",
+      "type": "multiple_choice",
+      "prompt": "A camera detects 35 crossings in seven nights. What rate was observed?",
+      "questionText": "A camera detects 35 crossings in seven nights. What rate was observed?",
+      "options": [
+        "28 crossings per night.",
+        "245 crossings per night.",
+        "5 crossings per night.",
+        "7 crossings per night."
+      ],
+      "correctAnswer": "5 crossings per night.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "35/7 = 5 observed crossings per night."
+    },
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q7",
+      "type": "multiple_choice",
+      "prompt": "A species needs a dark, sheltered route. Which information matters when comparing two corridors of equal length?",
+      "questionText": "A species needs a dark, sheltered route. Which information matters when comparing two corridors of equal length?",
+      "options": [
+        "Cover and disturbance conditions along each route.",
+        "Only the names assigned to the routes.",
+        "Whether both are drawn with the same pen.",
+        "A rule that equal length means equal suitability."
+      ],
+      "correctAnswer": "Cover and disturbance conditions along each route.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "Length is only one design property; species requirements matter."
+    },
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q8",
+      "type": "multiple_choice",
+      "prompt": "One model has routes A-B-D and A-C-D. If B-D closes but other links remain usable, can A still reach D?",
+      "questionText": "One model has routes A-B-D and A-C-D. If B-D closes but other links remain usable, can A still reach D?",
+      "options": [
+        "No, because one blocked link closes every route.",
+        "Only through B.",
+        "Yes, through C.",
+        "Only if A and D have identical populations."
+      ],
+      "correctAnswer": "Yes, through C.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "The alternative route A-C-D remains connected."
+    },
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q9",
+      "type": "multiple_choice",
+      "prompt": "Two sites use different camera sensitivities. Why is a direct comparison of raw crossing counts uncertain?",
+      "questionText": "Two sites use different camera sensitivities. Why is a direct comparison of raw crossing counts uncertain?",
+      "options": [
+        "Camera sensitivity determines habitat area.",
+        "Differences in detection may affect the counts.",
+        "More sensitive cameras create more organisms.",
+        "All crossing rates must be equal by definition."
+      ],
+      "correctAnswer": "Differences in detection may affect the counts.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Comparable observation methods are needed to interpret movement differences."
+    },
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q10",
+      "type": "multiple_choice",
+      "prompt": "A model habitat is a square with side 12 units. Using perimeter = 4 x side, what is its boundary length?",
+      "questionText": "A model habitat is a square with side 12 units. Using perimeter = 4 x side, what is its boundary length?",
+      "options": [
+        "144 units.",
+        "48 units.",
+        "24 units.",
+        "16 units."
+      ],
+      "correctAnswer": "48 units.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "4 x 12 = 48 boundary units."
+    },
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q11",
+      "type": "multiple_choice",
+      "prompt": "Plan X costs 6 tokens and supplies required cover; Plan Y costs 9 and also supplies cover. With a budget of 7, which meets both stated constraints?",
+      "questionText": "Plan X costs 6 tokens and supplies required cover; Plan Y costs 9 and also supplies cover. With a budget of 7, which meets both stated constraints?",
+      "options": [
+        "Plan X only.",
+        "Plan Y only.",
+        "Both plans.",
+        "Neither plan."
+      ],
+      "correctAnswer": "Plan X only.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Only X is within budget while meeting the habitat requirement."
+    },
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q12",
+      "type": "multiple_choice",
+      "prompt": "Why can preserving a small linking patch matter even if it adds little total habitat area?",
+      "questionText": "Why can preserving a small linking patch matter even if it adds little total habitat area?",
+      "options": [
+        "Small patches always hold the most organisms.",
+        "All isolated patches instantly connect when any area is added.",
+        "It may maintain a route between larger patches.",
+        "Only habitat area matters in network models."
+      ],
+      "correctAnswer": "It may maintain a route between larger patches.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Network position and area are different properties."
+    },
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q13",
+      "type": "multiple_choice",
+      "prompt": "A reserve retains 54 of an original 60 hectares. What percentage remains?",
+      "questionText": "A reserve retains 54 of an original 60 hectares. What percentage remains?",
+      "options": [
+        "54%.",
+        "90%.",
+        "10%.",
+        "111%."
+      ],
+      "correctAnswer": "90%.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "54/60 x 100 = 90%; this does not alone describe habitat quality."
+    },
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q14",
+      "type": "multiple_choice",
+      "prompt": "A corridor increases target-species passage but also enables an unwanted species to spread. What response fits evidence-based design?",
+      "questionText": "A corridor increases target-species passage but also enables an unwanted species to spread. What response fits evidence-based design?",
+      "options": [
+        "Hide the unwanted-species data.",
+        "Declare that all connections are always harmful.",
+        "Treat target passage as proof there can be no drawbacks.",
+        "Evaluate the tradeoff and test modifications while monitoring both outcomes."
+      ],
+      "correctAnswer": "Evaluate the tradeoff and test modifications while monitoring both outcomes.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Useful design decisions consider benefits and unintended effects together."
+    },
+    {
+      "id": "science7-habitat-fragmentation-corridors-review-q15",
+      "type": "multiple_choice",
+      "prompt": "A class claims a corridor ensures long-term population stability after one week of camera observations. What is missing?",
+      "questionText": "A class claims a corridor ensures long-term population stability after one week of camera observations. What is missing?",
+      "options": [
+        "Longer-term evidence about survival, resources, habitat conditions, and other relevant outcomes.",
+        "A larger title on the camera report.",
+        "A rule that every crossing creates a new animal.",
+        "Only a count of construction workers."
+      ],
+      "correctAnswer": "Longer-term evidence about survival, resources, habitat conditions, and other relevant outcomes.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "A short movement record cannot establish every long-term population outcome."
+    }
+  ]
+}

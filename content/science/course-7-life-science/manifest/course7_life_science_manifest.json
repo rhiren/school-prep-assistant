@@ -1210,6 +1210,65 @@
                 }
               ],
               "testQuestionCount": 30
+            },
+            {
+              "id": "concept-nutrient-runoff-aquatic-oxygen",
+              "title": "Nutrient Runoff and Aquatic Oxygen",
+              "description": "Trace nutrient inputs, algal growth, respiration, and oxygen changes; evaluate measurements and solutions without confusing correlation with cause.",
+              "tags": [
+                "science",
+                "life-science",
+                "nutrient",
+                "runoff",
+                "aquatic",
+                "oxygen",
+                "MS-LS2-3",
+                "MS-LS2-4"
+              ],
+              "skillTags": [
+                "conceptual",
+                "application",
+                "reasoning",
+                "visual"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "7"
+              ],
+              "programPathways": [
+                "SRVUSD"
+              ],
+              "standardsFrameworks": [
+                "CA NGSS"
+              ],
+              "order": 9,
+              "tutorial": "./content/tutorials/concept-nutrient-runoff-aquatic-oxygen.md",
+              "tests": [
+                {
+                  "id": "science7-nutrient-runoff-aquatic-oxygen-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/science7-nutrient-runoff-aquatic-oxygen-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "science7-nutrient-runoff-aquatic-oxygen-review",
+                  "type": "review",
+                  "path": "./content/test-sets/science7-nutrient-runoff-aquatic-oxygen-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                }
+              ],
+              "testQuestionCount": 30
             }
           ]
         },
@@ -1754,6 +1813,64 @@
                   "id": "science7-invasive-species-food-web-changes-review",
                   "type": "review",
                   "path": "./content/test-sets/science7-invasive-species-food-web-changes-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                }
+              ],
+              "testQuestionCount": 30
+            },
+            {
+              "id": "concept-habitat-fragmentation-corridors",
+              "title": "Habitat Fragmentation and Wildlife Corridors",
+              "description": "Use habitat networks and movement evidence to distinguish area, quality, and connectivity, then compare corridor designs under constraints.",
+              "tags": [
+                "science",
+                "life-science",
+                "habitat",
+                "fragmentation",
+                "corridors",
+                "MS-LS2-4",
+                "MS-LS2-5"
+              ],
+              "skillTags": [
+                "conceptual",
+                "application",
+                "reasoning",
+                "visual"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "7"
+              ],
+              "programPathways": [
+                "SRVUSD"
+              ],
+              "standardsFrameworks": [
+                "CA NGSS"
+              ],
+              "order": 4,
+              "tutorial": "./content/tutorials/concept-habitat-fragmentation-corridors.md",
+              "tests": [
+                {
+                  "id": "science7-habitat-fragmentation-corridors-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/science7-habitat-fragmentation-corridors-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "science7-habitat-fragmentation-corridors-review",
+                  "type": "review",
+                  "path": "./content/test-sets/science7-habitat-fragmentation-corridors-review.json",
                   "difficultyProfile": {
                     "scaffold": true,
                     "standard": true,
