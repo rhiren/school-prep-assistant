@@ -13,6 +13,8 @@ const PACKS = [
   "diffusion-exchange-surfaces",
   "gas-exchange-circulation",
   "sampling-ecosystem-populations",
+  "nutrient-runoff-aquatic-oxygen",
+  "habitat-fragmentation-corridors",
 ];
 
 describe("science enrichment extensions", () => {

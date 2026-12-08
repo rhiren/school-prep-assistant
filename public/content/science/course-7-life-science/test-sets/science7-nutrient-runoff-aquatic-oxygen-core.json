@@ -1,0 +1,652 @@
+{
+  "id": "science7-nutrient-runoff-aquatic-oxygen-core",
+  "testId": "science7-nutrient-runoff-aquatic-oxygen-core",
+  "conceptId": "concept-nutrient-runoff-aquatic-oxygen",
+  "title": "Nutrient Runoff and Aquatic Oxygen Core Test",
+  "description": "Trace nutrient inputs, algal growth, respiration, and oxygen changes; evaluate measurements and solutions without confusing correlation with cause.",
+  "questions": [
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q1",
+      "type": "multiple_choice",
+      "prompt": "Rainwater moves across fertilized ground into a pond. What does runoff provide in this pathway?",
+      "questionText": "Rainwater moves across fertilized ground into a pond. What does runoff provide in this pathway?",
+      "options": [
+        "A guarantee that every nutrient remains on land.",
+        "A process converting all nutrients directly into oxygen.",
+        "A route carrying some dissolved or suspended materials from land to water.",
+        "Proof that the pond already lacks oxygen."
+      ],
+      "correctAnswer": "A route carrying some dissolved or suspended materials from land to water.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Runoff can transport materials; the resulting effects depend on amounts and conditions."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q2",
+      "type": "multiple_choice",
+      "prompt": "Why can nitrogen and phosphorus be both useful and problematic in aquatic ecosystems?",
+      "questionText": "Why can nitrogen and phosphorus be both useful and problematic in aquatic ecosystems?",
+      "options": [
+        "They support growth, but excessive inputs can disrupt the ecosystem.",
+        "They are harmful at every concentration.",
+        "They supply light energy directly to algae.",
+        "They affect land plants but never aquatic organisms."
+      ],
+      "correctAnswer": "They support growth, but excessive inputs can disrupt the ecosystem.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Nutrients are needed for growth; an excess can change ecosystem processes."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q3",
+      "type": "multiple_choice",
+      "prompt": "What is dissolved oxygen?",
+      "questionText": "What is dissolved oxygen?",
+      "options": [
+        "Oxygen gas present in the water and available to many aquatic organisms.",
+        "The oxygen atoms chemically bound inside every water molecule.",
+        "Only bubbles floating above the water.",
+        "A different name for dissolved fertilizer."
+      ],
+      "correctAnswer": "Oxygen gas present in the water and available to many aquatic organisms.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Dissolved oxygen is distinct from the oxygen chemically bound in H2O."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q4",
+      "type": "multiple_choice",
+      "prompt": "Which process can produce oxygen in sunlit water?",
+      "questionText": "Which process can produce oxygen in sunlit water?",
+      "options": [
+        "Respiration by every organism.",
+        "Photosynthesis by algae and aquatic plants.",
+        "Decomposition of organic matter alone.",
+        "Runoff carrying soil downhill."
+      ],
+      "correctAnswer": "Photosynthesis by algae and aquatic plants.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Photosynthesis can add oxygen; respiration uses it."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q5",
+      "type": "multiple_choice",
+      "prompt": "Which process helps explain oxygen loss when a large amount of dead algae decomposes?",
+      "questionText": "Which process helps explain oxygen loss when a large amount of dead algae decomposes?",
+      "options": [
+        "Dead algae use sunlight to remove all oxygen.",
+        "Respiration by decomposers consumes dissolved oxygen.",
+        "Nutrients turn oxygen into sand.",
+        "Every decomposer stops exchanging gases."
+      ],
+      "correctAnswer": "Respiration by decomposers consumes dissolved oxygen.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "Microbial decomposition can increase biological oxygen demand."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q6",
+      "type": "multiple_choice",
+      "prompt": "A model shows nutrients -> algal growth -> more dead organic matter -> decomposition. What final link belongs in the model?",
+      "questionText": "A model shows nutrients -> algal growth -> more dead organic matter -> decomposition. What final link belongs in the model?",
+      "options": [
+        "Greater oxygen use can lower dissolved oxygen if supplies do not keep up.",
+        "All dissolved oxygen must increase indefinitely.",
+        "Every fish receives more oxygen automatically.",
+        "No other organisms can be affected."
+      ],
+      "correctAnswer": "Greater oxygen use can lower dissolved oxygen if supplies do not keep up.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "scaffold",
+      "explanation": "The balance of oxygen supply and use determines whether oxygen declines."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q7",
+      "type": "multiple_choice",
+      "prompt": "Dissolved oxygen falls from 9 mg/L to 5 mg/L. What decrease was measured?",
+      "questionText": "Dissolved oxygen falls from 9 mg/L to 5 mg/L. What decrease was measured?",
+      "options": [
+        "14 mg/L.",
+        "5 mg/L.",
+        "4 mg/L.",
+        "45 mg/L."
+      ],
+      "correctAnswer": "4 mg/L.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Subtract final from initial concentration: 9 - 5 = 4 mg/L."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q8",
+      "type": "multiple_choice",
+      "prompt": "Why might oxygen be lower near dawn than in late afternoon during a bloom?",
+      "questionText": "Why might oxygen be lower near dawn than in late afternoon during a bloom?",
+      "options": [
+        "All algae stop respiring at night.",
+        "Respiration continues at night while photosynthetic oxygen production stops in darkness.",
+        "Darkness adds fertilizer directly to the water.",
+        "Sunlight prevents every organism from using oxygen."
+      ],
+      "correctAnswer": "Respiration continues at night while photosynthetic oxygen production stops in darkness.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "Daily oxygen patterns reflect simultaneous production and consumption."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q9",
+      "type": "multiple_choice",
+      "prompt": "A pond looks clear. What conclusion is NOT justified by appearance alone?",
+      "questionText": "A pond looks clear. What conclusion is NOT justified by appearance alone?",
+      "options": [
+        "There is little visible cloudiness at that moment.",
+        "Measurements could provide information not visible by eye.",
+        "Its dissolved oxygen and nutrient levels must be suitable for all aquatic life.",
+        "Clear appearance alone does not identify dissolved substances."
+      ],
+      "correctAnswer": "Its dissolved oxygen and nutrient levels must be suitable for all aquatic life.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Clarity is not a measurement of oxygen or every dissolved material."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q10",
+      "type": "multiple_choice",
+      "prompt": "Which comparison best tests a nutrient-input effect in a controlled classroom model?",
+      "questionText": "Which comparison best tests a nutrient-input effect in a controlled classroom model?",
+      "options": [
+        "Use matched setups with different nutrient inputs while keeping other relevant conditions similar.",
+        "Change nutrient input, temperature, and light together.",
+        "Compare two unknown ponds using only their color.",
+        "Observe only the treatment after it changes."
+      ],
+      "correctAnswer": "Use matched setups with different nutrient inputs while keeping other relevant conditions similar.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "A controlled comparison helps separate nutrient effects from other changes; this is a design question, not a home culturing activity."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q11",
+      "type": "multiple_choice",
+      "prompt": "A runoff sample has nutrient concentration 2 mg/L and volume 30 L. How much nutrient is carried in that sample?",
+      "questionText": "A runoff sample has nutrient concentration 2 mg/L and volume 30 L. How much nutrient is carried in that sample?",
+      "options": [
+        "32 mg.",
+        "60 mg.",
+        "15 mg.",
+        "60 mg/L."
+      ],
+      "correctAnswer": "60 mg.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Nutrient amount equals concentration times volume: 2 x 30 = 60 mg."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q12",
+      "type": "multiple_choice",
+      "prompt": "Algae can produce oxygen. Why can a large bloom still be followed by oxygen shortage?",
+      "questionText": "Algae can produce oxygen. Why can a large bloom still be followed by oxygen shortage?",
+      "options": [
+        "Photosynthesis never occurs in algae.",
+        "Respiration and decomposition can use oxygen faster than it is replaced.",
+        "Oxygen production and oxygen use cannot occur in the same pond.",
+        "Every bloom produces the same amount of oxygen all day."
+      ],
+      "correctAnswer": "Respiration and decomposition can use oxygen faster than it is replaced.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "A single production process does not determine the whole oxygen budget."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q13",
+      "type": "multiple_choice",
+      "prompt": "Why might a sample collected only at the surface miss an oxygen problem?",
+      "questionText": "Why might a sample collected only at the surface miss an oxygen problem?",
+      "options": [
+        "Conditions can differ with depth, so the sample may not represent deeper water.",
+        "Dissolved oxygen exists only at the surface.",
+        "Depth never affects conditions in a pond.",
+        "One measurement always describes the whole water body."
+      ],
+      "correctAnswer": "Conditions can differ with depth, so the sample may not represent deeper water.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Sampling location matters; mixing, light, and decomposition may vary with depth."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q14",
+      "type": "multiple_choice",
+      "prompt": "Which action most directly reduces a nutrient source before it reaches water?",
+      "questionText": "Which action most directly reduces a nutrient source before it reaches water?",
+      "options": [
+        "Reduce unnecessary nutrient application near drainage routes.",
+        "Add more nutrients to compensate for cloudy water.",
+        "Measure oxygen once without changing the source.",
+        "Move a sampling label to a different bank."
+      ],
+      "correctAnswer": "Reduce unnecessary nutrient application near drainage routes.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "Source reduction can reduce nutrient loading; monitoring alone does not remove a source."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q15",
+      "type": "multiple_choice",
+      "prompt": "In an invented closed oxygen-budget model, production adds 7 units and respiration uses 10 during one interval. What is the net change?",
+      "questionText": "In an invented closed oxygen-budget model, production adds 7 units and respiration uses 10 during one interval. What is the net change?",
+      "options": [
+        "An increase of 17 units.",
+        "An increase of 3 units.",
+        "A decrease of 10 units.",
+        "A decrease of 3 units."
+      ],
+      "correctAnswer": "A decrease of 3 units.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Net change is input minus use: 7 - 10 = -3."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q16",
+      "type": "multiple_choice",
+      "prompt": "A dense bloom reduces light reaching plants below it. Which indirect effect is plausible?",
+      "questionText": "A dense bloom reduces light reaching plants below it. Which indirect effect is plausible?",
+      "options": [
+        "Unlimited photosynthesis by all shaded plants.",
+        "Reduced photosynthesis by shaded aquatic plants.",
+        "Immediate disappearance of every nutrient atom.",
+        "A guarantee that deeper oxygen levels increase."
+      ],
+      "correctAnswer": "Reduced photosynthesis by shaded aquatic plants.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "A bloom can change light availability as well as oxygen demand."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q17",
+      "type": "multiple_choice",
+      "prompt": "A student's diagram removes oxygen exchange with the atmosphere. What limitation does that introduce?",
+      "questionText": "A student's diagram removes oxygen exchange with the atmosphere. What limitation does that introduce?",
+      "options": [
+        "It proves the pond has no surface.",
+        "It makes respiration impossible.",
+        "It turns all measurements into exact predictions.",
+        "It omits a possible oxygen input or loss pathway."
+      ],
+      "correctAnswer": "It omits a possible oxygen input or loss pathway.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "standard",
+      "explanation": "An oxygen budget may need gas exchange and mixing as well as biological processes."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q18",
+      "type": "multiple_choice",
+      "prompt": "Two ponds differ in nutrients and temperature, and one has less oxygen. What can be concluded about nutrients alone?",
+      "questionText": "Two ponds differ in nutrients and temperature, and one has less oxygen. What can be concluded about nutrients alone?",
+      "options": [
+        "Nutrients alone certainly caused the entire difference.",
+        "Temperature cannot influence aquatic oxygen conditions.",
+        "The comparison proves nutrient inputs never matter.",
+        "Their separate effect is not isolated by this comparison."
+      ],
+      "correctAnswer": "Their separate effect is not isolated by this comparison.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "standard",
+      "explanation": "Multiple differences leave alternative explanations unresolved."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q19",
+      "type": "multiple_choice",
+      "prompt": "What does an oxygen sensor measure most directly?",
+      "questionText": "What does an oxygen sensor measure most directly?",
+      "options": [
+        "The exact number of algae in the entire pond.",
+        "Every nutrient entering the watershed.",
+        "Dissolved oxygen under the sampled conditions.",
+        "The identity of the only possible pollution source."
+      ],
+      "correctAnswer": "Dissolved oxygen under the sampled conditions.",
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ],
+      "difficulty": "standard",
+      "explanation": "Measurements should not be treated as direct evidence of quantities they do not measure."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q20",
+      "type": "multiple_choice",
+      "prompt": "A vegetated strip slows runoff before it reaches a stream. How could it help?",
+      "questionText": "A vegetated strip slows runoff before it reaches a stream. How could it help?",
+      "options": [
+        "It can retain some material and reduce or delay transport, depending on conditions.",
+        "It guarantees removal of every dissolved substance.",
+        "It converts all runoff instantly into clean drinking water.",
+        "It makes monitoring unnecessary."
+      ],
+      "correctAnswer": "It can retain some material and reduce or delay transport, depending on conditions.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "standard",
+      "explanation": "Buffer performance depends on flow, soil, vegetation, and the material being transported."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q21",
+      "type": "multiple_choice",
+      "prompt": "Runoff A has 4 mg/L of a nutrient in 10 L; B has 2 mg/L in 30 L. Which carries more nutrient?",
+      "questionText": "Runoff A has 4 mg/L of a nutrient in 10 L; B has 2 mg/L in 30 L. Which carries more nutrient?",
+      "options": [
+        "A because its concentration is higher.",
+        "B: 60 mg rather than 40 mg.",
+        "Both: 40 mg.",
+        "A: 400 mg rather than 60 mg."
+      ],
+      "correctAnswer": "B: 60 mg rather than 40 mg.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Compare total amounts, not concentrations alone: 4 x 10 = 40 and 2 x 30 = 60."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q22",
+      "type": "multiple_choice",
+      "prompt": "A treatment pond's oxygen improves after a cooler week, but no comparison pond was monitored. What weakens the claim that the treatment alone worked?",
+      "questionText": "A treatment pond's oxygen improves after a cooler week, but no comparison pond was monitored. What weakens the claim that the treatment alone worked?",
+      "options": [
+        "Improvement cannot be measured in oxygen units.",
+        "A cooler week proves the treatment failed.",
+        "Any before-and-after study isolates every cause.",
+        "Weather or other changes could also explain part of the improvement."
+      ],
+      "correctAnswer": "Weather or other changes could also explain part of the improvement.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "A before-and-after pattern alone does not separate treatment effects from background change."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q23",
+      "type": "multiple_choice",
+      "prompt": "A model begins with 20 oxygen units, gains 4 per round, and loses 7 per round. What remains after four rounds?",
+      "questionText": "A model begins with 20 oxygen units, gains 4 per round, and loses 7 per round. What remains after four rounds?",
+      "options": [
+        "12 units.",
+        "24 units.",
+        "8 units.",
+        "44 units."
+      ],
+      "correctAnswer": "8 units.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "The store loses 3 each round: 20 + 4 x (4 - 7) = 8."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q24",
+      "type": "multiple_choice",
+      "prompt": "A class calls every algal bloom toxic because it is large. What revision is needed?",
+      "questionText": "A class calls every algal bloom toxic because it is large. What revision is needed?",
+      "options": [
+        "Bloom size or color alone does not establish toxin production.",
+        "All blooms are harmless if they produce oxygen.",
+        "Toxins and low oxygen are the same measurement.",
+        "A photograph identifies every chemical in the water."
+      ],
+      "correctAnswer": "Bloom size or color alone does not establish toxin production.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Some blooms produce toxins, but oxygen depletion and toxicity are distinct concerns requiring appropriate evidence."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q25",
+      "type": "multiple_choice",
+      "prompt": "A restoration plan adds aeration but leaves a large nutrient source unchanged. What limitation should be considered?",
+      "questionText": "A restoration plan adds aeration but leaves a large nutrient source unchanged. What limitation should be considered?",
+      "options": [
+        "Adding oxygen automatically removes all nitrogen and phosphorus.",
+        "Nutrient inputs cannot affect future blooms once air is added.",
+        "Aeration may help oxygen conditions without removing the nutrient source.",
+        "Source reduction and oxygen management are identical actions."
+      ],
+      "correctAnswer": "Aeration may help oxygen conditions without removing the nutrient source.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Addressing a symptom does not necessarily address the upstream driver."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q26",
+      "type": "multiple_choice",
+      "prompt": "A storm dilutes nutrient concentration from 6 mg/L to 3 mg/L while runoff volume doubles from 10 L to 20 L. What happens to total nutrient amount?",
+      "questionText": "A storm dilutes nutrient concentration from 6 mg/L to 3 mg/L while runoff volume doubles from 10 L to 20 L. What happens to total nutrient amount?",
+      "options": [
+        "It falls to 30 mg.",
+        "It doubles to 120 mg.",
+        "It becomes 9 mg.",
+        "It stays at 60 mg."
+      ],
+      "correctAnswer": "It stays at 60 mg.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "data-pattern",
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Both products equal 60 mg. A lower concentration does not always mean a smaller load."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q27",
+      "type": "multiple_choice",
+      "prompt": "A pond survey finds algae increased before oxygen declined. Which additional evidence would strengthen the proposed decomposition pathway?",
+      "questionText": "A pond survey finds algae increased before oxygen declined. Which additional evidence would strengthen the proposed decomposition pathway?",
+      "options": [
+        "Only a closer photograph of the shore.",
+        "Measurements showing increased dead organic matter and oxygen use during decomposition.",
+        "The same oxygen reading copied into more notebooks.",
+        "Changing the survey date without repeating measurements."
+      ],
+      "correctAnswer": "Measurements showing increased dead organic matter and oxygen use during decomposition.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Evidence about intermediate steps strengthens a causal explanation beyond timing alone."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q28",
+      "type": "multiple_choice",
+      "prompt": "A model predicts identical oxygen at every depth and hour. What observation would most directly challenge it?",
+      "questionText": "A model predicts identical oxygen at every depth and hour. What observation would most directly challenge it?",
+      "options": [
+        "The pond has a name on a map.",
+        "Two observers use the same units.",
+        "Nutrients are natural ecosystem components.",
+        "Repeated measurements show different oxygen levels across depths and times."
+      ],
+      "correctAnswer": "Repeated measurements show different oxygen levels across depths and times.",
+      "skillTags": [
+        "visual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Consistent spatial and daily variation contradicts a uniform prediction."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q29",
+      "type": "multiple_choice",
+      "prompt": "Why might reducing nutrient inputs not restore a pond immediately?",
+      "questionText": "Why might reducing nutrient inputs not restore a pond immediately?",
+      "options": [
+        "Once pollution occurs, recovery is impossible in every pond.",
+        "Nutrient inputs never affect aquatic ecosystems.",
+        "Stored nutrients and existing organic matter can continue influencing the system.",
+        "All organisms must leave before water can change."
+      ],
+      "correctAnswer": "Stored nutrients and existing organic matter can continue influencing the system.",
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer",
+        "cause-effect"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Response times depend on stored materials and ongoing processes, not just today's input."
+    },
+    {
+      "id": "science7-nutrient-runoff-aquatic-oxygen-core-q30",
+      "type": "multiple_choice",
+      "prompt": "Which monitoring plan best evaluates a runoff-reduction project?",
+      "questionText": "Which monitoring plan best evaluates a runoff-reduction project?",
+      "options": [
+        "Use only one clear-water photograph after construction.",
+        "Record only the largest afternoon oxygen value.",
+        "Stop monitoring as soon as any single reading improves.",
+        "Track inputs, nutrients, oxygen at comparable depths and times, and biological responses before and after with suitable comparisons."
+      ],
+      "correctAnswer": "Track inputs, nutrients, oxygen at comparable depths and times, and biological responses before and after with suitable comparisons.",
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ],
+      "difficulty": "challenge",
+      "explanation": "Multiple linked measures and comparable sampling test both the intended mechanism and ecosystem outcomes."
+    }
+  ]
+}

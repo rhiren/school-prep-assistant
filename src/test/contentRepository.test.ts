@@ -488,6 +488,7 @@ describe("content repository", () => {
       "concept-ecosystem-disturbance-recovery",
       "concept-competition-resource-partitioning",
       "concept-sampling-ecosystem-populations",
+      "concept-nutrient-runoff-aquatic-oxygen",
       "concept-genetics-inheritance-variation",
       "concept-dna-genes-chromosomes-traits",
       "concept-evolution-life-history",
@@ -497,6 +498,7 @@ describe("content repository", () => {
       "concept-biodiversity-human-impact",
       "concept-biodiversity-solutions-tradeoffs",
       "concept-invasive-species-food-web-changes",
+      "concept-habitat-fragmentation-corridors",
     ]);
 
     for (const concept of readyConcepts) {

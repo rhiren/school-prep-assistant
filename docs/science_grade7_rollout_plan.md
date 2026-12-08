@@ -163,6 +163,7 @@ Target mix for a full review test:
 | Ecosystems | Ecosystem Disturbance and Recovery | yes | yes | yes | yes | Practice ready |
 | Ecosystems | Competition and Resource Partitioning | yes | yes | yes | yes | Practice ready |
 | Ecosystems | Sampling Ecosystems and Estimating Populations | yes | yes | yes | yes | Practice ready |
+| Ecosystems | Nutrient Runoff and Aquatic Oxygen | yes | yes | yes | yes | Practice ready |
 | Genetics and Inheritance | Genetics, Inheritance, and Variation | yes | yes | yes | yes | Practice ready |
 | Genetics and Inheritance | DNA, Genes, Chromosomes, and Traits | yes | yes | yes | yes | Practice ready |
 | Evolution and Earth/Life History | Evolution Evidence and Life History | yes | yes | yes | yes | Practice ready |
@@ -172,10 +173,37 @@ Target mix for a full review test:
 | Biodiversity and Human Impact | Biodiversity and Human Impact | yes | yes | yes | yes | Practice ready |
 | Biodiversity and Human Impact | Biodiversity Solutions and Tradeoffs | yes | yes | yes | yes | Practice ready |
 | Biodiversity and Human Impact | Invasive Species and Food-Web Changes | yes | yes | yes | yes | Practice ready |
+| Biodiversity and Human Impact | Habitat Fragmentation and Wildlife Corridors | yes | yes | yes | yes | Practice ready |
 
 ## Recommended Build Order
 
-The latest complete pack is Sampling Ecosystems and Estimating Populations:
+The latest enrichment pair is Nutrient Runoff and Aquatic Oxygen, followed by
+Habitat Fragmentation and Wildlife Corridors. Each has a retention-focused
+tutorial, 30 core questions, 15 fresh review questions, worked models, and a
+safe home investigation. They extend the sampling pack into causal explanations
+and conservation design, not a claim about the school's current teaching order.
+
+The runoff pack connects matter cycling and ecosystem change (MS-LS2-3/4),
+distinguishing nutrient concentration from load, oxygen production from net
+change, and oxygen depletion from toxicity. Its clean-water tray activity shows
+routing and retention only, not nutrient removal or water safety. Do not add
+fertilizer, pond-water cultures, or algae-growing activities.
+
+The corridor pack connects ecosystem change and biodiversity design
+(MS-LS2-4/5), distinguishing habitat area, quality, and usable connectivity.
+Paper networks and budget constraints support reasoning about alternative
+routes, species-specific needs, detection limits, and unintended effects.
+No live animals or outdoor construction are involved. These are enrichment
+connections, not claims of complete performance-expectation coverage.
+
+References:
+- [EPA: nutrient pollution basics](https://www.epa.gov/nutrientpollution/basic-information-nutrient-pollution)
+- [EPA: dissolved oxygen and causal pathways](https://www.epa.gov/caddis/dissolved-oxygen)
+- [EPA: nutrient parameter factsheet](https://www.epa.gov/system/files/documents/2021-07/parameter-factsheet_nutrients.pdf)
+- [Washington Department of Fish and Wildlife: habitat connectivity](https://wdfw.wa.gov/publications/02630)
+- [Parks Canada: connecting wildlife habitats](https://parks.canada.ca/nature/science/conservation/connectivite-connectivity)
+
+The preceding complete pack is Sampling Ecosystems and Estimating Populations:
 30 core questions, 15 fresh review questions, and a paper-meadow investigation.
 It develops the evidence skills needed to interpret resource/population patterns
 and ecosystem changes (connections to MS-LS2-1 and MS-LS2-4). Quadrat selection
