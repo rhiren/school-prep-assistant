@@ -881,6 +881,120 @@
               ]
             }
           ]
+        },
+        {
+          "id": "spanish7-unit-needs-and-plans",
+          "title": "Needs, Responsibilities, and Plans",
+          "description": "Express everyday needs, describe responsibilities, and make plans to go places and do activities.",
+          "order": 5,
+          "concepts": [
+            {
+              "id": "concept-spanish-tener-needs-responsibilities",
+              "title": "Tener: Needs and Responsibilities",
+              "description": "Use tener for possessions and common needs, and tener que for responsibilities.",
+              "tags": [
+                "spanish",
+                "grammar",
+                "communication"
+              ],
+              "skillTags": [
+                "vocabulary",
+                "application",
+                "reasoning"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "7"
+              ],
+              "programPathways": [
+                "beginner"
+              ],
+              "standardsFrameworks": [
+                "ACTFL Communication"
+              ],
+              "order": 1,
+              "testQuestionCount": 32,
+              "tutorial": "./content/tutorials/concept-spanish-tener-needs-responsibilities.md",
+              "tests": [
+                {
+                  "id": "spanish7-tener-needs-responsibilities-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/spanish7-tener-needs-responsibilities-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "spanish7-tener-needs-responsibilities-review",
+                  "type": "review",
+                  "path": "./content/test-sets/spanish7-tener-needs-responsibilities-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": false
+                  }
+                }
+              ]
+            },
+            {
+              "id": "concept-spanish-ir-places-plans",
+              "title": "Going Places and Making Plans with Ir",
+              "description": "Use ir to describe destinations and ir a plus an infinitive to discuss plans.",
+              "tags": [
+                "spanish",
+                "grammar",
+                "communication"
+              ],
+              "skillTags": [
+                "vocabulary",
+                "application",
+                "reasoning"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "7"
+              ],
+              "programPathways": [
+                "beginner"
+              ],
+              "standardsFrameworks": [
+                "ACTFL Communication"
+              ],
+              "order": 2,
+              "testQuestionCount": 32,
+              "tutorial": "./content/tutorials/concept-spanish-ir-places-plans.md",
+              "tests": [
+                {
+                  "id": "spanish7-ir-places-plans-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/spanish7-ir-places-plans-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "spanish7-ir-places-plans-review",
+                  "type": "review",
+                  "path": "./content/test-sets/spanish7-ir-places-plans-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": false
+                  }
+                }
+              ]
+            }
+          ]
         }
       ]
     }

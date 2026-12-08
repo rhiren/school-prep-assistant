@@ -1,0 +1,369 @@
+{
+  "id": "spanish7-tener-needs-responsibilities-core",
+  "testId": "spanish7-tener-needs-responsibilities-core",
+  "conceptId": "concept-spanish-tener-needs-responsibilities",
+  "title": "Tener: Needs and Responsibilities Core Test",
+  "description": "Use tener for possessions and common needs, and tener que for responsibilities.",
+  "questions": [
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q01",
+      "type": "multiple_choice",
+      "questionText": "Complete: Yo ___ dos cuadernos.",
+      "options": [
+        "tienes",
+        "tiene",
+        "tengo",
+        "tienen"
+      ],
+      "correctAnswer": "tengo",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Yo takes tengo, the irregular first-person form of tener."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q02",
+      "type": "multiple_choice",
+      "questionText": "Choose the tener form for tú.",
+      "options": [
+        "tienes",
+        "tengo",
+        "tenemos",
+        "tienen"
+      ],
+      "correctAnswer": "tienes",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tú takes tienes."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q03",
+      "type": "multiple_choice",
+      "questionText": "Complete: Nosotros ___ clase hoy.",
+      "options": [
+        "tienen",
+        "tiene",
+        "tenemos",
+        "tienes"
+      ],
+      "correctAnswer": "tenemos",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotros takes tenemos, with no ie change."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q04",
+      "type": "multiple_choice",
+      "questionText": "What does tengo hambre mean?",
+      "options": [
+        "I am thirsty.",
+        "I am sleepy.",
+        "I am cold.",
+        "I am hungry."
+      ],
+      "correctAnswer": "I am hungry.",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Hambre means hunger; Spanish expresses being hungry with tener hambre."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q05",
+      "type": "multiple_choice",
+      "questionText": "Choose 'I am thirsty.'",
+      "options": [
+        "Tengo sueño.",
+        "Tengo sed.",
+        "Tengo hambre.",
+        "Tengo frío."
+      ],
+      "correctAnswer": "Tengo sed.",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tener sed expresses thirst."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q06",
+      "type": "multiple_choice",
+      "questionText": "Which phrase means 'I have to study'?",
+      "options": [
+        "Tengo estudiar.",
+        "Tengo que estudio.",
+        "Soy estudiar.",
+        "Tengo que estudiar."
+      ],
+      "correctAnswer": "Tengo que estudiar.",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tener que plus an infinitive expresses an obligation."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q07",
+      "type": "multiple_choice",
+      "questionText": "Read: Ana tiene un libro. Luis tiene tres libros. Who has more books?",
+      "options": [
+        "Ana",
+        "Luis",
+        "They have the same number.",
+        "Neither has a book."
+      ],
+      "correctAnswer": "Luis",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Luis has three books while Ana has one."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q08",
+      "type": "multiple_choice",
+      "questionText": "Complete: Ustedes ___ que leer.",
+      "options": [
+        "tiene",
+        "tienes",
+        "tenemos",
+        "tienen"
+      ],
+      "correctAnswer": "tienen",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ustedes takes tienen; leer stays in the infinitive after que."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q09",
+      "type": "multiple_choice",
+      "questionText": "A girl wants to say she is hot. Which expression fits that meaning?",
+      "options": [
+        "Tengo caliente.",
+        "Soy calor.",
+        "Tengo calor.",
+        "Tengo calora."
+      ],
+      "correctAnswer": "Tengo calor.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tener calor expresses feeling hot; calor is a noun and does not change with the speaker's gender."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q10",
+      "type": "multiple_choice",
+      "questionText": "Which sentence says 'We have to write'?",
+      "options": [
+        "Tenemos escribir.",
+        "Tenemos que escribir.",
+        "Tenemos que escribimos.",
+        "Tienen que escribir."
+      ],
+      "correctAnswer": "Tenemos que escribir.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotros uses tenemos; after que, use the infinitive escribir."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q11",
+      "type": "multiple_choice",
+      "questionText": "Read: Tengo sed, pero no tengo hambre. Which response addresses the stated need?",
+      "options": [
+        "Offer only bread.",
+        "Offer water.",
+        "Say good night because the speaker is sleepy.",
+        "Bring a coat because the speaker is cold."
+      ],
+      "correctAnswer": "Offer water.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Sed indicates thirst; the speaker explicitly says they are not hungry."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q12",
+      "type": "multiple_choice",
+      "questionText": "Repair 'Ella tienen que estudiar' without changing the subject or task.",
+      "options": [
+        "Ella tiene que estudiar.",
+        "Ellas tienen que estudiar.",
+        "Ella tengo que estudiar.",
+        "Ella tiene que estudia."
+      ],
+      "correctAnswer": "Ella tiene que estudiar.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Singular ella takes tiene; estudiar remains an infinitive."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Read: Tengo trece años y tengo sueño. Which statement matches?",
+      "options": [
+        "The speaker is thirteen and sleepy.",
+        "The speaker has thirteen dreams to describe.",
+        "The speaker is thirty and hungry.",
+        "The speaker is thirteen and thirsty."
+      ],
+      "correctAnswer": "The speaker is thirteen and sleepy.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Trece años gives age; tener sueño is the expression for being sleepy."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q14",
+      "type": "multiple_choice",
+      "questionText": "You address one teacher formally. Complete: Usted ___ un libro.",
+      "options": [
+        "tienes",
+        "tengo",
+        "tenemos",
+        "tiene"
+      ],
+      "correctAnswer": "tiene",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Usted uses tiene, like él and ella, despite meaning you."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q15",
+      "type": "multiple_choice",
+      "questionText": "Choose the sentence that states an obligation rather than a possession.",
+      "options": [
+        "Tengo que leer el libro.",
+        "Tengo el libro.",
+        "Tengo dos libros.",
+        "Tengo una carpeta."
+      ],
+      "correctAnswer": "Tengo que leer el libro.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Que plus the infinitive leer changes the meaning from having an object to having to do an action."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q16",
+      "type": "multiple_choice",
+      "questionText": "A boy and a girl both feel cold. Which expression can each use unchanged?",
+      "options": [
+        "Tengo fría.",
+        "Estoy frío para estudiar.",
+        "Tengo frío.",
+        "Soy frío."
+      ],
+      "correctAnswer": "Tengo frío.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Frío is part of the fixed expression tener frío and does not agree with the speaker's gender."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q17",
+      "type": "multiple_choice",
+      "questionText": "Read: Ana tiene que estudiar hoy. Luis tiene que estudiar mañana. Who has the obligation today?",
+      "options": [
+        "Luis only",
+        "Both",
+        "Neither",
+        "Ana only"
+      ],
+      "correctAnswer": "Ana only",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Hoy means today; mañana means tomorrow. Their study obligations occur on different days."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q18",
+      "type": "multiple_choice",
+      "questionText": "A learner writes 'Tenemos que hablamos español.' What is the correct repair?",
+      "options": [
+        "Tenemos hablar español.",
+        "Tenemos que hablar español.",
+        "Tienen que hablamos español.",
+        "Somos que hablar español."
+      ],
+      "correctAnswer": "Tenemos que hablar español.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Only tener changes for the subject; the verb following que stays in the infinitive."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q19",
+      "type": "multiple_choice",
+      "questionText": "Read: Tengo un libro, pero no tengo que leer hoy. Which conclusion is supported?",
+      "options": [
+        "The speaker has no book.",
+        "The speaker must read today.",
+        "The speaker owns or has a book but has no obligation to read today.",
+        "The speaker is forbidden to read today."
+      ],
+      "correctAnswer": "The speaker owns or has a book but has no obligation to read today.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "No tengo que means I do not have to, not I must not."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-core-q20",
+      "type": "multiple_choice",
+      "questionText": "Why do 'Tengo hambre' and 'Estoy cansada' use different verbs?",
+      "options": [
+        "Spanish uses tener with hunger and estar with the adjective tired.",
+        "All feelings must use tener.",
+        "A female speaker must always use estar.",
+        "Hambre is a plural adjective."
+      ],
+      "correctAnswer": "Spanish uses tener with hunger and estar with the adjective tired.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Hambre is a noun in a tener expression; cansada is an adjective used with estar."
+    }
+  ]
+}

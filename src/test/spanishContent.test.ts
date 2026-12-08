@@ -11,7 +11,7 @@ describe("Spanish complete concept packs", () => {
     const repository = await createDefaultContentRepository();
     const concepts = await repository.getCourseConcepts("spanish-7-beginner");
     const engine = new DeterministicConceptTestEngine(repository, new SessionRepository(new MemoryStorageService()), new StableSelectionStrategy());
-    expect(concepts.length).toBeGreaterThanOrEqual(15);
+    expect(concepts.length).toBeGreaterThanOrEqual(17);
     const ids = new Set<string>();
     for (const concept of concepts) {
       expect(await repository.getTutorialContent(concept.id)).toBeTruthy();
@@ -48,6 +48,12 @@ describe("Spanish complete concept packs", () => {
   it("scores independently reviewed Spanish answers and rejects plausible distractors", async () => {
     const repository = await createDefaultContentRepository();
     const cases = [
+      ["spanish7-tener-needs-responsibilities-core-q03", "tenemos", "tienen"],
+      ["spanish7-tener-needs-responsibilities-core-q16", "Tengo frío.", "Tengo fría."],
+      ["spanish7-tener-needs-responsibilities-review-q08", "We do not have to write today.", "We must not write today."],
+      ["spanish7-ir-places-plans-core-q11", "Vamos a comer.", "Vamos comer."],
+      ["spanish7-ir-places-plans-core-q17", "At home", "At the park"],
+      ["spanish7-ir-places-plans-review-q09", "Eva", "Luis"],
       ["spanish7-food-ordering-core-q11", "7 euros", "8 euros"],
       ["spanish7-food-ordering-core-q18", "Leche y una manzana", "Pan y leche"],
       ["spanish7-family-possessives-core-q06", "nuestra hermana", "nuestro hermana"],
