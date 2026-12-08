@@ -1,0 +1,1113 @@
+{
+  "testId": "course3-clusters-outliers-core",
+  "conceptId": "concept-clusters-outliers",
+  "type": "concept",
+  "title": "Clusters and Outliers Core Test",
+  "description": "Interpret representations, explain misconceptions, and transfer reasoning to unfamiliar cases.",
+  "questions": [
+    {
+      "id": "course3-clusters-outliers-core-001",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Points (2, 3), (3, 4), (4, 3), (10, 12) are shown. How many lie in the rectangle 2 <= x <= 4, 3 <= y <= 4?",
+      "correctAnswer": "3",
+      "explanation": "The first three points lie inside or on the stated rectangle; the last lies outside both ranges.",
+      "difficulty": "scaffold",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-001.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (2, 3), (3, 4), (4, 3), (10, 12)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-002",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Most points are (1, 4), (2, 6), (3, 8). Which added point is far above their line y = 2x + 2 at x = 2?",
+      "correctAnswer": "(2, 16)",
+      "explanation": "At x = 2 the line gives 6; height 16 is 10 units above it. The other choices fit the line.",
+      "difficulty": "scaffold",
+      "options": [
+        "(2, 6)",
+        "(2, 16)",
+        "(4, 10)",
+        "(5, 12)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-002.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 4), (2, 6), (3, 8), (2, 16)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-003",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Points (2, 2), (3, 3), and (4, 2) sit close together. What does this suggest?",
+      "correctAnswer": "A cluster of similar paired measurements.",
+      "explanation": "A cluster is a concentration of nearby points. It can suggest a subgroup, but the plot alone does not explain why it exists.",
+      "difficulty": "scaffold",
+      "options": [
+        "Proof that all records are errors.",
+        "A cluster of similar paired measurements.",
+        "Proof that one variable causes the other.",
+        "A rule requiring the three points to be averaged into one record."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-003.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (2, 2), (3, 3), (4, 2)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-004",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The points are (1, 3), (2, 4), (3, 5), (9, 11), all on y = x + 2. What is true about the last point?",
+      "correctAnswer": "It is separated in x but still follows the straight-line trend.",
+      "explanation": "An isolated observation can extend the same trend. Distance from the main cloud is not the same as deviation from its line.",
+      "difficulty": "scaffold",
+      "options": [
+        "It is separated in x but still follows the straight-line trend.",
+        "It contradicts the trend because it has the largest x.",
+        "It must be a typing error.",
+        "It changes the pattern to negative association."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-004.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 3), (2, 4), (3, 5), (9, 11)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-005",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "One measurement among 14 plants is far from the others. What should an investigator do first?",
+      "correctAnswer": "Check the record and measurement conditions before deciding how to handle it.",
+      "explanation": "An unusual observation might be genuine, a different condition, or an error. Investigate instead of silently deleting or altering data.",
+      "difficulty": "scaffold",
+      "options": [
+        "Delete it solely because it looks unusual.",
+        "Change its value to match the nearest point.",
+        "Conclude immediately that all other records are wrong.",
+        "Check the record and measurement conditions before deciding how to handle it."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-006",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Points (3, 3), (4, 4), (5, 3), (11, 12) are shown. How many lie in the rectangle 3 <= x <= 5, 3 <= y <= 4?",
+      "correctAnswer": "3",
+      "explanation": "The first three points lie inside or on the stated rectangle; the last lies outside both ranges.",
+      "difficulty": "scaffold",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-006.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (3, 3), (4, 4), (5, 3), (11, 12)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-007",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Most points are (1, 5), (2, 7), (3, 9). Which added point is far above their line y = 2x + 3 at x = 2?",
+      "correctAnswer": "(2, 17)",
+      "explanation": "At x = 2 the line gives 7; height 17 is 10 units above it. The other choices fit the line.",
+      "difficulty": "scaffold",
+      "options": [
+        "(2, 17)",
+        "(2, 7)",
+        "(4, 11)",
+        "(5, 13)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-007.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 5), (2, 7), (3, 9), (2, 17)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-008",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Points (3, 2), (4, 3), and (5, 2) sit close together. What does this suggest?",
+      "correctAnswer": "A cluster of similar paired measurements.",
+      "explanation": "A cluster is a concentration of nearby points. It can suggest a subgroup, but the plot alone does not explain why it exists.",
+      "difficulty": "scaffold",
+      "options": [
+        "Proof that all records are errors.",
+        "Proof that one variable causes the other.",
+        "A rule requiring the three points to be averaged into one record.",
+        "A cluster of similar paired measurements."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-008.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (3, 2), (4, 3), (5, 2)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-009",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The points are (1, 4), (2, 5), (3, 6), (9, 12), all on y = x + 3. What is true about the last point?",
+      "correctAnswer": "It is separated in x but still follows the straight-line trend.",
+      "explanation": "An isolated observation can extend the same trend. Distance from the main cloud is not the same as deviation from its line.",
+      "difficulty": "scaffold",
+      "options": [
+        "It contradicts the trend because it has the largest x.",
+        "It is separated in x but still follows the straight-line trend.",
+        "It must be a typing error.",
+        "It changes the pattern to negative association."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-009.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 4), (2, 5), (3, 6), (9, 12)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-010",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "One measurement among 15 plants is far from the others. What should an investigator do first?",
+      "correctAnswer": "Check the record and measurement conditions before deciding how to handle it.",
+      "explanation": "An unusual observation might be genuine, a different condition, or an error. Investigate instead of silently deleting or altering data.",
+      "difficulty": "scaffold",
+      "options": [
+        "Delete it solely because it looks unusual.",
+        "Change its value to match the nearest point.",
+        "Check the record and measurement conditions before deciding how to handle it.",
+        "Conclude immediately that all other records are wrong."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-011",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Data are (2, 4), (3, 5), (4, 4), (4, 6), (6, 5). Using inclusive boundaries, how many points satisfy 2 <= x <= 4 and 4 <= y <= 5?",
+      "correctAnswer": "3",
+      "explanation": "Include the first three records, including the boundary at x = n+2 and y = 4. The fourth is too high and the fifth too far right.",
+      "difficulty": "standard",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-011.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (2, 4), (3, 5), (4, 4), (4, 6), (6, 5)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-012",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Observations are (1, 4), (2, 6), (3, 8), (2, 17). If the unusually high point at x = 2 is set aside for investigation, what pattern remains?",
+      "correctAnswer": "A positive straight-line pattern.",
+      "explanation": "The remaining heights rise by 2 for each step of 1 in x. Investigating one point does not erase the pattern in the other three.",
+      "difficulty": "standard",
+      "options": [
+        "A negative straight-line pattern.",
+        "A horizontal pattern.",
+        "No observations remain.",
+        "A positive straight-line pattern."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-012.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 4), (2, 6), (3, 8), (2, 17)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-013",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A source sheet lists mass 5 grams, but the scatter-plot table lists 50 grams for the same specimen. The source was rechecked. What should be done?",
+      "correctAnswer": "Correct that record to 5 grams and document the correction.",
+      "explanation": "A verified transcription error can be corrected using the source. That is different from deleting a genuine unusual result.",
+      "difficulty": "standard",
+      "options": [
+        "Delete every specimen from the study.",
+        "Correct that record to 5 grams and document the correction.",
+        "Keep 50 because unusual values must never change.",
+        "Replace it with the mean without checking the source."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-014",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Compare (1, 5), (2, 6), (3, 12), (4, 10) with the reference line y = 2x + 2. Which point has the greatest absolute vertical deviation?",
+      "correctAnswer": "(3, 12)",
+      "explanation": "Predicted heights give deviations 1, 0, 4, and 0. The third point has the greatest distance from the stated line.",
+      "difficulty": "standard",
+      "options": [
+        "(3, 12)",
+        "(1, 5)",
+        "(2, 6)",
+        "(4, 10)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-014.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 5), (2, 6), (3, 12), (4, 10)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-015",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A plot of 22 students has two separated clusters. The records do not include ages. Which interpretation is warranted?",
+      "correctAnswer": "There may be subgroups, but age as the explanation needs additional evidence.",
+      "explanation": "A shape can suggest questions about subgroups. It cannot supply missing labels or prove the cause of the separation.",
+      "difficulty": "standard",
+      "options": [
+        "The clusters prove the two groups have different ages.",
+        "Every cluster must be a different school.",
+        "There may be subgroups, but age as the explanation needs additional evidence.",
+        "Two clusters mean both variables were measured incorrectly."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-016",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Data are (3, 4), (4, 5), (5, 4), (5, 6), (7, 5). Using inclusive boundaries, how many points satisfy 3 <= x <= 5 and 4 <= y <= 5?",
+      "correctAnswer": "3",
+      "explanation": "Include the first three records, including the boundary at x = n+2 and y = 4. The fourth is too high and the fifth too far right.",
+      "difficulty": "standard",
+      "options": [
+        "4",
+        "2",
+        "6",
+        "3"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-016.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (3, 4), (4, 5), (5, 4), (5, 6), (7, 5)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-017",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Observations are (1, 5), (2, 7), (3, 9), (2, 18). If the unusually high point at x = 2 is set aside for investigation, what pattern remains?",
+      "correctAnswer": "A positive straight-line pattern.",
+      "explanation": "The remaining heights rise by 2 for each step of 1 in x. Investigating one point does not erase the pattern in the other three.",
+      "difficulty": "standard",
+      "options": [
+        "A negative straight-line pattern.",
+        "A positive straight-line pattern.",
+        "A horizontal pattern.",
+        "No observations remain."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-017.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 5), (2, 7), (3, 9), (2, 18)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-018",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A source sheet lists mass 6 grams, but the scatter-plot table lists 60 grams for the same specimen. The source was rechecked. What should be done?",
+      "correctAnswer": "Correct that record to 6 grams and document the correction.",
+      "explanation": "A verified transcription error can be corrected using the source. That is different from deleting a genuine unusual result.",
+      "difficulty": "standard",
+      "options": [
+        "Delete every specimen from the study.",
+        "Keep 60 because unusual values must never change.",
+        "Replace it with the mean without checking the source.",
+        "Correct that record to 6 grams and document the correction."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-019",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Compare (1, 6), (2, 7), (3, 13), (4, 11) with the reference line y = 2x + 3. Which point has the greatest absolute vertical deviation?",
+      "correctAnswer": "(3, 13)",
+      "explanation": "Predicted heights give deviations 1, 0, 4, and 0. The third point has the greatest distance from the stated line.",
+      "difficulty": "standard",
+      "options": [
+        "(3, 13)",
+        "(1, 6)",
+        "(2, 7)",
+        "(4, 11)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-019.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 6), (2, 7), (3, 13), (4, 11)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-020",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A plot of 23 students has two separated clusters. The records do not include ages. Which interpretation is warranted?",
+      "correctAnswer": "There may be subgroups, but age as the explanation needs additional evidence.",
+      "explanation": "A shape can suggest questions about subgroups. It cannot supply missing labels or prove the cause of the separation.",
+      "difficulty": "standard",
+      "options": [
+        "The clusters prove the two groups have different ages.",
+        "Every cluster must be a different school.",
+        "There may be subgroups, but age as the explanation needs additional evidence.",
+        "Two clusters mean both variables were measured incorrectly."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-021",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Data are (4, 4), (5, 5), (6, 4), (6, 6), (8, 5). Using inclusive boundaries, how many points satisfy 4 <= x <= 6 and 4 <= y <= 5?",
+      "correctAnswer": "3",
+      "explanation": "Include the first three records, including the boundary at x = n+2 and y = 4. The fourth is too high and the fifth too far right.",
+      "difficulty": "standard",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-021.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (4, 4), (5, 5), (6, 4), (6, 6), (8, 5)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-022",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Observations are (1, 6), (2, 8), (3, 10), (2, 19). If the unusually high point at x = 2 is set aside for investigation, what pattern remains?",
+      "correctAnswer": "A positive straight-line pattern.",
+      "explanation": "The remaining heights rise by 2 for each step of 1 in x. Investigating one point does not erase the pattern in the other three.",
+      "difficulty": "standard",
+      "options": [
+        "A positive straight-line pattern.",
+        "A negative straight-line pattern.",
+        "A horizontal pattern.",
+        "No observations remain."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-022.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 6), (2, 8), (3, 10), (2, 19)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-023",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A source sheet lists mass 7 grams, but the scatter-plot table lists 70 grams for the same specimen. The source was rechecked. What should be done?",
+      "correctAnswer": "Correct that record to 7 grams and document the correction.",
+      "explanation": "A verified transcription error can be corrected using the source. That is different from deleting a genuine unusual result.",
+      "difficulty": "standard",
+      "options": [
+        "Correct that record to 7 grams and document the correction.",
+        "Delete every specimen from the study.",
+        "Keep 70 because unusual values must never change.",
+        "Replace it with the mean without checking the source."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-024",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Compare (1, 7), (2, 8), (3, 14), (4, 12) with the reference line y = 2x + 4. Which point has the greatest absolute vertical deviation?",
+      "correctAnswer": "(3, 14)",
+      "explanation": "Predicted heights give deviations 1, 0, 4, and 0. The third point has the greatest distance from the stated line.",
+      "difficulty": "standard",
+      "options": [
+        "(1, 7)",
+        "(2, 8)",
+        "(3, 14)",
+        "(4, 12)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-024.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 7), (2, 8), (3, 14), (4, 12)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-025",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A plot of 24 students has two separated clusters. The records do not include ages. Which interpretation is warranted?",
+      "correctAnswer": "There may be subgroups, but age as the explanation needs additional evidence.",
+      "explanation": "A shape can suggest questions about subgroups. It cannot supply missing labels or prove the cause of the separation.",
+      "difficulty": "standard",
+      "options": [
+        "The clusters prove the two groups have different ages.",
+        "Every cluster must be a different school.",
+        "Two clusters mean both variables were measured incorrectly.",
+        "There may be subgroups, but age as the explanation needs additional evidence."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-026",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Data are (5, 4), (6, 5), (7, 4), (7, 6), (9, 5). Using inclusive boundaries, how many points satisfy 5 <= x <= 7 and 4 <= y <= 5?",
+      "correctAnswer": "3",
+      "explanation": "Include the first three records, including the boundary at x = n+2 and y = 4. The fourth is too high and the fifth too far right.",
+      "difficulty": "standard",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-026.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (5, 4), (6, 5), (7, 4), (7, 6), (9, 5)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-027",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Observations are (1, 7), (2, 9), (3, 11), (2, 20). If the unusually high point at x = 2 is set aside for investigation, what pattern remains?",
+      "correctAnswer": "A positive straight-line pattern.",
+      "explanation": "The remaining heights rise by 2 for each step of 1 in x. Investigating one point does not erase the pattern in the other three.",
+      "difficulty": "standard",
+      "options": [
+        "A positive straight-line pattern.",
+        "A negative straight-line pattern.",
+        "A horizontal pattern.",
+        "No observations remain."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-027.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 7), (2, 9), (3, 11), (2, 20)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-028",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A source sheet lists mass 8 grams, but the scatter-plot table lists 80 grams for the same specimen. The source was rechecked. What should be done?",
+      "correctAnswer": "Correct that record to 8 grams and document the correction.",
+      "explanation": "A verified transcription error can be corrected using the source. That is different from deleting a genuine unusual result.",
+      "difficulty": "standard",
+      "options": [
+        "Delete every specimen from the study.",
+        "Correct that record to 8 grams and document the correction.",
+        "Keep 80 because unusual values must never change.",
+        "Replace it with the mean without checking the source."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-029",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Compare (1, 8), (2, 9), (3, 15), (4, 13) with the reference line y = 2x + 5. Which point has the greatest absolute vertical deviation?",
+      "correctAnswer": "(3, 15)",
+      "explanation": "Predicted heights give deviations 1, 0, 4, and 0. The third point has the greatest distance from the stated line.",
+      "difficulty": "standard",
+      "options": [
+        "(1, 8)",
+        "(2, 9)",
+        "(4, 13)",
+        "(3, 15)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-029.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 8), (2, 9), (3, 15), (4, 13)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-030",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A plot of 25 students has two separated clusters. The records do not include ages. Which interpretation is warranted?",
+      "correctAnswer": "There may be subgroups, but age as the explanation needs additional evidence.",
+      "explanation": "A shape can suggest questions about subgroups. It cannot supply missing labels or prove the cause of the separation.",
+      "difficulty": "standard",
+      "options": [
+        "The clusters prove the two groups have different ages.",
+        "Every cluster must be a different school.",
+        "There may be subgroups, but age as the explanation needs additional evidence.",
+        "Two clusters mean both variables were measured incorrectly."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-031",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Data are (6, 4), (7, 5), (8, 4), (8, 6), (10, 5). Using inclusive boundaries, how many points satisfy 6 <= x <= 8 and 4 <= y <= 5?",
+      "correctAnswer": "3",
+      "explanation": "Include the first three records, including the boundary at x = n+2 and y = 4. The fourth is too high and the fifth too far right.",
+      "difficulty": "standard",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-031.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (6, 4), (7, 5), (8, 4), (8, 6), (10, 5)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-032",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Observations are (1, 8), (2, 10), (3, 12), (2, 21). If the unusually high point at x = 2 is set aside for investigation, what pattern remains?",
+      "correctAnswer": "A positive straight-line pattern.",
+      "explanation": "The remaining heights rise by 2 for each step of 1 in x. Investigating one point does not erase the pattern in the other three.",
+      "difficulty": "standard",
+      "options": [
+        "A negative straight-line pattern.",
+        "A positive straight-line pattern.",
+        "A horizontal pattern.",
+        "No observations remain."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-032.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 8), (2, 10), (3, 12), (2, 21)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-033",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A source sheet lists mass 9 grams, but the scatter-plot table lists 90 grams for the same specimen. The source was rechecked. What should be done?",
+      "correctAnswer": "Correct that record to 9 grams and document the correction.",
+      "explanation": "A verified transcription error can be corrected using the source. That is different from deleting a genuine unusual result.",
+      "difficulty": "standard",
+      "options": [
+        "Delete every specimen from the study.",
+        "Keep 90 because unusual values must never change.",
+        "Replace it with the mean without checking the source.",
+        "Correct that record to 9 grams and document the correction."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-034",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Compare (1, 9), (2, 10), (3, 16), (4, 14) with the reference line y = 2x + 6. Which point has the greatest absolute vertical deviation?",
+      "correctAnswer": "(3, 16)",
+      "explanation": "Predicted heights give deviations 1, 0, 4, and 0. The third point has the greatest distance from the stated line.",
+      "difficulty": "standard",
+      "options": [
+        "(3, 16)",
+        "(1, 9)",
+        "(2, 10)",
+        "(4, 14)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-034.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 9), (2, 10), (3, 16), (4, 14)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-035",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A plot of 26 students has two separated clusters. The records do not include ages. Which interpretation is warranted?",
+      "correctAnswer": "There may be subgroups, but age as the explanation needs additional evidence.",
+      "explanation": "A shape can suggest questions about subgroups. It cannot supply missing labels or prove the cause of the separation.",
+      "difficulty": "standard",
+      "options": [
+        "The clusters prove the two groups have different ages.",
+        "Every cluster must be a different school.",
+        "There may be subgroups, but age as the explanation needs additional evidence.",
+        "Two clusters mean both variables were measured incorrectly."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-036",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For four observations the y-values are 2, 3, 4, and 15. The last is unusually high. By how much does the mean y decrease if it is removed?",
+      "correctAnswer": "3",
+      "explanation": "All four have mean 6; the first three have mean 3. The difference is 3. This calculation alone is not a reason to delete the record.",
+      "difficulty": "challenge",
+      "options": [
+        "4",
+        "2",
+        "6",
+        "3"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-037",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The main cluster follows y = 2x + 2. Candidate P is (10, 22) and candidate Q is (2, 16). Which is farther from that reference line vertically?",
+      "correctAnswer": "Q; P fits the line while Q is 10 units above it.",
+      "explanation": "At x = 10 the predicted y is 22, matching P. At x = 2 the prediction is 6, so Q is 10 higher.",
+      "difficulty": "challenge",
+      "options": [
+        "P; the largest x always has the greatest vertical deviation.",
+        "Q; P fits the line while Q is 10 units above it.",
+        "Both have zero deviation.",
+        "They are equally far because both lie outside part of the main cluster."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-037.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 4), (2, 6), (3, 8), (10, 22), (2, 16)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-038",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two observations have vertical deviations +6 and -6 from a reference line. Their signed deviations average zero. What follows?",
+      "correctAnswer": "Both are 6 units from the line; cancellation does not mean a close fit.",
+      "explanation": "Distance uses the magnitude of each deviation. Opposite signs can cancel even when both points are far away.",
+      "difficulty": "challenge",
+      "options": [
+        "Both lie exactly on the line.",
+        "The line must pass through every observation.",
+        "Both are 6 units from the line; cancellation does not mean a close fit.",
+        "Only the positive deviation counts as a distance."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-039",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An unusual result in a study of 32 runners was confirmed by repeating the measurement. The runner used different equipment. What is the most transparent report?",
+      "correctAnswer": "Keep the verified result, note the equipment difference, and describe how conclusions change with and without it.",
+      "explanation": "A real unusual case can be informative. Report the context and sensitivity of the conclusion without asserting an untested cause.",
+      "difficulty": "challenge",
+      "options": [
+        "Erase the result without mentioning it.",
+        "Change the result to match the main cluster.",
+        "Keep the verified result, note the equipment difference, and describe how conclusions change with and without it.",
+        "Claim that different equipment must be the sole cause."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-040",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cloud of 18 observations has two clusters. Every x-value is multiplied by 100 to convert meters to centimeters and the axis labels are updated. Which statement is correct?",
+      "correctAnswer": "The same observations still form the groups; a unit change alone creates no new subgroup.",
+      "explanation": "A consistent unit conversion preserves which measurements belong together. Apparent spacing can change if drawing scales are not adjusted, but the data groups do not change.",
+      "difficulty": "challenge",
+      "options": [
+        "Exactly 100 times as many observations now exist.",
+        "The same observations still form the groups; a unit change alone creates no new subgroup.",
+        "All outliers must become ordinary records.",
+        "A new physical group is created by multiplying coordinates."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-041",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For four observations the y-values are 3, 4, 5, and 16. The last is unusually high. By how much does the mean y decrease if it is removed?",
+      "correctAnswer": "3",
+      "explanation": "All four have mean 7; the first three have mean 4. The difference is 3. This calculation alone is not a reason to delete the record.",
+      "difficulty": "challenge",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-042",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The main cluster follows y = 2x + 3. Candidate P is (10, 23) and candidate Q is (2, 17). Which is farther from that reference line vertically?",
+      "correctAnswer": "Q; P fits the line while Q is 10 units above it.",
+      "explanation": "At x = 10 the predicted y is 23, matching P. At x = 2 the prediction is 7, so Q is 10 higher.",
+      "difficulty": "challenge",
+      "options": [
+        "P; the largest x always has the greatest vertical deviation.",
+        "Both have zero deviation.",
+        "They are equally far because both lie outside part of the main cluster.",
+        "Q; P fits the line while Q is 10 units above it."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-042.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 5), (2, 7), (3, 9), (10, 23), (2, 17)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-043",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two observations have vertical deviations +7 and -7 from a reference line. Their signed deviations average zero. What follows?",
+      "correctAnswer": "Both are 7 units from the line; cancellation does not mean a close fit.",
+      "explanation": "Distance uses the magnitude of each deviation. Opposite signs can cancel even when both points are far away.",
+      "difficulty": "challenge",
+      "options": [
+        "Both are 7 units from the line; cancellation does not mean a close fit.",
+        "Both lie exactly on the line.",
+        "The line must pass through every observation.",
+        "Only the positive deviation counts as a distance."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-044",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An unusual result in a study of 33 runners was confirmed by repeating the measurement. The runner used different equipment. What is the most transparent report?",
+      "correctAnswer": "Keep the verified result, note the equipment difference, and describe how conclusions change with and without it.",
+      "explanation": "A real unusual case can be informative. Report the context and sensitivity of the conclusion without asserting an untested cause.",
+      "difficulty": "challenge",
+      "options": [
+        "Erase the result without mentioning it.",
+        "Change the result to match the main cluster.",
+        "Keep the verified result, note the equipment difference, and describe how conclusions change with and without it.",
+        "Claim that different equipment must be the sole cause."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-045",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cloud of 19 observations has two clusters. Every x-value is multiplied by 100 to convert meters to centimeters and the axis labels are updated. Which statement is correct?",
+      "correctAnswer": "The same observations still form the groups; a unit change alone creates no new subgroup.",
+      "explanation": "A consistent unit conversion preserves which measurements belong together. Apparent spacing can change if drawing scales are not adjusted, but the data groups do not change.",
+      "difficulty": "challenge",
+      "options": [
+        "Exactly 100 times as many observations now exist.",
+        "The same observations still form the groups; a unit change alone creates no new subgroup.",
+        "All outliers must become ordinary records.",
+        "A new physical group is created by multiplying coordinates."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-046",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For four observations the y-values are 4, 5, 6, and 17. The last is unusually high. By how much does the mean y decrease if it is removed?",
+      "correctAnswer": "3",
+      "explanation": "All four have mean 8; the first three have mean 5. The difference is 3. This calculation alone is not a reason to delete the record.",
+      "difficulty": "challenge",
+      "options": [
+        "4",
+        "2",
+        "6",
+        "3"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-047",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The main cluster follows y = 2x + 4. Candidate P is (10, 24) and candidate Q is (2, 18). Which is farther from that reference line vertically?",
+      "correctAnswer": "Q; P fits the line while Q is 10 units above it.",
+      "explanation": "At x = 10 the predicted y is 24, matching P. At x = 2 the prediction is 8, so Q is 10 higher.",
+      "difficulty": "challenge",
+      "options": [
+        "P; the largest x always has the greatest vertical deviation.",
+        "Both have zero deviation.",
+        "They are equally far because both lie outside part of the main cluster.",
+        "Q; P fits the line while Q is 10 units above it."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-clusters-outliers-core-047.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 6), (2, 8), (3, 10), (10, 24), (2, 18)."
+      }
+    },
+    {
+      "id": "course3-clusters-outliers-core-048",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two observations have vertical deviations +8 and -8 from a reference line. Their signed deviations average zero. What follows?",
+      "correctAnswer": "Both are 8 units from the line; cancellation does not mean a close fit.",
+      "explanation": "Distance uses the magnitude of each deviation. Opposite signs can cancel even when both points are far away.",
+      "difficulty": "challenge",
+      "options": [
+        "Both lie exactly on the line.",
+        "The line must pass through every observation.",
+        "Both are 8 units from the line; cancellation does not mean a close fit.",
+        "Only the positive deviation counts as a distance."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-049",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An unusual result in a study of 34 runners was confirmed by repeating the measurement. The runner used different equipment. What is the most transparent report?",
+      "correctAnswer": "Keep the verified result, note the equipment difference, and describe how conclusions change with and without it.",
+      "explanation": "A real unusual case can be informative. Report the context and sensitivity of the conclusion without asserting an untested cause.",
+      "difficulty": "challenge",
+      "options": [
+        "Erase the result without mentioning it.",
+        "Keep the verified result, note the equipment difference, and describe how conclusions change with and without it.",
+        "Change the result to match the main cluster.",
+        "Claim that different equipment must be the sole cause."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-clusters-outliers-core-050",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cloud of 20 observations has two clusters. Every x-value is multiplied by 100 to convert meters to centimeters and the axis labels are updated. Which statement is correct?",
+      "correctAnswer": "The same observations still form the groups; a unit change alone creates no new subgroup.",
+      "explanation": "A consistent unit conversion preserves which measurements belong together. Apparent spacing can change if drawing scales are not adjusted, but the data groups do not change.",
+      "difficulty": "challenge",
+      "options": [
+        "The same observations still form the groups; a unit change alone creates no new subgroup.",
+        "Exactly 100 times as many observations now exist.",
+        "All outliers must become ordinary records.",
+        "A new physical group is created by multiplying coordinates."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    }
+  ]
+}

@@ -3115,10 +3115,102 @@
           ]
         },
         {
+          "id": "course3-unit-associations-data",
+          "title": "Associations in Data",
+          "description": "Read paired measurements, describe patterns, and investigate clusters and unusual observations.",
+          "order": 6,
+          "concepts": [
+            {
+              "id": "concept-read-construct-scatter-plots",
+              "title": "Read and Construct Scatter Plots",
+              "description": "Read axes and scales, plot paired measurements, and check that a display preserves the original data.",
+              "tags": ["scatter-plots", "paired-data", "8.SP.1"],
+              "skillTags": ["graph", "reasoning", "application"],
+              "meta": { "type": "core", "assessable": true },
+              "instructionalGrades": ["8"],
+              "programPathways": ["accelerated"],
+              "standardsFrameworks": ["8.SP.1"],
+              "order": 1,
+              "testQuestionCount": 50,
+              "tutorial": "./content/tutorials/concept-read-construct-scatter-plots.md",
+              "tests": [
+                {
+                  "id": "course3-read-construct-scatter-plots-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/course3-read-construct-scatter-plots-core.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": true }
+                },
+                {
+                  "id": "course3-read-construct-scatter-plots-review",
+                  "type": "review",
+                  "path": "./content/test-sets/course3-read-construct-scatter-plots-review.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": false }
+                }
+              ]
+            },
+            {
+              "id": "concept-patterns-of-association",
+              "title": "Patterns of Association",
+              "description": "Distinguish direction, linear and nonlinear form, closeness of fit, and claims about causation.",
+              "tags": ["association", "scatter-plots", "8.SP.1"],
+              "skillTags": ["graph", "reasoning", "application"],
+              "meta": { "type": "core", "assessable": true },
+              "instructionalGrades": ["8"],
+              "programPathways": ["accelerated"],
+              "standardsFrameworks": ["8.SP.1"],
+              "order": 2,
+              "testQuestionCount": 50,
+              "tutorial": "./content/tutorials/concept-patterns-of-association.md",
+              "tests": [
+                {
+                  "id": "course3-patterns-of-association-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/course3-patterns-of-association-core.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": true }
+                },
+                {
+                  "id": "course3-patterns-of-association-review",
+                  "type": "review",
+                  "path": "./content/test-sets/course3-patterns-of-association-review.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": false }
+                }
+              ]
+            },
+            {
+              "id": "concept-clusters-outliers",
+              "title": "Clusters and Outliers",
+              "description": "Identify concentrations of observations, compare deviations, and investigate unusual values without discarding valid data.",
+              "tags": ["clusters", "outliers", "8.SP.1"],
+              "skillTags": ["graph", "reasoning", "application"],
+              "meta": { "type": "core", "assessable": true },
+              "instructionalGrades": ["8"],
+              "programPathways": ["accelerated"],
+              "standardsFrameworks": ["8.SP.1"],
+              "order": 3,
+              "testQuestionCount": 50,
+              "tutorial": "./content/tutorials/concept-clusters-outliers.md",
+              "tests": [
+                {
+                  "id": "course3-clusters-outliers-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/course3-clusters-outliers-core.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": true }
+                },
+                {
+                  "id": "course3-clusters-outliers-review",
+                  "type": "review",
+                  "path": "./content/test-sets/course3-clusters-outliers-review.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": false }
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "course3-unit-real-numbers-exponents",
           "title": "Real Numbers and Exponents",
           "description": "Build a strong foundation with rational and irrational numbers before moving into radicals, exponents, and scientific notation.",
-          "order": 6,
+          "order": 7,
           "concepts": [
             {
               "id": "concept-rational-irrational-numbers",

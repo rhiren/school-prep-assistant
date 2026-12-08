@@ -1,0 +1,1105 @@
+{
+  "testId": "course3-patterns-of-association-core",
+  "conceptId": "concept-patterns-of-association",
+  "type": "concept",
+  "title": "Patterns of Association Core Test",
+  "description": "Interpret representations, explain misconceptions, and transfer reasoning to unfamiliar cases.",
+  "questions": [
+    {
+      "id": "course3-patterns-of-association-core-001",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The paired data are (1, 2), (2, 4), (3, 6), (4, 8). Which direction of association is shown?",
+      "correctAnswer": "Positive: larger x goes with larger y.",
+      "explanation": "Read the change from left to right, not whether coordinates are positive or negative.",
+      "difficulty": "scaffold",
+      "options": [
+        "Negative: larger x goes with smaller y.",
+        "Positive: larger x goes with larger y.",
+        "No direction because all y-values are positive.",
+        "Negative because the points are above zero."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-001.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 2), (2, 4), (3, 6), (4, 8)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-002",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A car's age and value are plotted as (1, 14), (2, 11), (3, 8), (4, 5). How does value tend to change as age increases?",
+      "correctAnswer": "It decreases; the association is negative.",
+      "explanation": "The y-values decrease as x increases. A negative association does not require negative measurements.",
+      "difficulty": "scaffold",
+      "options": [
+        "It decreases; the association is negative.",
+        "It increases; the association is positive.",
+        "It stays constant because age increases by one.",
+        "Negative association means negative car prices."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-002.svg",
+        "alt": "Scatter plot. Horizontal: Age (years). Vertical: Value (thousands). Observations: (1, 14), (2, 11), (3, 8), (4, 5)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-003",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "At each x-value 1, 2, and 3, the recorded y-values are 2 and 6. Which statement describes this rectangular arrangement?",
+      "correctAnswer": "There is no overall upward or downward tendency.",
+      "explanation": "The same low and high y-values occur at each x, so moving right does not systematically change y.",
+      "difficulty": "scaffold",
+      "options": [
+        "It has a strong upward tendency.",
+        "There is no overall upward or downward tendency.",
+        "It has a strong downward tendency.",
+        "It proves that x causes y."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-003.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 2), (1, 6), (2, 2), (2, 6), (3, 2), (3, 6)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-004",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Successive points are (0, 2), (1, 3), (2, 6), (3, 11). Their upward steps are 1, 3, and 5. Which form fits these data?",
+      "correctAnswer": "Increasing and nonlinear; the rate changes.",
+      "explanation": "An association can curve upward. Unequal output changes over equal input steps indicate a changing rate.",
+      "difficulty": "scaffold",
+      "options": [
+        "Decreasing and linear.",
+        "Increasing and linear because all heights are positive.",
+        "No association because the steps differ.",
+        "Increasing and nonlinear; the rate changes."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-004.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (0, 2), (1, 3), (2, 6), (3, 11)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-005",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "As daily temperatures rise from 12 to 22 degrees, ice cream sales generally rise. Which phrase describes only the observed relationship?",
+      "correctAnswer": "A positive association.",
+      "explanation": "Generally rising together describes positive association. It does not establish exact amounts or causation.",
+      "difficulty": "scaffold",
+      "options": [
+        "A positive association.",
+        "A negative association.",
+        "Proof that every extra degree causes the same sales increase.",
+        "Proof that every store sells the same amount."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-006",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The paired data are (1, 3), (2, 5), (3, 7), (4, 9). Which direction of association is shown?",
+      "correctAnswer": "Positive: larger x goes with larger y.",
+      "explanation": "Read the change from left to right, not whether coordinates are positive or negative.",
+      "difficulty": "scaffold",
+      "options": [
+        "Negative: larger x goes with smaller y.",
+        "No direction because all y-values are positive.",
+        "Positive: larger x goes with larger y.",
+        "Negative because the points are above zero."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-006.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 3), (2, 5), (3, 7), (4, 9)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-007",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A car's age and value are plotted as (1, 15), (2, 12), (3, 9), (4, 6). How does value tend to change as age increases?",
+      "correctAnswer": "It decreases; the association is negative.",
+      "explanation": "The y-values decrease as x increases. A negative association does not require negative measurements.",
+      "difficulty": "scaffold",
+      "options": [
+        "It increases; the association is positive.",
+        "It stays constant because age increases by one.",
+        "It decreases; the association is negative.",
+        "Negative association means negative car prices."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-007.svg",
+        "alt": "Scatter plot. Horizontal: Age (years). Vertical: Value (thousands). Observations: (1, 15), (2, 12), (3, 9), (4, 6)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-008",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "At each x-value 1, 2, and 3, the recorded y-values are 3 and 7. Which statement describes this rectangular arrangement?",
+      "correctAnswer": "There is no overall upward or downward tendency.",
+      "explanation": "The same low and high y-values occur at each x, so moving right does not systematically change y.",
+      "difficulty": "scaffold",
+      "options": [
+        "It has a strong upward tendency.",
+        "There is no overall upward or downward tendency.",
+        "It has a strong downward tendency.",
+        "It proves that x causes y."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-008.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 3), (1, 7), (2, 3), (2, 7), (3, 3), (3, 7)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-009",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Successive points are (0, 3), (1, 4), (2, 7), (3, 12). Their upward steps are 1, 3, and 5. Which form fits these data?",
+      "correctAnswer": "Increasing and nonlinear; the rate changes.",
+      "explanation": "An association can curve upward. Unequal output changes over equal input steps indicate a changing rate.",
+      "difficulty": "scaffold",
+      "options": [
+        "Increasing and nonlinear; the rate changes.",
+        "Decreasing and linear.",
+        "Increasing and linear because all heights are positive.",
+        "No association because the steps differ."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-009.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (0, 3), (1, 4), (2, 7), (3, 12)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-010",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "As daily temperatures rise from 13 to 23 degrees, ice cream sales generally rise. Which phrase describes only the observed relationship?",
+      "correctAnswer": "A positive association.",
+      "explanation": "Generally rising together describes positive association. It does not establish exact amounts or causation.",
+      "difficulty": "scaffold",
+      "options": [
+        "A negative association.",
+        "Proof that every extra degree causes the same sales increase.",
+        "Proof that every store sells the same amount.",
+        "A positive association."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-011",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Points (1, 2), (2, 6), (3, 5), (4, 10), (5, 12) include one local decrease. Which description best captures the overall pattern?",
+      "correctAnswer": "Generally positive, despite one local decrease.",
+      "explanation": "Look at the whole cloud: heights generally rise from the first to the last x. Real data need not rise at every step.",
+      "difficulty": "standard",
+      "options": [
+        "Generally positive, despite one local decrease.",
+        "Negative because any decrease decides the whole pattern.",
+        "No association unless every point lies on one line.",
+        "Exactly constant y."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-011.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 2), (2, 6), (3, 5), (4, 10), (5, 12)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-012",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Data A and B use the same x-values 1, 2, 3. Around the same reference line y = 2x + 2, A has vertical deviations 0, 1, -1; B has deviations 0, 5, -5. Which stays closer to that line?",
+      "correctAnswer": "A; its nonzero deviations are smaller.",
+      "explanation": "Compare distances, not just signed sums: A is at most 1 unit away and B reaches 5 units away.",
+      "difficulty": "standard",
+      "options": [
+        "B; its deviations are larger.",
+        "Both are equally close because the signed deviations sum to zero.",
+        "A; its nonzero deviations are smaller.",
+        "Neither can be compared with a specified line."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-013",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two graphs show the same 14 observations, but the second stretches the vertical drawing scale. What is unchanged?",
+      "correctAnswer": "The association in the recorded data.",
+      "explanation": "Drawing scale changes appearance, not the underlying recorded pairs. Compare axes before using visual steepness.",
+      "difficulty": "standard",
+      "options": [
+        "The data become more strongly associated just because the line looks steeper.",
+        "The association in the recorded data.",
+        "Every y-value doubles automatically.",
+        "Positive association becomes negative."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-014",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "In a survey of 22 children, larger shoe sizes are associated with better reading scores. Which conclusion is justified by the survey alone?",
+      "correctAnswer": "Shoe size and reading score are associated; age may help explain both.",
+      "explanation": "An observational association cannot isolate a cause. Age is a plausible additional variable related to both measurements.",
+      "difficulty": "standard",
+      "options": [
+        "Buying larger shoes causes better reading.",
+        "Reading causes feet to grow.",
+        "Every child with larger shoes reads better than every child with smaller shoes.",
+        "Shoe size and reading score are associated; age may help explain both."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-015",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Pairs (1, 2), (1, 4), (2, 5), (2, 7), (3, 8) trend upward but repeat some x-values. Which claim is correct?",
+      "correctAnswer": "They can show positive association without defining y as a function of x.",
+      "explanation": "Function rules and statistical associations answer different questions. Different individuals can share an x-value.",
+      "difficulty": "standard",
+      "options": [
+        "An association is impossible when x-values repeat.",
+        "They must have negative association because the vertical-line test fails.",
+        "Repeating an x-value proves a recording error.",
+        "They can show positive association without defining y as a function of x."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-015.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 2), (1, 4), (2, 5), (2, 7), (3, 8)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-016",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Points (1, 3), (2, 7), (3, 6), (4, 11), (5, 13) include one local decrease. Which description best captures the overall pattern?",
+      "correctAnswer": "Generally positive, despite one local decrease.",
+      "explanation": "Look at the whole cloud: heights generally rise from the first to the last x. Real data need not rise at every step.",
+      "difficulty": "standard",
+      "options": [
+        "Negative because any decrease decides the whole pattern.",
+        "Generally positive, despite one local decrease.",
+        "No association unless every point lies on one line.",
+        "Exactly constant y."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-016.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 3), (2, 7), (3, 6), (4, 11), (5, 13)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-017",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Data A and B use the same x-values 1, 2, 3. Around the same reference line y = 2x + 3, A has vertical deviations 0, 1, -1; B has deviations 0, 5, -5. Which stays closer to that line?",
+      "correctAnswer": "A; its nonzero deviations are smaller.",
+      "explanation": "Compare distances, not just signed sums: A is at most 1 unit away and B reaches 5 units away.",
+      "difficulty": "standard",
+      "options": [
+        "A; its nonzero deviations are smaller.",
+        "B; its deviations are larger.",
+        "Both are equally close because the signed deviations sum to zero.",
+        "Neither can be compared with a specified line."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-018",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two graphs show the same 15 observations, but the second stretches the vertical drawing scale. What is unchanged?",
+      "correctAnswer": "The association in the recorded data.",
+      "explanation": "Drawing scale changes appearance, not the underlying recorded pairs. Compare axes before using visual steepness.",
+      "difficulty": "standard",
+      "options": [
+        "The data become more strongly associated just because the line looks steeper.",
+        "Every y-value doubles automatically.",
+        "The association in the recorded data.",
+        "Positive association becomes negative."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-019",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "In a survey of 23 children, larger shoe sizes are associated with better reading scores. Which conclusion is justified by the survey alone?",
+      "correctAnswer": "Shoe size and reading score are associated; age may help explain both.",
+      "explanation": "An observational association cannot isolate a cause. Age is a plausible additional variable related to both measurements.",
+      "difficulty": "standard",
+      "options": [
+        "Shoe size and reading score are associated; age may help explain both.",
+        "Buying larger shoes causes better reading.",
+        "Reading causes feet to grow.",
+        "Every child with larger shoes reads better than every child with smaller shoes."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-020",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Pairs (1, 3), (1, 5), (2, 6), (2, 8), (3, 9) trend upward but repeat some x-values. Which claim is correct?",
+      "correctAnswer": "They can show positive association without defining y as a function of x.",
+      "explanation": "Function rules and statistical associations answer different questions. Different individuals can share an x-value.",
+      "difficulty": "standard",
+      "options": [
+        "An association is impossible when x-values repeat.",
+        "They can show positive association without defining y as a function of x.",
+        "They must have negative association because the vertical-line test fails.",
+        "Repeating an x-value proves a recording error."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-020.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 3), (1, 5), (2, 6), (2, 8), (3, 9)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-021",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Points (1, 4), (2, 8), (3, 7), (4, 12), (5, 14) include one local decrease. Which description best captures the overall pattern?",
+      "correctAnswer": "Generally positive, despite one local decrease.",
+      "explanation": "Look at the whole cloud: heights generally rise from the first to the last x. Real data need not rise at every step.",
+      "difficulty": "standard",
+      "options": [
+        "Negative because any decrease decides the whole pattern.",
+        "No association unless every point lies on one line.",
+        "Exactly constant y.",
+        "Generally positive, despite one local decrease."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-021.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 4), (2, 8), (3, 7), (4, 12), (5, 14)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-022",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Data A and B use the same x-values 1, 2, 3. Around the same reference line y = 2x + 4, A has vertical deviations 0, 1, -1; B has deviations 0, 5, -5. Which stays closer to that line?",
+      "correctAnswer": "A; its nonzero deviations are smaller.",
+      "explanation": "Compare distances, not just signed sums: A is at most 1 unit away and B reaches 5 units away.",
+      "difficulty": "standard",
+      "options": [
+        "B; its deviations are larger.",
+        "Both are equally close because the signed deviations sum to zero.",
+        "A; its nonzero deviations are smaller.",
+        "Neither can be compared with a specified line."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-023",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two graphs show the same 16 observations, but the second stretches the vertical drawing scale. What is unchanged?",
+      "correctAnswer": "The association in the recorded data.",
+      "explanation": "Drawing scale changes appearance, not the underlying recorded pairs. Compare axes before using visual steepness.",
+      "difficulty": "standard",
+      "options": [
+        "The association in the recorded data.",
+        "The data become more strongly associated just because the line looks steeper.",
+        "Every y-value doubles automatically.",
+        "Positive association becomes negative."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-024",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "In a survey of 24 children, larger shoe sizes are associated with better reading scores. Which conclusion is justified by the survey alone?",
+      "correctAnswer": "Shoe size and reading score are associated; age may help explain both.",
+      "explanation": "An observational association cannot isolate a cause. Age is a plausible additional variable related to both measurements.",
+      "difficulty": "standard",
+      "options": [
+        "Buying larger shoes causes better reading.",
+        "Reading causes feet to grow.",
+        "Every child with larger shoes reads better than every child with smaller shoes.",
+        "Shoe size and reading score are associated; age may help explain both."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-025",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Pairs (1, 4), (1, 6), (2, 7), (2, 9), (3, 10) trend upward but repeat some x-values. Which claim is correct?",
+      "correctAnswer": "They can show positive association without defining y as a function of x.",
+      "explanation": "Function rules and statistical associations answer different questions. Different individuals can share an x-value.",
+      "difficulty": "standard",
+      "options": [
+        "An association is impossible when x-values repeat.",
+        "They can show positive association without defining y as a function of x.",
+        "They must have negative association because the vertical-line test fails.",
+        "Repeating an x-value proves a recording error."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-025.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 4), (1, 6), (2, 7), (2, 9), (3, 10)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-026",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Points (1, 5), (2, 9), (3, 8), (4, 13), (5, 15) include one local decrease. Which description best captures the overall pattern?",
+      "correctAnswer": "Generally positive, despite one local decrease.",
+      "explanation": "Look at the whole cloud: heights generally rise from the first to the last x. Real data need not rise at every step.",
+      "difficulty": "standard",
+      "options": [
+        "Negative because any decrease decides the whole pattern.",
+        "No association unless every point lies on one line.",
+        "Generally positive, despite one local decrease.",
+        "Exactly constant y."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-026.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 5), (2, 9), (3, 8), (4, 13), (5, 15)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-027",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Data A and B use the same x-values 1, 2, 3. Around the same reference line y = 2x + 5, A has vertical deviations 0, 1, -1; B has deviations 0, 5, -5. Which stays closer to that line?",
+      "correctAnswer": "A; its nonzero deviations are smaller.",
+      "explanation": "Compare distances, not just signed sums: A is at most 1 unit away and B reaches 5 units away.",
+      "difficulty": "standard",
+      "options": [
+        "B; its deviations are larger.",
+        "Both are equally close because the signed deviations sum to zero.",
+        "A; its nonzero deviations are smaller.",
+        "Neither can be compared with a specified line."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-028",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two graphs show the same 17 observations, but the second stretches the vertical drawing scale. What is unchanged?",
+      "correctAnswer": "The association in the recorded data.",
+      "explanation": "Drawing scale changes appearance, not the underlying recorded pairs. Compare axes before using visual steepness.",
+      "difficulty": "standard",
+      "options": [
+        "The data become more strongly associated just because the line looks steeper.",
+        "The association in the recorded data.",
+        "Every y-value doubles automatically.",
+        "Positive association becomes negative."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-029",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "In a survey of 25 children, larger shoe sizes are associated with better reading scores. Which conclusion is justified by the survey alone?",
+      "correctAnswer": "Shoe size and reading score are associated; age may help explain both.",
+      "explanation": "An observational association cannot isolate a cause. Age is a plausible additional variable related to both measurements.",
+      "difficulty": "standard",
+      "options": [
+        "Buying larger shoes causes better reading.",
+        "Reading causes feet to grow.",
+        "Every child with larger shoes reads better than every child with smaller shoes.",
+        "Shoe size and reading score are associated; age may help explain both."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-030",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Pairs (1, 5), (1, 7), (2, 8), (2, 10), (3, 11) trend upward but repeat some x-values. Which claim is correct?",
+      "correctAnswer": "They can show positive association without defining y as a function of x.",
+      "explanation": "Function rules and statistical associations answer different questions. Different individuals can share an x-value.",
+      "difficulty": "standard",
+      "options": [
+        "They can show positive association without defining y as a function of x.",
+        "An association is impossible when x-values repeat.",
+        "They must have negative association because the vertical-line test fails.",
+        "Repeating an x-value proves a recording error."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-030.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 5), (1, 7), (2, 8), (2, 10), (3, 11)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-031",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Points (1, 6), (2, 10), (3, 9), (4, 14), (5, 16) include one local decrease. Which description best captures the overall pattern?",
+      "correctAnswer": "Generally positive, despite one local decrease.",
+      "explanation": "Look at the whole cloud: heights generally rise from the first to the last x. Real data need not rise at every step.",
+      "difficulty": "standard",
+      "options": [
+        "Generally positive, despite one local decrease.",
+        "Negative because any decrease decides the whole pattern.",
+        "No association unless every point lies on one line.",
+        "Exactly constant y."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-031.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 6), (2, 10), (3, 9), (4, 14), (5, 16)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-032",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Data A and B use the same x-values 1, 2, 3. Around the same reference line y = 2x + 6, A has vertical deviations 0, 1, -1; B has deviations 0, 5, -5. Which stays closer to that line?",
+      "correctAnswer": "A; its nonzero deviations are smaller.",
+      "explanation": "Compare distances, not just signed sums: A is at most 1 unit away and B reaches 5 units away.",
+      "difficulty": "standard",
+      "options": [
+        "B; its deviations are larger.",
+        "Both are equally close because the signed deviations sum to zero.",
+        "A; its nonzero deviations are smaller.",
+        "Neither can be compared with a specified line."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-033",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two graphs show the same 18 observations, but the second stretches the vertical drawing scale. What is unchanged?",
+      "correctAnswer": "The association in the recorded data.",
+      "explanation": "Drawing scale changes appearance, not the underlying recorded pairs. Compare axes before using visual steepness.",
+      "difficulty": "standard",
+      "options": [
+        "The data become more strongly associated just because the line looks steeper.",
+        "The association in the recorded data.",
+        "Every y-value doubles automatically.",
+        "Positive association becomes negative."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-034",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "In a survey of 26 children, larger shoe sizes are associated with better reading scores. Which conclusion is justified by the survey alone?",
+      "correctAnswer": "Shoe size and reading score are associated; age may help explain both.",
+      "explanation": "An observational association cannot isolate a cause. Age is a plausible additional variable related to both measurements.",
+      "difficulty": "standard",
+      "options": [
+        "Buying larger shoes causes better reading.",
+        "Reading causes feet to grow.",
+        "Every child with larger shoes reads better than every child with smaller shoes.",
+        "Shoe size and reading score are associated; age may help explain both."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-035",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Pairs (1, 6), (1, 8), (2, 9), (2, 11), (3, 12) trend upward but repeat some x-values. Which claim is correct?",
+      "correctAnswer": "They can show positive association without defining y as a function of x.",
+      "explanation": "Function rules and statistical associations answer different questions. Different individuals can share an x-value.",
+      "difficulty": "standard",
+      "options": [
+        "An association is impossible when x-values repeat.",
+        "They can show positive association without defining y as a function of x.",
+        "They must have negative association because the vertical-line test fails.",
+        "Repeating an x-value proves a recording error."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-035.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 6), (1, 8), (2, 9), (2, 11), (3, 12)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-036",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Group A has (1, 6), (2, 5), (3, 4); group B has (7, 12), (8, 11), (9, 10). Comparing all six points gives an overall upward tendency. What happens within each group?",
+      "correctAnswer": "Both groups have a downward tendency.",
+      "explanation": "Within A the heights fall one per step; within B they also fall one per step. Combining separated groups can hide their internal pattern.",
+      "difficulty": "challenge",
+      "options": [
+        "Both groups have a downward tendency.",
+        "Both groups have an upward tendency.",
+        "Both groups have constant y.",
+        "The combined tendency guarantees the same direction in each group."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-036.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 6), (2, 5), (3, 4), (7, 12), (8, 11), (9, 10)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-037",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A U-shaped set is (0, 6), (1, 3), (2, 2), (3, 3), (4, 6). A student says \"no association\" because it has no single upward or downward linear trend. What is the correction?",
+      "correctAnswer": "There is a nonlinear association: y falls and then rises.",
+      "explanation": "Absence of one linear direction is not absence of a pattern. The U shape has a systematic changing relationship.",
+      "difficulty": "challenge",
+      "options": [
+        "There is a strong positive linear association throughout.",
+        "There is a strong negative linear association throughout.",
+        "There is a nonlinear association: y falls and then rises.",
+        "Every nonlinear arrangement has no association."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-037.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (0, 6), (1, 3), (2, 2), (3, 3), (4, 6)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-038",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A study of 27 students finds that tutoring hours and scores rise together. Which follow-up would better test whether tutoring helps cause improvement?",
+      "correctAnswer": "Randomly assign comparable students to tutoring or a comparison group and compare improvements.",
+      "explanation": "Random assignment helps separate the tutoring effect from pre-existing differences. Compare changes rather than selecting only favorable outcomes.",
+      "difficulty": "challenge",
+      "options": [
+        "Keep only students whose scores improved.",
+        "Increase the vertical scale until the graph looks steep.",
+        "Assume the survey already proves causation.",
+        "Randomly assign comparable students to tutoring or a comparison group and compare improvements."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-039",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Data A lie exactly on y = x + 2; data B lie exactly on y = 4x + 2, with at least four distinct x-values in each. Which statement about linear fit is correct?",
+      "correctAnswer": "Both have a perfect positive linear pattern; B is steeper, not more perfect.",
+      "explanation": "All observations are exactly on their respective straight lines. Slope measures rate, not how closely points fit a line.",
+      "difficulty": "challenge",
+      "options": [
+        "B has a stronger fit solely because 4 is greater than 1.",
+        "A has no association because its rate is only 1.",
+        "Both have a perfect positive linear pattern; B is steeper, not more perfect.",
+        "Neither can be linear because the intercept is nonzero."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-040",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A plot of 20 observations uses distance in meters on x. Every x-coordinate is divided by 1000 to display kilometers; y is unchanged. What happens to the direction of association?",
+      "correctAnswer": "It stays the same because dividing by a positive constant preserves left-to-right order.",
+      "explanation": "Changing to kilometers rescales the horizontal axis without reversing the ordering of observations. It does not change the physical association.",
+      "difficulty": "challenge",
+      "options": [
+        "It reverses because the x-values become smaller.",
+        "It stays the same because dividing by a positive constant preserves left-to-right order.",
+        "It disappears because the units change.",
+        "It becomes causal because kilometers are larger units."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-041",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Group A has (1, 7), (2, 6), (3, 5); group B has (7, 13), (8, 12), (9, 11). Comparing all six points gives an overall upward tendency. What happens within each group?",
+      "correctAnswer": "Both groups have a downward tendency.",
+      "explanation": "Within A the heights fall one per step; within B they also fall one per step. Combining separated groups can hide their internal pattern.",
+      "difficulty": "challenge",
+      "options": [
+        "Both groups have a downward tendency.",
+        "Both groups have an upward tendency.",
+        "Both groups have constant y.",
+        "The combined tendency guarantees the same direction in each group."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-041.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 7), (2, 6), (3, 5), (7, 13), (8, 12), (9, 11)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-042",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A U-shaped set is (0, 7), (1, 4), (2, 3), (3, 4), (4, 7). A student says \"no association\" because it has no single upward or downward linear trend. What is the correction?",
+      "correctAnswer": "There is a nonlinear association: y falls and then rises.",
+      "explanation": "Absence of one linear direction is not absence of a pattern. The U shape has a systematic changing relationship.",
+      "difficulty": "challenge",
+      "options": [
+        "There is a strong positive linear association throughout.",
+        "There is a strong negative linear association throughout.",
+        "Every nonlinear arrangement has no association.",
+        "There is a nonlinear association: y falls and then rises."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-042.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (0, 7), (1, 4), (2, 3), (3, 4), (4, 7)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-043",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A study of 28 students finds that tutoring hours and scores rise together. Which follow-up would better test whether tutoring helps cause improvement?",
+      "correctAnswer": "Randomly assign comparable students to tutoring or a comparison group and compare improvements.",
+      "explanation": "Random assignment helps separate the tutoring effect from pre-existing differences. Compare changes rather than selecting only favorable outcomes.",
+      "difficulty": "challenge",
+      "options": [
+        "Randomly assign comparable students to tutoring or a comparison group and compare improvements.",
+        "Keep only students whose scores improved.",
+        "Increase the vertical scale until the graph looks steep.",
+        "Assume the survey already proves causation."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-044",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Data A lie exactly on y = x + 3; data B lie exactly on y = 4x + 3, with at least four distinct x-values in each. Which statement about linear fit is correct?",
+      "correctAnswer": "Both have a perfect positive linear pattern; B is steeper, not more perfect.",
+      "explanation": "All observations are exactly on their respective straight lines. Slope measures rate, not how closely points fit a line.",
+      "difficulty": "challenge",
+      "options": [
+        "B has a stronger fit solely because 4 is greater than 1.",
+        "A has no association because its rate is only 1.",
+        "Both have a perfect positive linear pattern; B is steeper, not more perfect.",
+        "Neither can be linear because the intercept is nonzero."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-045",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A plot of 21 observations uses distance in meters on x. Every x-coordinate is divided by 1000 to display kilometers; y is unchanged. What happens to the direction of association?",
+      "correctAnswer": "It stays the same because dividing by a positive constant preserves left-to-right order.",
+      "explanation": "Changing to kilometers rescales the horizontal axis without reversing the ordering of observations. It does not change the physical association.",
+      "difficulty": "challenge",
+      "options": [
+        "It reverses because the x-values become smaller.",
+        "It stays the same because dividing by a positive constant preserves left-to-right order.",
+        "It disappears because the units change.",
+        "It becomes causal because kilometers are larger units."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-046",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Group A has (1, 8), (2, 7), (3, 6); group B has (7, 14), (8, 13), (9, 12). Comparing all six points gives an overall upward tendency. What happens within each group?",
+      "correctAnswer": "Both groups have a downward tendency.",
+      "explanation": "Within A the heights fall one per step; within B they also fall one per step. Combining separated groups can hide their internal pattern.",
+      "difficulty": "challenge",
+      "options": [
+        "Both groups have an upward tendency.",
+        "Both groups have constant y.",
+        "The combined tendency guarantees the same direction in each group.",
+        "Both groups have a downward tendency."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-046.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 8), (2, 7), (3, 6), (7, 14), (8, 13), (9, 12)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-047",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A U-shaped set is (0, 8), (1, 5), (2, 4), (3, 5), (4, 8). A student says \"no association\" because it has no single upward or downward linear trend. What is the correction?",
+      "correctAnswer": "There is a nonlinear association: y falls and then rises.",
+      "explanation": "Absence of one linear direction is not absence of a pattern. The U shape has a systematic changing relationship.",
+      "difficulty": "challenge",
+      "options": [
+        "There is a nonlinear association: y falls and then rises.",
+        "There is a strong positive linear association throughout.",
+        "There is a strong negative linear association throughout.",
+        "Every nonlinear arrangement has no association."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-patterns-of-association-core-047.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (0, 8), (1, 5), (2, 4), (3, 5), (4, 8)."
+      }
+    },
+    {
+      "id": "course3-patterns-of-association-core-048",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A study of 29 students finds that tutoring hours and scores rise together. Which follow-up would better test whether tutoring helps cause improvement?",
+      "correctAnswer": "Randomly assign comparable students to tutoring or a comparison group and compare improvements.",
+      "explanation": "Random assignment helps separate the tutoring effect from pre-existing differences. Compare changes rather than selecting only favorable outcomes.",
+      "difficulty": "challenge",
+      "options": [
+        "Keep only students whose scores improved.",
+        "Increase the vertical scale until the graph looks steep.",
+        "Randomly assign comparable students to tutoring or a comparison group and compare improvements.",
+        "Assume the survey already proves causation."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-049",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Data A lie exactly on y = x + 4; data B lie exactly on y = 4x + 4, with at least four distinct x-values in each. Which statement about linear fit is correct?",
+      "correctAnswer": "Both have a perfect positive linear pattern; B is steeper, not more perfect.",
+      "explanation": "All observations are exactly on their respective straight lines. Slope measures rate, not how closely points fit a line.",
+      "difficulty": "challenge",
+      "options": [
+        "B has a stronger fit solely because 4 is greater than 1.",
+        "A has no association because its rate is only 1.",
+        "Neither can be linear because the intercept is nonzero.",
+        "Both have a perfect positive linear pattern; B is steeper, not more perfect."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-patterns-of-association-core-050",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A plot of 22 observations uses distance in meters on x. Every x-coordinate is divided by 1000 to display kilometers; y is unchanged. What happens to the direction of association?",
+      "correctAnswer": "It stays the same because dividing by a positive constant preserves left-to-right order.",
+      "explanation": "Changing to kilometers rescales the horizontal axis without reversing the ordering of observations. It does not change the physical association.",
+      "difficulty": "challenge",
+      "options": [
+        "It reverses because the x-values become smaller.",
+        "It stays the same because dividing by a positive constant preserves left-to-right order.",
+        "It disappears because the units change.",
+        "It becomes causal because kilometers are larger units."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    }
+  ]
+}
