@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { ScoreSummary } from "../components/ScoreSummary";
+import { QuestionImage } from "../components/QuestionImage";
 import type { Question, TestAttempt } from "../domain/models";
 import { useAppServices, useStudentProfiles } from "../state/AppServicesProvider";
 import { useTestMode } from "../state/TestModeProvider";
@@ -192,6 +193,7 @@ export function ResultsPage() {
                   className="rounded-2xl border border-stone-200 bg-white px-4 py-4"
                 >
                   <div className="font-semibold text-ink">{question.prompt}</div>
+                  <QuestionImage question={question} />
                   <div className="mt-2 text-sm text-stone-600">{result.feedbackTip}</div>
                 </div>
               );
@@ -226,6 +228,7 @@ export function ResultsPage() {
                     Incorrect question
                   </div>
                   <h4 className="mt-2 text-base font-semibold text-ink">{question.prompt}</h4>
+                  <QuestionImage question={question} />
                   <div className="mt-4 grid gap-3 sm:grid-cols-2">
                     <div className="rounded-2xl bg-rose-50 px-4 py-3 text-sm text-stone-700">
                       <div className="text-xs font-semibold uppercase tracking-[0.2em] text-rose-700">

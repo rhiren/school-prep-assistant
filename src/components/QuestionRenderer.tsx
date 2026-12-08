@@ -1,4 +1,5 @@
 import type { AnswerRecord, Question } from "../domain/models";
+import { QuestionImage } from "./QuestionImage";
 import {
   isRatioQuestion,
   usesFractionRatioNotation,
@@ -29,6 +30,7 @@ export function QuestionRenderer({
         <legend className="mb-5 text-xl font-semibold leading-8 text-ink sm:text-2xl">
           {question.prompt}
         </legend>
+        <QuestionImage question={question} />
         {question.choices?.map((choice) => (
           <label
             key={choice.id}
@@ -56,6 +58,7 @@ export function QuestionRenderer({
       <h2 className="text-xl font-semibold leading-8 text-ink sm:text-2xl">
         {question.prompt}
       </h2>
+      <QuestionImage question={question} />
       <input
         className="w-full rounded-2xl border border-stone-300 bg-white px-4 py-4 text-base outline-none ring-0 transition focus:border-accent"
         onChange={(event) => onAnswerChange(event.target.value)}

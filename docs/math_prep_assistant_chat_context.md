@@ -474,6 +474,16 @@ These were explicitly left alone on purpose:
 
 ## Known Caveats Mentioned In Chat
 
+### December 8, 2026: Unit 6 Foundations
+
+Added Read and Construct Scatter Plots, Patterns of Association, and Clusters
+and Outliers as complete packs (210 questions), taking active Course 3 to 72
+concepts. Optional question images use local content paths and accessible data
+descriptions; they render in practice and results without changing progress IDs
+or storage. Independent checks cover answers, paired data, plot coordinates and
+axis scales, repeat-position blocks, and negative authoring fixtures. The next
+pack is Informal Lines of Best Fit. The other eight Unit 6 packs stay inactive.
+
 ### December 7, 2026: Unit 5 Completion
 
 Finished the six remaining Functions and Volume packs, from Linear and Nonlinear
@@ -529,7 +539,7 @@ now runs the full test suite and build before publishing.
 
 Current useful follow-ups:
 
-- build `Systems with Infinitely Many Solutions` as the next complete Course 3
+- build `Informal Lines of Best Fit` as the next complete Course 3
   concept pack
 - verify or run the GitHub Pages deployment after new `master` content commits
 - keep parent-only understanding signals hidden from the student flow and
@@ -550,9 +560,9 @@ multiple-choice scoring, student-friendly tutorials and practice, optional
 Firebase sync, multi-student profiles, subject-aware course navigation, and
 GitHub Pages support. Active content includes Math Course 2, Math Course 3, and
 Grade 6 Science. Course 3 is an accelerated Grade 7 placement into Grade 8
-instructional content and has twelve learner-ready Unit 1 concepts, ten
-learner-ready Unit 2 concepts, twelve learner-ready Unit 3 concepts, and five
-learner-ready Unit 4 concepts, with 2730 validated questions. Units 1, 2, and
-3 are complete. The next pack is `Systems with Infinitely Many Solutions`.
+instructional content. Units 1-5 are complete, with 10, 9, 9, 19 (including the
+retained checkpoint), and 10 concepts respectively. Unit 6 has three ready packs;
+twelve reusable number/exponent packs remain active, for 72 concepts overall.
+The next pack is `Informal Lines of Best Fit` in Unit 6.
 Preserve saved-progress compatibility, local-first
 behavior, the frozen domain model, and the phased manifest release discipline.

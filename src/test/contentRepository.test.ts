@@ -1012,8 +1012,12 @@ describe("content repository", () => {
       "concept-rate-change-initial-value", "concept-interpret-linear-functions-context",
       "concept-volume-cylinders", "concept-unit-5-mixed-review",
     ]);
-    expect(course?.units[5]?.id).toBe("course3-unit-real-numbers-exponents");
-    expect(course?.units[5]?.concepts).toHaveLength(12);
+    expect(course?.units[5]?.id).toBe("course3-unit-associations-data");
+    expect(course?.units[5]?.concepts.map(concept => concept.id)).toEqual([
+      "concept-read-construct-scatter-plots", "concept-patterns-of-association", "concept-clusters-outliers",
+    ]);
+    expect(course?.units[6]?.id).toBe("course3-unit-real-numbers-exponents");
+    expect(course?.units[6]?.concepts).toHaveLength(12);
 
     for (const [slug, title] of [
       ["understand-functions", "Understand Functions"],

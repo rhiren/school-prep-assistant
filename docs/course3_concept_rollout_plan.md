@@ -1,6 +1,6 @@
 # Math Course 3 Concept Rollout Plan
 
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 ## Purpose
 
@@ -336,10 +336,12 @@ Standards: `8.SP.1-4`
 10. Categorical Association
 11. Unit 6 Mixed Review
 
-Current status: not yet built in active Course 3.
+Current status: the first three packs are learner-ready. Each has a distinct
+visual tutorial, 50-question core, and 20-question review (210 questions total).
+The remaining eight planned packs are not active yet.
 
-Execution starts with Read and Construct Scatter Plots, then Patterns of
-Association, then Clusters and Outliers. Release one complete pack at a time.
+Execution continues with Informal Lines of Best Fit, then Evaluate the Fit of a
+Linear Model, then Use Linear Models to Make Predictions. Release one complete pack at a time.
 Each pack needs a distinct visual tutorial, 50-question core, 20-question fresh
 review, increasing reasoning demand, and independent answer checks.
 
@@ -348,6 +350,15 @@ multiple observations sharing an input, and preservation of paired data. Later
 association questions must distinguish direction, form, strength, and causation.
 For clusters/outliers, use visible data rather than unsupported visual claims.
 Do not enable the remaining Unit 6 roadmap before its packs pass the same gates.
+
+The first release includes optional locally hosted question diagrams, also shown
+in results review. Accessible descriptions list the same observations. Independent
+tests derive plotted coordinates from SVG tick labels and pixel positions, match
+them to the prompt/description, and explicitly check questions using unequal axis
+scales. Keep this diagram-to-question consistency gate for later visual banks.
+Missing givens, swapped keys, incompatible choice formats, and incorrect diagram
+descriptions have negative regression fixtures. No existing variety exceptions
+or scoring rules were weakened.
 
 ### Unit 7 — Exponents and Scientific Notation
 
@@ -438,9 +449,10 @@ retained checkpoint, and the remaining reusable number/exponent assets:
 - Proportional and Linear Relationships: 9 learner-ready concepts
 - Linear Equations and Linear Systems: 19 learner-ready concepts
 - Functions and Volume: 10 learner-ready concepts (complete)
+- Associations in Data: 3 learner-ready concepts (through Clusters and Outliers)
 - Real Numbers and Exponents: 12 learner-ready concepts
 
-Total active Course 3 concepts: 69.
+Total active Course 3 concepts: 72.
 
 These should be treated as reusable content assets during the transition, not
 as discarded work.
@@ -449,7 +461,7 @@ as discarded work.
 
 The next Course 3 build target is book Unit 6:
 
-- Read and Construct Scatter Plots
+- Informal Lines of Best Fit
 
 ## Definition of Ready
 

@@ -100,6 +100,12 @@ export function hasConsistentMultipleChoiceScoring(
   );
 }
 
+export function hasValidQuestionImage(value: unknown): boolean {
+  return value === undefined || (isRecord(value)
+    && /^content\/[a-zA-Z0-9_/-]+\.(svg|png|webp)$/.test(toStringValue(value.src))
+    && Boolean(toStringValue(value.alt).trim()));
+}
+
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null;
 }
@@ -1084,6 +1090,11 @@ export async function createDefaultContentRepository(): Promise<StaticContentRep
           return [];
         }
 
+        if (!hasValidQuestionImage(rawQuestion.image)) {
+          skippedTestSets += 1;
+          logContentValidationError("Skipping test set with invalid question diagram metadata.", { path, testSetId, questionId });
+          return [];
+        }
         const optionValues = Array.isArray(rawQuestion.options)
           ? rawQuestion.options.filter((option): option is string => typeof option === "string")
           : [];
@@ -1099,6 +1110,9 @@ export async function createDefaultContentRepository(): Promise<StaticContentRep
           questionType: toQuestionType(rawQuestion.type ?? rawQuestion.questionType),
           answerType: toAnswerType(rawQuestion.answerType),
           prompt: toStringValue(rawQuestion.questionText || rawQuestion.prompt),
+          image: isRecord(rawQuestion.image)
+            ? { src: toStringValue(rawQuestion.image.src), alt: toStringValue(rawQuestion.image.alt) }
+            : undefined,
           choices: optionValues.length > 0 ? rawOptionsToChoices(optionValues) : undefined,
           correctAnswer: toStringValue(rawQuestion.correctAnswer),
           explanation: toStringValue(rawQuestion.explanation),

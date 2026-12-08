@@ -1,0 +1,1093 @@
+{
+  "testId": "course3-read-construct-scatter-plots-core",
+  "conceptId": "concept-read-construct-scatter-plots",
+  "type": "concept",
+  "title": "Read and Construct Scatter Plots Core Test",
+  "description": "Interpret representations, explain misconceptions, and transfer reasoning to unfamiliar cases.",
+  "questions": [
+    {
+      "id": "course3-read-construct-scatter-plots-core-001",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A student practiced for 2 hours and scored 8 points. With practice hours on x and score on y, which point records this student?",
+      "correctAnswer": "(2, 8)",
+      "explanation": "Keep the measurements for one student together: horizontal value first, vertical value second.",
+      "difficulty": "scaffold",
+      "options": [
+        "(8, 2)",
+        "(2, 8)",
+        "(3, 8)",
+        "(2, 9)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-001.svg",
+        "alt": "Scatter plot. Horizontal: Practice hours. Vertical: Score (points). Observations: (2, 8)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-002",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The plot has observations (1, 4), (3, 7), (5, 6). What y-value belongs to the observation at x = 3?",
+      "correctAnswer": "7",
+      "explanation": "Locate x = 3 horizontally, then read the height of its point.",
+      "difficulty": "scaffold",
+      "options": [
+        "7",
+        "8",
+        "6",
+        "10"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-002.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 4), (3, 7), (5, 6)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-003",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A class measures height in centimeters and arm span in centimeters for 12 students. What should one dot in a scatter plot represent?",
+      "correctAnswer": "One student with both measurements.",
+      "explanation": "A scatter plot shows paired numerical measurements for the same individual; do not separate the pairs.",
+      "difficulty": "scaffold",
+      "options": [
+        "One height paired with any student's arm span.",
+        "One student with both measurements.",
+        "The class average only.",
+        "A count of students without either measurement."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-004",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A study records (1, 2), (2, 5), (3, 3), (4, 7). Each pair belongs to a different plant. How many observations are represented?",
+      "correctAnswer": "4",
+      "explanation": "Each of the four recorded pairs represents one plant.",
+      "difficulty": "scaffold",
+      "options": [
+        "5",
+        "3",
+        "7",
+        "4"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-004.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 2), (2, 5), (3, 3), (4, 7)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-005",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two runners have points (2, 12) and (2, 15), where x is training hours and y is race minutes. May both points appear in a scatter plot?",
+      "correctAnswer": "Yes; different runners can share a training time.",
+      "explanation": "A scatter plot records observations, not necessarily a function. Repeated x-values are allowed.",
+      "difficulty": "scaffold",
+      "options": [
+        "No; scatter plots must pass the vertical-line test.",
+        "No; one point must be deleted.",
+        "Yes; different runners can share a training time.",
+        "Yes; but only after replacing both times by their average."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-005.svg",
+        "alt": "Scatter plot. Horizontal: Training hours. Vertical: Race minutes. Observations: (2, 12), (2, 15)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-006",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A student practiced for 3 hours and scored 9 points. With practice hours on x and score on y, which point records this student?",
+      "correctAnswer": "(3, 9)",
+      "explanation": "Keep the measurements for one student together: horizontal value first, vertical value second.",
+      "difficulty": "scaffold",
+      "options": [
+        "(3, 9)",
+        "(9, 3)",
+        "(4, 9)",
+        "(3, 10)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-006.svg",
+        "alt": "Scatter plot. Horizontal: Practice hours. Vertical: Score (points). Observations: (3, 9)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-007",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The plot has observations (1, 5), (3, 8), (5, 7). What y-value belongs to the observation at x = 3?",
+      "correctAnswer": "8",
+      "explanation": "Locate x = 3 horizontally, then read the height of its point.",
+      "difficulty": "scaffold",
+      "options": [
+        "9",
+        "7",
+        "8",
+        "11"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-007.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 5), (3, 8), (5, 7)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-008",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A class measures height in centimeters and arm span in centimeters for 13 students. What should one dot in a scatter plot represent?",
+      "correctAnswer": "One student with both measurements.",
+      "explanation": "A scatter plot shows paired numerical measurements for the same individual; do not separate the pairs.",
+      "difficulty": "scaffold",
+      "options": [
+        "One height paired with any student's arm span.",
+        "The class average only.",
+        "A count of students without either measurement.",
+        "One student with both measurements."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-009",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A study records (1, 3), (2, 6), (3, 4), (4, 8). Each pair belongs to a different plant. How many observations are represented?",
+      "correctAnswer": "4",
+      "explanation": "Each of the four recorded pairs represents one plant.",
+      "difficulty": "scaffold",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "7"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-009.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 3), (2, 6), (3, 4), (4, 8)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-010",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two runners have points (3, 12) and (3, 15), where x is training hours and y is race minutes. May both points appear in a scatter plot?",
+      "correctAnswer": "Yes; different runners can share a training time.",
+      "explanation": "A scatter plot records observations, not necessarily a function. Repeated x-values are allowed.",
+      "difficulty": "scaffold",
+      "options": [
+        "Yes; different runners can share a training time.",
+        "No; scatter plots must pass the vertical-line test.",
+        "No; one point must be deleted.",
+        "Yes; but only after replacing both times by their average."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-010.svg",
+        "alt": "Scatter plot. Horizontal: Training hours. Vertical: Race minutes. Observations: (3, 12), (3, 15)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-011",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Both axes start at 0. Horizontal grid intervals represent 2 units; vertical intervals represent 5 units. A dot is 2 intervals right and 3 intervals up. Which coordinate matches it?",
+      "correctAnswer": "(4, 15)",
+      "explanation": "Multiply each interval count by its own axis scale; the scales need not match.",
+      "difficulty": "standard",
+      "options": [
+        "(15, 4)",
+        "(5, 15)",
+        "(4, 16)",
+        "(4, 15)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-011.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (4, 15)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-012",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Three paired records are (1, 8), (2, 2), (3, 5). A learner sorts only the y-values and plots (1, 2), (2, 5), (3, 8). What went wrong?",
+      "correctAnswer": "Sorting only one variable changed which measurements belong together.",
+      "explanation": "Keep each original pair intact. Reordering whole pairs is fine, but independently sorting one column invents different records.",
+      "difficulty": "standard",
+      "options": [
+        "Sorting only one variable changed which measurements belong together.",
+        "Sorting one variable never changes a scatter plot.",
+        "Every scatter plot must increase from left to right.",
+        "The original pairs had too few observations to plot."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-013",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The axes are distance on x and travel time on y. A trip covers 6 kilometers in 13 minutes, but its dot was plotted at (13, 6). Which coordinate repairs the error?",
+      "correctAnswer": "(6, 13)",
+      "explanation": "The distance belongs on the horizontal axis. Exchanging coordinates repairs the swapped measurements.",
+      "difficulty": "standard",
+      "options": [
+        "(13, 6)",
+        "(7, 13)",
+        "(6, 13)",
+        "(6, 14)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-014",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The complete data are (1, 2), (1, 2), (2, 4), (3, 3). Two records overlap at one location. How many individual observations were collected?",
+      "correctAnswer": "4",
+      "explanation": "Two identical pairs represent two observations, even if their markers overlap. Count records, not distinct visible locations.",
+      "difficulty": "standard",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "7"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-014.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 2), (1, 2), (2, 4), (3, 3)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-015",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The greatest recorded x is 9 and the greatest y is 15. Both axes begin at zero. Which upper limits include every observation without clipping?",
+      "correctAnswer": "x: 10; y: 16.",
+      "explanation": "Both upper limits must reach or exceed their corresponding maximum. Extending only one axis is insufficient.",
+      "difficulty": "standard",
+      "options": [
+        "x: 8; y: 16.",
+        "x: 10; y: 16.",
+        "x: 10; y: 14.",
+        "x: 8; y: 14."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-016",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Both axes start at 0. Horizontal grid intervals represent 2 units; vertical intervals represent 5 units. A dot is 3 intervals right and 4 intervals up. Which coordinate matches it?",
+      "correctAnswer": "(6, 20)",
+      "explanation": "Multiply each interval count by its own axis scale; the scales need not match.",
+      "difficulty": "standard",
+      "options": [
+        "(20, 6)",
+        "(7, 20)",
+        "(6, 21)",
+        "(6, 20)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-016.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (6, 20)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-017",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Three paired records are (1, 9), (2, 3), (3, 6). A learner sorts only the y-values and plots (1, 3), (2, 6), (3, 9). What went wrong?",
+      "correctAnswer": "Sorting only one variable changed which measurements belong together.",
+      "explanation": "Keep each original pair intact. Reordering whole pairs is fine, but independently sorting one column invents different records.",
+      "difficulty": "standard",
+      "options": [
+        "Sorting only one variable changed which measurements belong together.",
+        "Sorting one variable never changes a scatter plot.",
+        "Every scatter plot must increase from left to right.",
+        "The original pairs had too few observations to plot."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-018",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The axes are distance on x and travel time on y. A trip covers 7 kilometers in 14 minutes, but its dot was plotted at (14, 7). Which coordinate repairs the error?",
+      "correctAnswer": "(7, 14)",
+      "explanation": "The distance belongs on the horizontal axis. Exchanging coordinates repairs the swapped measurements.",
+      "difficulty": "standard",
+      "options": [
+        "(14, 7)",
+        "(8, 14)",
+        "(7, 14)",
+        "(7, 15)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-019",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The complete data are (1, 3), (1, 3), (2, 5), (3, 4). Two records overlap at one location. How many individual observations were collected?",
+      "correctAnswer": "4",
+      "explanation": "Two identical pairs represent two observations, even if their markers overlap. Count records, not distinct visible locations.",
+      "difficulty": "standard",
+      "options": [
+        "5",
+        "3",
+        "7",
+        "4"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-019.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 3), (1, 3), (2, 5), (3, 4)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-020",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The greatest recorded x is 10 and the greatest y is 16. Both axes begin at zero. Which upper limits include every observation without clipping?",
+      "correctAnswer": "x: 11; y: 17.",
+      "explanation": "Both upper limits must reach or exceed their corresponding maximum. Extending only one axis is insufficient.",
+      "difficulty": "standard",
+      "options": [
+        "x: 9; y: 17.",
+        "x: 11; y: 17.",
+        "x: 11; y: 15.",
+        "x: 9; y: 15."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-021",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Both axes start at 0. Horizontal grid intervals represent 2 units; vertical intervals represent 5 units. A dot is 4 intervals right and 5 intervals up. Which coordinate matches it?",
+      "correctAnswer": "(8, 25)",
+      "explanation": "Multiply each interval count by its own axis scale; the scales need not match.",
+      "difficulty": "standard",
+      "options": [
+        "(8, 25)",
+        "(25, 8)",
+        "(9, 25)",
+        "(8, 26)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-021.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (8, 25)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-022",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Three paired records are (1, 10), (2, 4), (3, 7). A learner sorts only the y-values and plots (1, 4), (2, 7), (3, 10). What went wrong?",
+      "correctAnswer": "Sorting only one variable changed which measurements belong together.",
+      "explanation": "Keep each original pair intact. Reordering whole pairs is fine, but independently sorting one column invents different records.",
+      "difficulty": "standard",
+      "options": [
+        "Sorting one variable never changes a scatter plot.",
+        "Every scatter plot must increase from left to right.",
+        "Sorting only one variable changed which measurements belong together.",
+        "The original pairs had too few observations to plot."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-023",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The axes are distance on x and travel time on y. A trip covers 8 kilometers in 15 minutes, but its dot was plotted at (15, 8). Which coordinate repairs the error?",
+      "correctAnswer": "(8, 15)",
+      "explanation": "The distance belongs on the horizontal axis. Exchanging coordinates repairs the swapped measurements.",
+      "difficulty": "standard",
+      "options": [
+        "(15, 8)",
+        "(8, 15)",
+        "(9, 15)",
+        "(8, 16)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-024",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The complete data are (1, 4), (1, 4), (2, 6), (3, 5). Two records overlap at one location. How many individual observations were collected?",
+      "correctAnswer": "4",
+      "explanation": "Two identical pairs represent two observations, even if their markers overlap. Count records, not distinct visible locations.",
+      "difficulty": "standard",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "7"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-024.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 4), (1, 4), (2, 6), (3, 5)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-025",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The greatest recorded x is 11 and the greatest y is 17. Both axes begin at zero. Which upper limits include every observation without clipping?",
+      "correctAnswer": "x: 12; y: 18.",
+      "explanation": "Both upper limits must reach or exceed their corresponding maximum. Extending only one axis is insufficient.",
+      "difficulty": "standard",
+      "options": [
+        "x: 12; y: 18.",
+        "x: 10; y: 18.",
+        "x: 12; y: 16.",
+        "x: 10; y: 16."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-026",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Both axes start at 0. Horizontal grid intervals represent 2 units; vertical intervals represent 5 units. A dot is 5 intervals right and 6 intervals up. Which coordinate matches it?",
+      "correctAnswer": "(10, 30)",
+      "explanation": "Multiply each interval count by its own axis scale; the scales need not match.",
+      "difficulty": "standard",
+      "options": [
+        "(30, 10)",
+        "(11, 30)",
+        "(10, 31)",
+        "(10, 30)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-026.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (10, 30)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-027",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Three paired records are (1, 11), (2, 5), (3, 8). A learner sorts only the y-values and plots (1, 5), (2, 8), (3, 11). What went wrong?",
+      "correctAnswer": "Sorting only one variable changed which measurements belong together.",
+      "explanation": "Keep each original pair intact. Reordering whole pairs is fine, but independently sorting one column invents different records.",
+      "difficulty": "standard",
+      "options": [
+        "Sorting only one variable changed which measurements belong together.",
+        "Sorting one variable never changes a scatter plot.",
+        "Every scatter plot must increase from left to right.",
+        "The original pairs had too few observations to plot."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-028",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The axes are distance on x and travel time on y. A trip covers 9 kilometers in 16 minutes, but its dot was plotted at (16, 9). Which coordinate repairs the error?",
+      "correctAnswer": "(9, 16)",
+      "explanation": "The distance belongs on the horizontal axis. Exchanging coordinates repairs the swapped measurements.",
+      "difficulty": "standard",
+      "options": [
+        "(16, 9)",
+        "(10, 16)",
+        "(9, 16)",
+        "(9, 17)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-029",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The complete data are (1, 5), (1, 5), (2, 7), (3, 6). Two records overlap at one location. How many individual observations were collected?",
+      "correctAnswer": "4",
+      "explanation": "Two identical pairs represent two observations, even if their markers overlap. Count records, not distinct visible locations.",
+      "difficulty": "standard",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "7"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-029.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 5), (1, 5), (2, 7), (3, 6)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-030",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The greatest recorded x is 12 and the greatest y is 18. Both axes begin at zero. Which upper limits include every observation without clipping?",
+      "correctAnswer": "x: 13; y: 19.",
+      "explanation": "Both upper limits must reach or exceed their corresponding maximum. Extending only one axis is insufficient.",
+      "difficulty": "standard",
+      "options": [
+        "x: 11; y: 19.",
+        "x: 13; y: 17.",
+        "x: 11; y: 17.",
+        "x: 13; y: 19."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-031",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Both axes start at 0. Horizontal grid intervals represent 2 units; vertical intervals represent 5 units. A dot is 6 intervals right and 7 intervals up. Which coordinate matches it?",
+      "correctAnswer": "(12, 35)",
+      "explanation": "Multiply each interval count by its own axis scale; the scales need not match.",
+      "difficulty": "standard",
+      "options": [
+        "(35, 12)",
+        "(12, 35)",
+        "(13, 35)",
+        "(12, 36)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-031.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (12, 35)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-032",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Three paired records are (1, 12), (2, 6), (3, 9). A learner sorts only the y-values and plots (1, 6), (2, 9), (3, 12). What went wrong?",
+      "correctAnswer": "Sorting only one variable changed which measurements belong together.",
+      "explanation": "Keep each original pair intact. Reordering whole pairs is fine, but independently sorting one column invents different records.",
+      "difficulty": "standard",
+      "options": [
+        "Sorting one variable never changes a scatter plot.",
+        "Every scatter plot must increase from left to right.",
+        "Sorting only one variable changed which measurements belong together.",
+        "The original pairs had too few observations to plot."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-033",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The axes are distance on x and travel time on y. A trip covers 10 kilometers in 17 minutes, but its dot was plotted at (17, 10). Which coordinate repairs the error?",
+      "correctAnswer": "(10, 17)",
+      "explanation": "The distance belongs on the horizontal axis. Exchanging coordinates repairs the swapped measurements.",
+      "difficulty": "standard",
+      "options": [
+        "(10, 17)",
+        "(17, 10)",
+        "(11, 17)",
+        "(10, 18)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-034",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The complete data are (1, 6), (1, 6), (2, 8), (3, 7). Two records overlap at one location. How many individual observations were collected?",
+      "correctAnswer": "4",
+      "explanation": "Two identical pairs represent two observations, even if their markers overlap. Count records, not distinct visible locations.",
+      "difficulty": "standard",
+      "options": [
+        "5",
+        "3",
+        "7",
+        "4"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-034.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 6), (1, 6), (2, 8), (3, 7)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-035",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The greatest recorded x is 13 and the greatest y is 19. Both axes begin at zero. Which upper limits include every observation without clipping?",
+      "correctAnswer": "x: 14; y: 20.",
+      "explanation": "Both upper limits must reach or exceed their corresponding maximum. Extending only one axis is insufficient.",
+      "difficulty": "standard",
+      "options": [
+        "x: 12; y: 20.",
+        "x: 14; y: 18.",
+        "x: 14; y: 20.",
+        "x: 12; y: 18."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-036",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An observation is (60, 12) with minutes on x and points on y. Only the x-axis changes to hours. What coordinate represents the same observation?",
+      "correctAnswer": "(1, 12)",
+      "explanation": "Convert 60 minutes by dividing by 60. The measured score stays 12.",
+      "difficulty": "challenge",
+      "options": [
+        "(1, 12)",
+        "(12, 1)",
+        "(2, 12)",
+        "(1, 13)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-037",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A table contains 10 complete height-and-mass pairs plus one height with its mass missing. What is a sound way to construct the scatter plot?",
+      "correctAnswer": "Plot 10 complete pairs and report one incomplete record.",
+      "explanation": "An unknown measurement is not zero. Report the missingness and use complete pairs without fabricating data.",
+      "difficulty": "challenge",
+      "options": [
+        "Plot 11 pairs by replacing the missing mass with zero.",
+        "Plot 10 complete pairs and report one incomplete record.",
+        "Delete all 11 records.",
+        "Invent a mass so every height has a point."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-038",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A temperature-and-sales observation is (17, 42), with temperature on x. The axes are exchanged so sales is on x. What is the new coordinate?",
+      "correctAnswer": "(42, 17)",
+      "explanation": "Swapping axes swaps each pair's coordinates, but does not change the underlying observation.",
+      "difficulty": "challenge",
+      "options": [
+        "(17, 42)",
+        "(43, 17)",
+        "(42, 18)",
+        "(42, 17)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-039",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A scatter plot records shoe length and height for 17 different students. Why should the dots not automatically be connected in collection order?",
+      "correctAnswer": "A connecting path would imply an order or in-between values not provided by these paired observations.",
+      "explanation": "These are measurements of different people, not successive positions of one moving person. A possible trend is different from a dot-to-dot path.",
+      "difficulty": "challenge",
+      "options": [
+        "A connecting path would imply an order or in-between values not provided by these paired observations.",
+        "Connecting the dots would preserve no coordinates.",
+        "Scatter plots cannot contain more than ten dots.",
+        "A line is required because every data set is an exact function."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-040",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Original records are (1, 4), (2, 7), (3, 3). A draft plot instead has (1, 4), (2, 3), (3, 7). Which correction restores the original data?",
+      "correctAnswer": "Exchange the heights at x = 2 and x = 3.",
+      "explanation": "The list of heights alone is not enough: each height must stay attached to its original x-value.",
+      "difficulty": "challenge",
+      "options": [
+        "Exchange the x and y axes for every dot.",
+        "Move every dot up 2 units.",
+        "No correction is needed; the same heights appear.",
+        "Exchange the heights at x = 2 and x = 3."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-040.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 4), (2, 3), (3, 7)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-041",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An observation is (90, 13) with minutes on x and points on y. Only the x-axis changes to hours. What coordinate represents the same observation?",
+      "correctAnswer": "(1.5, 13)",
+      "explanation": "Convert 90 minutes by dividing by 60. The measured score stays 13.",
+      "difficulty": "challenge",
+      "options": [
+        "(13, 1.5)",
+        "(2.5, 13)",
+        "(1.5, 13)",
+        "(1.5, 14)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-042",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A table contains 11 complete height-and-mass pairs plus one height with its mass missing. What is a sound way to construct the scatter plot?",
+      "correctAnswer": "Plot 11 complete pairs and report one incomplete record.",
+      "explanation": "An unknown measurement is not zero. Report the missingness and use complete pairs without fabricating data.",
+      "difficulty": "challenge",
+      "options": [
+        "Plot 12 pairs by replacing the missing mass with zero.",
+        "Plot 11 complete pairs and report one incomplete record.",
+        "Delete all 12 records.",
+        "Invent a mass so every height has a point."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-043",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A temperature-and-sales observation is (18, 43), with temperature on x. The axes are exchanged so sales is on x. What is the new coordinate?",
+      "correctAnswer": "(43, 18)",
+      "explanation": "Swapping axes swaps each pair's coordinates, but does not change the underlying observation.",
+      "difficulty": "challenge",
+      "options": [
+        "(43, 18)",
+        "(18, 43)",
+        "(44, 18)",
+        "(43, 19)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-044",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A scatter plot records shoe length and height for 18 different students. Why should the dots not automatically be connected in collection order?",
+      "correctAnswer": "A connecting path would imply an order or in-between values not provided by these paired observations.",
+      "explanation": "These are measurements of different people, not successive positions of one moving person. A possible trend is different from a dot-to-dot path.",
+      "difficulty": "challenge",
+      "options": [
+        "Connecting the dots would preserve no coordinates.",
+        "Scatter plots cannot contain more than ten dots.",
+        "A connecting path would imply an order or in-between values not provided by these paired observations.",
+        "A line is required because every data set is an exact function."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-045",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Original records are (1, 5), (2, 8), (3, 4). A draft plot instead has (1, 5), (2, 4), (3, 8). Which correction restores the original data?",
+      "correctAnswer": "Exchange the heights at x = 2 and x = 3.",
+      "explanation": "The list of heights alone is not enough: each height must stay attached to its original x-value.",
+      "difficulty": "challenge",
+      "options": [
+        "Exchange the x and y axes for every dot.",
+        "Exchange the heights at x = 2 and x = 3.",
+        "Move every dot up 3 units.",
+        "No correction is needed; the same heights appear."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-045.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 5), (2, 4), (3, 8)."
+      }
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-046",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An observation is (120, 14) with minutes on x and points on y. Only the x-axis changes to hours. What coordinate represents the same observation?",
+      "correctAnswer": "(2, 14)",
+      "explanation": "Convert 120 minutes by dividing by 60. The measured score stays 14.",
+      "difficulty": "challenge",
+      "options": [
+        "(14, 2)",
+        "(3, 14)",
+        "(2, 15)",
+        "(2, 14)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-047",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A table contains 12 complete height-and-mass pairs plus one height with its mass missing. What is a sound way to construct the scatter plot?",
+      "correctAnswer": "Plot 12 complete pairs and report one incomplete record.",
+      "explanation": "An unknown measurement is not zero. Report the missingness and use complete pairs without fabricating data.",
+      "difficulty": "challenge",
+      "options": [
+        "Plot 12 complete pairs and report one incomplete record.",
+        "Plot 13 pairs by replacing the missing mass with zero.",
+        "Delete all 13 records.",
+        "Invent a mass so every height has a point."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-048",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A temperature-and-sales observation is (19, 44), with temperature on x. The axes are exchanged so sales is on x. What is the new coordinate?",
+      "correctAnswer": "(44, 19)",
+      "explanation": "Swapping axes swaps each pair's coordinates, but does not change the underlying observation.",
+      "difficulty": "challenge",
+      "options": [
+        "(19, 44)",
+        "(45, 19)",
+        "(44, 19)",
+        "(44, 20)"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-049",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A scatter plot records shoe length and height for 19 different students. Why should the dots not automatically be connected in collection order?",
+      "correctAnswer": "A connecting path would imply an order or in-between values not provided by these paired observations.",
+      "explanation": "These are measurements of different people, not successive positions of one moving person. A possible trend is different from a dot-to-dot path.",
+      "difficulty": "challenge",
+      "options": [
+        "Connecting the dots would preserve no coordinates.",
+        "Scatter plots cannot contain more than ten dots.",
+        "A line is required because every data set is an exact function.",
+        "A connecting path would imply an order or in-between values not provided by these paired observations."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-read-construct-scatter-plots-core-050",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Original records are (1, 6), (2, 9), (3, 5). A draft plot instead has (1, 6), (2, 5), (3, 9). Which correction restores the original data?",
+      "correctAnswer": "Exchange the heights at x = 2 and x = 3.",
+      "explanation": "The list of heights alone is not enough: each height must stay attached to its original x-value.",
+      "difficulty": "challenge",
+      "options": [
+        "Exchange the x and y axes for every dot.",
+        "Exchange the heights at x = 2 and x = 3.",
+        "Move every dot up 4 units.",
+        "No correction is needed; the same heights appear."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-read-construct-scatter-plots-core-050.svg",
+        "alt": "Scatter plot. Horizontal: x. Vertical: y. Observations: (1, 6), (2, 5), (3, 9)."
+      }
+    }
+  ]
+}

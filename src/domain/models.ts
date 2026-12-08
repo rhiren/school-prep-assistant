@@ -162,6 +162,7 @@ export interface Question {
   questionType: QuestionType;
   answerType: AnswerType;
   prompt: string;
+  image?: { src: string; alt: string };
   choices?: QuestionOption[];
   correctAnswer: string;
   explanation: string;
