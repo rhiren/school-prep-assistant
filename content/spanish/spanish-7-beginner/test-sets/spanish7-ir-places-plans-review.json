@@ -1,0 +1,225 @@
+{
+  "id": "spanish7-ir-places-plans-review",
+  "testId": "spanish7-ir-places-plans-review",
+  "conceptId": "concept-spanish-ir-places-plans",
+  "title": "Going Places and Making Plans with Ir Review",
+  "description": "Use ir to describe destinations and ir a plus an infinitive to discuss plans.",
+  "questions": [
+    {
+      "id": "spanish7-ir-places-plans-review-q01",
+      "type": "multiple_choice",
+      "questionText": "Complete: Ella ___ al parque.",
+      "options": [
+        "va",
+        "vas",
+        "voy",
+        "vamos"
+      ],
+      "correctAnswer": "va",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ella takes va."
+    },
+    {
+      "id": "spanish7-ir-places-plans-review-q02",
+      "type": "multiple_choice",
+      "questionText": "Which form of ir addresses several classmates?",
+      "options": [
+        "ustedes van",
+        "ustedes va",
+        "ustedes vas",
+        "ustedes voy"
+      ],
+      "correctAnswer": "ustedes van",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ustedes uses van."
+    },
+    {
+      "id": "spanish7-ir-places-plans-review-q03",
+      "type": "multiple_choice",
+      "questionText": "Choose the correct phrase for 'to the park.'",
+      "options": [
+        "a la parque",
+        "del parque",
+        "al parque",
+        "en el parque"
+      ],
+      "correctAnswer": "al parque",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Parque takes el; a plus el contracts to al."
+    },
+    {
+      "id": "spanish7-ir-places-plans-review-q04",
+      "type": "multiple_choice",
+      "questionText": "What does mañana mean in 'Voy a leer mañana'?",
+      "options": [
+        "Yesterday",
+        "Tomorrow",
+        "Always",
+        "Never"
+      ],
+      "correctAnswer": "Tomorrow",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "In this sentence mañana gives the day of the plan: tomorrow."
+    },
+    {
+      "id": "spanish7-ir-places-plans-review-q05",
+      "type": "multiple_choice",
+      "questionText": "Choose 'I go to the store.'",
+      "options": [
+        "Va a la tienda.",
+        "Voy al tienda.",
+        "Voy de la tienda.",
+        "Voy a la tienda."
+      ],
+      "correctAnswer": "Voy a la tienda.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Yo uses voy and feminine tienda uses a la."
+    },
+    {
+      "id": "spanish7-ir-places-plans-review-q06",
+      "type": "multiple_choice",
+      "questionText": "Read: Estamos en clase. Vamos a casa después. Where is the group now?",
+      "options": [
+        "At home",
+        "In the store",
+        "In class",
+        "At the park"
+      ],
+      "correctAnswer": "In class",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Estamos describes current location; vamos gives the next destination."
+    },
+    {
+      "id": "spanish7-ir-places-plans-review-q07",
+      "type": "multiple_choice",
+      "questionText": "Which answer fits ¿Qué vas a hacer? if you plan to write?",
+      "options": [
+        "Voy a escribir.",
+        "Voy a escribo.",
+        "Voy escribir.",
+        "Vas a escribir."
+      ],
+      "correctAnswer": "Voy a escribir.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Voy a escribir answers with the speaker's planned action."
+    },
+    {
+      "id": "spanish7-ir-places-plans-review-q08",
+      "type": "multiple_choice",
+      "questionText": "Repair 'Tú va a comer.'",
+      "options": [
+        "Tú voy a comer.",
+        "Tú vamos a comer.",
+        "Tú vas a comer.",
+        "Tú van a comer."
+      ],
+      "correctAnswer": "Tú vas a comer.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tú requires vas; comer remains an infinitive."
+    },
+    {
+      "id": "spanish7-ir-places-plans-review-q09",
+      "type": "multiple_choice",
+      "questionText": "Read: Luis va a estudiar el lunes. Eva va a estudiar el martes. Who studies on Tuesday according to the plans?",
+      "options": [
+        "Luis",
+        "Eva",
+        "Both",
+        "Neither"
+      ],
+      "correctAnswer": "Eva",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Martes is Tuesday and is attached to Eva's plan."
+    },
+    {
+      "id": "spanish7-ir-places-plans-review-q10",
+      "type": "multiple_choice",
+      "questionText": "Which sentence asks about a destination rather than a current location?",
+      "options": [
+        "¿Dónde están?",
+        "¿Cómo están?",
+        "¿Quiénes son?",
+        "¿Adónde van?"
+      ],
+      "correctAnswer": "¿Adónde van?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Adónde asks where someone is going."
+    },
+    {
+      "id": "spanish7-ir-places-plans-review-q11",
+      "type": "multiple_choice",
+      "questionText": "Complete the plan using hablar: Nosotros vamos a ___.",
+      "options": [
+        "hablamos",
+        "hablar",
+        "hablan",
+        "hablo"
+      ],
+      "correctAnswer": "hablar",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "After vamos a, use the unchanged infinitive hablar."
+    },
+    {
+      "id": "spanish7-ir-places-plans-review-q12",
+      "type": "multiple_choice",
+      "questionText": "Read: No voy al parque. Voy a la biblioteca para leer. Which destination is chosen?",
+      "options": [
+        "The park",
+        "Both places",
+        "Neither place",
+        "The library"
+      ],
+      "correctAnswer": "The library",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "The park is negated; the library is chosen, with para leer explaining the purpose."
+    }
+  ]
+}

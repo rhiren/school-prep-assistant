@@ -1,0 +1,369 @@
+{
+  "id": "spanish7-ir-places-plans-core",
+  "testId": "spanish7-ir-places-plans-core",
+  "conceptId": "concept-spanish-ir-places-plans",
+  "title": "Going Places and Making Plans with Ir Core Test",
+  "description": "Use ir to describe destinations and ir a plus an infinitive to discuss plans.",
+  "questions": [
+    {
+      "id": "spanish7-ir-places-plans-core-q01",
+      "type": "multiple_choice",
+      "questionText": "Choose the form of ir for yo.",
+      "options": [
+        "vas",
+        "va",
+        "van",
+        "voy"
+      ],
+      "correctAnswer": "voy",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Yo uses voy."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q02",
+      "type": "multiple_choice",
+      "questionText": "Complete: Nosotros ___ a la escuela.",
+      "options": [
+        "van",
+        "vas",
+        "va",
+        "vamos"
+      ],
+      "correctAnswer": "vamos",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotros takes vamos."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q03",
+      "type": "multiple_choice",
+      "questionText": "What does el parque mean?",
+      "options": [
+        "The library",
+        "The house",
+        "The park",
+        "The store"
+      ],
+      "correctAnswer": "The park",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Parque means park."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q04",
+      "type": "multiple_choice",
+      "questionText": "Choose 'to the library.'",
+      "options": [
+        "a la biblioteca",
+        "al biblioteca",
+        "de la biblioteca",
+        "en la biblioteca"
+      ],
+      "correctAnswer": "a la biblioteca",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Use a la before feminine singular biblioteca."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q05",
+      "type": "multiple_choice",
+      "questionText": "Complete the contraction: a + el = ___.",
+      "options": [
+        "del",
+        "al",
+        "a la",
+        "el a"
+      ],
+      "correctAnswer": "al",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The preposition a and the article el combine as al."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q06",
+      "type": "multiple_choice",
+      "questionText": "Which phrase means 'I am going to study'?",
+      "options": [
+        "Voy estudiar.",
+        "Voy a estudiar.",
+        "Voy a estudio.",
+        "Voy de estudiar."
+      ],
+      "correctAnswer": "Voy a estudiar.",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Use a form of ir, then a, then an infinitive."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q07",
+      "type": "multiple_choice",
+      "questionText": "Complete: Tú ___ al parque.",
+      "options": [
+        "vas",
+        "va",
+        "voy",
+        "vamos"
+      ],
+      "correctAnswer": "vas",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Informal tú uses vas."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q08",
+      "type": "multiple_choice",
+      "questionText": "Choose 'They go to the store.'",
+      "options": [
+        "Ellos van a la tienda.",
+        "Ellos vamos a la tienda.",
+        "Ellos va a la tienda.",
+        "Ellos voy a la tienda."
+      ],
+      "correctAnswer": "Ellos van a la tienda.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ellos is plural and takes van."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q09",
+      "type": "multiple_choice",
+      "questionText": "Read: Voy a la biblioteca. Voy a leer. Which destination and activity are stated?",
+      "options": [
+        "School and writing",
+        "Park and eating",
+        "Library and reading",
+        "Store and studying"
+      ],
+      "correctAnswer": "Library and reading",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "A la biblioteca gives the place; a leer gives the planned action."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q10",
+      "type": "multiple_choice",
+      "questionText": "Which question asks where a friend is going?",
+      "options": [
+        "¿Dónde estás?",
+        "¿De dónde eres?",
+        "¿Cuántos años tienes?",
+        "¿Adónde vas?"
+      ],
+      "correctAnswer": "¿Adónde vas?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Adónde asks to where, a destination; dónde estás asks current location."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q11",
+      "type": "multiple_choice",
+      "questionText": "Repair 'Vamos a comemos' while keeping the plan to eat.",
+      "options": [
+        "Van a comemos.",
+        "Vamos a comer.",
+        "Vamos comer.",
+        "Somos a comer."
+      ],
+      "correctAnswer": "Vamos a comer.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The verb after ir a stays in the infinitive: comer."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q12",
+      "type": "multiple_choice",
+      "questionText": "A classmate asks ¿Qué vas a hacer mañana? You plan to study. Choose your answer.",
+      "options": [
+        "Vas a estudiar.",
+        "Voy a estudiar.",
+        "Soy estudiante.",
+        "Tengo una carpeta."
+      ],
+      "correctAnswer": "Voy a estudiar.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Answer about yourself with voy a plus the infinitive estudiar."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Complete: Usted ___ a la escuela.",
+      "options": [
+        "vas",
+        "voy",
+        "va",
+        "vamos"
+      ],
+      "correctAnswer": "va",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Formal singular usted uses va."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q14",
+      "type": "multiple_choice",
+      "questionText": "Read: Ana va al parque. Luis va a la biblioteca. Who is going to the library?",
+      "options": [
+        "Ana",
+        "Both",
+        "Luis",
+        "Neither"
+      ],
+      "correctAnswer": "Luis",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Luis's destination is la biblioteca."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q15",
+      "type": "multiple_choice",
+      "questionText": "Choose the sentence that gives a planned action rather than only a destination.",
+      "options": [
+        "Van a escribir.",
+        "Van al parque.",
+        "Van a la tienda.",
+        "Van a la escuela."
+      ],
+      "correctAnswer": "Van a escribir.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Escribir is an infinitive action; the other endings are places."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q16",
+      "type": "multiple_choice",
+      "questionText": "Translate 'We are not going to read today.'",
+      "options": [
+        "Vamos a leer hoy.",
+        "No van a leer hoy.",
+        "No vamos a leer hoy.",
+        "No vamos a leemos hoy."
+      ],
+      "correctAnswer": "No vamos a leer hoy.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "No before vamos negates the plan; leer stays infinitive."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q17",
+      "type": "multiple_choice",
+      "questionText": "Read: Estoy en casa. Voy al parque mañana. Where is the speaker now?",
+      "options": [
+        "At the park",
+        "At home",
+        "At school",
+        "At the library"
+      ],
+      "correctAnswer": "At home",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Estoy en casa states the current location; the park is tomorrow's destination."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q18",
+      "type": "multiple_choice",
+      "questionText": "Ana says: Voy a estudiar el sábado y voy a visitar a mi abuela el domingo. What is planned for Sunday?",
+      "options": [
+        "Studying",
+        "Going to school",
+        "Nothing",
+        "Visiting her grandmother"
+      ],
+      "correctAnswer": "Visiting her grandmother",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "El domingo identifies Sunday; visitar a mi abuela means to visit my grandmother."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q19",
+      "type": "multiple_choice",
+      "questionText": "A learner claims 'Voy a la escuela' and 'Voy a estudiar' both name places. What corrects the claim?",
+      "options": [
+        "La escuela is a destination; estudiar is an action.",
+        "Both name actions only.",
+        "Both name places.",
+        "Estudiar is a person."
+      ],
+      "correctAnswer": "La escuela is a destination; estudiar is an action.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "After ir a, a noun phrase can name a destination and an infinitive can name a planned action."
+    },
+    {
+      "id": "spanish7-ir-places-plans-core-q20",
+      "type": "multiple_choice",
+      "questionText": "Read: Hoy vamos a la tienda. Mañana vamos a cocinar en casa. Which summary preserves both times and places?",
+      "options": [
+        "We cook at the store tomorrow.",
+        "We go to the store tomorrow and cook today.",
+        "We are at home today and have no plans.",
+        "We go to the store today and plan to cook at home tomorrow."
+      ],
+      "correctAnswer": "We go to the store today and plan to cook at home tomorrow.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Hoy links to the store visit; mañana links to cooking en casa."
+    }
+  ]
+}

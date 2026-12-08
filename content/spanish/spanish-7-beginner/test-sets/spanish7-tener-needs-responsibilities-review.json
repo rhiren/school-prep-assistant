@@ -1,0 +1,225 @@
+{
+  "id": "spanish7-tener-needs-responsibilities-review",
+  "testId": "spanish7-tener-needs-responsibilities-review",
+  "conceptId": "concept-spanish-tener-needs-responsibilities",
+  "title": "Tener: Needs and Responsibilities Review",
+  "description": "Use tener for possessions and common needs, and tener que for responsibilities.",
+  "questions": [
+    {
+      "id": "spanish7-tener-needs-responsibilities-review-q01",
+      "type": "multiple_choice",
+      "questionText": "Which form of tener belongs with ellos?",
+      "options": [
+        "tenemos",
+        "tengo",
+        "tienes",
+        "tienen"
+      ],
+      "correctAnswer": "tienen",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ellos takes tienen."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-review-q02",
+      "type": "multiple_choice",
+      "questionText": "What does tener sueño express?",
+      "options": [
+        "Being thirsty",
+        "Being hungry",
+        "Being hot",
+        "Being sleepy"
+      ],
+      "correctAnswer": "Being sleepy",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tener sueño is the common expression for being sleepy."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-review-q03",
+      "type": "multiple_choice",
+      "questionText": "Complete: Tú ___ que estudiar.",
+      "options": [
+        "tiene",
+        "tienen",
+        "tienes",
+        "tengo"
+      ],
+      "correctAnswer": "tienes",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tú requires tienes."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-review-q04",
+      "type": "multiple_choice",
+      "questionText": "Choose 'We are hungry.'",
+      "options": [
+        "Tienen hambre.",
+        "Somos hambre.",
+        "Estamos hambre.",
+        "Tenemos hambre."
+      ],
+      "correctAnswer": "Tenemos hambre.",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotros uses tenemos in the expression tener hambre."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-review-q05",
+      "type": "multiple_choice",
+      "questionText": "Read: Eva tiene dos lápices. Yo tengo uno. How many pencils does the speaker have?",
+      "options": [
+        "Two",
+        "One",
+        "Three",
+        "None"
+      ],
+      "correctAnswer": "One",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Yo tengo uno identifies the speaker's count; Eva's two are separate."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-review-q06",
+      "type": "multiple_choice",
+      "questionText": "Which sentence correctly tells a friend that they have to read?",
+      "options": [
+        "Tiene que leer.",
+        "Tienes que lees.",
+        "Tienes que leer.",
+        "Tienes leer."
+      ],
+      "correctAnswer": "Tienes que leer.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Informal tú uses tienes and an infinitive follows que."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-review-q07",
+      "type": "multiple_choice",
+      "questionText": "A girl says she is sleepy. Which phrase fits?",
+      "options": [
+        "Tengo sueña.",
+        "Soy sueño.",
+        "Tengo sueño.",
+        "Estoy sueño."
+      ],
+      "correctAnswer": "Tengo sueño.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Sueño stays unchanged in the expression tener sueño."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-review-q08",
+      "type": "multiple_choice",
+      "questionText": "Read: No tenemos que escribir hoy. What does the sentence mean?",
+      "options": [
+        "We must not write today.",
+        "We do not have to write today.",
+        "They have to write today.",
+        "We do not have paper."
+      ],
+      "correctAnswer": "We do not have to write today.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "No tener que expresses a lack of obligation."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-review-q09",
+      "type": "multiple_choice",
+      "questionText": "Complete for one boy: Él ___ frío.",
+      "options": [
+        "tiene",
+        "tienen",
+        "tienes",
+        "tenemos"
+      ],
+      "correctAnswer": "tiene",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Él takes tiene; tener frío means to feel cold."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-review-q10",
+      "type": "multiple_choice",
+      "questionText": "Which phrase changes 'I have a book' into 'I have to read a book'?",
+      "options": [
+        "Tengo un libro.",
+        "Tengo que leer un libro.",
+        "Tengo que leo un libro.",
+        "Soy leer un libro."
+      ],
+      "correctAnswer": "Tengo que leer un libro.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Add que and the infinitive leer to express the task."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-review-q11",
+      "type": "multiple_choice",
+      "questionText": "Read: Tenemos hambre. Tenemos que comer después de clase. When must the group eat?",
+      "options": [
+        "After class",
+        "Before class",
+        "Tomorrow only",
+        "During class"
+      ],
+      "correctAnswer": "After class",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "reading"
+      ],
+      "explanation": "Después de clase means after class."
+    },
+    {
+      "id": "spanish7-tener-needs-responsibilities-review-q12",
+      "type": "multiple_choice",
+      "questionText": "Explain the error in 'Yo tiene sed.'",
+      "options": [
+        "Tiene does not match yo; use tengo.",
+        "Sed must become plural.",
+        "Yo must always be followed by soy.",
+        "The sentence needs que before sed."
+      ],
+      "correctAnswer": "Tiene does not match yo; use tengo.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The fixed phrase is tener sed, but the verb still must agree with the subject."
+    }
+  ]
+}
