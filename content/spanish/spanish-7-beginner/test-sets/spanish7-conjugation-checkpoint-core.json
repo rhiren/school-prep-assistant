@@ -1,0 +1,585 @@
+{
+  "id": "spanish7-conjugation-checkpoint-core",
+  "testId": "spanish7-conjugation-checkpoint-core",
+  "conceptId": "concept-spanish-conjugation-checkpoint",
+  "title": "Present-Tense Conjugation Checkpoint Core",
+  "description": "Practice regular endings, ser, estar, tener, ir, gustar, names, and two-verb sentences. Say your answer before looking at the choices.",
+  "questions": [
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q01",
+      "type": "multiple_choice",
+      "questionText": "Use hablar: Yo ___ español.",
+      "options": [
+        "hablas",
+        "habla",
+        "hablo",
+        "hablan"
+      ],
+      "correctAnswer": "hablo",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Yo uses the regular -o ending: habl + o."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q02",
+      "type": "multiple_choice",
+      "questionText": "Use comer: Tú ___ pan.",
+      "options": [
+        "comes",
+        "como",
+        "comen",
+        "comemos"
+      ],
+      "correctAnswer": "comes",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tú takes -es with a regular -er verb."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q03",
+      "type": "multiple_choice",
+      "questionText": "Use vivir: Ella ___ en California.",
+      "options": [
+        "vivo",
+        "vives",
+        "vivimos",
+        "vive"
+      ],
+      "correctAnswer": "vive",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ella takes -e with a regular -ir verb."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q04",
+      "type": "multiple_choice",
+      "questionText": "Use estudiar: Nosotros ___ español.",
+      "options": [
+        "estudian",
+        "estudiamos",
+        "estudio",
+        "estudias"
+      ],
+      "correctAnswer": "estudiamos",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotros takes -amos with a regular -ar verb."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q05",
+      "type": "multiple_choice",
+      "questionText": "Use beber: Ustedes ___ agua.",
+      "options": [
+        "bebes",
+        "beben",
+        "bebemos",
+        "bebo"
+      ],
+      "correctAnswer": "beben",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ustedes is you all and takes the same verb form as ellos/ellas."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q06",
+      "type": "multiple_choice",
+      "questionText": "Use escribir: Nosotros ___ en clase.",
+      "options": [
+        "escribemos",
+        "escriben",
+        "escribo",
+        "escribimos"
+      ],
+      "correctAnswer": "escribimos",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The nosotros ending for -ir verbs is -imos, not -emos."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q07",
+      "type": "multiple_choice",
+      "questionText": "Use ser: Yo ___ estudiante.",
+      "options": [
+        "soy",
+        "eres",
+        "es",
+        "son"
+      ],
+      "correctAnswer": "soy",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Soy identifies who I am."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q08",
+      "type": "multiple_choice",
+      "questionText": "Use estar: Tú ___ en casa.",
+      "options": [
+        "estoy",
+        "están",
+        "estás",
+        "estamos"
+      ],
+      "correctAnswer": "estás",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tú takes estás, with an accent. Estar expresses location."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q09",
+      "type": "multiple_choice",
+      "questionText": "Use tener: Nosotros ___ un libro.",
+      "options": [
+        "tienen",
+        "tengo",
+        "tienes",
+        "tenemos"
+      ],
+      "correctAnswer": "tenemos",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotros uses tenemos, without the ie stem change."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q10",
+      "type": "multiple_choice",
+      "questionText": "Use ir: Ellas ___ a la escuela.",
+      "options": [
+        "va",
+        "vas",
+        "van",
+        "vamos"
+      ],
+      "correctAnswer": "van",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ellas is plural, so use van."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q11",
+      "type": "multiple_choice",
+      "questionText": "Ana and you are classmates. Ask Ana informally: ¿___ español? (hablar)",
+      "options": [
+        "Habla",
+        "Hablas",
+        "Hablo",
+        "Hablan"
+      ],
+      "correctAnswer": "Hablas",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Addressing one friend uses tú: hablas."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q12",
+      "type": "multiple_choice",
+      "questionText": "Luis y yo ___ agua. Complete using beber.",
+      "options": [
+        "bebemos",
+        "beben",
+        "bebo",
+        "bebes"
+      ],
+      "correctAnswer": "bebemos",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Luis y yo means we, so beber becomes bebemos."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q13",
+      "type": "multiple_choice",
+      "questionText": "Ana y Eva ___ en Perú. Complete using vivir.",
+      "options": [
+        "vive",
+        "vivimos",
+        "viven",
+        "vives"
+      ],
+      "correctAnswer": "viven",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Two people being discussed are ellas: viven."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q14",
+      "type": "multiple_choice",
+      "questionText": "You address your teacher as usted. Complete: Usted ___ español. (hablar)",
+      "options": [
+        "habla",
+        "hablas",
+        "hablan",
+        "hablo"
+      ],
+      "correctAnswer": "habla",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Formal usted uses the él/ella verb form, habla."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q15",
+      "type": "multiple_choice",
+      "questionText": "Choose “You all write.” Use ustedes.",
+      "options": [
+        "Ustedes escribes.",
+        "Ustedes escriben.",
+        "Ustedes escribimos.",
+        "Ustedes escribir."
+      ],
+      "correctAnswer": "Ustedes escriben.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ustedes requires escriben, not the tú form escribes."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q16",
+      "type": "multiple_choice",
+      "questionText": "Change “Ella come pan” to “We eat bread.”",
+      "options": [
+        "Nosotros comimos pan.",
+        "Nosotros comen pan.",
+        "Nosotros comes pan.",
+        "Nosotros comemos pan."
+      ],
+      "correctAnswer": "Nosotros comemos pan.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Regular -er verbs use -emos for nosotros in the present tense."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q17",
+      "type": "multiple_choice",
+      "questionText": "Repair the conjugation: “Nosotras vivemos en California.”",
+      "options": [
+        "Nosotras vivimos en California.",
+        "Nosotras viven en California.",
+        "Nosotras vive en California.",
+        "Nosotras vivís en California."
+      ],
+      "correctAnswer": "Nosotras vivimos en California.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Vivir is an -ir verb, so nosotras uses vivimos."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q18",
+      "type": "multiple_choice",
+      "questionText": "Choose “I am thirsty.”",
+      "options": [
+        "Soy sed.",
+        "Estoy sed.",
+        "Tiene sed.",
+        "Tengo sed."
+      ],
+      "correctAnswer": "Tengo sed.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Spanish uses tener sed, and yo takes tengo."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q19",
+      "type": "multiple_choice",
+      "questionText": "Choose both forms: Ella ___ estudiante y ___ en clase.",
+      "options": [
+        "está; es",
+        "soy; estoy",
+        "es; está",
+        "son; están"
+      ],
+      "correctAnswer": "es; está",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ser identifies her as a student; estar locates her in class. Both use the ella form."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q20",
+      "type": "multiple_choice",
+      "questionText": "Complete the plan: Nosotros ___ a leer.",
+      "options": [
+        "van",
+        "vamos",
+        "voy",
+        "vas"
+      ],
+      "correctAnswer": "vamos",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nosotros uses vamos. The second verb stays leer."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q21",
+      "type": "multiple_choice",
+      "questionText": "Complete the responsibility: Tú tienes que ___. (estudiar)",
+      "options": [
+        "estudias",
+        "estudia",
+        "estudian",
+        "estudiar"
+      ],
+      "correctAnswer": "estudiar",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "After tienes que, keep the second verb in its infinitive form."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q22",
+      "type": "multiple_choice",
+      "questionText": "Complete: A mí me ___ el libro. (gustar)",
+      "options": [
+        "gustan",
+        "gusta",
+        "gusto",
+        "gustas"
+      ],
+      "correctAnswer": "gusta",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "El libro is one thing, so this liking pattern uses gusta."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q23",
+      "type": "multiple_choice",
+      "questionText": "Complete: A nosotros nos ___ los libros. (gustar)",
+      "options": [
+        "gustan",
+        "gusta",
+        "gustamos",
+        "gustas"
+      ],
+      "correctAnswer": "gustan",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Los libros is plural. The things liked control gustan, not nosotros."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q24",
+      "type": "multiple_choice",
+      "questionText": "Complete the introduction: Yo me ___ Ana. (llamarse)",
+      "options": [
+        "llamas",
+        "llama",
+        "llamo",
+        "llaman"
+      ],
+      "correctAnswer": "llamo",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Yo uses me llamo. Keep me with the verb."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q25",
+      "type": "multiple_choice",
+      "questionText": "A friend asks “¿Dónde vives?” Choose a reply about your own home.",
+      "options": [
+        "Vives en California.",
+        "Vivo en California.",
+        "Viven en California.",
+        "Vivimos en California."
+      ],
+      "correctAnswer": "Vivo en California.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "The question uses tú; the reply about myself switches to yo: vivo."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q26",
+      "type": "multiple_choice",
+      "questionText": "Translate “We do not have to study.”",
+      "options": [
+        "Tenemos que no estudiar.",
+        "No tienen que estudiar.",
+        "No tenemos que estudiar.",
+        "No tenemos estudiar."
+      ],
+      "correctAnswer": "No tenemos que estudiar.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "No tenemos que means we do not have to. Keep que plus the infinitive."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q27",
+      "type": "multiple_choice",
+      "questionText": "Repair both verbs: “Yo va a escribo.”",
+      "options": [
+        "Yo voy a escribo.",
+        "Yo va a escribir.",
+        "Yo vamos a escribir.",
+        "Yo voy a escribir."
+      ],
+      "correctAnswer": "Yo voy a escribir.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Yo needs voy; after voy a, escribir remains an infinitive."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q28",
+      "type": "multiple_choice",
+      "questionText": "A student says “Nos gusta los libros because nos means we.” Which correction and reason are right?",
+      "options": [
+        "Nos gustan los libros: libros is plural.",
+        "Nos gustamos los libros: nos means we.",
+        "Nos gusta los libros: the verb never changes.",
+        "Nos gustan los libros: every nos sentence uses gustan."
+      ],
+      "correctAnswer": "Nos gustan los libros: libros is plural.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Use gustan because the liked things are plural; nos gusta el libro is also correct."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q29",
+      "type": "multiple_choice",
+      "questionText": "Read: “Yo soy Ana. Mi hermano es Luis. Nosotros estamos en clase.” Retell using Ana y Luis: “Ana y Luis ___ estudiantes y ___ en clase.”",
+      "options": [
+        "somos; estamos",
+        "es; está",
+        "son; están",
+        "están; son"
+      ],
+      "correctAnswer": "son; están",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Ana y Luis are they: son for identity and están for location."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q30",
+      "type": "multiple_choice",
+      "questionText": "Choose both forms: Usted ___ que leer. Ustedes ___ que escribir. (tener)",
+      "options": [
+        "tienes; tienen",
+        "tienen; tiene",
+        "tiene; tenemos",
+        "tiene; tienen"
+      ],
+      "correctAnswer": "tiene; tienen",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Usted is one formal you: tiene. Ustedes is you all: tienen."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q31",
+      "type": "multiple_choice",
+      "questionText": "Read: “María estudia español. Pablo y yo estudiamos español.” Which statement explains the different endings?",
+      "options": [
+        "María is one person; Pablo y yo means we.",
+        "Both subjects mean they.",
+        "Estudiamos is used only for girls.",
+        "The verb changes because español is plural."
+      ],
+      "correctAnswer": "María is one person; Pablo y yo means we.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "The subject controls estudiar: María takes estudia; Pablo y yo takes estudiamos."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-core-q32",
+      "type": "multiple_choice",
+      "questionText": "Choose the sentence that correctly says “I like to read, and I am going to write.”",
+      "options": [
+        "Me gustan leer y voy a escribir.",
+        "Me gusta leer y voy a escribir.",
+        "Me gusta leo y voy a escribir.",
+        "Me gusta leer y voy a escribo."
+      ],
+      "correctAnswer": "Me gusta leer y voy a escribir.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "An activity uses gusta plus an infinitive; voy a also takes an infinitive."
+    }
+  ]
+}

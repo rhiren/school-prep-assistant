@@ -993,6 +993,60 @@
                   }
                 }
               ]
+            },
+            {
+              "id": "concept-spanish-conjugation-checkpoint",
+              "title": "Present-Tense Conjugation Checkpoint",
+              "description": "Put verb endings into action with regular verbs, common irregulars, names, likes, and plans.",
+              "tags": [
+                "spanish",
+                "grammar",
+                "conjugation",
+                "present-tense"
+              ],
+              "skillTags": [
+                "application",
+                "reasoning"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "7"
+              ],
+              "programPathways": [
+                "beginner"
+              ],
+              "standardsFrameworks": [
+                "ACTFL Communication",
+                "ACTFL Comparisons"
+              ],
+              "order": 3,
+              "testQuestionCount": 56,
+              "tutorial": "./content/tutorials/concept-spanish-conjugation-checkpoint.md",
+              "tests": [
+                {
+                  "id": "spanish7-conjugation-checkpoint-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/spanish7-conjugation-checkpoint-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "spanish7-conjugation-checkpoint-review",
+                  "type": "review",
+                  "path": "./content/test-sets/spanish7-conjugation-checkpoint-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                }
+              ]
             }
           ]
         }
