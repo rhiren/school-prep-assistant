@@ -1,0 +1,441 @@
+{
+  "id": "spanish7-conjugation-checkpoint-review",
+  "testId": "spanish7-conjugation-checkpoint-review",
+  "conceptId": "concept-spanish-conjugation-checkpoint",
+  "title": "Present-Tense Conjugation Checkpoint Review",
+  "description": "Practice regular endings, ser, estar, tener, ir, gustar, names, and two-verb sentences. Say your answer before looking at the choices.",
+  "questions": [
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q01",
+      "type": "multiple_choice",
+      "questionText": "Use estudiar: Tú ___ en casa.",
+      "options": [
+        "estudio",
+        "estudian",
+        "estudias",
+        "estudiamos"
+      ],
+      "correctAnswer": "estudias",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tú uses the -as ending with regular -ar verbs."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q02",
+      "type": "multiple_choice",
+      "questionText": "Use comer: Nosotros ___ en la escuela.",
+      "options": [
+        "comemos",
+        "comimos",
+        "comen",
+        "comes"
+      ],
+      "correctAnswer": "comemos",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Present-tense nosotros uses -emos for -er verbs."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q03",
+      "type": "multiple_choice",
+      "questionText": "Use escribir: Yo ___ en español.",
+      "options": [
+        "escribes",
+        "escribe",
+        "escriben",
+        "escribo"
+      ],
+      "correctAnswer": "escribo",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Yo uses -o: escribo."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q04",
+      "type": "multiple_choice",
+      "questionText": "Use vivir: Ustedes ___ en Guatemala.",
+      "options": [
+        "vives",
+        "viven",
+        "vivimos",
+        "vive"
+      ],
+      "correctAnswer": "viven",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ustedes takes the plural viven."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q05",
+      "type": "multiple_choice",
+      "questionText": "Use ser: Tú ___ estudiante.",
+      "options": [
+        "soy",
+        "eres",
+        "es",
+        "somos"
+      ],
+      "correctAnswer": "eres",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The tú form of ser is eres."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q06",
+      "type": "multiple_choice",
+      "questionText": "Use ir: Yo ___ a la biblioteca.",
+      "options": [
+        "vas",
+        "va",
+        "van",
+        "voy"
+      ],
+      "correctAnswer": "voy",
+      "difficulty": "scaffold",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Yo uses voy to describe where I go."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q07",
+      "type": "multiple_choice",
+      "questionText": "Sofía y yo ___ en la escuela. Complete using estar.",
+      "options": [
+        "estamos",
+        "están",
+        "estoy",
+        "está"
+      ],
+      "correctAnswer": "estamos",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Sofía y yo means we: estamos."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q08",
+      "type": "multiple_choice",
+      "questionText": "Carlos y Elena ___ sed. Complete using tener.",
+      "options": [
+        "tiene",
+        "tenemos",
+        "tienen",
+        "tienes"
+      ],
+      "correctAnswer": "tienen",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Carlos y Elena means they: tienen sed."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q09",
+      "type": "multiple_choice",
+      "questionText": "Address one teacher as usted: ¿___ agua? (beber)",
+      "options": [
+        "Bebes",
+        "Beben",
+        "Bebemos",
+        "Bebe"
+      ],
+      "correctAnswer": "Bebe",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Formal usted uses bebe, the same form as él/ella."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q10",
+      "type": "multiple_choice",
+      "questionText": "Change “Yo hablo español” to “They speak Spanish.”",
+      "options": [
+        "Ellos hablas español.",
+        "Ellos hablamos español.",
+        "Ellos hablan español.",
+        "Ellos hablar español."
+      ],
+      "correctAnswer": "Ellos hablan español.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ellos takes -an with regular -ar verbs."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q11",
+      "type": "multiple_choice",
+      "questionText": "Your friend asks “¿Tienes un lápiz?” Answer yes, saying that you have one.",
+      "options": [
+        "Sí, tienes un lápiz.",
+        "Sí, tengo un lápiz.",
+        "Sí, tiene un lápiz.",
+        "Sí, tienen un lápiz."
+      ],
+      "correctAnswer": "Sí, tengo un lápiz.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Answer about yourself with tengo, even though the question uses tienes."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q12",
+      "type": "multiple_choice",
+      "questionText": "Choose “We are students and we are at home.”",
+      "options": [
+        "Somos estudiantes y estamos en casa.",
+        "Estamos estudiantes y somos en casa.",
+        "Son estudiantes y están en casa.",
+        "Soy estudiante y estoy en casa."
+      ],
+      "correctAnswer": "Somos estudiantes y estamos en casa.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "We uses somos for identity and estamos for location."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q13",
+      "type": "multiple_choice",
+      "questionText": "Complete: A ella le ___ las manzanas. (gustar)",
+      "options": [
+        "gusta",
+        "gustas",
+        "gustan",
+        "gusto"
+      ],
+      "correctAnswer": "gustan",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The liked things, las manzanas, are plural."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q14",
+      "type": "multiple_choice",
+      "questionText": "Complete: A ellos les ___ estudiar español. (gustar)",
+      "options": [
+        "gusta",
+        "gustan",
+        "gustamos",
+        "gustas"
+      ],
+      "correctAnswer": "gusta",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Studying is an activity expressed with an infinitive, so use gusta."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q15",
+      "type": "multiple_choice",
+      "questionText": "Choose the correct question asking one friend’s name.",
+      "options": [
+        "¿Cómo te llama?",
+        "¿Cómo te llamas?",
+        "¿Cómo me llamas?",
+        "¿Cómo se llaman?"
+      ],
+      "correctAnswer": "¿Cómo te llamas?",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "For one informal you, the name pattern is te llamas."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q16",
+      "type": "multiple_choice",
+      "questionText": "Choose “My sisters are named Ana and Eva.”",
+      "options": [
+        "Mis hermanas se llama Ana y Eva.",
+        "Mis hermanas nos llamamos Ana y Eva.",
+        "Mis hermanas te llamas Ana y Eva.",
+        "Mis hermanas se llaman Ana y Eva."
+      ],
+      "correctAnswer": "Mis hermanas se llaman Ana y Eva.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Mis hermanas means they, so use se llaman."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q17",
+      "type": "multiple_choice",
+      "questionText": "Repair “Ellos tienen que comen.”",
+      "options": [
+        "Ellos tienen que comer.",
+        "Ellos tiene que comer.",
+        "Ellos tienen comer.",
+        "Ellos tener que comen."
+      ],
+      "correctAnswer": "Ellos tienen que comer.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tienen matches ellos; after que, use the infinitive comer."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q18",
+      "type": "multiple_choice",
+      "questionText": "Choose “You all are going to study.” Use ustedes.",
+      "options": [
+        "Ustedes va a estudiar.",
+        "Ustedes van a estudian.",
+        "Ustedes van estudiar.",
+        "Ustedes van a estudiar."
+      ],
+      "correctAnswer": "Ustedes van a estudiar.",
+      "difficulty": "standard",
+      "answerType": "number",
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ustedes takes van; keep a and the infinitive estudiar."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q19",
+      "type": "multiple_choice",
+      "questionText": "A student changes “Tú comes” to “Nosotros comimos” for present tense. Which correction explains the mistake?",
+      "options": [
+        "Use comimos: all we forms end in -imos.",
+        "Use comen: we and they always match.",
+        "Use comemos: present-tense -er verbs take -emos for we.",
+        "Use comes: a new subject never changes the verb."
+      ],
+      "correctAnswer": "Use comemos: present-tense -er verbs take -emos for we.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "For present-tense comer, we is comemos. The -imos pattern belongs to regular -ir verbs here."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q20",
+      "type": "multiple_choice",
+      "questionText": "Read: “Yo vivo en Perú. Ana y yo vivimos en Perú.” Why can both sentences be correct?",
+      "options": [
+        "Vivo means they live.",
+        "The first subject is I; the second is we.",
+        "Vivimos is the tú form.",
+        "The country changes the ending."
+      ],
+      "correctAnswer": "The first subject is I; the second is we.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Adding Ana to yo changes the subject from I to we: vivo becomes vivimos."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q21",
+      "type": "multiple_choice",
+      "questionText": "Choose the pair for “I am cold; she is tired.”",
+      "options": [
+        "Estoy frío; ella tiene cansada.",
+        "Tengo fría; ella está cansada.",
+        "Tiene frío; ella estoy cansada.",
+        "Tengo frío; ella está cansada."
+      ],
+      "correctAnswer": "Tengo frío; ella está cansada.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Use tengo frío for feeling cold, but estar plus an agreeing adjective for tired: está cansada."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q22",
+      "type": "multiple_choice",
+      "questionText": "Repair the whole sentence: “Nosotros va a estudiamos porque tenemos un examen.”",
+      "options": [
+        "Nosotros vamos a estudiamos porque tenemos un examen.",
+        "Nosotros vamos a estudiar porque tenemos un examen.",
+        "Nosotros van a estudiar porque tenemos un examen.",
+        "Nosotros vamos estudiar porque tenemos un examen."
+      ],
+      "correctAnswer": "Nosotros vamos a estudiar porque tenemos un examen.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Nosotros uses vamos; after vamos a, use estudiar. Tenemos already matches nosotros."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q23",
+      "type": "multiple_choice",
+      "questionText": "Choose the forms: A mí me ___ leer, pero a mis amigas les ___ los libros de historia.",
+      "options": [
+        "gusta; gustan",
+        "gustan; gusta",
+        "gusto; gustan",
+        "gusta; gustamos"
+      ],
+      "correctAnswer": "gusta; gustan",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Leer is an activity, so gusta. Los libros is plural, so gustan."
+    },
+    {
+      "id": "spanish7-conjugation-checkpoint-review-q24",
+      "type": "multiple_choice",
+      "questionText": "Your teacher asks “¿Adónde van ustedes?” Answer for yourself and your friend: “We are going to class and we have to read.”",
+      "options": [
+        "Van a clase y tienen que leer.",
+        "Voy a clase y tengo que leer.",
+        "Vamos a clase y tenemos que leer.",
+        "Vamos a clase y tenemos que leemos."
+      ],
+      "correctAnswer": "Vamos a clase y tenemos que leer.",
+      "difficulty": "challenge",
+      "answerType": "number",
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "The reply switches from ustedes to we: vamos and tenemos. Leer stays infinitive after que."
+    }
+  ]
+}

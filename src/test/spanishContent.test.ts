@@ -11,7 +11,7 @@ describe("Spanish complete concept packs", () => {
     const repository = await createDefaultContentRepository();
     const concepts = await repository.getCourseConcepts("spanish-7-beginner");
     const engine = new DeterministicConceptTestEngine(repository, new SessionRepository(new MemoryStorageService()), new StableSelectionStrategy());
-    expect(concepts.length).toBeGreaterThanOrEqual(17);
+    expect(concepts.length).toBeGreaterThanOrEqual(18);
     const ids = new Set<string>();
     for (const concept of concepts) {
       expect(await repository.getTutorialContent(concept.id)).toBeTruthy();
@@ -41,6 +41,50 @@ describe("Spanish complete concept packs", () => {
         }
         expect(Math.max(...counts) - Math.min(...counts), set.id).toBeLessThanOrEqual(1);
         expect(positions.some((p, i) => i > 1 && p === positions[i - 1] && p === positions[i - 2]), set.id).toBe(false);
+      }
+    }
+  });
+
+  it("delivers all 56 conjugation questions and scores their independently reviewed answers", async () => {
+    const repository = await createDefaultContentRepository();
+    const expected = {
+      core: [
+        "hablo", "comes", "vive", "estudiamos", "beben", "escribimos",
+        "soy", "estás", "tenemos", "van", "Hablas", "bebemos", "viven", "habla",
+        "Ustedes escriben.", "Nosotros comemos pan.", "Nosotras vivimos en California.",
+        "Tengo sed.", "es; está", "vamos", "estudiar", "gusta", "gustan", "llamo",
+        "Vivo en California.", "No tenemos que estudiar.", "Yo voy a escribir.",
+        "Nos gustan los libros: libros is plural.", "son; están", "tiene; tienen",
+        "María is one person; Pablo y yo means we.", "Me gusta leer y voy a escribir.",
+      ],
+      review: [
+        "estudias", "comemos", "escribo", "viven", "eres", "voy", "estamos", "tienen", "Bebe",
+        "Ellos hablan español.", "Sí, tengo un lápiz.", "Somos estudiantes y estamos en casa.",
+        "gustan", "gusta", "¿Cómo te llamas?", "Mis hermanas se llaman Ana y Eva.",
+        "Ellos tienen que comer.", "Ustedes van a estudiar.",
+        "Use comemos: present-tense -er verbs take -emos for we.",
+        "The first subject is I; the second is we.", "Tengo frío; ella está cansada.",
+        "Nosotros vamos a estudiar porque tenemos un examen.", "gusta; gustan",
+        "Vamos a clase y tenemos que leer.",
+      ],
+    };
+    const allPrompts = new Set<string>();
+    for (const [kind, answers] of Object.entries(expected)) {
+      const questions = await repository.getQuestionsForTestSet(`spanish7-conjugation-checkpoint-${kind}`);
+      expect(questions).toHaveLength(kind === "core" ? 32 : 24);
+      let previousDifficulty = -1;
+      for (const [i, q] of questions.entries()) {
+        expect(q.id).toBe(`spanish7-conjugation-checkpoint-${kind}-q${String(i + 1).padStart(2, "0")}`);
+        expect(q.correctAnswer, q.prompt).toBe(answers[i]);
+        expect(compareQuestionAnswer(q, answers[i]).isCorrect, q.prompt).toBe(true);
+        for (const choice of q.choices ?? []) {
+          expect(compareQuestionAnswer(q, choice.value).isCorrect, q.prompt).toBe(choice.value === answers[i]);
+        }
+        expect(allPrompts.has(q.prompt), q.id).toBe(false);
+        allPrompts.add(q.prompt);
+        const difficulty = ["scaffold", "standard", "challenge"].indexOf(q.difficulty);
+        expect(difficulty, q.id).toBeGreaterThanOrEqual(previousDifficulty);
+        previousDifficulty = difficulty;
       }
     }
   });
