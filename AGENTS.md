@@ -367,7 +367,7 @@ and tutorial paths when moving them into book-aligned units so existing local
 progress, Firebase sync, export/import, and parent reporting continue to attach
 to the same skills.
 
-The current active Course 3 manifest contains 72 learner-ready concepts:
+The current active Course 3 manifest contains 75 learner-ready concepts:
 
 - Rigid Transformations and Congruence: 10 concepts
 - Dilations, Similarity, and Slope: 9 concepts
@@ -375,7 +375,7 @@ The current active Course 3 manifest contains 72 learner-ready concepts:
 - Linear Equations and Linear Systems: 19 concepts (18 planned plus the retained
   Linear Equations Checkpoint)
 - Functions and Volume: 10 concepts (complete, including Unit 5 Mixed Review)
-- Associations in Data: 3 concepts (scatter plots, association, clusters/outliers)
+- Associations in Data: 6 concepts (through Use Linear Models to Make Predictions)
 - Real Numbers and Exponents: 12 concepts
 
 The current book-aligned learner-ready sequence begins with:
@@ -417,7 +417,7 @@ word problems, and the full Unit 4 mixed review.
 
 The next Course 3 build target is:
 
-- `Informal Lines of Best Fit` in Unit 6, `Associations in Data`
+- `Interpret Slope and Intercept in Data` in Unit 6, `Associations in Data`
 
 Course 3 multiple-choice answer choices must remain position-balanced. Do not
 author or generate test banks where the correct answer repeatedly appears in

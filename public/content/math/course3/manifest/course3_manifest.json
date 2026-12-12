@@ -3203,6 +3203,90 @@
                   "difficultyProfile": { "scaffold": true, "standard": true, "challenge": false }
                 }
               ]
+            },
+            {
+              "id": "concept-informal-lines-best-fit",
+              "title": "Informal Lines of Best Fit",
+              "description": "Choose and compare candidate lines using the whole data cloud rather than a single point.",
+              "tags": ["scatter-plots", "linear-models", "8.SP.2"],
+              "skillTags": ["graph", "reasoning", "application"],
+              "meta": { "type": "core", "assessable": true },
+              "instructionalGrades": ["8"],
+              "programPathways": ["accelerated"],
+              "standardsFrameworks": ["8.SP.2"],
+              "order": 4,
+              "testQuestionCount": 50,
+              "tutorial": "./content/tutorials/concept-informal-lines-best-fit.md",
+              "tests": [
+                {
+                  "id": "course3-informal-lines-best-fit-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/course3-informal-lines-best-fit-core.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": true }
+                },
+                {
+                  "id": "course3-informal-lines-best-fit-review",
+                  "type": "review",
+                  "path": "./content/test-sets/course3-informal-lines-best-fit-review.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": false }
+                }
+              ]
+            },
+            {
+              "id": "concept-evaluate-linear-model-fit",
+              "title": "Evaluate the Fit of a Linear Model",
+              "description": "Compare observed and predicted values, examine error patterns, and assess the influence of unusual data.",
+              "tags": ["model-fit", "prediction-error", "8.SP.2"],
+              "skillTags": ["graph", "reasoning", "application"],
+              "meta": { "type": "core", "assessable": true },
+              "instructionalGrades": ["8"],
+              "programPathways": ["accelerated"],
+              "standardsFrameworks": ["8.SP.2"],
+              "order": 5,
+              "testQuestionCount": 50,
+              "tutorial": "./content/tutorials/concept-evaluate-linear-model-fit.md",
+              "tests": [
+                {
+                  "id": "course3-evaluate-linear-model-fit-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/course3-evaluate-linear-model-fit-core.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": true }
+                },
+                {
+                  "id": "course3-evaluate-linear-model-fit-review",
+                  "type": "review",
+                  "path": "./content/test-sets/course3-evaluate-linear-model-fit-review.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": false }
+                }
+              ]
+            },
+            {
+              "id": "concept-linear-model-predictions",
+              "title": "Use Linear Models to Make Predictions",
+              "description": "Make and interpret estimates while checking units, observed ranges, uncertainty, and practical constraints.",
+              "tags": ["predictions", "linear-models", "8.SP.3"],
+              "skillTags": ["graph", "reasoning", "application"],
+              "meta": { "type": "core", "assessable": true },
+              "instructionalGrades": ["8"],
+              "programPathways": ["accelerated"],
+              "standardsFrameworks": ["8.SP.3"],
+              "order": 6,
+              "testQuestionCount": 50,
+              "tutorial": "./content/tutorials/concept-linear-model-predictions.md",
+              "tests": [
+                {
+                  "id": "course3-linear-model-predictions-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/course3-linear-model-predictions-core.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": true }
+                },
+                {
+                  "id": "course3-linear-model-predictions-review",
+                  "type": "review",
+                  "path": "./content/test-sets/course3-linear-model-predictions-review.json",
+                  "difficultyProfile": { "scaffold": true, "standard": true, "challenge": false }
+                }
+              ]
             }
           ]
         },

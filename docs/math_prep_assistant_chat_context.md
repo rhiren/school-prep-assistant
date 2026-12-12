@@ -474,6 +474,16 @@ These were explicitly left alone on purpose:
 
 ## Known Caveats Mentioned In Chat
 
+### December 12, 2026: Unit 6 Linear Models
+
+Added Informal Lines of Best Fit, Evaluate the Fit of a Linear Model, and Use
+Linear Models to Make Predictions (210 questions). Unit 6 now has six of eleven
+planned packs ready, and Course 3 has 75 active concepts. Reference lines render
+alongside observations; independent checks compare their actual geometry with
+the authored equations. Candidate-fit measures, uncertainty, units, rounding,
+and range limitations are explicit. Existing quality gates remain intact.
+The next pack is Interpret Slope and Intercept in Data.
+
 ### December 8, 2026: Unit 6 Foundations
 
 Added Read and Construct Scatter Plots, Patterns of Association, and Clusters
@@ -539,7 +549,7 @@ now runs the full test suite and build before publishing.
 
 Current useful follow-ups:
 
-- build `Informal Lines of Best Fit` as the next complete Course 3
+- build `Interpret Slope and Intercept in Data` as the next complete Course 3
   concept pack
 - verify or run the GitHub Pages deployment after new `master` content commits
 - keep parent-only understanding signals hidden from the student flow and
@@ -561,8 +571,8 @@ Firebase sync, multi-student profiles, subject-aware course navigation, and
 GitHub Pages support. Active content includes Math Course 2, Math Course 3, and
 Grade 6 Science. Course 3 is an accelerated Grade 7 placement into Grade 8
 instructional content. Units 1-5 are complete, with 10, 9, 9, 19 (including the
-retained checkpoint), and 10 concepts respectively. Unit 6 has three ready packs;
-twelve reusable number/exponent packs remain active, for 72 concepts overall.
-The next pack is `Informal Lines of Best Fit` in Unit 6.
+retained checkpoint), and 10 concepts respectively. Unit 6 has six ready packs;
+twelve reusable number/exponent packs remain active, for 75 concepts overall.
+The next pack is `Interpret Slope and Intercept in Data` in Unit 6.
 Preserve saved-progress compatibility, local-first
 behavior, the frozen domain model, and the phased manifest release discipline.

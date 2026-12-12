@@ -1015,6 +1015,7 @@ describe("content repository", () => {
     expect(course?.units[5]?.id).toBe("course3-unit-associations-data");
     expect(course?.units[5]?.concepts.map(concept => concept.id)).toEqual([
       "concept-read-construct-scatter-plots", "concept-patterns-of-association", "concept-clusters-outliers",
+      "concept-informal-lines-best-fit", "concept-evaluate-linear-model-fit", "concept-linear-model-predictions",
     ]);
     expect(course?.units[6]?.id).toBe("course3-unit-real-numbers-exponents");
     expect(course?.units[6]?.concepts).toHaveLength(12);

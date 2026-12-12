@@ -81,7 +81,7 @@ export const packs=[
 ];
 
 const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
-export function renderPlot({points,xLabel='x',yLabel='y',xStep,yStep},title='Paired observations') {
+export function renderPlot({points,xLabel='x',yLabel='y',xStep,yStep,line},title='Paired observations') {
  const xmax=Math.max(...points.map(p=>p[0]),1),ymax=Math.max(...points.map(p=>p[1]),1);
  const step=max=>Math.max(1,Math.ceil(max/5));const sx=xStep??step(xmax),sy=yStep??step(ymax);
  const nx=Math.max(1,Math.ceil(xmax/sx)),ny=Math.max(1,Math.ceil(ymax/sy)),mx=sx*nx,my=sy*ny;
@@ -90,6 +90,10 @@ export function renderPlot({points,xLabel='x',yLabel='y',xStep,yStep},title='Pai
  for(let i=0;i<=nx;i++)s+=`<path d="M${X(i*sx)} 75V330" stroke="#dce6e8"/><text data-axis="x" data-value="${i*sx}" x="${X(i*sx)}" y="354" text-anchor="middle">${i*sx}</text>`;
  for(let i=0;i<=ny;i++)s+=`<path d="M65 ${Y(i*sy)}H480" stroke="#dce6e8"/><text data-axis="y" data-value="${i*sy}" x="52" y="${Y(i*sy)+5}" text-anchor="end">${i*sy}</text>`;
  s+='<path d="M65 70V330H488" stroke="#25383b" fill="none"/>';
+ if(line) {
+  s+='<defs><clipPath id="plot-area"><rect x="65" y="75" width="415" height="255"/></clipPath></defs>';
+  s+=`<line data-model="reference" x1="${X(0)}" y1="${Y(line.b)}" x2="${X(mx)}" y2="${Y(line.m*mx+line.b)}" stroke="#a32959" stroke-width="2.5" clip-path="url(#plot-area)"/><text x="360" y="58" text-anchor="middle" fill="#a32959">y = ${line.m}x + ${line.b}</text>`;
+ }
  for(const [x,y] of points)s+=`<circle data-x="${x}" data-y="${y}" cx="${X(x)}" cy="${Y(y)}" r="5" fill="#086878" fill-opacity="0.75" stroke="#086878"/>`;
  return s+`<text x="280" y="389" text-anchor="middle">${escape(xLabel)}</text></g></svg>\n`;
 }

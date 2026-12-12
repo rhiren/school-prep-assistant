@@ -1,6 +1,6 @@
 # Math Course 3 Concept Rollout Plan
 
-Last updated: 2026-12-08
+Last updated: 2026-12-12
 
 ## Purpose
 
@@ -336,12 +336,12 @@ Standards: `8.SP.1-4`
 10. Categorical Association
 11. Unit 6 Mixed Review
 
-Current status: the first three packs are learner-ready. Each has a distinct
-visual tutorial, 50-question core, and 20-question review (210 questions total).
-The remaining eight planned packs are not active yet.
+Current status: the first six packs are learner-ready. Each has a distinct
+visual tutorial, 50-question core, and 20-question review (420 questions total).
+The remaining five planned packs are not active yet.
 
-Execution continues with Informal Lines of Best Fit, then Evaluate the Fit of a
-Linear Model, then Use Linear Models to Make Predictions. Release one complete pack at a time.
+Execution continues with Interpret Slope and Intercept in Data, then Two-Way
+Tables, then Relative Frequencies in Two-Way Tables. Release one complete pack at a time.
 Each pack needs a distinct visual tutorial, 50-question core, 20-question fresh
 review, increasing reasoning demand, and independent answer checks.
 
@@ -359,6 +359,13 @@ scales. Keep this diagram-to-question consistency gate for later visual banks.
 Missing givens, swapped keys, incompatible choice formats, and incorrect diagram
 descriptions have negative regression fixtures. No existing variety exceptions
 or scoring rules were weakened.
+
+The second release adds the three line/model packs. Candidate comparisons state
+the error measure explicitly rather than claiming an unspecified unique best
+line. Tutorials distinguish estimates from guarantees, interpolation from
+extrapolation, and observed-minus-predicted error from absolute distance. Tests
+independently derive answers from prompts and recover drawn slopes/intercepts
+from SVG coordinates and tick labels; incorrect equation/diagram fixtures fail.
 
 ### Unit 7 — Exponents and Scientific Notation
 
@@ -449,10 +456,10 @@ retained checkpoint, and the remaining reusable number/exponent assets:
 - Proportional and Linear Relationships: 9 learner-ready concepts
 - Linear Equations and Linear Systems: 19 learner-ready concepts
 - Functions and Volume: 10 learner-ready concepts (complete)
-- Associations in Data: 3 learner-ready concepts (through Clusters and Outliers)
+- Associations in Data: 6 learner-ready concepts (through Use Linear Models to Make Predictions)
 - Real Numbers and Exponents: 12 learner-ready concepts
 
-Total active Course 3 concepts: 72.
+Total active Course 3 concepts: 75.
 
 These should be treated as reusable content assets during the transition, not
 as discarded work.
@@ -461,7 +468,7 @@ as discarded work.
 
 The next Course 3 build target is book Unit 6:
 
-- Informal Lines of Best Fit
+- Interpret Slope and Intercept in Data
 
 ## Definition of Ready
 

@@ -1,0 +1,1037 @@
+{
+  "testId": "course3-linear-model-predictions-core",
+  "conceptId": "concept-linear-model-predictions",
+  "type": "concept",
+  "title": "Use Linear Models to Make Predictions Core Test",
+  "description": "Interpret representations, explain misconceptions, and transfer reasoning to unfamiliar cases.",
+  "questions": [
+    {
+      "id": "course3-linear-model-predictions-core-001",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted model is y = 3x + 2. What output does it predict at x = 2?",
+      "correctAnswer": "8",
+      "explanation": "Substitute the requested input: 3(2) + 2 = 8.",
+      "difficulty": "scaffold",
+      "options": [
+        "8",
+        "9",
+        "7",
+        "11"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-linear-model-predictions-core-001.svg",
+        "alt": "Scatter plot. Observations: (1, 6), (2, 7), (3, 11). Reference line: y = 3x + 2."
+      }
+    },
+    {
+      "id": "course3-linear-model-predictions-core-002",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A tank model is V = 32 - 2t, with liters V and minutes t. How many liters does it predict after 3 minutes?",
+      "correctAnswer": "26",
+      "explanation": "Subtract the three-minute loss: 32 - 2(3) = 26 liters.",
+      "difficulty": "scaffold",
+      "options": [
+        "27",
+        "26",
+        "25",
+        "29"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-003",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted cost rule is C = 4h + 2, where h is hours. What charge in dollars is predicted at h = 0?",
+      "correctAnswer": "2",
+      "explanation": "The time-dependent part is 4(0) = 0. The starting charge is 2 dollars.",
+      "difficulty": "scaffold",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-004",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A model predicts 4.6 visitors. For a report rounded to the nearest whole visitor, what number should be written?",
+      "correctAnswer": "5",
+      "explanation": "The decimal part is 0.6, so round upward to 5. The rounded prediction is still an estimate, not a guaranteed count.",
+      "difficulty": "scaffold",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "8"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-005",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "From 17 observations, a line predicts 24 minutes for a new trip. What should \"24 minutes\" mean in the report?",
+      "correctAnswer": "An estimated duration, with actual duration possibly different.",
+      "explanation": "A fitted model produces an estimate. Do not relabel it as an observed measurement or a guarantee.",
+      "difficulty": "scaffold",
+      "options": [
+        "A guaranteed exact duration for every new trip.",
+        "A proof that the input caused the trip time.",
+        "A value measured directly even though the trip has not occurred.",
+        "An estimated duration, with actual duration possibly different."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-006",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted model is y = 3x + 3. What output does it predict at x = 2?",
+      "correctAnswer": "9",
+      "explanation": "Substitute the requested input: 3(2) + 3 = 9.",
+      "difficulty": "scaffold",
+      "options": [
+        "10",
+        "9",
+        "8",
+        "12"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-linear-model-predictions-core-006.svg",
+        "alt": "Scatter plot. Observations: (1, 7), (2, 8), (3, 12). Reference line: y = 3x + 3."
+      }
+    },
+    {
+      "id": "course3-linear-model-predictions-core-007",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A tank model is V = 33 - 2t, with liters V and minutes t. How many liters does it predict after 3 minutes?",
+      "correctAnswer": "27",
+      "explanation": "Subtract the three-minute loss: 33 - 2(3) = 27 liters.",
+      "difficulty": "scaffold",
+      "options": [
+        "27",
+        "28",
+        "26",
+        "30"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-008",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted cost rule is C = 4h + 3, where h is hours. What charge in dollars is predicted at h = 0?",
+      "correctAnswer": "3",
+      "explanation": "The time-dependent part is 4(0) = 0. The starting charge is 3 dollars.",
+      "difficulty": "scaffold",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-009",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A model predicts 5.6 visitors. For a report rounded to the nearest whole visitor, what number should be written?",
+      "correctAnswer": "6",
+      "explanation": "The decimal part is 0.6, so round upward to 6. The rounded prediction is still an estimate, not a guaranteed count.",
+      "difficulty": "scaffold",
+      "options": [
+        "7",
+        "5",
+        "9",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-010",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "From 18 observations, a line predicts 24 minutes for a new trip. What should \"24 minutes\" mean in the report?",
+      "correctAnswer": "An estimated duration, with actual duration possibly different.",
+      "explanation": "A fitted model produces an estimate. Do not relabel it as an observed measurement or a guarantee.",
+      "difficulty": "scaffold",
+      "options": [
+        "A guaranteed exact duration for every new trip.",
+        "A proof that the input caused the trip time.",
+        "An estimated duration, with actual duration possibly different.",
+        "A value measured directly even though the trip has not occurred."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-011",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted model is y = 2x + 2. For what input does it predict output 14?",
+      "correctAnswer": "6",
+      "explanation": "Solve 14 = 2x + 2: subtract 2 to get 12 = 2x, then x = 6.",
+      "difficulty": "standard",
+      "options": [
+        "7",
+        "6",
+        "5",
+        "9"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-012",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Measurements were collected at inputs 2 and 5, and the fitted line is y = 2x + 2. What does it predict at the intermediate input x = 3?",
+      "correctAnswer": "8",
+      "explanation": "This input is inside the measured range. The interpolated model estimate is 2(3) + 2 = 8, not a newly measured observation.",
+      "difficulty": "standard",
+      "options": [
+        "8",
+        "9",
+        "7",
+        "11"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-linear-model-predictions-core-012.svg",
+        "alt": "Scatter plot. Observations: (2, 5), (5, 13). Reference line: y = 2x + 2."
+      }
+    },
+    {
+      "id": "course3-linear-model-predictions-core-013",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A model was fitted using inputs from 2 through 8. A prediction is requested at x = 14. How should this use be described?",
+      "correctAnswer": "Extrapolation beyond the observed input range.",
+      "explanation": "The requested input is greater than 8. It extends the model beyond the observed range, where additional caution is warranted.",
+      "difficulty": "standard",
+      "options": [
+        "Interpolation inside the observed input range.",
+        "An exact observed measurement at that input.",
+        "Extrapolation beyond the observed input range.",
+        "A proof that the model is invalid at every input."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-014",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A distance model is D = 3t + 2, with t in minutes and D in meters. What distance does it predict at 90 seconds?",
+      "correctAnswer": "6.5",
+      "explanation": "Convert 90 seconds to 1.5 minutes first. Then D = 3(1.5) + 2 = 6.5 meters.",
+      "difficulty": "standard",
+      "options": [
+        "7.5",
+        "5.5",
+        "9.5",
+        "6.5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-015",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two chosen points on a fitted line are (2, 6) and (6, 14). What output does this line predict at x = 8?",
+      "correctAnswer": "18",
+      "explanation": "The slope is 8/4 = 2 and the intercept is 2. At input 8, the line gives 16 + 2 = 18.",
+      "difficulty": "standard",
+      "options": [
+        "19",
+        "18",
+        "17",
+        "21"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-016",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted model is y = 2x + 3. For what input does it predict output 15?",
+      "correctAnswer": "6",
+      "explanation": "Solve 15 = 2x + 3: subtract 3 to get 12 = 2x, then x = 6.",
+      "difficulty": "standard",
+      "options": [
+        "7",
+        "5",
+        "9",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-017",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Measurements were collected at inputs 2 and 5, and the fitted line is y = 2x + 3. What does it predict at the intermediate input x = 3?",
+      "correctAnswer": "9",
+      "explanation": "This input is inside the measured range. The interpolated model estimate is 2(3) + 3 = 9, not a newly measured observation.",
+      "difficulty": "standard",
+      "options": [
+        "10",
+        "8",
+        "9",
+        "12"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-linear-model-predictions-core-017.svg",
+        "alt": "Scatter plot. Observations: (2, 6), (5, 14). Reference line: y = 2x + 3."
+      }
+    },
+    {
+      "id": "course3-linear-model-predictions-core-018",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A model was fitted using inputs from 2 through 8. A prediction is requested at x = 15. How should this use be described?",
+      "correctAnswer": "Extrapolation beyond the observed input range.",
+      "explanation": "The requested input is greater than 8. It extends the model beyond the observed range, where additional caution is warranted.",
+      "difficulty": "standard",
+      "options": [
+        "Extrapolation beyond the observed input range.",
+        "Interpolation inside the observed input range.",
+        "An exact observed measurement at that input.",
+        "A proof that the model is invalid at every input."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-019",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A distance model is D = 3t + 3, with t in minutes and D in meters. What distance does it predict at 90 seconds?",
+      "correctAnswer": "7.5",
+      "explanation": "Convert 90 seconds to 1.5 minutes first. Then D = 3(1.5) + 3 = 7.5 meters.",
+      "difficulty": "standard",
+      "options": [
+        "8.5",
+        "6.5",
+        "10.5",
+        "7.5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-020",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two chosen points on a fitted line are (2, 7) and (6, 15). What output does this line predict at x = 8?",
+      "correctAnswer": "19",
+      "explanation": "The slope is 8/4 = 2 and the intercept is 3. At input 8, the line gives 16 + 3 = 19.",
+      "difficulty": "standard",
+      "options": [
+        "20",
+        "19",
+        "18",
+        "22"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-021",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted model is y = 2x + 4. For what input does it predict output 16?",
+      "correctAnswer": "6",
+      "explanation": "Solve 16 = 2x + 4: subtract 4 to get 12 = 2x, then x = 6.",
+      "difficulty": "standard",
+      "options": [
+        "6",
+        "7",
+        "5",
+        "9"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-022",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Measurements were collected at inputs 2 and 5, and the fitted line is y = 2x + 4. What does it predict at the intermediate input x = 3?",
+      "correctAnswer": "10",
+      "explanation": "This input is inside the measured range. The interpolated model estimate is 2(3) + 4 = 10, not a newly measured observation.",
+      "difficulty": "standard",
+      "options": [
+        "11",
+        "9",
+        "10",
+        "13"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-linear-model-predictions-core-022.svg",
+        "alt": "Scatter plot. Observations: (2, 7), (5, 15). Reference line: y = 2x + 4."
+      }
+    },
+    {
+      "id": "course3-linear-model-predictions-core-023",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A model was fitted using inputs from 2 through 8. A prediction is requested at x = 16. How should this use be described?",
+      "correctAnswer": "Extrapolation beyond the observed input range.",
+      "explanation": "The requested input is greater than 8. It extends the model beyond the observed range, where additional caution is warranted.",
+      "difficulty": "standard",
+      "options": [
+        "Interpolation inside the observed input range.",
+        "An exact observed measurement at that input.",
+        "A proof that the model is invalid at every input.",
+        "Extrapolation beyond the observed input range."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-024",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A distance model is D = 3t + 4, with t in minutes and D in meters. What distance does it predict at 90 seconds?",
+      "correctAnswer": "8.5",
+      "explanation": "Convert 90 seconds to 1.5 minutes first. Then D = 3(1.5) + 4 = 8.5 meters.",
+      "difficulty": "standard",
+      "options": [
+        "9.5",
+        "7.5",
+        "8.5",
+        "11.5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-025",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two chosen points on a fitted line are (2, 8) and (6, 16). What output does this line predict at x = 8?",
+      "correctAnswer": "20",
+      "explanation": "The slope is 8/4 = 2 and the intercept is 4. At input 8, the line gives 16 + 4 = 20.",
+      "difficulty": "standard",
+      "options": [
+        "20",
+        "21",
+        "19",
+        "23"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-026",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted model is y = 2x + 5. For what input does it predict output 17?",
+      "correctAnswer": "6",
+      "explanation": "Solve 17 = 2x + 5: subtract 5 to get 12 = 2x, then x = 6.",
+      "difficulty": "standard",
+      "options": [
+        "7",
+        "6",
+        "5",
+        "9"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-027",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Measurements were collected at inputs 2 and 5, and the fitted line is y = 2x + 5. What does it predict at the intermediate input x = 3?",
+      "correctAnswer": "11",
+      "explanation": "This input is inside the measured range. The interpolated model estimate is 2(3) + 5 = 11, not a newly measured observation.",
+      "difficulty": "standard",
+      "options": [
+        "12",
+        "11",
+        "10",
+        "14"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-linear-model-predictions-core-027.svg",
+        "alt": "Scatter plot. Observations: (2, 8), (5, 16). Reference line: y = 2x + 5."
+      }
+    },
+    {
+      "id": "course3-linear-model-predictions-core-028",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A model was fitted using inputs from 2 through 8. A prediction is requested at x = 17. How should this use be described?",
+      "correctAnswer": "Extrapolation beyond the observed input range.",
+      "explanation": "The requested input is greater than 8. It extends the model beyond the observed range, where additional caution is warranted.",
+      "difficulty": "standard",
+      "options": [
+        "Extrapolation beyond the observed input range.",
+        "Interpolation inside the observed input range.",
+        "An exact observed measurement at that input.",
+        "A proof that the model is invalid at every input."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-029",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A distance model is D = 3t + 5, with t in minutes and D in meters. What distance does it predict at 90 seconds?",
+      "correctAnswer": "9.5",
+      "explanation": "Convert 90 seconds to 1.5 minutes first. Then D = 3(1.5) + 5 = 9.5 meters.",
+      "difficulty": "standard",
+      "options": [
+        "10.5",
+        "8.5",
+        "12.5",
+        "9.5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-030",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two chosen points on a fitted line are (2, 9) and (6, 17). What output does this line predict at x = 8?",
+      "correctAnswer": "21",
+      "explanation": "The slope is 8/4 = 2 and the intercept is 5. At input 8, the line gives 16 + 5 = 21.",
+      "difficulty": "standard",
+      "options": [
+        "22",
+        "20",
+        "21",
+        "24"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-031",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted model is y = 2x + 6. For what input does it predict output 18?",
+      "correctAnswer": "6",
+      "explanation": "Solve 18 = 2x + 6: subtract 6 to get 12 = 2x, then x = 6.",
+      "difficulty": "standard",
+      "options": [
+        "6",
+        "7",
+        "5",
+        "9"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-032",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Measurements were collected at inputs 2 and 5, and the fitted line is y = 2x + 6. What does it predict at the intermediate input x = 3?",
+      "correctAnswer": "12",
+      "explanation": "This input is inside the measured range. The interpolated model estimate is 2(3) + 6 = 12, not a newly measured observation.",
+      "difficulty": "standard",
+      "options": [
+        "13",
+        "11",
+        "15",
+        "12"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-linear-model-predictions-core-032.svg",
+        "alt": "Scatter plot. Observations: (2, 9), (5, 17). Reference line: y = 2x + 6."
+      }
+    },
+    {
+      "id": "course3-linear-model-predictions-core-033",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A model was fitted using inputs from 2 through 8. A prediction is requested at x = 18. How should this use be described?",
+      "correctAnswer": "Extrapolation beyond the observed input range.",
+      "explanation": "The requested input is greater than 8. It extends the model beyond the observed range, where additional caution is warranted.",
+      "difficulty": "standard",
+      "options": [
+        "Interpolation inside the observed input range.",
+        "Extrapolation beyond the observed input range.",
+        "An exact observed measurement at that input.",
+        "A proof that the model is invalid at every input."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-034",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A distance model is D = 3t + 6, with t in minutes and D in meters. What distance does it predict at 90 seconds?",
+      "correctAnswer": "10.5",
+      "explanation": "Convert 90 seconds to 1.5 minutes first. Then D = 3(1.5) + 6 = 10.5 meters.",
+      "difficulty": "standard",
+      "options": [
+        "11.5",
+        "9.5",
+        "10.5",
+        "13.5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-035",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two chosen points on a fitted line are (2, 10) and (6, 18). What output does this line predict at x = 8?",
+      "correctAnswer": "22",
+      "explanation": "The slope is 8/4 = 2 and the intercept is 6. At input 8, the line gives 16 + 6 = 22.",
+      "difficulty": "standard",
+      "options": [
+        "23",
+        "22",
+        "21",
+        "25"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-036",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For planning, use the estimated cost C = 3v + 2 dollars. A budget of $22 must not be exceeded by the model prediction, and v is a whole number of visits. What is the greatest allowed v?",
+      "correctAnswer": "6",
+      "explanation": "Subtract the fixed 2 dollars: 3v <= 20. Six visits predict 20, within budget; seven predict 23, above budget. This budget check uses the model, not a guarantee of actual cost.",
+      "difficulty": "challenge",
+      "options": [
+        "7",
+        "5",
+        "9",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-037",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two cost models are A = 2h + 14 and B = 5h + 2. For nonnegative whole hours h, what is the first hour when A predicts a strictly lower cost?",
+      "correctAnswer": "5",
+      "explanation": "Set 2h + 14 < 5h + 2; this reduces to 12 < 3h, so h > 4. They tie at 4; the first whole hour with A lower is 5.",
+      "difficulty": "challenge",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "8"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-038",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A temperature model is T = 32 - 2h. At what first nonnegative whole hour does it predict a temperature strictly below 20?",
+      "correctAnswer": "7",
+      "explanation": "Solve 32 - 2h < 20. Then h > 6. At hour 6 it equals the threshold; hour 7 is the first whole hour below it.",
+      "difficulty": "challenge",
+      "options": [
+        "7",
+        "8",
+        "6",
+        "10"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-039",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A planning model predicts y = 2x + 2. At x = 4, a planner uses a stated allowance of 2 units below or above the prediction. What is the lower end of this planning interval?",
+      "correctAnswer": "8",
+      "explanation": "First predict 2(4) + 2 = 10. Subtract the stated allowance 2 to get 8. This allowance is a planning assumption, not a proven bound on future errors.",
+      "difficulty": "challenge",
+      "options": [
+        "9",
+        "8",
+        "7",
+        "11"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-040",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A seedling model H = 2w + 2 was fitted during weeks 1 through 4. Someone predicts the height of a mature tree at week 400 with the same rule. Which response is most justified?",
+      "correctAnswer": "The arithmetic is possible, but extending early growth that far requires evidence that the model still applies.",
+      "explanation": "A distant prediction may cross major changes in growth. Distinguish computing a number from justifying the model in that new setting.",
+      "difficulty": "challenge",
+      "options": [
+        "A fitted straight line guarantees the same growth forever.",
+        "The original short-range observations must all be incorrect.",
+        "Every extrapolation is automatically impossible to calculate.",
+        "The arithmetic is possible, but extending early growth that far requires evidence that the model still applies."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-041",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For planning, use the estimated cost C = 3v + 3 dollars. A budget of $23 must not be exceeded by the model prediction, and v is a whole number of visits. What is the greatest allowed v?",
+      "correctAnswer": "6",
+      "explanation": "Subtract the fixed 3 dollars: 3v <= 20. Six visits predict 21, within budget; seven predict 24, above budget. This budget check uses the model, not a guarantee of actual cost.",
+      "difficulty": "challenge",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "9"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-042",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two cost models are A = 2h + 15 and B = 5h + 3. For nonnegative whole hours h, what is the first hour when A predicts a strictly lower cost?",
+      "correctAnswer": "5",
+      "explanation": "Set 2h + 15 < 5h + 3; this reduces to 12 < 3h, so h > 4. They tie at 4; the first whole hour with A lower is 5.",
+      "difficulty": "challenge",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "8"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-043",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A temperature model is T = 33 - 2h. At what first nonnegative whole hour does it predict a temperature strictly below 21?",
+      "correctAnswer": "7",
+      "explanation": "Solve 33 - 2h < 21. Then h > 6. At hour 6 it equals the threshold; hour 7 is the first whole hour below it.",
+      "difficulty": "challenge",
+      "options": [
+        "7",
+        "8",
+        "6",
+        "10"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-044",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A planning model predicts y = 2x + 3. At x = 4, a planner uses a stated allowance of 2 units below or above the prediction. What is the lower end of this planning interval?",
+      "correctAnswer": "9",
+      "explanation": "First predict 2(4) + 3 = 11. Subtract the stated allowance 2 to get 9. This allowance is a planning assumption, not a proven bound on future errors.",
+      "difficulty": "challenge",
+      "options": [
+        "10",
+        "8",
+        "9",
+        "12"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-045",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A seedling model H = 2w + 3 was fitted during weeks 1 through 4. Someone predicts the height of a mature tree at week 400 with the same rule. Which response is most justified?",
+      "correctAnswer": "The arithmetic is possible, but extending early growth that far requires evidence that the model still applies.",
+      "explanation": "A distant prediction may cross major changes in growth. Distinguish computing a number from justifying the model in that new setting.",
+      "difficulty": "challenge",
+      "options": [
+        "The arithmetic is possible, but extending early growth that far requires evidence that the model still applies.",
+        "A fitted straight line guarantees the same growth forever.",
+        "The original short-range observations must all be incorrect.",
+        "Every extrapolation is automatically impossible to calculate."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-046",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For planning, use the estimated cost C = 3v + 4 dollars. A budget of $24 must not be exceeded by the model prediction, and v is a whole number of visits. What is the greatest allowed v?",
+      "correctAnswer": "6",
+      "explanation": "Subtract the fixed 4 dollars: 3v <= 20. Six visits predict 22, within budget; seven predict 25, above budget. This budget check uses the model, not a guarantee of actual cost.",
+      "difficulty": "challenge",
+      "options": [
+        "7",
+        "5",
+        "9",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-047",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two cost models are A = 2h + 16 and B = 5h + 4. For nonnegative whole hours h, what is the first hour when A predicts a strictly lower cost?",
+      "correctAnswer": "5",
+      "explanation": "Set 2h + 16 < 5h + 4; this reduces to 12 < 3h, so h > 4. They tie at 4; the first whole hour with A lower is 5.",
+      "difficulty": "challenge",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "8"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-048",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A temperature model is T = 34 - 2h. At what first nonnegative whole hour does it predict a temperature strictly below 22?",
+      "correctAnswer": "7",
+      "explanation": "Solve 34 - 2h < 22. Then h > 6. At hour 6 it equals the threshold; hour 7 is the first whole hour below it.",
+      "difficulty": "challenge",
+      "options": [
+        "8",
+        "6",
+        "10",
+        "7"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-049",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A planning model predicts y = 2x + 4. At x = 4, a planner uses a stated allowance of 2 units below or above the prediction. What is the lower end of this planning interval?",
+      "correctAnswer": "10",
+      "explanation": "First predict 2(4) + 4 = 12. Subtract the stated allowance 2 to get 10. This allowance is a planning assumption, not a proven bound on future errors.",
+      "difficulty": "challenge",
+      "options": [
+        "11",
+        "10",
+        "9",
+        "13"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-linear-model-predictions-core-050",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A seedling model H = 2w + 4 was fitted during weeks 1 through 4. Someone predicts the height of a mature tree at week 400 with the same rule. Which response is most justified?",
+      "correctAnswer": "The arithmetic is possible, but extending early growth that far requires evidence that the model still applies.",
+      "explanation": "A distant prediction may cross major changes in growth. Distinguish computing a number from justifying the model in that new setting.",
+      "difficulty": "challenge",
+      "options": [
+        "The arithmetic is possible, but extending early growth that far requires evidence that the model still applies.",
+        "A fitted straight line guarantees the same growth forever.",
+        "The original short-range observations must all be incorrect.",
+        "Every extrapolation is automatically impossible to calculate."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    }
+  ]
+}
