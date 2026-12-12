@@ -1,0 +1,1089 @@
+{
+  "testId": "course3-informal-lines-best-fit-core",
+  "conceptId": "concept-informal-lines-best-fit",
+  "type": "concept",
+  "title": "Informal Lines of Best Fit Core Test",
+  "description": "Interpret representations, explain misconceptions, and transfer reasoning to unfamiliar cases.",
+  "questions": [
+    {
+      "id": "course3-informal-lines-best-fit-core-001",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted line has equation y = 2x + 2. What height does the line predict at x = 3?",
+      "correctAnswer": "8",
+      "explanation": "Substitute 3 into the line: 2(3) + 2 = 8. This is a model prediction, not necessarily an observed point.",
+      "difficulty": "scaffold",
+      "options": [
+        "8",
+        "9",
+        "7",
+        "11"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-001.svg",
+        "alt": "Scatter plot. Observations: (1, 5), (2, 5), (3, 9), (4, 10). Reference line: y = 2x + 2."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-002",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cloud contains (1, 2), (2, 5), (3, 7), (4, 8). What slope direction is reasonable for an informal line through this cloud?",
+      "correctAnswer": "Positive, because the overall heights increase from left to right.",
+      "explanation": "The whole cloud rises as x increases. A fitted line should reflect this overall direction without needing to pass through every observation.",
+      "difficulty": "scaffold",
+      "options": [
+        "Negative, because the observations have positive heights.",
+        "Positive, because the overall heights increase from left to right.",
+        "Zero, because the inputs increase evenly.",
+        "Vertical, because the outputs are not exactly equally spaced."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-002.svg",
+        "alt": "Scatter plot. Observations: (1, 2), (2, 5), (3, 7), (4, 8)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-003",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two chosen points on a fitted line are (0, 2) and (4, 10). What is the slope of that line?",
+      "correctAnswer": "2",
+      "explanation": "Use the chosen line points: rise/run = 8/4 = 2. Points chosen on the line need not be recorded observations.",
+      "difficulty": "scaffold",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-004",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Compared with y = x + 2, every observation in a cloud is about 4 units higher. Which parallel adjustment would bring the line nearer the cloud?",
+      "correctAnswer": "Move the line up about 4 units.",
+      "explanation": "A parallel upward move raises each prediction by about 4 while preserving the trend direction.",
+      "difficulty": "scaffold",
+      "options": [
+        "Move the line down about 4 units.",
+        "Keep the height but reverse the slope.",
+        "Force the line through the origin.",
+        "Move the line up about 4 units."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-005",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A scatter plot of 14 measurements is roughly linear but the dots do not lie exactly on one line. What is the purpose of an informal fitted line?",
+      "correctAnswer": "Summarize the overall trend and support approximate predictions.",
+      "explanation": "The line is a summary of the cloud, not a claim that all real measurements follow an exact function.",
+      "difficulty": "scaffold",
+      "options": [
+        "Connect every dot in collection order to make a path.",
+        "Prove that every measurement is determined exactly by x.",
+        "Summarize the overall trend and support approximate predictions.",
+        "Remove every observation that misses the line."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-006",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted line has equation y = 2x + 3. What height does the line predict at x = 3?",
+      "correctAnswer": "9",
+      "explanation": "Substitute 3 into the line: 2(3) + 3 = 9. This is a model prediction, not necessarily an observed point.",
+      "difficulty": "scaffold",
+      "options": [
+        "10",
+        "9",
+        "8",
+        "12"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-006.svg",
+        "alt": "Scatter plot. Observations: (1, 6), (2, 6), (3, 10), (4, 11). Reference line: y = 2x + 3."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-007",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cloud contains (1, 3), (2, 6), (3, 8), (4, 9). What slope direction is reasonable for an informal line through this cloud?",
+      "correctAnswer": "Positive, because the overall heights increase from left to right.",
+      "explanation": "The whole cloud rises as x increases. A fitted line should reflect this overall direction without needing to pass through every observation.",
+      "difficulty": "scaffold",
+      "options": [
+        "Negative, because the observations have positive heights.",
+        "Zero, because the inputs increase evenly.",
+        "Vertical, because the outputs are not exactly equally spaced.",
+        "Positive, because the overall heights increase from left to right."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-007.svg",
+        "alt": "Scatter plot. Observations: (1, 3), (2, 6), (3, 8), (4, 9)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-008",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two chosen points on a fitted line are (0, 3) and (4, 11). What is the slope of that line?",
+      "correctAnswer": "2",
+      "explanation": "Use the chosen line points: rise/run = 8/4 = 2. Points chosen on the line need not be recorded observations.",
+      "difficulty": "scaffold",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-009",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Compared with y = x + 3, every observation in a cloud is about 4 units higher. Which parallel adjustment would bring the line nearer the cloud?",
+      "correctAnswer": "Move the line up about 4 units.",
+      "explanation": "A parallel upward move raises each prediction by about 4 while preserving the trend direction.",
+      "difficulty": "scaffold",
+      "options": [
+        "Move the line down about 4 units.",
+        "Keep the height but reverse the slope.",
+        "Move the line up about 4 units.",
+        "Force the line through the origin."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-010",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A scatter plot of 15 measurements is roughly linear but the dots do not lie exactly on one line. What is the purpose of an informal fitted line?",
+      "correctAnswer": "Summarize the overall trend and support approximate predictions.",
+      "explanation": "The line is a summary of the cloud, not a claim that all real measurements follow an exact function.",
+      "difficulty": "scaffold",
+      "options": [
+        "Connect every dot in collection order to make a path.",
+        "Summarize the overall trend and support approximate predictions.",
+        "Prove that every measurement is determined exactly by x.",
+        "Remove every observation that misses the line."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-011",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A candidate line passes through the chosen points (2, 7) and (6, 15). Which equation describes that line?",
+      "correctAnswer": "y = 2x + 3",
+      "explanation": "The slope is 8/4 = 2. Then b = 7 - 2(2) = 3. Check the other chosen point too.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 3",
+        "y = 2x + 5",
+        "y = 3x + 3",
+        "y = -2x + 3"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-012",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The data are (1, 5), (2, 5), (3, 9), (4, 9). Which candidate has total absolute vertical error 4 across these points?",
+      "correctAnswer": "y = 2x + 2",
+      "explanation": "For y = 2x + 2, the signed errors are 1, -1, 1, -1, so the four distances sum to 4. Compare all the data, not one attractive point.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 4",
+        "y = 2x + 2",
+        "y = 3x + 2",
+        "y = -2x + 2"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-012.svg",
+        "alt": "Scatter plot. Observations: (1, 5), (2, 5), (3, 9), (4, 9)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-013",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A proposed line for 12 observations has some dots above and some below it. Does this alone establish that it is a good fit?",
+      "correctAnswer": "No; also check the distances and whether the line follows the overall pattern.",
+      "explanation": "Balancing sides is a useful visual check but not sufficient. Points could be far away or have a curved pattern around a poor line.",
+      "difficulty": "standard",
+      "options": [
+        "Yes; one dot on each side guarantees the best possible line.",
+        "No; every dot must instead be on the line.",
+        "Yes; distances from the line cannot affect its usefulness.",
+        "No; also check the distances and whether the line follows the overall pattern."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-014",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Measurements start near output 9 when x is near zero. A learner insists that every fitted line must pass through (0, 0). What is the correction?",
+      "correctAnswer": "A fitted line need not pass through the origin unless the situation or data justify that constraint.",
+      "explanation": "A starting value can be nonzero. Choose a line using the context and cloud, not a blanket rule about the origin.",
+      "difficulty": "standard",
+      "options": [
+        "The learner is right because all axes start at zero.",
+        "A fitted line must always be horizontal instead.",
+        "A fitted line need not pass through the origin unless the situation or data justify that constraint.",
+        "A nonzero intercept prevents any line from fitting data."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-015",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Four observations are (1, 3), (2, 4), (3, 5), (4, 6); a fifth is (5, 22). Which candidate fits the first four exactly?",
+      "correctAnswer": "y = 1x + 2",
+      "explanation": "Each of the first four has y - x = 2. The unusual fifth point should be investigated, not used to force a line that misses the main group.",
+      "difficulty": "standard",
+      "options": [
+        "y = 1x + 4",
+        "y = 2x + 2",
+        "y = 1x + 2",
+        "y = -1x + 2"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-015.svg",
+        "alt": "Scatter plot. Observations: (1, 3), (2, 4), (3, 5), (4, 6), (5, 22)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-016",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A candidate line passes through the chosen points (2, 8) and (6, 16). Which equation describes that line?",
+      "correctAnswer": "y = 2x + 4",
+      "explanation": "The slope is 8/4 = 2. Then b = 8 - 2(2) = 4. Check the other chosen point too.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 6",
+        "y = 2x + 4",
+        "y = 3x + 4",
+        "y = -2x + 4"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-017",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The data are (1, 6), (2, 6), (3, 10), (4, 10). Which candidate has total absolute vertical error 4 across these points?",
+      "correctAnswer": "y = 2x + 3",
+      "explanation": "For y = 2x + 3, the signed errors are 1, -1, 1, -1, so the four distances sum to 4. Compare all the data, not one attractive point.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 3",
+        "y = 2x + 5",
+        "y = 3x + 3",
+        "y = -2x + 3"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-017.svg",
+        "alt": "Scatter plot. Observations: (1, 6), (2, 6), (3, 10), (4, 10)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-018",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A proposed line for 13 observations has some dots above and some below it. Does this alone establish that it is a good fit?",
+      "correctAnswer": "No; also check the distances and whether the line follows the overall pattern.",
+      "explanation": "Balancing sides is a useful visual check but not sufficient. Points could be far away or have a curved pattern around a poor line.",
+      "difficulty": "standard",
+      "options": [
+        "Yes; one dot on each side guarantees the best possible line.",
+        "No; every dot must instead be on the line.",
+        "Yes; distances from the line cannot affect its usefulness.",
+        "No; also check the distances and whether the line follows the overall pattern."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-019",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Measurements start near output 10 when x is near zero. A learner insists that every fitted line must pass through (0, 0). What is the correction?",
+      "correctAnswer": "A fitted line need not pass through the origin unless the situation or data justify that constraint.",
+      "explanation": "A starting value can be nonzero. Choose a line using the context and cloud, not a blanket rule about the origin.",
+      "difficulty": "standard",
+      "options": [
+        "A fitted line need not pass through the origin unless the situation or data justify that constraint.",
+        "The learner is right because all axes start at zero.",
+        "A fitted line must always be horizontal instead.",
+        "A nonzero intercept prevents any line from fitting data."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-020",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Four observations are (1, 4), (2, 5), (3, 6), (4, 7); a fifth is (5, 23). Which candidate fits the first four exactly?",
+      "correctAnswer": "y = 1x + 3",
+      "explanation": "Each of the first four has y - x = 3. The unusual fifth point should be investigated, not used to force a line that misses the main group.",
+      "difficulty": "standard",
+      "options": [
+        "y = 1x + 5",
+        "y = 2x + 3",
+        "y = 1x + 3",
+        "y = -1x + 3"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-020.svg",
+        "alt": "Scatter plot. Observations: (1, 4), (2, 5), (3, 6), (4, 7), (5, 23)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-021",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A candidate line passes through the chosen points (2, 9) and (6, 17). Which equation describes that line?",
+      "correctAnswer": "y = 2x + 5",
+      "explanation": "The slope is 8/4 = 2. Then b = 9 - 2(2) = 5. Check the other chosen point too.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 7",
+        "y = 3x + 5",
+        "y = -2x + 5",
+        "y = 2x + 5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-022",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The data are (1, 7), (2, 7), (3, 11), (4, 11). Which candidate has total absolute vertical error 4 across these points?",
+      "correctAnswer": "y = 2x + 4",
+      "explanation": "For y = 2x + 4, the signed errors are 1, -1, 1, -1, so the four distances sum to 4. Compare all the data, not one attractive point.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 6",
+        "y = 2x + 4",
+        "y = 3x + 4",
+        "y = -2x + 4"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-022.svg",
+        "alt": "Scatter plot. Observations: (1, 7), (2, 7), (3, 11), (4, 11)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-023",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A proposed line for 14 observations has some dots above and some below it. Does this alone establish that it is a good fit?",
+      "correctAnswer": "No; also check the distances and whether the line follows the overall pattern.",
+      "explanation": "Balancing sides is a useful visual check but not sufficient. Points could be far away or have a curved pattern around a poor line.",
+      "difficulty": "standard",
+      "options": [
+        "Yes; one dot on each side guarantees the best possible line.",
+        "No; also check the distances and whether the line follows the overall pattern.",
+        "No; every dot must instead be on the line.",
+        "Yes; distances from the line cannot affect its usefulness."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-024",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Measurements start near output 11 when x is near zero. A learner insists that every fitted line must pass through (0, 0). What is the correction?",
+      "correctAnswer": "A fitted line need not pass through the origin unless the situation or data justify that constraint.",
+      "explanation": "A starting value can be nonzero. Choose a line using the context and cloud, not a blanket rule about the origin.",
+      "difficulty": "standard",
+      "options": [
+        "A fitted line need not pass through the origin unless the situation or data justify that constraint.",
+        "The learner is right because all axes start at zero.",
+        "A fitted line must always be horizontal instead.",
+        "A nonzero intercept prevents any line from fitting data."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-025",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Four observations are (1, 5), (2, 6), (3, 7), (4, 8); a fifth is (5, 24). Which candidate fits the first four exactly?",
+      "correctAnswer": "y = 1x + 4",
+      "explanation": "Each of the first four has y - x = 4. The unusual fifth point should be investigated, not used to force a line that misses the main group.",
+      "difficulty": "standard",
+      "options": [
+        "y = 1x + 6",
+        "y = 2x + 4",
+        "y = 1x + 4",
+        "y = -1x + 4"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-025.svg",
+        "alt": "Scatter plot. Observations: (1, 5), (2, 6), (3, 7), (4, 8), (5, 24)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-026",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A candidate line passes through the chosen points (2, 10) and (6, 18). Which equation describes that line?",
+      "correctAnswer": "y = 2x + 6",
+      "explanation": "The slope is 8/4 = 2. Then b = 10 - 2(2) = 6. Check the other chosen point too.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 8",
+        "y = 3x + 6",
+        "y = -2x + 6",
+        "y = 2x + 6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-027",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The data are (1, 8), (2, 8), (3, 12), (4, 12). Which candidate has total absolute vertical error 4 across these points?",
+      "correctAnswer": "y = 2x + 5",
+      "explanation": "For y = 2x + 5, the signed errors are 1, -1, 1, -1, so the four distances sum to 4. Compare all the data, not one attractive point.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 7",
+        "y = 2x + 5",
+        "y = 3x + 5",
+        "y = -2x + 5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-027.svg",
+        "alt": "Scatter plot. Observations: (1, 8), (2, 8), (3, 12), (4, 12)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-028",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A proposed line for 15 observations has some dots above and some below it. Does this alone establish that it is a good fit?",
+      "correctAnswer": "No; also check the distances and whether the line follows the overall pattern.",
+      "explanation": "Balancing sides is a useful visual check but not sufficient. Points could be far away or have a curved pattern around a poor line.",
+      "difficulty": "standard",
+      "options": [
+        "Yes; one dot on each side guarantees the best possible line.",
+        "No; every dot must instead be on the line.",
+        "Yes; distances from the line cannot affect its usefulness.",
+        "No; also check the distances and whether the line follows the overall pattern."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-029",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Measurements start near output 12 when x is near zero. A learner insists that every fitted line must pass through (0, 0). What is the correction?",
+      "correctAnswer": "A fitted line need not pass through the origin unless the situation or data justify that constraint.",
+      "explanation": "A starting value can be nonzero. Choose a line using the context and cloud, not a blanket rule about the origin.",
+      "difficulty": "standard",
+      "options": [
+        "A fitted line need not pass through the origin unless the situation or data justify that constraint.",
+        "The learner is right because all axes start at zero.",
+        "A fitted line must always be horizontal instead.",
+        "A nonzero intercept prevents any line from fitting data."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-030",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Four observations are (1, 6), (2, 7), (3, 8), (4, 9); a fifth is (5, 25). Which candidate fits the first four exactly?",
+      "correctAnswer": "y = 1x + 5",
+      "explanation": "Each of the first four has y - x = 5. The unusual fifth point should be investigated, not used to force a line that misses the main group.",
+      "difficulty": "standard",
+      "options": [
+        "y = 1x + 7",
+        "y = 2x + 5",
+        "y = 1x + 5",
+        "y = -1x + 5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-030.svg",
+        "alt": "Scatter plot. Observations: (1, 6), (2, 7), (3, 8), (4, 9), (5, 25)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-031",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A candidate line passes through the chosen points (2, 11) and (6, 19). Which equation describes that line?",
+      "correctAnswer": "y = 2x + 7",
+      "explanation": "The slope is 8/4 = 2. Then b = 11 - 2(2) = 7. Check the other chosen point too.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 9",
+        "y = 2x + 7",
+        "y = 3x + 7",
+        "y = -2x + 7"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-032",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "The data are (1, 9), (2, 9), (3, 13), (4, 13). Which candidate has total absolute vertical error 4 across these points?",
+      "correctAnswer": "y = 2x + 6",
+      "explanation": "For y = 2x + 6, the signed errors are 1, -1, 1, -1, so the four distances sum to 4. Compare all the data, not one attractive point.",
+      "difficulty": "standard",
+      "options": [
+        "y = 2x + 8",
+        "y = 3x + 6",
+        "y = 2x + 6",
+        "y = -2x + 6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-032.svg",
+        "alt": "Scatter plot. Observations: (1, 9), (2, 9), (3, 13), (4, 13)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-033",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A proposed line for 16 observations has some dots above and some below it. Does this alone establish that it is a good fit?",
+      "correctAnswer": "No; also check the distances and whether the line follows the overall pattern.",
+      "explanation": "Balancing sides is a useful visual check but not sufficient. Points could be far away or have a curved pattern around a poor line.",
+      "difficulty": "standard",
+      "options": [
+        "No; also check the distances and whether the line follows the overall pattern.",
+        "Yes; one dot on each side guarantees the best possible line.",
+        "No; every dot must instead be on the line.",
+        "Yes; distances from the line cannot affect its usefulness."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-034",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Measurements start near output 13 when x is near zero. A learner insists that every fitted line must pass through (0, 0). What is the correction?",
+      "correctAnswer": "A fitted line need not pass through the origin unless the situation or data justify that constraint.",
+      "explanation": "A starting value can be nonzero. Choose a line using the context and cloud, not a blanket rule about the origin.",
+      "difficulty": "standard",
+      "options": [
+        "The learner is right because all axes start at zero.",
+        "A fitted line must always be horizontal instead.",
+        "A nonzero intercept prevents any line from fitting data.",
+        "A fitted line need not pass through the origin unless the situation or data justify that constraint."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-035",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Four observations are (1, 7), (2, 8), (3, 9), (4, 10); a fifth is (5, 26). Which candidate fits the first four exactly?",
+      "correctAnswer": "y = 1x + 6",
+      "explanation": "Each of the first four has y - x = 6. The unusual fifth point should be investigated, not used to force a line that misses the main group.",
+      "difficulty": "standard",
+      "options": [
+        "y = 1x + 6",
+        "y = 1x + 8",
+        "y = 2x + 6",
+        "y = -1x + 6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-035.svg",
+        "alt": "Scatter plot. Observations: (1, 7), (2, 8), (3, 9), (4, 10), (5, 26)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-036",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Observations are (1, 5), (2, 6), (3, 9). Compare A: y = 2x + 2 with B: y = 2x + 4. Using the smaller sum of absolute vertical errors, which is closer?",
+      "correctAnswer": "A; its total is 2, while B has total 4.",
+      "explanation": "A predicts heights one below, exactly equal, and one below the observations. B is one above, two above, and one above. Add the magnitudes: 2 versus 4.",
+      "difficulty": "challenge",
+      "options": [
+        "B; its total is 2, while A has total 4.",
+        "They tie because both lines have slope 2.",
+        "A; its total is 2, while B has total 4.",
+        "Neither can be checked without forcing an observation to be the intercept."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-036.svg",
+        "alt": "Scatter plot. Observations: (1, 5), (2, 6), (3, 9). Reference line: y = 2x + 2."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-037",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An unusually high verified observation is added to 17 tightly grouped observations. What is a responsible way to assess its effect on a fitted line?",
+      "correctAnswer": "Compare fits with and without that observation and report why it is unusual.",
+      "explanation": "A verified exception may affect the summary. Comparing and reporting sensitivity is more informative than hiding or altering the record.",
+      "difficulty": "challenge",
+      "options": [
+        "Delete it silently because it makes a line less tidy.",
+        "Replace the observation by a predicted value before fitting.",
+        "Assume one high point proves all other measurements are wrong.",
+        "Compare fits with and without that observation and report why it is unusual."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-038",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cloud follows (0, 2), (1, 3), (2, 6), (3, 11). Why might one straight line be a poor overall model?",
+      "correctAnswer": "Equal input steps have increasingly large output changes, suggesting curvature.",
+      "explanation": "The successive rises are 1, 3, and 5. One straight line cannot capture that changing rate across the whole pattern.",
+      "difficulty": "challenge",
+      "options": [
+        "The points have positive y-values, which rules out lines.",
+        "Equal input steps have increasingly large output changes, suggesting curvature.",
+        "Any set with four points automatically has no useful model.",
+        "The first point is on the y-axis, so every prediction must be zero."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-038.svg",
+        "alt": "Scatter plot. Observations: (0, 2), (1, 3), (2, 6), (3, 11)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-039",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted line is required to pass through (2, 10). Its slope is changed from 2 to 3 while retaining that point. What must the new intercept be?",
+      "correctAnswer": "4",
+      "explanation": "Use y = 3x + b at the retained point: b = 10 - 3(2) = 4. Changing slope while anchoring a point also changes the intercept.",
+      "difficulty": "challenge",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "7"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-040",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted line through 20 noisy measurements predicts y = 20 at an unmeasured input. Which statement is justified?",
+      "correctAnswer": "20 is a model estimate; an actual new observation may differ.",
+      "explanation": "A model supports estimates under its assumptions. Variation around the line remains, and fitting does not establish causation.",
+      "difficulty": "challenge",
+      "options": [
+        "The next observation must equal 20 exactly.",
+        "No estimate is allowed unless every old point lies on the line.",
+        "The line proves changing x causes exactly that output.",
+        "20 is a model estimate; an actual new observation may differ."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-041",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Observations are (1, 6), (2, 7), (3, 10). Compare A: y = 2x + 3 with B: y = 2x + 5. Using the smaller sum of absolute vertical errors, which is closer?",
+      "correctAnswer": "A; its total is 2, while B has total 4.",
+      "explanation": "A predicts heights one below, exactly equal, and one below the observations. B is one above, two above, and one above. Add the magnitudes: 2 versus 4.",
+      "difficulty": "challenge",
+      "options": [
+        "B; its total is 2, while A has total 4.",
+        "They tie because both lines have slope 2.",
+        "A; its total is 2, while B has total 4.",
+        "Neither can be checked without forcing an observation to be the intercept."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-041.svg",
+        "alt": "Scatter plot. Observations: (1, 6), (2, 7), (3, 10). Reference line: y = 2x + 3."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-042",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An unusually high verified observation is added to 18 tightly grouped observations. What is a responsible way to assess its effect on a fitted line?",
+      "correctAnswer": "Compare fits with and without that observation and report why it is unusual.",
+      "explanation": "A verified exception may affect the summary. Comparing and reporting sensitivity is more informative than hiding or altering the record.",
+      "difficulty": "challenge",
+      "options": [
+        "Delete it silently because it makes a line less tidy.",
+        "Compare fits with and without that observation and report why it is unusual.",
+        "Replace the observation by a predicted value before fitting.",
+        "Assume one high point proves all other measurements are wrong."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-043",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cloud follows (0, 3), (1, 4), (2, 7), (3, 12). Why might one straight line be a poor overall model?",
+      "correctAnswer": "Equal input steps have increasingly large output changes, suggesting curvature.",
+      "explanation": "The successive rises are 1, 3, and 5. One straight line cannot capture that changing rate across the whole pattern.",
+      "difficulty": "challenge",
+      "options": [
+        "The points have positive y-values, which rules out lines.",
+        "Any set with four points automatically has no useful model.",
+        "Equal input steps have increasingly large output changes, suggesting curvature.",
+        "The first point is on the y-axis, so every prediction must be zero."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-043.svg",
+        "alt": "Scatter plot. Observations: (0, 3), (1, 4), (2, 7), (3, 12)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-044",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted line is required to pass through (2, 11). Its slope is changed from 2 to 3 while retaining that point. What must the new intercept be?",
+      "correctAnswer": "5",
+      "explanation": "Use y = 3x + b at the retained point: b = 11 - 3(2) = 5. Changing slope while anchoring a point also changes the intercept.",
+      "difficulty": "challenge",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "8"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-045",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted line through 21 noisy measurements predicts y = 20 at an unmeasured input. Which statement is justified?",
+      "correctAnswer": "20 is a model estimate; an actual new observation may differ.",
+      "explanation": "A model supports estimates under its assumptions. Variation around the line remains, and fitting does not establish causation.",
+      "difficulty": "challenge",
+      "options": [
+        "The next observation must equal 20 exactly.",
+        "20 is a model estimate; an actual new observation may differ.",
+        "No estimate is allowed unless every old point lies on the line.",
+        "The line proves changing x causes exactly that output."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-046",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Observations are (1, 7), (2, 8), (3, 11). Compare A: y = 2x + 4 with B: y = 2x + 6. Using the smaller sum of absolute vertical errors, which is closer?",
+      "correctAnswer": "A; its total is 2, while B has total 4.",
+      "explanation": "A predicts heights one below, exactly equal, and one below the observations. B is one above, two above, and one above. Add the magnitudes: 2 versus 4.",
+      "difficulty": "challenge",
+      "options": [
+        "B; its total is 2, while A has total 4.",
+        "They tie because both lines have slope 2.",
+        "Neither can be checked without forcing an observation to be the intercept.",
+        "A; its total is 2, while B has total 4."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-046.svg",
+        "alt": "Scatter plot. Observations: (1, 7), (2, 8), (3, 11). Reference line: y = 2x + 4."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-047",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An unusually high verified observation is added to 19 tightly grouped observations. What is a responsible way to assess its effect on a fitted line?",
+      "correctAnswer": "Compare fits with and without that observation and report why it is unusual.",
+      "explanation": "A verified exception may affect the summary. Comparing and reporting sensitivity is more informative than hiding or altering the record.",
+      "difficulty": "challenge",
+      "options": [
+        "Delete it silently because it makes a line less tidy.",
+        "Compare fits with and without that observation and report why it is unusual.",
+        "Replace the observation by a predicted value before fitting.",
+        "Assume one high point proves all other measurements are wrong."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-048",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A cloud follows (0, 4), (1, 5), (2, 8), (3, 13). Why might one straight line be a poor overall model?",
+      "correctAnswer": "Equal input steps have increasingly large output changes, suggesting curvature.",
+      "explanation": "The successive rises are 1, 3, and 5. One straight line cannot capture that changing rate across the whole pattern.",
+      "difficulty": "challenge",
+      "options": [
+        "The points have positive y-values, which rules out lines.",
+        "Any set with four points automatically has no useful model.",
+        "Equal input steps have increasingly large output changes, suggesting curvature.",
+        "The first point is on the y-axis, so every prediction must be zero."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-informal-lines-best-fit-core-048.svg",
+        "alt": "Scatter plot. Observations: (0, 4), (1, 5), (2, 8), (3, 13)."
+      }
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-049",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted line is required to pass through (2, 12). Its slope is changed from 2 to 3 while retaining that point. What must the new intercept be?",
+      "correctAnswer": "6",
+      "explanation": "Use y = 3x + b at the retained point: b = 12 - 3(2) = 6. Changing slope while anchoring a point also changes the intercept.",
+      "difficulty": "challenge",
+      "options": [
+        "6",
+        "7",
+        "5",
+        "9"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-informal-lines-best-fit-core-050",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A fitted line through 22 noisy measurements predicts y = 20 at an unmeasured input. Which statement is justified?",
+      "correctAnswer": "20 is a model estimate; an actual new observation may differ.",
+      "explanation": "A model supports estimates under its assumptions. Variation around the line remains, and fitting does not establish causation.",
+      "difficulty": "challenge",
+      "options": [
+        "The next observation must equal 20 exactly.",
+        "No estimate is allowed unless every old point lies on the line.",
+        "The line proves changing x causes exactly that output.",
+        "20 is a model estimate; an actual new observation may differ."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    }
+  ]
+}

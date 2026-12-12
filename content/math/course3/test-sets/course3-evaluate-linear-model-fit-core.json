@@ -1,0 +1,1061 @@
+{
+  "testId": "course3-evaluate-linear-model-fit-core",
+  "conceptId": "concept-evaluate-linear-model-fit",
+  "type": "concept",
+  "title": "Evaluate the Fit of a Linear Model Core Test",
+  "description": "Interpret representations, explain misconceptions, and transfer reasoning to unfamiliar cases.",
+  "questions": [
+    {
+      "id": "course3-evaluate-linear-model-fit-core-001",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For the model y = 2x + 2, what is the predicted y at x = 2?",
+      "correctAnswer": "6",
+      "explanation": "Calculate 2(2) + 2 = 6 before comparing with any observed height.",
+      "difficulty": "scaffold",
+      "options": [
+        "7",
+        "6",
+        "5",
+        "9"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-evaluate-linear-model-fit-core-001.svg",
+        "alt": "Scatter plot. Observations: (1, 4), (2, 7), (3, 8). Reference line: y = 2x + 2."
+      }
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-002",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An observation is (2, 9) and the model is y = 2x + 2. What is observed y minus predicted y?",
+      "correctAnswer": "3",
+      "explanation": "The model predicts 6. Observed minus predicted is 9 - 6 = 3.",
+      "difficulty": "scaffold",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-evaluate-linear-model-fit-core-002.svg",
+        "alt": "Scatter plot. Observations: (1, 4), (2, 9), (3, 8). Reference line: y = 2x + 2."
+      }
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-003",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An observation is (2, 3) and the model is y = 2x + 2. What is the absolute vertical distance to the line?",
+      "correctAnswer": "3",
+      "explanation": "The line predicts 6. The observation is 3 below it, so its distance is positive 3.",
+      "difficulty": "scaffold",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-evaluate-linear-model-fit-core-003.svg",
+        "alt": "Scatter plot. Observations: (1, 4), (2, 3), (3, 8). Reference line: y = 2x + 2."
+      }
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-004",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Compare the point (3, 9) with y = 2x + 2. Where is the observation relative to the line?",
+      "correctAnswer": "1 unit above the line.",
+      "explanation": "The prediction at x = 3 is 8; the observed height is one greater.",
+      "difficulty": "scaffold",
+      "options": [
+        "1 unit below the line.",
+        "Exactly on the line.",
+        "3 units above the line.",
+        "1 unit above the line."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-evaluate-linear-model-fit-core-004.svg",
+        "alt": "Scatter plot. Observations: (3, 9). Reference line: y = 2x + 2."
+      }
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-005",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "At one input a model predicts 11 and the observation is also 11. What is the absolute prediction error for that observation?",
+      "correctAnswer": "0",
+      "explanation": "Equal observed and predicted values give distance zero. This one match does not establish the fit at all other observations.",
+      "difficulty": "scaffold",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "3"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-006",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For the model y = 2x + 3, what is the predicted y at x = 2?",
+      "correctAnswer": "7",
+      "explanation": "Calculate 2(2) + 3 = 7 before comparing with any observed height.",
+      "difficulty": "scaffold",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "10"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-evaluate-linear-model-fit-core-006.svg",
+        "alt": "Scatter plot. Observations: (1, 5), (2, 8), (3, 9). Reference line: y = 2x + 3."
+      }
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-007",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An observation is (2, 10) and the model is y = 2x + 3. What is observed y minus predicted y?",
+      "correctAnswer": "3",
+      "explanation": "The model predicts 7. Observed minus predicted is 10 - 7 = 3.",
+      "difficulty": "scaffold",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-evaluate-linear-model-fit-core-007.svg",
+        "alt": "Scatter plot. Observations: (1, 5), (2, 10), (3, 9). Reference line: y = 2x + 3."
+      }
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-008",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An observation is (2, 4) and the model is y = 2x + 3. What is the absolute vertical distance to the line?",
+      "correctAnswer": "3",
+      "explanation": "The line predicts 7. The observation is 3 below it, so its distance is positive 3.",
+      "difficulty": "scaffold",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-evaluate-linear-model-fit-core-008.svg",
+        "alt": "Scatter plot. Observations: (1, 5), (2, 4), (3, 9). Reference line: y = 2x + 3."
+      }
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-009",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Compare the point (3, 10) with y = 2x + 3. Where is the observation relative to the line?",
+      "correctAnswer": "1 unit above the line.",
+      "explanation": "The prediction at x = 3 is 9; the observed height is one greater.",
+      "difficulty": "scaffold",
+      "options": [
+        "1 unit above the line.",
+        "1 unit below the line.",
+        "Exactly on the line.",
+        "3 units above the line."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-evaluate-linear-model-fit-core-009.svg",
+        "alt": "Scatter plot. Observations: (3, 10). Reference line: y = 2x + 3."
+      }
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-010",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "At one input a model predicts 12 and the observation is also 12. What is the absolute prediction error for that observation?",
+      "correctAnswer": "0",
+      "explanation": "Equal observed and predicted values give distance zero. This one match does not establish the fit at all other observations.",
+      "difficulty": "scaffold",
+      "options": [
+        "1",
+        "-1",
+        "3",
+        "0"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-011",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For y = 2x + 2, observations are (1, 5), (2, 5), (3, 9), (4, 9). How many observations lie above the line?",
+      "correctAnswer": "2",
+      "explanation": "Compare at each x: the signed differences are 1, -1, 1, -1. Two positive differences mean two points above.",
+      "difficulty": "standard",
+      "options": [
+        "3",
+        "1",
+        "5",
+        "2"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-evaluate-linear-model-fit-core-011.svg",
+        "alt": "Scatter plot. Observations: (1, 5), (2, 5), (3, 9), (4, 9). Reference line: y = 2x + 2."
+      }
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-012",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Three observed-minus-predicted errors are +2, -2, and +3. What is their total absolute error?",
+      "correctAnswer": "7",
+      "explanation": "Add distances, not signed values: 2 + 2 + 3 = 7.",
+      "difficulty": "standard",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "10"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-013",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Model A has errors +1, -1, +2, -2. Model B has +5, -5, +6, -6 on the same four observations. Which has the smaller total absolute error?",
+      "correctAnswer": "A; adding error magnitudes gives the smaller total.",
+      "explanation": "A totals 6. B totals 22. Both signed sums are zero, but cancellation does not make their distances equal.",
+      "difficulty": "standard",
+      "options": [
+        "A; adding error magnitudes gives the smaller total.",
+        "B; larger distances indicate a closer fit.",
+        "They tie because both signed sums are zero.",
+        "A model cannot be compared when some errors are negative."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-014",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Every observation in a sample is about 2 units above a proposed line. Which problem does this reveal?",
+      "correctAnswer": "The line systematically underpredicts the observed heights.",
+      "explanation": "Above the line means observed values exceed predictions. A consistent one-sided error is a reason to reconsider the model.",
+      "difficulty": "standard",
+      "options": [
+        "The line systematically overpredicts the observed heights.",
+        "The line systematically underpredicts the observed heights.",
+        "The fit is exact because all errors have the same sign.",
+        "The observations must all be recording errors."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-015",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two errors from a fitted line are +7 and -7. Their signed sum is zero. Does that mean both observations fit exactly?",
+      "correctAnswer": "No; both observations still have nonzero distance from the line.",
+      "explanation": "Opposite errors cancel arithmetically, but each point is still away from the line. Use magnitudes to measure distances.",
+      "difficulty": "standard",
+      "options": [
+        "Yes; zero sum means every distance is zero.",
+        "No; both observations still have nonzero distance from the line.",
+        "Yes; negative errors cancel the actual measurements.",
+        "No; only the positive error should be counted."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-016",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For y = 2x + 3, observations are (1, 6), (2, 6), (3, 10), (4, 10). How many observations lie above the line?",
+      "correctAnswer": "2",
+      "explanation": "Compare at each x: the signed differences are 1, -1, 1, -1. Two positive differences mean two points above.",
+      "difficulty": "standard",
+      "options": [
+        "3",
+        "1",
+        "5",
+        "2"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-evaluate-linear-model-fit-core-016.svg",
+        "alt": "Scatter plot. Observations: (1, 6), (2, 6), (3, 10), (4, 10). Reference line: y = 2x + 3."
+      }
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-017",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Three observed-minus-predicted errors are +3, -2, and +4. What is their total absolute error?",
+      "correctAnswer": "9",
+      "explanation": "Add distances, not signed values: 3 + 2 + 4 = 9.",
+      "difficulty": "standard",
+      "options": [
+        "10",
+        "8",
+        "9",
+        "12"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-018",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Model A has errors +1, -1, +2, -2. Model B has +6, -6, +7, -7 on the same four observations. Which has the smaller total absolute error?",
+      "correctAnswer": "A; adding error magnitudes gives the smaller total.",
+      "explanation": "A totals 6. B totals 26. Both signed sums are zero, but cancellation does not make their distances equal.",
+      "difficulty": "standard",
+      "options": [
+        "A; adding error magnitudes gives the smaller total.",
+        "B; larger distances indicate a closer fit.",
+        "They tie because both signed sums are zero.",
+        "A model cannot be compared when some errors are negative."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-019",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Every observation in a sample is about 3 units above a proposed line. Which problem does this reveal?",
+      "correctAnswer": "The line systematically underpredicts the observed heights.",
+      "explanation": "Above the line means observed values exceed predictions. A consistent one-sided error is a reason to reconsider the model.",
+      "difficulty": "standard",
+      "options": [
+        "The line systematically overpredicts the observed heights.",
+        "The fit is exact because all errors have the same sign.",
+        "The line systematically underpredicts the observed heights.",
+        "The observations must all be recording errors."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-020",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two errors from a fitted line are +8 and -8. Their signed sum is zero. Does that mean both observations fit exactly?",
+      "correctAnswer": "No; both observations still have nonzero distance from the line.",
+      "explanation": "Opposite errors cancel arithmetically, but each point is still away from the line. Use magnitudes to measure distances.",
+      "difficulty": "standard",
+      "options": [
+        "Yes; zero sum means every distance is zero.",
+        "Yes; negative errors cancel the actual measurements.",
+        "No; only the positive error should be counted.",
+        "No; both observations still have nonzero distance from the line."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-021",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For y = 2x + 4, observations are (1, 7), (2, 7), (3, 11), (4, 11). How many observations lie above the line?",
+      "correctAnswer": "2",
+      "explanation": "Compare at each x: the signed differences are 1, -1, 1, -1. Two positive differences mean two points above.",
+      "difficulty": "standard",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-evaluate-linear-model-fit-core-021.svg",
+        "alt": "Scatter plot. Observations: (1, 7), (2, 7), (3, 11), (4, 11). Reference line: y = 2x + 4."
+      }
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-022",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Three observed-minus-predicted errors are +4, -2, and +5. What is their total absolute error?",
+      "correctAnswer": "11",
+      "explanation": "Add distances, not signed values: 4 + 2 + 5 = 11.",
+      "difficulty": "standard",
+      "options": [
+        "11",
+        "12",
+        "10",
+        "14"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-023",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Model A has errors +1, -1, +2, -2. Model B has +7, -7, +8, -8 on the same four observations. Which has the smaller total absolute error?",
+      "correctAnswer": "A; adding error magnitudes gives the smaller total.",
+      "explanation": "A totals 6. B totals 30. Both signed sums are zero, but cancellation does not make their distances equal.",
+      "difficulty": "standard",
+      "options": [
+        "B; larger distances indicate a closer fit.",
+        "They tie because both signed sums are zero.",
+        "A model cannot be compared when some errors are negative.",
+        "A; adding error magnitudes gives the smaller total."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-024",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Every observation in a sample is about 4 units above a proposed line. Which problem does this reveal?",
+      "correctAnswer": "The line systematically underpredicts the observed heights.",
+      "explanation": "Above the line means observed values exceed predictions. A consistent one-sided error is a reason to reconsider the model.",
+      "difficulty": "standard",
+      "options": [
+        "The line systematically overpredicts the observed heights.",
+        "The fit is exact because all errors have the same sign.",
+        "The line systematically underpredicts the observed heights.",
+        "The observations must all be recording errors."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-025",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two errors from a fitted line are +9 and -9. Their signed sum is zero. Does that mean both observations fit exactly?",
+      "correctAnswer": "No; both observations still have nonzero distance from the line.",
+      "explanation": "Opposite errors cancel arithmetically, but each point is still away from the line. Use magnitudes to measure distances.",
+      "difficulty": "standard",
+      "options": [
+        "Yes; zero sum means every distance is zero.",
+        "No; both observations still have nonzero distance from the line.",
+        "Yes; negative errors cancel the actual measurements.",
+        "No; only the positive error should be counted."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-026",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For y = 2x + 5, observations are (1, 8), (2, 8), (3, 12), (4, 12). How many observations lie above the line?",
+      "correctAnswer": "2",
+      "explanation": "Compare at each x: the signed differences are 1, -1, 1, -1. Two positive differences mean two points above.",
+      "difficulty": "standard",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-evaluate-linear-model-fit-core-026.svg",
+        "alt": "Scatter plot. Observations: (1, 8), (2, 8), (3, 12), (4, 12). Reference line: y = 2x + 5."
+      }
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-027",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Three observed-minus-predicted errors are +5, -2, and +6. What is their total absolute error?",
+      "correctAnswer": "13",
+      "explanation": "Add distances, not signed values: 5 + 2 + 6 = 13.",
+      "difficulty": "standard",
+      "options": [
+        "14",
+        "13",
+        "12",
+        "16"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-028",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Model A has errors +1, -1, +2, -2. Model B has +8, -8, +9, -9 on the same four observations. Which has the smaller total absolute error?",
+      "correctAnswer": "A; adding error magnitudes gives the smaller total.",
+      "explanation": "A totals 6. B totals 34. Both signed sums are zero, but cancellation does not make their distances equal.",
+      "difficulty": "standard",
+      "options": [
+        "B; larger distances indicate a closer fit.",
+        "They tie because both signed sums are zero.",
+        "A model cannot be compared when some errors are negative.",
+        "A; adding error magnitudes gives the smaller total."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-029",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Every observation in a sample is about 5 units above a proposed line. Which problem does this reveal?",
+      "correctAnswer": "The line systematically underpredicts the observed heights.",
+      "explanation": "Above the line means observed values exceed predictions. A consistent one-sided error is a reason to reconsider the model.",
+      "difficulty": "standard",
+      "options": [
+        "The line systematically overpredicts the observed heights.",
+        "The fit is exact because all errors have the same sign.",
+        "The line systematically underpredicts the observed heights.",
+        "The observations must all be recording errors."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-030",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two errors from a fitted line are +10 and -10. Their signed sum is zero. Does that mean both observations fit exactly?",
+      "correctAnswer": "No; both observations still have nonzero distance from the line.",
+      "explanation": "Opposite errors cancel arithmetically, but each point is still away from the line. Use magnitudes to measure distances.",
+      "difficulty": "standard",
+      "options": [
+        "No; both observations still have nonzero distance from the line.",
+        "Yes; zero sum means every distance is zero.",
+        "Yes; negative errors cancel the actual measurements.",
+        "No; only the positive error should be counted."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-031",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "For y = 2x + 6, observations are (1, 9), (2, 9), (3, 13), (4, 13). How many observations lie above the line?",
+      "correctAnswer": "2",
+      "explanation": "Compare at each x: the signed differences are 1, -1, 1, -1. Two positive differences mean two points above.",
+      "difficulty": "standard",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ],
+      "image": {
+        "src": "content/math/course3/images/unit6/course3-evaluate-linear-model-fit-core-031.svg",
+        "alt": "Scatter plot. Observations: (1, 9), (2, 9), (3, 13), (4, 13). Reference line: y = 2x + 6."
+      }
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-032",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Three observed-minus-predicted errors are +6, -2, and +7. What is their total absolute error?",
+      "correctAnswer": "15",
+      "explanation": "Add distances, not signed values: 6 + 2 + 7 = 15.",
+      "difficulty": "standard",
+      "options": [
+        "16",
+        "14",
+        "18",
+        "15"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-033",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Model A has errors +1, -1, +2, -2. Model B has +9, -9, +10, -10 on the same four observations. Which has the smaller total absolute error?",
+      "correctAnswer": "A; adding error magnitudes gives the smaller total.",
+      "explanation": "A totals 6. B totals 38. Both signed sums are zero, but cancellation does not make their distances equal.",
+      "difficulty": "standard",
+      "options": [
+        "A; adding error magnitudes gives the smaller total.",
+        "B; larger distances indicate a closer fit.",
+        "They tie because both signed sums are zero.",
+        "A model cannot be compared when some errors are negative."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-034",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Every observation in a sample is about 6 units above a proposed line. Which problem does this reveal?",
+      "correctAnswer": "The line systematically underpredicts the observed heights.",
+      "explanation": "Above the line means observed values exceed predictions. A consistent one-sided error is a reason to reconsider the model.",
+      "difficulty": "standard",
+      "options": [
+        "The line systematically overpredicts the observed heights.",
+        "The fit is exact because all errors have the same sign.",
+        "The line systematically underpredicts the observed heights.",
+        "The observations must all be recording errors."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-035",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Two errors from a fitted line are +11 and -11. Their signed sum is zero. Does that mean both observations fit exactly?",
+      "correctAnswer": "No; both observations still have nonzero distance from the line.",
+      "explanation": "Opposite errors cancel arithmetically, but each point is still away from the line. Use magnitudes to measure distances.",
+      "difficulty": "standard",
+      "options": [
+        "No; both observations still have nonzero distance from the line.",
+        "Yes; zero sum means every distance is zero.",
+        "Yes; negative errors cancel the actual measurements.",
+        "No; only the positive error should be counted."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-036",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "In order of increasing x, a line has errors +2, 0, -2, 0, +2. What concern should be investigated?",
+      "correctAnswer": "A curved pattern may remain; the errors are not simply scattered around zero.",
+      "explanation": "Positive errors at the ends and a negative error in the middle suggest the line misses a bend. Examine the original cloud and context.",
+      "difficulty": "challenge",
+      "options": [
+        "The zero errors prove the line describes the entire pattern exactly.",
+        "A curved pattern cannot occur when errors include both signs.",
+        "Only the first observation can affect model suitability.",
+        "A curved pattern may remain; the errors are not simply scattered around zero."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-037",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Five absolute errors are 0, 0, 0, 0, and 10. What is their mean absolute error?",
+      "correctAnswer": "2",
+      "explanation": "Add the five distances to get 10 and divide by 5 observations: 2. One unusual observation accounts for this entire total.",
+      "difficulty": "challenge",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "5"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-038",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "On four ordinary observations, model A has error distance 0 each and B has distance 2 each. On a fifth unusual observation, A has distance 12 and B has 0. Which model has the smaller total distance before and after excluding the fifth for comparison?",
+      "correctAnswer": "Before: B. After: A.",
+      "explanation": "With all five, A totals 12 while B totals 8, so B is smaller. On the first four, A totals 0 and B still totals 8. Report sensitivity; this does not by itself justify deletion.",
+      "difficulty": "challenge",
+      "options": [
+        "Before: A. After: B.",
+        "Before and after: A.",
+        "Before: B. After: A.",
+        "Before and after: B."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-039",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An absolute prediction error is 20 centimeters. Both data and model outputs are converted to meters. What is that same error in meters?",
+      "correctAnswer": "0.2",
+      "explanation": "One meter is 100 centimeters, so 20/100 = 0.2. A smaller numeric value after conversion does not mean a physically closer fit.",
+      "difficulty": "challenge",
+      "options": [
+        "1.2",
+        "-0.8",
+        "0.2",
+        "3.2"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-040",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A model fits 22 measurements taken only from weeks 1 through 4 with small errors. What does that establish about week 40?",
+      "correctAnswer": "Nothing definite about its accuracy there; good local fit does not guarantee distant predictions.",
+      "explanation": "Fit describes the measurements checked. Far outside their range, growth or conditions may change; new evidence is needed.",
+      "difficulty": "challenge",
+      "options": [
+        "Nothing definite about its accuracy there; good local fit does not guarantee distant predictions.",
+        "The prediction at week 40 must be exact.",
+        "Every future measurement must stay on the same straight line.",
+        "The model becomes causal once the observed errors are small."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-041",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "In order of increasing x, a line has errors +3, 0, -3, 0, +3. What concern should be investigated?",
+      "correctAnswer": "A curved pattern may remain; the errors are not simply scattered around zero.",
+      "explanation": "Positive errors at the ends and a negative error in the middle suggest the line misses a bend. Examine the original cloud and context.",
+      "difficulty": "challenge",
+      "options": [
+        "The zero errors prove the line describes the entire pattern exactly.",
+        "A curved pattern cannot occur when errors include both signs.",
+        "Only the first observation can affect model suitability.",
+        "A curved pattern may remain; the errors are not simply scattered around zero."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-042",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Five absolute errors are 0, 0, 0, 0, and 15. What is their mean absolute error?",
+      "correctAnswer": "3",
+      "explanation": "Add the five distances to get 15 and divide by 5 observations: 3. One unusual observation accounts for this entire total.",
+      "difficulty": "challenge",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "6"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-043",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "On four ordinary observations, model A has error distance 0 each and B has distance 2 each. On a fifth unusual observation, A has distance 13 and B has 0. Which model has the smaller total distance before and after excluding the fifth for comparison?",
+      "correctAnswer": "Before: B. After: A.",
+      "explanation": "With all five, A totals 13 while B totals 8, so B is smaller. On the first four, A totals 0 and B still totals 8. Report sensitivity; this does not by itself justify deletion.",
+      "difficulty": "challenge",
+      "options": [
+        "Before: A. After: B.",
+        "Before: B. After: A.",
+        "Before and after: A.",
+        "Before and after: B."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-044",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An absolute prediction error is 30 centimeters. Both data and model outputs are converted to meters. What is that same error in meters?",
+      "correctAnswer": "0.3",
+      "explanation": "One meter is 100 centimeters, so 30/100 = 0.3. A smaller numeric value after conversion does not mean a physically closer fit.",
+      "difficulty": "challenge",
+      "options": [
+        "1.3",
+        "-0.7",
+        "3.3",
+        "0.3"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-045",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A model fits 23 measurements taken only from weeks 1 through 4 with small errors. What does that establish about week 40?",
+      "correctAnswer": "Nothing definite about its accuracy there; good local fit does not guarantee distant predictions.",
+      "explanation": "Fit describes the measurements checked. Far outside their range, growth or conditions may change; new evidence is needed.",
+      "difficulty": "challenge",
+      "options": [
+        "Nothing definite about its accuracy there; good local fit does not guarantee distant predictions.",
+        "The prediction at week 40 must be exact.",
+        "Every future measurement must stay on the same straight line.",
+        "The model becomes causal once the observed errors are small."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-046",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "In order of increasing x, a line has errors +4, 0, -4, 0, +4. What concern should be investigated?",
+      "correctAnswer": "A curved pattern may remain; the errors are not simply scattered around zero.",
+      "explanation": "Positive errors at the ends and a negative error in the middle suggest the line misses a bend. Examine the original cloud and context.",
+      "difficulty": "challenge",
+      "options": [
+        "The zero errors prove the line describes the entire pattern exactly.",
+        "A curved pattern cannot occur when errors include both signs.",
+        "A curved pattern may remain; the errors are not simply scattered around zero.",
+        "Only the first observation can affect model suitability."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-047",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "Five absolute errors are 0, 0, 0, 0, and 20. What is their mean absolute error?",
+      "correctAnswer": "4",
+      "explanation": "Add the five distances to get 20 and divide by 5 observations: 4. One unusual observation accounts for this entire total.",
+      "difficulty": "challenge",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "7"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-048",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "On four ordinary observations, model A has error distance 0 each and B has distance 2 each. On a fifth unusual observation, A has distance 14 and B has 0. Which model has the smaller total distance before and after excluding the fifth for comparison?",
+      "correctAnswer": "Before: B. After: A.",
+      "explanation": "With all five, A totals 14 while B totals 8, so B is smaller. On the first four, A totals 0 and B still totals 8. Report sensitivity; this does not by itself justify deletion.",
+      "difficulty": "challenge",
+      "options": [
+        "Before: A. After: B.",
+        "Before: B. After: A.",
+        "Before and after: A.",
+        "Before and after: B."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-049",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "An absolute prediction error is 40 centimeters. Both data and model outputs are converted to meters. What is that same error in meters?",
+      "correctAnswer": "0.4",
+      "explanation": "One meter is 100 centimeters, so 40/100 = 0.4. A smaller numeric value after conversion does not mean a physically closer fit.",
+      "difficulty": "challenge",
+      "options": [
+        "1.4",
+        "-0.6",
+        "3.4",
+        "0.4"
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    },
+    {
+      "id": "course3-evaluate-linear-model-fit-core-050",
+      "type": "multiple_choice",
+      "answerType": "text",
+      "questionText": "A model fits 24 measurements taken only from weeks 1 through 4 with small errors. What does that establish about week 40?",
+      "correctAnswer": "Nothing definite about its accuracy there; good local fit does not guarantee distant predictions.",
+      "explanation": "Fit describes the measurements checked. Far outside their range, growth or conditions may change; new evidence is needed.",
+      "difficulty": "challenge",
+      "options": [
+        "The prediction at week 40 must be exact.",
+        "Every future measurement must stay on the same straight line.",
+        "Nothing definite about its accuracy there; good local fit does not guarantee distant predictions.",
+        "The model becomes causal once the observed errors are small."
+      ],
+      "skillTags": [
+        "graph",
+        "reasoning",
+        "application"
+      ]
+    }
+  ]
+}
