@@ -6,7 +6,7 @@ export function checkAvailability(attempts: TestAttempt[], testSet: TestSet, now
   if (attempts.some(a => a.testSetId === testSet.id || a.questionIds.some(id => id.startsWith(`${testSet.id}-`)))) {
     return { ready: false, label: "Completed", priorPracticeAt: null };
   }
-  const prior = attempts.filter(a => !a.understandingCheck && !a.testSetId?.includes("understanding-check"))
+  const prior = attempts.filter(a => !a.understandingCheck && !a.testSetId?.includes("understanding-check") && !a.testSetId?.startsWith("winter26-"))
     .map(a => a.submittedAt).filter(date => Number.isFinite(Date.parse(date)))
     .sort().reverse()[0];
   if (!prior) return { ready: false, label: "Available after practice", priorPracticeAt: null };

@@ -1,0 +1,261 @@
+{
+  "testId": "winter26-science-final",
+  "conceptId": "concept-water-transport-transpiration",
+  "title": "Science · Final",
+  "description": "Evaluate a greenhouse trial",
+  "questions": [
+    {
+      "id": "winter26-science-final-1",
+      "type": "multiple_choice",
+      "questionText": "Which cell process releases usable energy from glucose using oxygen?",
+      "options": [
+        "Transpiration",
+        "Pollination",
+        "Evaporation",
+        "Aerobic respiration"
+      ],
+      "correctAnswer": "Aerobic respiration",
+      "explanation": "Respiration transfers energy from glucose.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-science-final-2",
+      "type": "multiple_choice",
+      "questionText": "Where does most water vapor exit a leaf?",
+      "options": [
+        "Root tips",
+        "Stomata",
+        "Seeds",
+        "Petals"
+      ],
+      "correctAnswer": "Stomata",
+      "explanation": "Water vapor diffuses through pores.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-science-final-3",
+      "type": "multiple_choice",
+      "questionText": "What feature of alveoli speeds diffusion into blood?",
+      "options": [
+        "Thick sealed walls",
+        "Thin walls and large surface area",
+        "Small area and thick walls",
+        "No nearby blood vessels"
+      ],
+      "correctAnswer": "Thin walls and large surface area",
+      "explanation": "A short path and wide surface favor exchange.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-final-4",
+      "type": "numeric",
+      "questionText": "A covered pot drops from 650 g to 638 g in 3 hours. Find grams lost per hour on average.",
+      "correctAnswer": "4",
+      "explanation": "Divide 12 g by 3 hours.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-final-5",
+      "type": "multiple_choice",
+      "questionText": "What happens to carbon dioxide produced in leg muscles during exercise?",
+      "options": [
+        "Blood carries it toward the lungs",
+        "It travels through xylem",
+        "It turns into glucose in muscles",
+        "It stays permanently in the leg"
+      ],
+      "correctAnswer": "Blood carries it toward the lungs",
+      "explanation": "Circulation transports wastes to exchange surfaces.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-final-6",
+      "type": "multiple_choice",
+      "questionText": "Choose a fair test of lamp brightness.",
+      "options": [
+        "Vary hours and intensity together",
+        "Use a new species for each lamp",
+        "Vary intensity at fixed duration and temperature",
+        "Water the brighter group more"
+      ],
+      "correctAnswer": "Vary intensity at fixed duration and temperature",
+      "explanation": "Keep other factors constant.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-final-7",
+      "type": "multiple_choice",
+      "questionText": "An air bubble blocks a stem’s water pathway. Why might leaves wilt?",
+      "options": [
+        "More blood enters leaves",
+        "Water loss must stop instantly",
+        "Less water reaches leaf cells",
+        "Roots become leaves"
+      ],
+      "correctAnswer": "Less water reaches leaf cells",
+      "explanation": "Blocked xylem interrupts water supply.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-science-final-8",
+      "image": {"src":"content/winter26/images/science-final.svg","alt":"Light (hours) and Mean growth (cm): (2, 2), (4, 5), (6, 7), (8, 7)"},
+      "type": "multiple_choice",
+      "questionText": "Growth averages 2, 5, 7 and 7 cm for 2, 4, 6 and 8 light hours. Which conclusion fits?",
+      "options": [
+        "The last two durations have equal means",
+        "Every plant grew 7 cm",
+        "More light always doubles growth",
+        "The trial measured brightness"
+      ],
+      "correctAnswer": "The last two durations have equal means",
+      "explanation": "A group average does not describe every individual.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-science-final-9",
+      "type": "multiple_choice",
+      "questionText": "A sealed transparent bag around leaves collects droplets. Which control best tests whether leaves supplied the vapor?",
+      "options": [
+        "A darker bag around a larger plant",
+        "Another plant with twice the water",
+        "A thermometer in the room",
+        "An identical bag without leaves under the same conditions"
+      ],
+      "correctAnswer": "An identical bag without leaves under the same conditions",
+      "explanation": "The empty bag checks condensation without a leaf source.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-science-final-10",
+      "type": "numeric",
+      "questionText": "Plants in wind lose 14, 12 and 16 g; sheltered plants lose 8, 9 and 10 g. Find the difference in mean loss in grams.",
+      "correctAnswer": "5",
+      "explanation": "The group means are 14 and 9.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-science-final-11",
+      "type": "multiple_choice",
+      "questionText": "A patient has oxygen-rich blood leaving the lungs but weak pumping. Why might muscles still receive too little oxygen?",
+      "options": [
+        "Too little blood reaches them per minute",
+        "Oxygen cannot cross into blood",
+        "The lungs no longer contain air",
+        "Muscles require carbon dioxide instead"
+      ],
+      "correctAnswer": "Too little blood reaches them per minute",
+      "explanation": "Oxygen content and flow both affect delivery.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-science-final-12",
+      "type": "multiple_choice",
+      "questionText": "A brighter lamp also warms plants. Which follow-up separates brightness from heating?",
+      "options": [
+        "Use only one hot bright lamp",
+        "Compare one warm bright plant with one cool dim plant",
+        "Match temperatures across several brightness groups",
+        "Stop measuring temperature"
+      ],
+      "correctAnswer": "Match temperatures across several brightness groups",
+      "explanation": "Temperature control separates two possible causes.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

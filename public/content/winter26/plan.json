@@ -1,0 +1,128 @@
+[
+  {
+    "day": 1,
+    "subject": "Math",
+    "stage": "Start",
+    "task": "Prices, graphs and systems",
+    "testId": "winter26-math-start",
+    "conceptId": "concept-systems-infinitely-many-solutions",
+    "path": "content/winter26/test-sets/winter26-math-start.json",
+    "title": "Math · Start"
+  },
+  {
+    "day": 1,
+    "subject": "Science",
+    "stage": "Start",
+    "task": "Air, water and living systems",
+    "testId": "winter26-science-start",
+    "conceptId": "concept-water-transport-transpiration",
+    "path": "content/winter26/test-sets/winter26-science-start.json",
+    "title": "Science · Start"
+  },
+  {
+    "day": 1,
+    "subject": "Spanish",
+    "stage": "Start",
+    "task": "Welcome a guest",
+    "testId": "winter26-spanish-start",
+    "conceptId": "concept-spanish-estar-feelings-locations",
+    "path": "content/winter26/test-sets/winter26-spanish-start.json",
+    "title": "Spanish · Start"
+  },
+  {
+    "day": 2,
+    "subject": "Math",
+    "stage": "Workshop",
+    "task": "Compare two drink plans. Sketch the lines and explain the tie.",
+    "testId": "winter26-math-workshop",
+    "conceptId": "concept-systems-infinitely-many-solutions",
+    "path": "content/winter26/test-sets/winter26-math-workshop.json",
+    "title": "Math · Workshop",
+    "guide": "A fixed fee is paid once. At $4 per drink plus $5 to book, the rule is y = 4x + 5. Plot (0, 5) and (2, 13). A flat $13 plan meets this line at two drinks. Explain why the fee changes the starting height, not the slope.",
+    "tutorial": "concept-functions-on-graphs"
+  },
+  {
+    "day": 3,
+    "subject": "Science",
+    "stage": "Workshop",
+    "task": "Investigate water loss. Trace the path from roots to air.",
+    "testId": "winter26-science-workshop",
+    "conceptId": "concept-water-transport-transpiration",
+    "path": "content/winter26/test-sets/winter26-science-workshop.json",
+    "title": "Science · Workshop",
+    "guide": "Water moves up the xylem and escapes through stomata as vapor. A covered pot that drops from 405 g to 398 g lost 7 g. Compare losses, not starting masses. In the lungs, trace a different journey: oxygen crosses into blood, travels to cells, and carbon dioxide returns.",
+    "tutorial": "concept-gas-exchange-circulation"
+  },
+  {
+    "day": 4,
+    "subject": "Spanish",
+    "stage": "Workshop",
+    "task": "Take a guest’s order. Say the total aloud.",
+    "testId": "winter26-spanish-workshop",
+    "conceptId": "concept-spanish-estar-feelings-locations",
+    "path": "content/winter26/test-sets/winter26-spanish-workshop.json",
+    "title": "Spanish · Workshop",
+    "guide": "Practice both roles aloud. Guest: ¿Dónde están los vasos? Host: Están aquí. Guest: Quisiera un jugo. Host: Voy a traerlo. Now switch to several guests. Remember: estar locates people and things, tener describes what you have, and ir a introduces a plan.",
+    "tutorial": "concept-spanish-conjugation-checkpoint"
+  },
+  {
+    "day": 5,
+    "subject": "Math",
+    "stage": "Understanding Check",
+    "task": "New situations: rentals and rates",
+    "testId": "winter26-math-understanding-check",
+    "conceptId": "concept-systems-infinitely-many-solutions",
+    "path": "content/winter26/test-sets/winter26-math-understanding-check.json",
+    "title": "Math · Understanding Check"
+  },
+  {
+    "day": 6,
+    "subject": "Science",
+    "stage": "Understanding Check",
+    "task": "New evidence: lungs and leaves",
+    "testId": "winter26-science-understanding-check",
+    "conceptId": "concept-water-transport-transpiration",
+    "path": "content/winter26/test-sets/winter26-science-understanding-check.json",
+    "title": "Science · Understanding Check"
+  },
+  {
+    "day": 7,
+    "subject": "Spanish",
+    "stage": "Understanding Check",
+    "task": "A conversation in the plaza",
+    "testId": "winter26-spanish-understanding-check",
+    "conceptId": "concept-spanish-estar-feelings-locations",
+    "path": "content/winter26/test-sets/winter26-spanish-understanding-check.json",
+    "title": "Spanish · Understanding Check"
+  },
+  {
+    "day": 8,
+    "subject": "Math",
+    "stage": "Final",
+    "task": "Plan a ticket booth",
+    "testId": "winter26-math-final",
+    "conceptId": "concept-systems-infinitely-many-solutions",
+    "path": "content/winter26/test-sets/winter26-math-final.json",
+    "title": "Math · Final"
+  },
+  {
+    "day": 8,
+    "subject": "Science",
+    "stage": "Final",
+    "task": "Evaluate a greenhouse trial",
+    "testId": "winter26-science-final",
+    "conceptId": "concept-water-transport-transpiration",
+    "path": "content/winter26/test-sets/winter26-science-final.json",
+    "title": "Science · Final"
+  },
+  {
+    "day": 8,
+    "subject": "Spanish",
+    "stage": "Final",
+    "task": "Run the café in Spanish",
+    "testId": "winter26-spanish-final",
+    "conceptId": "concept-spanish-estar-feelings-locations",
+    "path": "content/winter26/test-sets/winter26-spanish-final.json",
+    "title": "Spanish · Final"
+  }
+]

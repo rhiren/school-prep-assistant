@@ -2,6 +2,7 @@ import type { AnswerHistoryEntry, AnswerRecord, TestAttempt, TestSession } from 
 import type { ProgressService, ScoringService, SessionService } from "./contracts";
 import type { AttemptRepository, SessionRepository } from "../storage/repositories";
 import { buildRetryOutcome } from "./smartRetry";
+import { winterTask } from "./winter";
 
 function hasMeaningfulInProgressWork(session: TestSession): boolean {
   const answeredCount = Object.values(session.answers ?? {}).filter(
@@ -91,6 +92,10 @@ export class LocalSessionService implements SessionService {
   private async persistSubmission(sessionId: string, support?: "independent" | "help"): Promise<TestAttempt> {
     const session = await this.requireMutableSession(sessionId);
     if (session.understandingCheck) session.understandingCheck = { ...session.understandingCheck, support };
+    if (winterTask(session.testSetId)) {
+      if (session.questionIds.some(id => !session.answers[id]?.response.trim())) throw new Error("Finish all questions first.");
+      if ((await this.attemptRepository.list()).some(a => a.testSetId === session.testSetId)) throw new Error("Already submitted.");
+    }
     let attempt = await this.scoringService.scoreSession(session);
 
     if (attempt.conceptId && attempt.smartRetry?.kind === "targeted") {

@@ -1,3 +1,4 @@
+import { winterPlan, winterTask } from "./winter";
 import type { Course, ProgressRecord, StudentProfile, TestAttempt, TestSession } from "../domain/models";
 
 export interface ParentUnderstandingSignal {
@@ -149,7 +150,17 @@ function buildConceptMetadata(courses: Course[]): Record<string, ConceptMetadata
     }
   }
 
-  return Object.fromEntries(entries);
+  const metadata = Object.fromEntries(entries);
+  for (const task of winterPlan) {
+    const anchor = metadata[task.conceptId];
+    if (anchor) metadata[task.testId] = { ...anchor, conceptId: task.testId, conceptTitle: "Winter Café · " + task.title };
+  }
+  return metadata;
+}
+
+// Group cross-topic assignments separately without changing stored concept identities.
+function reportEntry<T extends TestAttempt | TestSession>(entry: T): T {
+  return winterTask(entry.testSetId) ? { ...entry, conceptId: entry.testSetId } : entry;
 }
 
 function buildConceptStatus(
@@ -318,12 +329,12 @@ export function buildWeeklyParentReport(
 
   const attemptsThisWeek = snapshot.data.attempts.filter((attempt) =>
     isWithinWindow(attempt.submittedAt, windowStartMs, safeWindowEndMs),
-  );
+  ).map(reportEntry);
   const inProgressSessionsThisWeek = snapshot.data.sessions.filter(
     (session) =>
       session.status === "in_progress" &&
       isWithinWindow(session.updatedAt ?? session.createdAt, windowStartMs, safeWindowEndMs),
-  );
+  ).map(reportEntry);
 
   const attemptsBySubject = new Map<string, TestAttempt[]>();
   for (const attempt of attemptsThisWeek) {
@@ -514,12 +525,12 @@ export function buildDailyParentReport(
 
   const attemptsToday = snapshot.data.attempts.filter((attempt) =>
     isWithinWindow(attempt.submittedAt, safeWindowStartMs, safeWindowEndMs),
-  );
+  ).map(reportEntry);
   const inProgressSessionsToday = snapshot.data.sessions.filter(
     (session) =>
       session.status === "in_progress" &&
       isWithinWindow(session.updatedAt ?? session.createdAt, safeWindowStartMs, safeWindowEndMs),
-  );
+  ).map(reportEntry);
 
   const attemptsBySubject = new Map<string, TestAttempt[]>();
   for (const attempt of attemptsToday) {

@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-science-workshop",
+  "conceptId": "concept-water-transport-transpiration",
+  "title": "Science · Workshop",
+  "description": "Investigate water loss. Trace the path from roots to air.",
+  "questions": [
+    {
+      "id": "winter26-science-workshop-1",
+      "type": "multiple_choice",
+      "questionText": "Water enters mint through which structure in soil?",
+      "options": [
+        "Flowers",
+        "Roots",
+        "Stomata",
+        "Seeds"
+      ],
+      "correctAnswer": "Roots",
+      "explanation": "Root hairs absorb water.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-science-workshop-2",
+      "type": "multiple_choice",
+      "questionText": "Which route takes oxygen from inhaled air to a leg muscle?",
+      "options": [
+        "Muscle to blood to alveoli",
+        "Stomach to lungs to muscle",
+        "Alveoli directly into muscle",
+        "Alveoli to blood to muscle"
+      ],
+      "correctAnswer": "Alveoli to blood to muscle",
+      "explanation": "Blood transports oxygen after it diffuses into capillaries.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-science-workshop-3",
+      "type": "numeric",
+      "questionText": "Still air: 510 g to 506 g. Fan: 512 g to 502 g. How many more grams did the fan pot lose?",
+      "correctAnswer": "6",
+      "explanation": "Compare the losses of 10 g and 4 g.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-workshop-4",
+      "type": "multiple_choice",
+      "questionText": "Why cover the soil during a transpiration trial?",
+      "options": [
+        "Reduce evaporation from soil",
+        "Stop all leaf gas exchange",
+        "Make every plant identical",
+        "Increase light intensity"
+      ],
+      "correctAnswer": "Reduce evaporation from soil",
+      "explanation": "Otherwise water can leave by another route.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-workshop-5",
+      "type": "multiple_choice",
+      "questionText": "Why can a fan increase water loss at the same temperature?",
+      "options": [
+        "It removes humid air near leaves",
+        "It adds roots",
+        "It supplies sugar",
+        "It blocks water moving up stems"
+      ],
+      "correctAnswer": "It removes humid air near leaves",
+      "explanation": "Drier nearby air favors evaporation.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-workshop-6",
+      "type": "multiple_choice",
+      "questionText": "A runner's blood returns from active legs with more CO2. Where does that gas go to leave the body?",
+      "options": [
+        "From air into blood",
+        "Into bones permanently",
+        "From blood into alveoli",
+        "Into the stomach"
+      ],
+      "correctAnswer": "From blood into alveoli",
+      "explanation": "Carbon dioxide diffuses into air spaces and is exhaled.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-workshop-7",
+      "type": "multiple_choice",
+      "questionText": "The windy plant also has twice as many leaves. Why question the conclusion?",
+      "options": [
+        "The scale now measures volume",
+        "More leaves prevent all evaporation",
+        "Air cannot affect leaves",
+        "Leaf area could change water loss"
+      ],
+      "correctAnswer": "Leaf area could change water loss",
+      "explanation": "More surface area is a second possible cause.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-science-workshop-8",
+      "type": "multiple_choice",
+      "questionText": "A class tests fans using equal groups. Which result best supports increased water loss in moving air?",
+      "options": [
+        "One taller plant near a fan",
+        "Larger average losses across several matched fan trials",
+        "Equal losses in both groups",
+        "Higher starting mass near a fan"
+      ],
+      "correctAnswer": "Larger average losses across several matched fan trials",
+      "explanation": "Repeated comparisons of mass change address the claim.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

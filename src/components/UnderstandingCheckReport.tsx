@@ -16,7 +16,8 @@ export function UnderstandingCheckReport({ student }: { student: StudentProfile 
       const checks = snapshot.data.attempts.filter(a => a.studentId === student.studentId && a.understandingCheck);
       const loaded = await Promise.all(checks.map(async attempt => ({
         attempt,
-        title: (await contentRepository.getConcept(attempt.conceptId ?? ""))?.title ?? "Understanding Check",
+        title: attempt.testSetId?.startsWith("winter26-") ? "Winter Café · " + (await contentRepository.getTestSet(attempt.testSetId))?.title
+          : (await contentRepository.getConcept(attempt.conceptId ?? ""))?.title ?? "Understanding Check",
         questions: (await Promise.all(attempt.questionIds.map(id => contentRepository.getQuestionById(id)))).filter((q): q is Question => Boolean(q)),
       })));
       if (active) { setRows(loaded.sort((a,b) => b.attempt.submittedAt.localeCompare(a.attempt.submittedAt))); setStatus(loaded.length ? "" : "No understanding checks recorded for this student yet."); }

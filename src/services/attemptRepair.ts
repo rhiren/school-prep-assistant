@@ -8,6 +8,7 @@ import type {
 import type { ContentRepository } from "./contracts";
 import { compareQuestionAnswer } from "../utils/answerNormalization";
 import { getMasteryStatus } from "../utils/mastery";
+import { winterTask } from "./winter";
 
 function buildScoredResult(
   question: Question,
@@ -83,7 +84,7 @@ export function buildProgressRecordFromAttempts(
   attempts: TestAttempt[],
 ): ProgressRecord | null {
   const conceptAttempts = attempts
-    .filter((attempt) => attempt.conceptId === conceptId && !attempt.understandingCheck)
+    .filter((attempt) => attempt.conceptId === conceptId && !attempt.understandingCheck && !winterTask(attempt.testSetId))
     .sort((left, right) => right.submittedAt.localeCompare(left.submittedAt));
 
   const latestAttempt = conceptAttempts[0];

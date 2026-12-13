@@ -13,6 +13,8 @@ import { ProgressSyncManager, type ProgressSyncClient } from "../services/fireba
 import { mergeProgressSnapshots } from "../services/progressMerge";
 import { encodeProgress, decodeProgress } from "../services/syncCodec";
 import { buildDailyParentReport, buildWeeklyParentReport } from "../services/weeklyParentReport";
+import { winterPlan } from "../services/winter";
+import { CHECK_DELAY_MS } from "../services/understandingChecks";
 
 const packs = [
   { subject: "math", concept: "concept-unit-rates", correctFraction: 1 },
@@ -64,6 +66,52 @@ async function device(store: StorageService, cloud: TestCloud) {
 }
 
 describe("cross-subject learning evidence", () => {
+  it("recovers all one-use winter assignments on a second device without awarding mastery", async () => {
+    vi.useFakeTimers();
+    const cloud = new TestCloud();
+    const { app, manager } = await device(new MemoryStorageService(), cloud);
+    const student = await app.studentProfileService.getActiveProfile();
+    const open = (i: number) => app.testGenerationService.createConceptSession(winterPlan[i].conceptId, winterPlan[i].testId);
+    await expect(open(3)).rejects.toThrow("Finish");
+    await expect(open(9)).rejects.toThrow("Finish");
+    for (const [i, task] of winterPlan.entries()) {
+      if (i === 6) {
+        await expect(open(i)).rejects.toThrow("Opens");
+        vi.setSystemTime(Date.now() + CHECK_DELAY_MS + 1000);
+      }
+      const session = await open(i);
+      expect((await open(i)).id).toBe(session.id);
+      expect(Boolean(session.understandingCheck)).toBe(task.stage === "Understanding Check");
+      await expect(app.sessionService.submitSession(session.id)).rejects.toThrow("Finish all");
+      for (const id of session.questionIds) {
+        const q = (await app.contentRepository.getQuestionById(id))!;
+        await app.sessionService.saveAnswer(session.id, { questionId: id, response: q.correctAnswer,
+          answeredAt: new Date().toISOString(), committed: true, inputMethod: q.choices ? "choice" : "text" });
+      }
+      const attempt = await app.sessionService.submitSession(session.id, "independent");
+      expect(attempt.summary.percentage).toBe(100);
+      await expect(open(i)).rejects.toThrow("Already");
+      expect(await app.progressService.getConceptProgress(task.conceptId)).toBeNull();
+    }
+    await manager.waitForIdle();
+    cloud.online = true;
+    await manager.syncNow();
+    const parent = await device(new MemoryStorageService(), cloud);
+    await parent.manager.initialize();
+    const snapshot = await parent.app.dataTransferService.exportProgressForStudent(student);
+    expect(snapshot.data.attempts).toHaveLength(12);
+    expect(snapshot.data.progress).toHaveLength(0);
+    const report = buildWeeklyParentReport(student, snapshot, await app.contentRepository.listCourses());
+    expect(report.subjects).toHaveLength(3);
+    for (const subject of report.subjects) {
+      expect(subject.completedAttempts).toBe(2);
+      expect(subject.conceptSummaries.every(c => c.conceptTitle.startsWith("Winter Café"))).toBe(true);
+    }
+    const other = await app.studentProfileService.createProfile("Other learner");
+    await app.studentProfileService.setActiveStudent(other.studentId);
+    expect((await open(0)).studentId).toBe(other.studentId);
+    await expect(open(3)).rejects.toThrow("Finish");
+  }, 20000);
   it("syncs real Math, Spanish, and Science answers, unfinished work, and parent reports between devices", async () => {
     vi.useFakeTimers();
     vi.setSystemTime(new Date("2026-12-08T18:00:00.000Z"));

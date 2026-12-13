@@ -9,6 +9,7 @@ import type { SessionRepository } from "../storage/repositories";
 import { createId } from "../utils/id";
 import type { QuestionSelectionStrategy } from "./questionSelectionStrategy";
 import { checkAvailability } from "../services/understandingChecks";
+import { winterState, winterTask } from "../services/winter";
 
 export class DeterministicConceptTestEngine implements TestGenerationService {
   constructor(
@@ -41,7 +42,20 @@ export class DeterministicConceptTestEngine implements TestGenerationService {
     const questionIds = options?.questionIds;
     const testSet = resolvedTestSetId ? await this.contentRepository.getTestSet(resolvedTestSetId) : null;
     let understandingCheck: TestSession["understandingCheck"];
-    if (testSet?.type === "understanding-check") {
+    const task = winterTask(resolvedTestSetId);
+    const studentId = await this.studentProfileService.getActiveStudentId();
+    if (task) {
+      if (task.conceptId !== conceptId || testSet?.conceptId !== conceptId || options || !this.progressService) {
+        throw new Error("Invalid Winter Café assignment.");
+      }
+      const attempts = await this.progressService.getConceptAttempts(conceptId);
+      const state = winterState(task, attempts, Object.values(await this.sessionRepository.list()));
+      if (state.completed || state.locked) throw new Error(state.locked || "Already completed");
+      if (state.saved) return state.saved;
+      if (task.stage === "Understanding Check" && state.priorPracticeAt) {
+        understandingCheck = { priorPracticeAt: state.priorPracticeAt };
+      }
+    } else if (testSet?.type === "understanding-check") {
       if (testSet.conceptId !== conceptId || questionIds || !this.progressService) throw new Error("Invalid understanding check request.");
       const available = checkAvailability(await this.progressService.getConceptAttempts(conceptId), testSet);
       if (!available.ready || !available.priorPracticeAt) throw new Error(available.label);
@@ -63,7 +77,8 @@ export class DeterministicConceptTestEngine implements TestGenerationService {
       throw new Error(`No questions found for concept ${conceptId}.`);
     }
 
-    const targetCount = Math.min(concept.testQuestionCount ?? questions.length, questions.length);
+    if (!task && questions.some(q => q.id.startsWith("winter26-"))) throw new Error("Reserved assignment.");
+    const targetCount = task ? questions.length : Math.min(concept.testQuestionCount ?? questions.length, questions.length);
     const selectedQuestions = questionIds
       ? questions
       : this.selectionStrategy.selectQuestions(questions, {
@@ -71,10 +86,10 @@ export class DeterministicConceptTestEngine implements TestGenerationService {
           targetCount,
         });
     const now = new Date().toISOString();
-    const studentId = await this.studentProfileService.getActiveStudentId();
+    if (task && studentId !== await this.studentProfileService.getActiveStudentId()) throw new Error("Profile changed");
 
     const session: TestSession = {
-      id: createId("session"),
+      id: task ? "session-" + task.testId + "-" + studentId : createId("session"),
       studentId,
       mode: "concept",
       courseId: concept.courseId,

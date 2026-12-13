@@ -1,0 +1,231 @@
+{
+  "testId": "winter26-math-final",
+  "conceptId": "concept-systems-infinitely-many-solutions",
+  "title": "Math · Final",
+  "description": "Plan a ticket booth",
+  "questions": [
+    {
+      "id": "winter26-math-final-1",
+      "type": "numeric",
+      "questionText": "Tickets cost $6 each. Find the cost in dollars for 4 tickets.",
+      "correctAnswer": "24",
+      "explanation": "4 times 6 is 24.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-math-final-2",
+      "type": "multiple_choice",
+      "questionText": "In y = 5x + 8, x counts tickets and y is dollars. Which amount is charged once?",
+      "options": [
+        "5 dollars",
+        "8 dollars",
+        "13 dollars",
+        "40 dollars"
+      ],
+      "correctAnswer": "8 dollars",
+      "explanation": "The constant is the starting fee.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-math-final-3",
+      "image": {"src":"content/winter26/images/math-final.svg","alt":"Tickets and Cost ($): (3, 17), (7, 29)"},
+      "type": "numeric",
+      "questionText": "A graph goes through (3, 17) and (7, 29). Find the rate per ticket.",
+      "correctAnswer": "3",
+      "explanation": "12 dollars over 4 tickets.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-final-4",
+      "type": "multiple_choice",
+      "questionText": "Which ticket table violates the function rule?",
+      "options": [
+        "3:11, 4:12, 3:14",
+        "3:11, 4:11, 5:11",
+        "3:14, 4:13, 5:12",
+        "3:11, 4:12, 5:13"
+      ],
+      "correctAnswer": "3:11, 4:12, 3:14",
+      "explanation": "Input 3 has two prices.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-final-5",
+      "type": "numeric",
+      "questionText": "One booth charges 6x and another 4x + 10 dollars. Find the ticket count for equal totals.",
+      "correctAnswer": "5",
+      "explanation": "2x equals 10.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-final-6",
+      "type": "multiple_choice",
+      "questionText": "Which equation is equivalent to y = 5x + 2?",
+      "options": [
+        "3y = 15x + 2",
+        "3y = 5x + 6",
+        "3y = 15x + 6",
+        "y = 15x + 6"
+      ],
+      "correctAnswer": "3y = 15x + 6",
+      "explanation": "Triple each term.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-final-7",
+      "type": "numeric",
+      "questionText": "A linear price is $26 for 4 tickets and $41 for 7 tickets. Find the fixed fee in dollars.",
+      "correctAnswer": "6",
+      "explanation": "Rate is 15 divided by 3. Remove four $5 charges from $26.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-math-final-8",
+      "type": "multiple_choice",
+      "questionText": "Which pair of lines has no solution?",
+      "options": [
+        "y = x and y = 2x",
+        "y = 7x + 2 and y = 7x - 2",
+        "y = 7x and 2y = 14x",
+        "y = x + 2 and y = 2x + 2"
+      ],
+      "correctAnswer": "y = 7x + 2 and y = 7x - 2",
+      "explanation": "Equal slopes and unequal intercepts keep the lines apart.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-math-final-9",
+      "type": "numeric",
+      "questionText": "A club has $47. Admission is $8 per person plus one $6 reservation fee. How many whole people can attend at most?",
+      "correctAnswer": "5",
+      "explanation": "41 divided by 8 leaves room for five, not six.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-math-final-10",
+      "type": "multiple_choice",
+      "questionText": "A model fitted to orders of 2 to 12 tickets predicts cost for 200. What is the main concern?",
+      "options": [
+        "A line cannot take 200 as input",
+        "The intercept must be zero",
+        "All large orders are free",
+        "Discounts may change the rate outside the data"
+      ],
+      "correctAnswer": "Discounts may change the rate outside the data",
+      "explanation": "Extending beyond the measured range assumes the same pattern continues.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-math-final-11",
+      "type": "numeric",
+      "questionText": "Two buses cost 80 + 3x and 20 + 5x dollars for x riders. What is the common total in dollars at the tie?",
+      "correctAnswer": "170",
+      "explanation": "The $60 gap closes at 30 riders. Substitute to get $170.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-math-final-12",
+      "type": "numeric",
+      "questionText": "A point (8, 46) lies on a cost line. A new rule doubles both the fee and rate. What is the new cost for 8 in dollars?",
+      "correctAnswer": "92",
+      "explanation": "Doubling both terms doubles the output.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

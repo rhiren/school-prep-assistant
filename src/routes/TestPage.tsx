@@ -5,6 +5,7 @@ import { QuestionRenderer } from "../components/QuestionRenderer";
 import type { AnswerRecord, Question, TestSession } from "../domain/models";
 import { useAppServices, useStudentProfiles } from "../state/AppServicesProvider";
 import { useTestMode } from "../state/TestModeProvider";
+import { winterTask } from "../services/winter";
 
 export function TestPage() {
   const { sessionId } = useParams();
@@ -15,6 +16,7 @@ export function TestPage() {
   const [session, setSession] = useState<TestSession | null>(null);
   const [questions, setQuestions] = useState<Question[]>([]);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState("");
   const [support, setSupport] = useState<"independent" | "help" | undefined>();
   const [flaggedQuestionIds, setFlaggedQuestionIds] = useState<string[]>([]);
 
@@ -31,7 +33,7 @@ export function TestPage() {
     }
 
     sessionService.getSession(sessionId).then(async (loadedSession) => {
-      if (!loadedSession) {
+      if (!loadedSession || (winterTask(loadedSession.testSetId) && loadedSession.status === "submitted")) {
         setSession(null);
         setQuestions([]);
         return;
@@ -65,7 +67,7 @@ export function TestPage() {
     .map(({ index }) => index);
 
   if (!session || !currentQuestion) {
-    return <div className="panel panel-padding">Session not found.</div>;
+    return <div className="panel panel-padding">Session not found. <Link to="/" className="text-accent">Dashboard</Link></div>;
   }
 
   const handleAnswerChange = async (value: string, committed = false) => {
@@ -98,8 +100,10 @@ export function TestPage() {
     await sessionService.setCurrentQuestionIndex(session.id, index);
   };
 
+  const task = winterTask(session.testSetId);
   const handleSubmit = async () => {
     if (unansweredIndexes.length > 0) {
+      if (task) return handleSelectIndex(unansweredIndexes[0]);
       const confirmed = window.confirm(
         `You still have ${unansweredIndexes.length} unanswered question${unansweredIndexes.length === 1 ? "" : "s"}. Submit anyway?`,
       );
@@ -113,8 +117,13 @@ export function TestPage() {
     if (currentQuestion.questionType !== "multiple_choice") {
       await handleAnswerChange(session.answers[currentQuestion.id]?.response ?? "", true);
     }
-    const attempt = await sessionService.submitSession(session.id, support);
-    navigate(`/results/${attempt.attemptId}`);
+    try {
+      const attempt = await sessionService.submitSession(session.id, support);
+      navigate(`/results/${attempt.attemptId}`);
+    } catch {
+      setIsSubmitting(false);
+      setSubmitError("Could not confirm submission. Check your saved progress before trying again.");
+    }
   };
 
   const handleReviewUnanswered = async () => {
@@ -142,15 +151,15 @@ export function TestPage() {
     <section className="space-y-6">
       <div className="grid gap-4 lg:grid-cols-[1.15fr_0.85fr]">
         <div className="panel panel-padding">
-          <Link className="text-sm font-medium text-accent" to={`/concept/${session.conceptId}`}>
-            Back to concept
+          <Link className="text-sm font-medium text-accent" to={task ? "/winter" : `/concept/${session.conceptId}`}>
+            {task ? "Winter Café" : "Back to concept"}
           </Link>
           <p className="mt-4 text-xs font-semibold uppercase tracking-[0.25em] text-accent">
             Question {session.currentQuestionIndex + 1} of {questions.length}
           </p>
-          <h2 className="mt-2 text-3xl font-semibold text-ink">{sessionTitle}</h2>
+          <h2 className="mt-2 text-3xl font-semibold text-ink">{task?.title ?? sessionTitle}</h2>
           <p className="mt-2 text-sm text-stone-600">
-            {session.smartRetry
+            {task ? "Complete every question. You can pause and resume before your one submission." : session.smartRetry
               ? "This is a short 5-question targeted retry. Finish it, then return to your normal learning sequence."
               : "Autosave writes answers and current question position into local persistence."}
           </p>
@@ -260,6 +269,7 @@ export function TestPage() {
         </fieldset>
       ) : null}
       <div className="sticky bottom-4 z-10">
+        {submitError && <p role="alert" className="bg-white p-2 text-rose-700">{submitError}</p>}
         <div className="panel panel-padding flex flex-col gap-3 border-stone-300 bg-white/95 backdrop-blur sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-wrap gap-x-2 text-sm leading-6 text-stone-600">
             <span>{answeredIds.length} answered</span>
@@ -284,7 +294,7 @@ export function TestPage() {
                 onClick={() => void handleSubmit()}
                 type="button"
               >
-                {isSubmitting ? "Submitting..." : "Submit test"}
+                {isSubmitting ? "Submitting..." : task && unansweredIndexes.length ? "Review unanswered" : "Submit test"}
               </button>
             ) : (
               <>
@@ -301,7 +311,7 @@ export function TestPage() {
                   onClick={() => void handleSubmit()}
                   type="button"
                 >
-                  {isSubmitting ? "Submitting..." : "Submit test"}
+                  {isSubmitting ? "Submitting..." : task && unansweredIndexes.length ? "Review unanswered" : "Submit test"}
                 </button>
               </>
             )}

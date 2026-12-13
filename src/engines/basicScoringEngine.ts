@@ -79,7 +79,8 @@ export class BasicScoringEngine implements ScoringService {
     const percentage = totalQuestions === 0 ? 0 : Math.round((correctCount / totalQuestions) * 100);
 
     return {
-      attemptId: createId("attempt"),
+      // One stable identity even if two offline devices finish the same holiday form.
+      attemptId: session.testSetId?.startsWith("winter26-") ? "attempt-" + session.id : createId("attempt"),
       studentId: session.studentId,
       sessionId: session.id,
       testSetId: session.testSetId,

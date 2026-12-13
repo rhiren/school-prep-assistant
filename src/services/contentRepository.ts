@@ -20,6 +20,7 @@ import { normalizeConceptId } from "../utils/conceptIds";
 import type { ContentRepository } from "./contracts";
 import { compareQuestionAnswer } from "../utils/answerNormalization";
 import testSetHistory from "../../public/content/test-set-history.json";
+import { winterPlan, winterTask } from "./winter";
 
 const bundledManifestModules = import.meta.glob("../../public/content/**/manifest/*.json", {
   eager: true,
@@ -707,7 +708,9 @@ export function buildContentIndex(
       difficultyProfile: manifestTestMetadataById[bank.id]?.difficultyProfile,
     };
     testSetsById[testSet.id] = testSet;
-    testSetsByConceptId[bank.conceptId].push(testSet);
+    const seasonal = winterTask(bank.id);
+    if (seasonal?.stage === "Understanding Check") testSet.type = "understanding-check";
+    if (!seasonal) testSetsByConceptId[bank.conceptId].push(testSet);
     testSetQuestionIds[testSet.id] = [];
 
     for (const question of bank.questions) {
@@ -716,7 +719,7 @@ export function buildContentIndex(
       }
 
       questionsById[question.id] = question;
-      conceptQuestionIds[bank.conceptId].push(question.id);
+      if (!seasonal) conceptQuestionIds[bank.conceptId].push(question.id);
       testSetQuestionIds[testSet.id].push(question.id);
     }
   }
@@ -931,8 +934,9 @@ async function loadRuntimeQuestionBanks(
   manifest: CourseManifestDocument,
 ): Promise<Array<{ path: string; document: unknown }>> {
   const testPaths = Array.from(
-    new Set(
-      manifest.courses.flatMap((course) =>
+    new Set([
+      ...winterPlan.map(task => "./" + task.path),
+      ...manifest.courses.flatMap((course) =>
         course.units.flatMap((unit) =>
           unit.concepts.flatMap((concept) => {
             const listedTests = Array.isArray((concept as unknown as Record<string, unknown>).tests)
@@ -946,7 +950,7 @@ async function loadRuntimeQuestionBanks(
           }),
         ),
       ),
-    ),
+    ]),
   ).sort((left, right) => left.localeCompare(right));
 
   const documents: Array<{ path: string; document: unknown } | null> = await Promise.all(

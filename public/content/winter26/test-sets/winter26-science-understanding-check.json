@@ -1,0 +1,172 @@
+{
+  "testId": "winter26-science-understanding-check",
+  "conceptId": "concept-water-transport-transpiration",
+  "title": "Science · Understanding Check",
+  "description": "New evidence: lungs and leaves",
+  "questions": [
+    {
+      "id": "winter26-science-understanding-check-1",
+      "type": "multiple_choice",
+      "questionText": "Where does oxygen first enter blood in the lungs?",
+      "options": [
+        "Inside the heart",
+        "At the tongue",
+        "Inside leg muscles",
+        "At alveoli"
+      ],
+      "correctAnswer": "At alveoli",
+      "explanation": "Oxygen crosses a thin surface into capillaries.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-science-understanding-check-2",
+      "type": "multiple_choice",
+      "questionText": "Which leaf openings regulate vapor loss?",
+      "options": [
+        "Xylem tubes",
+        "Stomata",
+        "Root hairs",
+        "Veins only"
+      ],
+      "correctAnswer": "Stomata",
+      "explanation": "Stomata open and close.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-science-understanding-check-3",
+      "type": "numeric",
+      "questionText": "A planted pot loses 18 g over 6 hours. Find its average loss in grams per hour.",
+      "correctAnswer": "3",
+      "explanation": "Divide total loss by elapsed hours.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-understanding-check-4",
+      "type": "multiple_choice",
+      "questionText": "An athlete breathes faster and pumps more blood. What is the combined effect during a race?",
+      "options": [
+        "Muscles stop needing fuel",
+        "More oxygen can reach active cells",
+        "Carbon dioxide becomes oxygen in blood",
+        "Air travels through arteries as bubbles"
+      ],
+      "correctAnswer": "More oxygen can reach active cells",
+      "explanation": "Ventilation supplies air and circulation moves dissolved or bound gases.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-understanding-check-5",
+      "type": "multiple_choice",
+      "questionText": "A pupil compares an uncovered cup of soil with a leafy plant in covered soil. Why can’t all loss be assigned to leaves?",
+      "options": [
+        "Exposed soil evaporates water",
+        "Roots release oxygen into the scale",
+        "Mass cannot change",
+        "Leaf color is the only factor"
+      ],
+      "correctAnswer": "Exposed soil evaporates water",
+      "explanation": "The containers have different paths for evaporation.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-understanding-check-6",
+      "type": "multiple_choice",
+      "questionText": "At equal temperature, which condition most reduces the water vapor gradient from a moist leaf?",
+      "options": [
+        "Very dry surrounding air",
+        "Removing all nearby vapor",
+        "Very humid surrounding air",
+        "Replacing humid air with dry air"
+      ],
+      "correctAnswer": "Very humid surrounding air",
+      "explanation": "Similar moisture levels reduce the difference driving diffusion.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-understanding-check-7",
+      "type": "multiple_choice",
+      "questionText": "Two plants receive 3 and 9 hours of light. The second grows taller. Does this establish a brightness effect?",
+      "options": [
+        "No, hours changed rather than intensity",
+        "Yes, longer always means brighter",
+        "Yes, height measures intensity",
+        "No, plants cannot respond to light"
+      ],
+      "correctAnswer": "No, hours changed rather than intensity",
+      "explanation": "Time and intensity are separate variables.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-science-understanding-check-8",
+      "type": "numeric",
+      "questionText": "A fan group loses 9, 10 and 11 g. Controls lose 7, 6 and 5 g. How many grams greater is the fan group mean loss?",
+      "correctAnswer": "4",
+      "explanation": "Compare the means 10 and 6, not the totals.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

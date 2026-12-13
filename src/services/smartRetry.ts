@@ -66,7 +66,7 @@ interface DifficultyPerformanceEntry {
 type DifficultyPerformance = Record<DifficultyBucket, DifficultyPerformanceEntry>;
 
 function sortAttemptsByMostRecent(attempts: TestAttempt[]): TestAttempt[] {
-  return attempts.filter(attempt => !attempt.understandingCheck).sort((left, right) => right.submittedAt.localeCompare(left.submittedAt));
+  return attempts.filter(attempt => !attempt.understandingCheck && !attempt.testSetId?.startsWith("winter26-")).sort((left, right) => right.submittedAt.localeCompare(left.submittedAt));
 }
 
 function getRetryAttempts(attempts: TestAttempt[]): TestAttempt[] {

@@ -1,0 +1,29 @@
+import plan from "../../public/content/winter26/plan.json";
+import type { TestAttempt, TestSession } from "../domain/models";
+import { CHECK_DELAY_MS } from "./understandingChecks";
+
+export const winterPlan = plan;
+export type Assignment = typeof plan[number];
+export const winterTask = (id?: string) => plan.find(t => t.testId === id);
+
+export function winterState(task: Assignment, attempts: TestAttempt[], sessions: TestSession[], now = Date.now()) {
+  const completed = attempts.find(a => a.testSetId === task.testId);
+  const saved = sessions.find(s => s.testSetId === task.testId && s.status === "in_progress");
+  const subject = plan.filter(t => t.subject === task.subject);
+  const previous = subject[subject.findIndex(t => t.testId === task.testId) - 1];
+  const prior = previous && attempts.find(a => a.testSetId === previous.testId);
+  let locked = "";
+  let priorPracticeAt = prior?.submittedAt;
+  if (previous && !prior) locked = "Finish " + previous.stage + " first";
+  if (task.stage === "Understanding Check" && prior) {
+    // Include ordinary practice on the anchor concept, not other diagnostic forms.
+    priorPracticeAt = attempts.filter(a => a.conceptId === task.conceptId &&
+      !a.understandingCheck && (!winterTask(a.testSetId) || a.testSetId === previous.testId))
+      .map(a => a.submittedAt).sort().pop() ?? prior.submittedAt;
+    const due = Date.parse(priorPracticeAt) + CHECK_DELAY_MS;
+    if (!(due <= now)) locked = "Opens " + new Date(due).toLocaleString([], {
+      month: "short", day: "numeric", hour: "numeric", minute: "2-digit",
+    });
+  }
+  return { completed, saved, locked: saved || completed ? "" : locked, priorPracticeAt };
+}

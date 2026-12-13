@@ -8,12 +8,14 @@ import { HomePage } from "../routes/HomePage";
 import { ProgressPage } from "../routes/ProgressPage";
 import { ResultsPage } from "../routes/ResultsPage";
 import { TestPage } from "../routes/TestPage";
+import { WinterPage } from "../routes/WinterPage";
 
 export const routes: RouteObject[] = [
   {
     path: "/",
     element: <AppLayout />,
     children: [
+      { path: "winter", element: <WinterPage /> },
       {
         index: true,
         element: <HomePage />,

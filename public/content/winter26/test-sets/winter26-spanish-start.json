@@ -1,0 +1,184 @@
+{
+  "testId": "winter26-spanish-start",
+  "conceptId": "concept-spanish-estar-feelings-locations",
+  "title": "Spanish · Start",
+  "description": "Welcome a guest",
+  "questions": [
+    {
+      "id": "winter26-spanish-start-1",
+      "type": "multiple_choice",
+      "questionText": "You are in a café. Complete: Yo ___ en el café.",
+      "options": [
+        "soy",
+        "está",
+        "estamos",
+        "estoy"
+      ],
+      "correctAnswer": "estoy",
+      "explanation": "Use the yo form of estar for location.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-spanish-start-2",
+      "type": "multiple_choice",
+      "questionText": "Choose the polite order.",
+      "options": [
+        "Un té, por favor.",
+        "Tengo dos años.",
+        "¿Dónde estás?",
+        "Hasta mañana."
+      ],
+      "correctAnswer": "Un té, por favor.",
+      "explanation": "Por favor makes the request polite.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-spanish-start-3",
+      "type": "multiple_choice",
+      "questionText": "Which means my two sisters?",
+      "options": [
+        "mi dos hermanas",
+        "su dos hermanas",
+        "nosotras hermanas",
+        "mis dos hermanas"
+      ],
+      "correctAnswer": "mis dos hermanas",
+      "explanation": "Mis agrees with the plural noun.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-start-4",
+      "type": "multiple_choice",
+      "questionText": "Ask a friend informally how they feel.",
+      "options": [
+        "¿Cómo está usted?",
+        "¿Cómo estás?",
+        "¿Dónde estás?",
+        "¿Qué hora es?"
+      ],
+      "correctAnswer": "¿Cómo estás?",
+      "explanation": "Estás matches tú and cómo asks how.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-start-5",
+      "type": "multiple_choice",
+      "questionText": "Complete: Nosotros ___ tres mesas.",
+      "options": [
+        "tenemos",
+        "tienen",
+        "tengo",
+        "tienes"
+      ],
+      "correctAnswer": "tenemos",
+      "explanation": "Use tenemos with nosotros.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-start-6",
+      "type": "multiple_choice",
+      "questionText": "Which sentence says I am going to prepare tea?",
+      "options": [
+        "Voy a preparo té.",
+        "Vamos a preparar té.",
+        "Voy a preparar té.",
+        "Preparo café."
+      ],
+      "correctAnswer": "Voy a preparar té.",
+      "explanation": "Voy a takes an infinitive.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-start-7",
+      "type": "multiple_choice",
+      "questionText": "Answer both questions: ¿Dónde está Ana? ¿Cómo se siente? She is at home and tired.",
+      "options": [
+        "Es de casa y es cansado.",
+        "Está en casa y está cansada.",
+        "Estoy en casa y cansada.",
+        "Está en casa y está contenta."
+      ],
+      "correctAnswer": "Está en casa y está cansada.",
+      "explanation": "Use third person and feminine cansada.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-spanish-start-8",
+      "type": "multiple_choice",
+      "questionText": "Two teas are $4 each. Reply in Spanish to ¿Cuánto es en total?",
+      "options": [
+        "Son cuatro dólares.",
+        "Son seis dólares.",
+        "Son ocho dólares.",
+        "Son diez dólares."
+      ],
+      "correctAnswer": "Son ocho dólares.",
+      "explanation": "Dos por cuatro son ocho.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

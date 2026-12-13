@@ -42,7 +42,7 @@ export function ConceptPage() {
     contentRepository.getConcept(conceptId).then(setConcept);
     contentRepository.getTestSetsForConcept(conceptId).then(setTestSets);
     progressService.getConceptProgress(conceptId).then(setProgress);
-    progressService.getConceptAttempts(conceptId).then(setAttempts);
+    progressService.getConceptAttempts(conceptId).then(items => setAttempts(items.filter(a => !a.testSetId?.startsWith("winter26-"))));
   }, [activeProfile?.studentId, conceptId, contentRepository, progressService]);
 
   if (!concept) {
