@@ -1,0 +1,161 @@
+{
+  "testId": "winter26-math-start",
+  "conceptId": "concept-systems-infinitely-many-solutions",
+  "title": "Math · Start",
+  "description": "Prices, graphs and systems",
+  "questions": [
+    {
+      "id": "winter26-math-start-1",
+      "type": "numeric",
+      "questionText": "A stall charges $4 per drink. How much for 3 drinks in dollars?",
+      "correctAnswer": "12",
+      "explanation": "Multiply 4 by 3.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-math-start-2",
+      "type": "multiple_choice",
+      "questionText": "In y = 3x + 7, x counts cups and y is dollars. What does 7 represent?",
+      "options": [
+        "Dollars per cup",
+        "Number of cups",
+        "Fixed cost in dollars",
+        "Maximum cost"
+      ],
+      "correctAnswer": "Fixed cost in dollars",
+      "explanation": "Set x to zero to find the fixed part.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-math-start-3",
+      "image": {"src":"content/winter26/images/math-start.svg","alt":"Drinks and Cost ($): (2, 11), (6, 19)"},
+      "type": "numeric",
+      "questionText": "A price line passes through (2, 11) and (6, 19). How many dollars per extra drink?",
+      "correctAnswer": "2",
+      "explanation": "Divide the $8 increase by 4 drinks.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-start-4",
+      "type": "multiple_choice",
+      "questionText": "Which input-output list is NOT a function?",
+      "options": [
+        "1:4, 1:5, 2:6",
+        "1:4, 2:4, 3:4",
+        "1:4, 2:5, 3:6",
+        "1:6, 2:5, 3:4"
+      ],
+      "correctAnswer": "1:4, 1:5, 2:6",
+      "explanation": "Input 1 cannot have two outputs.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-start-5",
+      "type": "numeric",
+      "questionText": "When do y = 5x and y = 3x + 8 tie? Give x.",
+      "correctAnswer": "4",
+      "explanation": "2x = 8 after removing 3x.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-start-6",
+      "type": "multiple_choice",
+      "questionText": "Which equation shares every point with y = 4x + 5?",
+      "options": [
+        "2y = 8x + 5",
+        "y = 4x + 10",
+        "y = 8x + 5",
+        "2y = 8x + 10"
+      ],
+      "correctAnswer": "2y = 8x + 10",
+      "explanation": "Double both sides, including the constant.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-start-7",
+      "type": "numeric",
+      "questionText": "A line connects (1, 8) and (4, 17). Predict y at x = 7.",
+      "correctAnswer": "26",
+      "explanation": "Equal steps of 3 add 9 each time.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-math-start-8",
+      "type": "multiple_choice",
+      "questionText": "A vendor argues that equal slopes guarantee a tie. Which pair disproves it?",
+      "options": [
+        "y = x and y = 2x",
+        "y = 2x and y = 2x + 1",
+        "y = 2x and 2y = 4x",
+        "y = x and y = 3x + 2"
+      ],
+      "correctAnswer": "y = 2x and y = 2x + 1",
+      "explanation": "Parallel lines with different starting values never meet.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "testId": "winter26-math-understanding-check",
+  "conceptId": "concept-systems-infinitely-many-solutions",
+  "title": "Math · Understanding Check",
+  "description": "New situations: rentals and rates",
+  "questions": [
+    {
+      "id": "winter26-math-understanding-check-1",
+      "type": "numeric",
+      "questionText": "A map costs $5 plus $2 per sticker. Find the price in dollars for 4 stickers.",
+      "correctAnswer": "13",
+      "explanation": "5 + 2 times 4 = 13.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-math-understanding-check-2",
+      "type": "multiple_choice",
+      "questionText": "Which rule has slope 3 and intercept 9?",
+      "options": [
+        "y = 9x + 3",
+        "y = 12x",
+        "y = 3x - 9",
+        "y = 3x + 9"
+      ],
+      "correctAnswer": "y = 3x + 9",
+      "explanation": "The multiplier is the rate and the constant is the intercept.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-math-understanding-check-3",
+      "image": {"src":"content/winter26/images/math-understanding-check.svg","alt":"x and y: (2, 10), (5, 22)"},
+      "type": "numeric",
+      "questionText": "A graph connects (2, 10) and (5, 22). Find its slope.",
+      "correctAnswer": "4",
+      "explanation": "Rise 12 divided by run 3 is 4.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-understanding-check-4",
+      "type": "multiple_choice",
+      "questionText": "Which relation assigns exactly one output per input?",
+      "options": [
+        "2:7, 3:7, 4:7",
+        "2:7, 2:8, 3:9",
+        "3:4, 3:6, 5:8",
+        "5:6, 6:8, 5:9"
+      ],
+      "correctAnswer": "2:7, 3:7, 4:7",
+      "explanation": "Outputs can repeat when inputs differ.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-understanding-check-5",
+      "type": "numeric",
+      "questionText": "A bike costs $12 plus $3 per hour. A second costs $5 per hour. After how many hours do costs match?",
+      "correctAnswer": "6",
+      "explanation": "Each hour closes the $12 gap by $2.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-understanding-check-6",
+      "type": "multiple_choice",
+      "questionText": "Sam doubles y = 6x - 3 to get 2y = 12x - 3. What should change?",
+      "options": [
+        "The slope term should be 6x",
+        "The constant should be 6",
+        "The constant should be -6",
+        "Nothing"
+      ],
+      "correctAnswer": "The constant should be -6",
+      "explanation": "Both terms on the right must double.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-understanding-check-7",
+      "type": "numeric",
+      "questionText": "Two plans cost 4x + 3 and 4x + 11 dollars. How many intersections do their lines have?",
+      "correctAnswer": "0",
+      "explanation": "An $8 gap never closes.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-math-understanding-check-8",
+      "type": "multiple_choice",
+      "questionText": "A student checks one point and claims two lines coincide. What extra evidence is enough?",
+      "options": [
+        "Both slopes are positive",
+        "A second shared point with a different x",
+        "Both cross the y-axis",
+        "One line is steep"
+      ],
+      "correctAnswer": "A second shared point with a different x",
+      "explanation": "Two distinct shared points determine the same line.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

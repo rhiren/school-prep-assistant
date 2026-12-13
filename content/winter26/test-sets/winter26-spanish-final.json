@@ -1,0 +1,272 @@
+{
+  "testId": "winter26-spanish-final",
+  "conceptId": "concept-spanish-estar-feelings-locations",
+  "title": "Spanish · Final",
+  "description": "Run the café in Spanish",
+  "questions": [
+    {
+      "id": "winter26-spanish-final-1",
+      "type": "multiple_choice",
+      "questionText": "Complete: Yo ___ de California.",
+      "options": [
+        "soy",
+        "estoy",
+        "están",
+        "eres"
+      ],
+      "correctAnswer": "soy",
+      "explanation": "Origin takes ser with yo.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-spanish-final-2",
+      "type": "multiple_choice",
+      "questionText": "Say good afternoon.",
+      "options": [
+        "Buenas tardes.",
+        "Buenos días.",
+        "Buenas noches.",
+        "Hasta mañana."
+      ],
+      "correctAnswer": "Buenas tardes.",
+      "explanation": "Tardes refers to afternoons.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-spanish-final-3",
+      "type": "multiple_choice",
+      "questionText": "Tell a customer that the spoons are on the table.",
+      "options": [
+        "Las cucharas estoy en la mesa.",
+        "Las cucharas están en la mesa.",
+        "La cucharas está aquí.",
+        "Las cucharas estamos aquí."
+      ],
+      "correctAnswer": "Las cucharas están en la mesa.",
+      "explanation": "Las cucharas is a plural subject.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-final-4",
+      "type": "multiple_choice",
+      "questionText": "Say our female cousins in Spanish.",
+      "options": [
+        "nuestros primas",
+        "nuestra primas",
+        "sus primas",
+        "nuestras primas"
+      ],
+      "correctAnswer": "nuestras primas",
+      "explanation": "Nuestras agrees with feminine plural primas.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-final-5",
+      "type": "multiple_choice",
+      "questionText": "Choose the question asking how much one drink costs.",
+      "options": [
+        "¿Dónde está la bebida?",
+        "¿Cuánto cuesta la bebida?",
+        "¿Quién tiene la bebida?",
+        "¿Cuándo llega la bebida?"
+      ],
+      "correctAnswer": "¿Cuánto cuesta la bebida?",
+      "explanation": "Cuánto asks about amount.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-final-6",
+      "type": "multiple_choice",
+      "questionText": "Complete: A mí me ___ las frutas.",
+      "options": [
+        "gustan",
+        "gusta",
+        "gusto",
+        "gustas"
+      ],
+      "correctAnswer": "gustan",
+      "explanation": "The plural noun frutas controls the verb.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-final-7",
+      "type": "multiple_choice",
+      "questionText": "A customer asks for a sandwich politely. Which line fits?",
+      "options": [
+        "No tengo un sándwich.",
+        "¿Dónde vive usted?",
+        "Quisiera un sándwich, por favor.",
+        "Vendo un sándwich."
+      ],
+      "correctAnswer": "Quisiera un sándwich, por favor.",
+      "explanation": "Quisiera softens the request.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-spanish-final-8",
+      "type": "multiple_choice",
+      "questionText": "Say that we have to clean the tables.",
+      "options": [
+        "Tenemos limpiar las mesas.",
+        "Tienen que limpiar las mesas.",
+        "Tenemos que limpiar las mesas.",
+        "Tenemos que limpiamos las mesas."
+      ],
+      "correctAnswer": "Tenemos que limpiar las mesas.",
+      "explanation": "Use tener que and the infinitive.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-spanish-final-9",
+      "type": "multiple_choice",
+      "questionText": "Refer to two girls who feel happy now and are in the store.",
+      "options": [
+        "Está contenta en la tienda.",
+        "Están contentos en la tienda.",
+        "Estamos contentas en la tienda.",
+        "Están contentas en la tienda."
+      ],
+      "correctAnswer": "Están contentas en la tienda.",
+      "explanation": "Both the verb and adjective agree with the girls.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-spanish-final-10",
+      "type": "multiple_choice",
+      "questionText": "A friend says Voy a compro pan. Correct the plan without changing the speaker.",
+      "options": [
+        "Vamos a comprar pan.",
+        "Voy a comprar pan.",
+        "Voy a compras pan.",
+        "Van a comprar pan."
+      ],
+      "correctAnswer": "Voy a comprar pan.",
+      "explanation": "Keep voy and use comprar after a.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-spanish-final-11",
+      "type": "multiple_choice",
+      "questionText": "A guest gives $20 for three $4 drinks and a $3 snack. Give the change.",
+      "options": [
+        "Quince dólares.",
+        "Siete dólares.",
+        "Ocho dólares.",
+        "Cinco dólares."
+      ],
+      "correctAnswer": "Cinco dólares.",
+      "explanation": "The order totals fifteen, leaving five.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-spanish-final-12",
+      "type": "multiple_choice",
+      "questionText": "Reply for yourself and your brother: Where are you and what will you do? You are at home and will cook.",
+      "options": [
+        "Estoy en casa y voy a cocinar.",
+        "Estamos en casa y van a cocinar.",
+        "Estamos en casa y vamos a cocinar.",
+        "Somos de casa y cocinamos ayer."
+      ],
+      "correctAnswer": "Estamos en casa y vamos a cocinar.",
+      "explanation": "Both clauses need a first-person plural subject and the plan needs an infinitive.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

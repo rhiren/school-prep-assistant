@@ -1134,5 +1134,53 @@
   "spanish7-time-and-dates-review": {
     "addedOn": "2026-09-07",
     "updatedOn": "2026-12-06"
+  },
+  "winter26-math-final": {
+    "addedOn": "2026-12-13",
+    "updatedOn": "2026-12-13"
+  },
+  "winter26-math-start": {
+    "addedOn": "2026-12-13",
+    "updatedOn": "2026-12-13"
+  },
+  "winter26-math-understanding-check": {
+    "addedOn": "2026-12-13",
+    "updatedOn": "2026-12-13"
+  },
+  "winter26-math-workshop": {
+    "addedOn": "2026-12-13",
+    "updatedOn": "2026-12-13"
+  },
+  "winter26-science-final": {
+    "addedOn": "2026-12-13",
+    "updatedOn": "2026-12-13"
+  },
+  "winter26-science-start": {
+    "addedOn": "2026-12-13",
+    "updatedOn": "2026-12-13"
+  },
+  "winter26-science-understanding-check": {
+    "addedOn": "2026-12-13",
+    "updatedOn": "2026-12-13"
+  },
+  "winter26-science-workshop": {
+    "addedOn": "2026-12-13",
+    "updatedOn": "2026-12-13"
+  },
+  "winter26-spanish-final": {
+    "addedOn": "2026-12-13",
+    "updatedOn": "2026-12-13"
+  },
+  "winter26-spanish-start": {
+    "addedOn": "2026-12-13",
+    "updatedOn": "2026-12-13"
+  },
+  "winter26-spanish-understanding-check": {
+    "addedOn": "2026-12-13",
+    "updatedOn": "2026-12-13"
+  },
+  "winter26-spanish-workshop": {
+    "addedOn": "2026-12-13",
+    "updatedOn": "2026-12-13"
   }
 }

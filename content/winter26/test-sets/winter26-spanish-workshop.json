@@ -1,0 +1,184 @@
+{
+  "testId": "winter26-spanish-workshop",
+  "conceptId": "concept-spanish-estar-feelings-locations",
+  "title": "Spanish · Workshop",
+  "description": "Take a guest’s order. Say the total aloud.",
+  "questions": [
+    {
+      "id": "winter26-spanish-workshop-1",
+      "type": "multiple_choice",
+      "questionText": "Greet a guest in the morning.",
+      "options": [
+        "Buenos días.",
+        "Buenas noches.",
+        "Hasta luego.",
+        "De nada."
+      ],
+      "correctAnswer": "Buenos días.",
+      "explanation": "Buenos días is a morning greeting.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-spanish-workshop-2",
+      "type": "multiple_choice",
+      "questionText": "Say you have mint: Yo ___ menta.",
+      "options": [
+        "tengo",
+        "tiene",
+        "tenemos",
+        "tienen"
+      ],
+      "correctAnswer": "tengo",
+      "explanation": "Tengo is first person singular.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-spanish-workshop-3",
+      "type": "multiple_choice",
+      "questionText": "A guest asks where the cups are. Choose the location.",
+      "options": [
+        "Son de vidrio.",
+        "Son tres.",
+        "Están en la mesa.",
+        "Me gustan las tazas."
+      ],
+      "correctAnswer": "Están en la mesa.",
+      "explanation": "Están locates plural cups.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-workshop-4",
+      "type": "multiple_choice",
+      "questionText": "Your sister owns one café. Say her café using a possessive adjective.",
+      "options": [
+        "sus café",
+        "su café",
+        "mis café",
+        "tu cafés"
+      ],
+      "correctAnswer": "su café",
+      "explanation": "Su agrees with one café.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-workshop-5",
+      "type": "multiple_choice",
+      "questionText": "Invite a guest to say what they want using usted.",
+      "options": [
+        "¿Dónde vive usted?",
+        "¿Cuántos años tiene usted?",
+        "¿Cómo se llama usted?",
+        "¿Qué desea usted?"
+      ],
+      "correctAnswer": "¿Qué desea usted?",
+      "explanation": "Desear means to want.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-workshop-6",
+      "type": "multiple_choice",
+      "questionText": "Complete the plan: Nosotros ___ a servir té.",
+      "options": [
+        "voy",
+        "van",
+        "vamos",
+        "vas"
+      ],
+      "correctAnswer": "vamos",
+      "explanation": "Vamos a plus the infinitive describes our plan.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-workshop-7",
+      "type": "multiple_choice",
+      "questionText": "Two customers, Ana and Luz, feel nervous now. Tell a friend about them.",
+      "options": [
+        "Estamos nerviosas.",
+        "Están nerviosos.",
+        "Está nerviosa.",
+        "Están nerviosas."
+      ],
+      "correctAnswer": "Están nerviosas.",
+      "explanation": "Use third-person plural and feminine agreement.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-spanish-workshop-8",
+      "type": "multiple_choice",
+      "questionText": "A guest changes from one $3 tea to two and adds a $2 snack. Tell them the total.",
+      "options": [
+        "Son cinco dólares.",
+        "Son ocho dólares.",
+        "Son seis dólares.",
+        "Son diez dólares."
+      ],
+      "correctAnswer": "Son ocho dólares.",
+      "explanation": "Dos tés cuestan seis. Add two for the snack.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

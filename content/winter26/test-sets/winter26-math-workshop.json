@@ -1,0 +1,160 @@
+{
+  "testId": "winter26-math-workshop",
+  "conceptId": "concept-systems-infinitely-many-solutions",
+  "title": "Math · Workshop",
+  "description": "Compare two drink plans. Sketch the lines and explain the tie.",
+  "questions": [
+    {
+      "id": "winter26-math-workshop-1",
+      "type": "numeric",
+      "questionText": "A mint stand charges $3 per cup. Write the dollar cost of 5 cups.",
+      "correctAnswer": "15",
+      "explanation": "Multiply 5 by 3.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-math-workshop-2",
+      "type": "multiple_choice",
+      "questionText": "Plan B costs $6 once plus $2 per drink. Pick its rule for x drinks.",
+      "options": [
+        "y = 2x + 6",
+        "y = 6x + 2",
+        "y = 8x",
+        "y = 2x - 6"
+      ],
+      "correctAnswer": "y = 2x + 6",
+      "explanation": "Only the per-drink price multiplies x.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-math-workshop-3",
+      "type": "numeric",
+      "questionText": "At x = 4, how many dollars does y = 2x + 6 cost?",
+      "correctAnswer": "14",
+      "explanation": "Twice 4 plus 6 gives 14.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-workshop-4",
+      "type": "multiple_choice",
+      "questionText": "A graph shows drinks on x and dollars on y. What does (6, 18) on both price lines mean?",
+      "options": [
+        "Eighteen drinks cost $6",
+        "Both charge $18 per cup",
+        "Both fees are $6",
+        "Six drinks cost $18 with either plan"
+      ],
+      "correctAnswer": "Six drinks cost $18 with either plan",
+      "explanation": "Read drinks first, total second.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-workshop-5",
+      "type": "numeric",
+      "questionText": "At 8 drinks, how many dollars do you save with B = 2x + 6 instead of A = 3x?",
+      "correctAnswer": "2",
+      "explanation": "A costs 24 and B costs 22.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-workshop-6",
+      "type": "multiple_choice",
+      "questionText": "Which graph describes y = 2x + 6 and 2y = 4x + 12?",
+      "options": [
+        "Two parallel distinct lines",
+        "One line drawn twice",
+        "Two lines crossing once",
+        "Two vertical lines"
+      ],
+      "correctAnswer": "One line drawn twice",
+      "explanation": "Dividing the second equation by 2 recovers the first.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-math-workshop-7",
+      "type": "multiple_choice",
+      "questionText": "A guest claims two fees give two outputs in B = 2x + 6. What settles it?",
+      "options": [
+        "The graph has two intercepts",
+        "Every output is positive",
+        "Each input has one combined total",
+        "The fee is even"
+      ],
+      "correctAnswer": "Each input has one combined total",
+      "explanation": "The two charges add up to one price per order.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-math-workshop-8",
+      "type": "numeric",
+      "questionText": "The fee in B = 2x + 6 rises by $3. At what drink count does the new B tie A = 3x?",
+      "correctAnswer": "9",
+      "explanation": "The new rule is 2x + 9. Set it equal to 3x.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

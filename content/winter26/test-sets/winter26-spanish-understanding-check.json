@@ -1,0 +1,184 @@
+{
+  "testId": "winter26-spanish-understanding-check",
+  "conceptId": "concept-spanish-estar-feelings-locations",
+  "title": "Spanish · Understanding Check",
+  "description": "A conversation in the plaza",
+  "questions": [
+    {
+      "id": "winter26-spanish-understanding-check-1",
+      "type": "multiple_choice",
+      "questionText": "Choose the correct form: Tú ___ en la plaza.",
+      "options": [
+        "estás",
+        "estoy",
+        "están",
+        "estamos"
+      ],
+      "correctAnswer": "estás",
+      "explanation": "Use estás with tú.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-spanish-understanding-check-2",
+      "type": "multiple_choice",
+      "questionText": "Say we have water.",
+      "options": [
+        "Tengo agua.",
+        "Tienen agua.",
+        "Tienes agua.",
+        "Tenemos agua."
+      ],
+      "correctAnswer": "Tenemos agua.",
+      "explanation": "Tenemos includes the speaker and others.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-spanish-understanding-check-3",
+      "type": "multiple_choice",
+      "questionText": "A friend asks ¿Cómo está tu hermano hoy? Say he is tired.",
+      "options": [
+        "Estoy cansado.",
+        "Está cansado.",
+        "Está cansada.",
+        "Estamos cansados."
+      ],
+      "correctAnswer": "Está cansado.",
+      "explanation": "The subject is one male person.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-understanding-check-4",
+      "type": "multiple_choice",
+      "questionText": "Choose the sentence meaning my parents are in Madrid.",
+      "options": [
+        "Mi padres están en Madrid.",
+        "Mis padres estoy en Madrid.",
+        "Mis padres están en Madrid.",
+        "Sus padres están en Madrid."
+      ],
+      "correctAnswer": "Mis padres están en Madrid.",
+      "explanation": "Mis marks plural possession and están locates the parents.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-understanding-check-5",
+      "type": "multiple_choice",
+      "questionText": "Politely request two waters.",
+      "options": [
+        "Quisiera dos aguas, por favor.",
+        "Tengo dos aguas.",
+        "¿Dónde están las aguas?",
+        "No quiero agua."
+      ],
+      "correctAnswer": "Quisiera dos aguas, por favor.",
+      "explanation": "Quisiera is a polite request.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-understanding-check-6",
+      "type": "multiple_choice",
+      "questionText": "Complete their plan: Ellas van a ___ fruta.",
+      "options": [
+        "compran",
+        "compro",
+        "comprar",
+        "compramos"
+      ],
+      "correctAnswer": "comprar",
+      "explanation": "Use the infinitive after van a.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-spanish-understanding-check-7",
+      "type": "multiple_choice",
+      "questionText": "You and Leo are going to study. Speak for both of you.",
+      "options": [
+        "Van a estudiar.",
+        "Voy a estudiar.",
+        "Vamos a estudiamos.",
+        "Vamos a estudiar."
+      ],
+      "correctAnswer": "Vamos a estudiar.",
+      "explanation": "The speaker belongs to the group.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-spanish-understanding-check-8",
+      "type": "multiple_choice",
+      "questionText": "A customer pays $10 for a $3 juice and a $5 sandwich. State the change.",
+      "options": [
+        "Ocho dólares.",
+        "Dos dólares.",
+        "Tres dólares.",
+        "Cinco dólares."
+      ],
+      "correctAnswer": "Dos dólares.",
+      "explanation": "The bill is eight, so return two.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

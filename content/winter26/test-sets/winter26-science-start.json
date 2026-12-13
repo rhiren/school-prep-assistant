@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-science-start",
+  "conceptId": "concept-water-transport-transpiration",
+  "title": "Science · Start",
+  "description": "Air, water and living systems",
+  "questions": [
+    {
+      "id": "winter26-science-start-1",
+      "type": "multiple_choice",
+      "questionText": "What tiny air sacs exchange oxygen with the blood?",
+      "options": [
+        "Tendons",
+        "Roots",
+        "Valves",
+        "Alveoli"
+      ],
+      "correctAnswer": "Alveoli",
+      "explanation": "Alveoli have thin walls beside capillaries.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-science-start-2",
+      "type": "multiple_choice",
+      "questionText": "What carries water up a mint stem?",
+      "options": [
+        "Xylem",
+        "Stomata",
+        "Petals",
+        "Pollen"
+      ],
+      "correctAnswer": "Xylem",
+      "explanation": "Xylem links roots to leaves.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-science-start-3",
+      "type": "multiple_choice",
+      "questionText": "After a sprint, where does much of the extra carbon dioxide come from?",
+      "options": [
+        "Air entering the nose",
+        "The pumping of valves alone",
+        "Respiring muscle cells",
+        "Sweat evaporating"
+      ],
+      "correctAnswer": "Respiring muscle cells",
+      "explanation": "Cellular respiration releases carbon dioxide.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-start-4",
+      "type": "numeric",
+      "questionText": "A covered pot and plant go from 309 g to 303 g. How many grams were lost?",
+      "correctAnswer": "6",
+      "explanation": "Subtract the final mass from the initial mass.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-start-5",
+      "type": "multiple_choice",
+      "questionText": "Which comparison isolates the effect of light duration?",
+      "options": [
+        "Different soil and light",
+        "Different species and water",
+        "Different pots and temperature",
+        "Same plants and care, different hours of light"
+      ],
+      "correctAnswer": "Same plants and care, different hours of light",
+      "explanation": "Only the proposed cause should change.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-start-6",
+      "type": "multiple_choice",
+      "questionText": "A leaf loses less water when its pores close. Which process slows?",
+      "options": [
+        "Root growth alone",
+        "Transpiration",
+        "Blood circulation",
+        "Seed dispersal"
+      ],
+      "correctAnswer": "Transpiration",
+      "explanation": "Less vapor escapes through stomata.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-science-start-7",
+      "type": "multiple_choice",
+      "questionText": "Plants averaged 3, 6 and 6 cm of growth under 4, 6 and 8 hours of light. What is supported?",
+      "options": [
+        "Eight hours always kills plants",
+        "Growth doubles every two hours",
+        "No extra mean growth from 6 to 8 hours",
+        "Brightness caused the change"
+      ],
+      "correctAnswer": "No extra mean growth from 6 to 8 hours",
+      "explanation": "The last two group means match. Duration and brightness differ.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-science-start-8",
+      "type": "multiple_choice",
+      "questionText": "A runner breathes normally but very little blood reaches one muscle. Why can it tire?",
+      "options": [
+        "Air normally enters muscles directly",
+        "Oxygen delivery to cells is limited",
+        "The lungs make glucose",
+        "Blood only removes heat"
+      ],
+      "correctAnswer": "Oxygen delivery to cells is limited",
+      "explanation": "Gas exchange and transport must both work.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}
