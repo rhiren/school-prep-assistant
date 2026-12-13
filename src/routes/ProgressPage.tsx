@@ -73,7 +73,7 @@ export function ProgressPage() {
     const url = window.URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.download = `math-progress-${snapshot.exportedAt.slice(0, 10)}.json`;
+    link.download = `school-progress-${snapshot.exportedAt.slice(0, 10)}.json`;
     link.click();
     window.URL.revokeObjectURL(url);
     if (typeof window !== "undefined") {
@@ -213,7 +213,11 @@ export function ProgressPage() {
                   >
                     <div>
                       <div className="flex flex-wrap items-center gap-3">
-                        <h4 className="text-lg font-semibold text-ink">{concept.title}</h4>
+                        <h4 className="text-lg font-semibold text-ink">
+                          <Link className="underline decoration-stone-300 underline-offset-4 hover:text-accent" to={`/concept/${concept.id}`}>
+                            {concept.title}
+                          </Link>
+                        </h4>
                         <MasteryBadge status={record?.masteryStatus ?? concept.masteryStatus} />
                       </div>
                       <p className="mt-2 text-sm leading-6 text-stone-600">

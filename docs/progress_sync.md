@@ -17,6 +17,29 @@ off from two seconds to one minute. Pending receipts survive browser restarts.
 Browsers cannot sync while closed. Sync now is also available for the selected
 profile inside hidden admin.
 
+## Subject Coverage
+
+Math, Science, and Spanish use the same student-scoped answer, attempt, progress,
+and sync pipeline. No separate subject sync switch is needed. Completed tests
+carry scores, submitted responses, and any recorded answer-change history;
+unfinished tests carry saved answers and the current question. Older work without
+answer history remains unavailable for first-answer analysis, not inferred.
+
+On the parent's device, select the same student profile and use Sync now before
+reviewing Progress or the hidden admin daily/weekly reports. Those reports group
+activity by subject within their date windows; an absent daily section can mean
+no activity today, not lost historical work. Progress shows attempt counts,
+latest/best scores, and last-attempt dates across courses. Select a concept name
+to open its attempt history and a completed attempt to inspect its results.
+Open hidden admin with five clicks on the School Prep Assistant title, choose
+the learner in the report selector, and review the daily or weekly subject groups.
+
+The cross-subject tracking regression uses real Math, Science, and Spanish banks
+with isolated local stores and a simulated cloud. It checks offline retention,
+second-device recovery, answer history, unfinished work, subject reporting, and
+student isolation. It does not claim that a particular learner device has synced;
+verify Cloud copy confirmed and Latest learning activity in cloud on that device.
+
 ## Preservation Guarantees
 
 - Merge sessions and attempts by their stable student-scoped IDs, not by replacing
