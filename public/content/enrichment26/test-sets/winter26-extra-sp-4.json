@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-sp-4",
+  "conceptId": "concept-spanish-present-tense-regular-verbs",
+  "title": "Spanish Recall · 4",
+  "description": "School day",
+  "questions": [
+    {
+      "id": "winter26-extra-sp-4-1",
+      "type": "short_text",
+      "questionText": "Yo ___ español. Use estudiar in the present.",
+      "correctAnswer": "estudio",
+      "explanation": "Replace ar with o.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-4-2",
+      "type": "short_text",
+      "questionText": "Tú ___ pan. Use comer in the present.",
+      "correctAnswer": "comes",
+      "explanation": "Tú takes es with an er verb.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-4-3",
+      "type": "short_text",
+      "questionText": "Luis ___ en Madrid. Use vivir.",
+      "correctAnswer": "vive",
+      "explanation": "The él form ends in e.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-4-4",
+      "type": "short_text",
+      "questionText": "Nosotros ___ la puerta. Use abrir.",
+      "correctAnswer": "abrimos",
+      "explanation": "An ir verb takes imos with nosotros.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-4-5",
+      "type": "short_text",
+      "questionText": "Ellas ___ música. Use escuchar.",
+      "correctAnswer": "escuchan",
+      "explanation": "Third-person plural takes an.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-4-6",
+      "type": "short_text",
+      "questionText": "Mi padre y yo ___ juntos. Use aprender.",
+      "correctAnswer": "aprendemos",
+      "explanation": "The nosotros ending is emos.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-4-7",
+      "type": "short_text",
+      "questionText": "La profesora ___ una carta. Use escribir.",
+      "correctAnswer": "escribe",
+      "explanation": "One teacher takes the singular form.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-4-8",
+      "type": "short_text",
+      "questionText": "Change to ustedes: Tú hablas inglés becomes Ustedes ___ inglés.",
+      "correctAnswer": "hablan",
+      "explanation": "Ustedes takes the same form as ellos.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-4-9",
+      "type": "short_text",
+      "questionText": "Reply as yourself: ¿Lees mucho? Sí, yo ___ mucho. Use leer.",
+      "correctAnswer": "leo",
+      "explanation": "Drop er and add o.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-4-10",
+      "type": "short_text",
+      "questionText": "Ana compra fruta y sus amigos ___ agua. Repeat comprar for the new subject.",
+      "correctAnswer": "compran",
+      "explanation": "The second subject is plural.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

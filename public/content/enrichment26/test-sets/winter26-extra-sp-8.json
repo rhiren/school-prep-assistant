@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-sp-8",
+  "conceptId": "concept-spanish-conjugation-checkpoint",
+  "title": "Spanish Recall · 8",
+  "description": "Read between the lines",
+  "questions": [
+    {
+      "id": "winter26-extra-sp-8-1",
+      "type": "short_text",
+      "questionText": "“Soy Eva.” What is the speaker’s name?",
+      "correctAnswer": "Eva",
+      "explanation": "Soy introduces the name.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-8-2",
+      "type": "short_text",
+      "questionText": "“Vivo en Quito.” Which city is home?",
+      "correctAnswer": "Quito",
+      "explanation": "Vivo en tells where someone lives.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-8-3",
+      "type": "short_text",
+      "questionText": "“Somos tres.” How many people? Write the Spanish number word.",
+      "correctAnswer": "tres",
+      "explanation": "Tres means three.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-8-4",
+      "type": "short_text",
+      "questionText": "“La tienda abre a las ocho.” Complete: Abre a las ___.",
+      "correctAnswer": "ocho",
+      "explanation": "Ocho means eight.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-8-5",
+      "type": "short_text",
+      "questionText": "“Hoy es lunes.” Tomorrow is ___. Write the day in Spanish.",
+      "correctAnswer": "martes",
+      "explanation": "Tuesday follows Monday.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-8-6",
+      "type": "short_text",
+      "questionText": "“Hay seis vasos. Uso dos.” How many are unused? Write the Spanish number word.",
+      "correctAnswer": "cuatro",
+      "explanation": "Seis minus dos is cuatro.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-8-7",
+      "type": "short_text",
+      "questionText": "“Yo estoy cansada.” Report about Elena: Elena está ___.",
+      "correctAnswer": "cansada",
+      "explanation": "The adjective stays feminine singular.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-8-8",
+      "type": "short_text",
+      "questionText": "“Voy a leer.” Report about Pablo: Pablo ___ a leer.",
+      "correctAnswer": "va",
+      "explanation": "Change first person to third person.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-8-9",
+      "type": "short_text",
+      "questionText": "“Tenemos dos gatos.” Report about Leo and Eva: Ellos ___ dos gatos.",
+      "correctAnswer": "tienen",
+      "explanation": "Third-person plural changes the stem.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-8-10",
+      "type": "short_text",
+      "questionText": "“Mi hermana y yo vamos a escribir.” Speak only for yourself: Yo ___ a escribir.",
+      "correctAnswer": "voy",
+      "explanation": "The plan stays the same, but the speaker is singular.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

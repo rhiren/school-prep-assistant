@@ -173,6 +173,11 @@ export function compareQuestionAnswer(
   question: Pick<Question, "answerType" | "correctAnswer" | "questionType">,
   submittedValue: string,
 ): AnswerComparison {
+  if (question.questionType === "short_text") {
+    const word = (s: string) => s.normalize("NFC").toLocaleLowerCase("es")
+      .replace(/^[\s¿¡!?.,"“”]+|[\s¿¡!?.,"“”]+$/g, "").replace(/\s+/g, " ");
+    return buildExactMatchComparison(word(submittedValue), word(question.correctAnswer));
+  }
   const exactMatchComparison = buildExactMatchComparison(submittedValue, question.correctAnswer);
 
   if (exactMatchComparison.isCorrect) {

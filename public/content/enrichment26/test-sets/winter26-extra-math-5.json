@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-math-5",
+  "conceptId": "concept-equations-rational-coefficients",
+  "title": "Mental Math · 5",
+  "description": "Decimal shortcuts",
+  "questions": [
+    {
+      "id": "winter26-extra-math-5-1",
+      "type": "numeric",
+      "questionText": "0.7 + 0.45",
+      "correctAnswer": "1.15",
+      "explanation": "Add 70 and 45 hundredths.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-5-2",
+      "type": "numeric",
+      "questionText": "3.2 - 0.85",
+      "correctAnswer": "2.35",
+      "explanation": "Subtract 85 hundredths from 320.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-5-3",
+      "type": "numeric",
+      "questionText": "0.6 × 40",
+      "correctAnswer": "24",
+      "explanation": "Take six tenths of 40.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-5-4",
+      "type": "numeric",
+      "questionText": "4.8 ÷ 0.6",
+      "correctAnswer": "8",
+      "explanation": "Scale both numbers by ten.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-5-5",
+      "type": "numeric",
+      "questionText": "12.5 × 8",
+      "correctAnswer": "100",
+      "explanation": "Eight halves add four to 96.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-5-6",
+      "type": "numeric",
+      "questionText": "Six tickets cost $2.25 each. Total dollars?",
+      "correctAnswer": "13.5",
+      "explanation": "Six quarters add $1.50 to $12.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-5-7",
+      "type": "numeric",
+      "questionText": "How many 0.25 liter cups fill 3.5 liters?",
+      "correctAnswer": "14",
+      "explanation": "There are four cups per liter.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-5-8",
+      "type": "numeric",
+      "questionText": "A ribbon of 5 m loses 3 pieces of 0.8 m each. Meters left?",
+      "correctAnswer": "2.6",
+      "explanation": "Remove 2.4 meters.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-5-9",
+      "type": "numeric",
+      "questionText": "A 1.5 kg bag costs $6.75. Price per kg in dollars?",
+      "correctAnswer": "4.5",
+      "explanation": "Double both quantities and divide 13.50 by three.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-5-10",
+      "type": "numeric",
+      "questionText": "Pay $20 for 4 drinks at $2.35 and 3 snacks at $1.20. Change in dollars?",
+      "correctAnswer": "7",
+      "explanation": "The items total 9.40 plus 3.60.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

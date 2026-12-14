@@ -1,0 +1,204 @@
+{
+  "testId": "winter26-extra-sci-1",
+  "conceptId": "concept-diffusion-exchange-surfaces",
+  "title": "Science Detective · 1",
+  "description": "The disappearing dye",
+  "questions": [
+    {
+      "id": "winter26-extra-sci-1-1",
+      "type": "multiple_choice",
+      "questionText": "A dye drop spreads through still water. Which process explains the spreading?",
+      "options": [
+        "Digestion",
+        "Diffusion",
+        "Circulation",
+        "Transpiration"
+      ],
+      "correctAnswer": "Diffusion",
+      "explanation": "Random movement spreads particles out.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sci"
+      ],
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "recall"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-1-2",
+      "type": "multiple_choice",
+      "questionText": "A membrane passes dye. Side A has 12 dye particles per mL and B has 4. Initial net direction?",
+      "options": [
+        "B to A",
+        "Neither direction",
+        "Only toward the warmer side",
+        "A to B"
+      ],
+      "correctAnswer": "A to B",
+      "explanation": "The net movement is down the concentration gradient.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sci"
+      ],
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-1-3",
+      "type": "multiple_choice",
+      "questionText": "Dye reaches equal concentrations on both sides of a permeable membrane. What continues?",
+      "options": [
+        "Particles move both ways at equal average rates",
+        "All dye stops moving",
+        "Dye flows only left",
+        "The membrane vanishes"
+      ],
+      "correctAnswer": "Particles move both ways at equal average rates",
+      "explanation": "Equal concentrations remove net movement, not particle motion.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-1-4",
+      "type": "numeric",
+      "questionText": "Dye penetrates 2 mm into a cube from every face. For a 10 mm cube, how wide is the undyed core in mm?",
+      "correctAnswer": "6",
+      "explanation": "Subtract two layers of 2 mm.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "data-pattern"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-1-5",
+      "type": "numeric",
+      "questionText": "A 2 cm gel cube has 24 square cm of area and 8 cubic cm of volume. Divide area by volume.",
+      "correctAnswer": "3",
+      "explanation": "24 divided by 8 gives 3 per cm.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "cause-effect"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-1-6",
+      "type": "multiple_choice",
+      "questionText": "In equal time, dye reaches the center of a small cube but not a larger cube of the same gel. Why?",
+      "options": [
+        "Larger cubes have no surface",
+        "Only small cubes have moving particles",
+        "The center is closer to the surface",
+        "Dye cannot enter large cubes"
+      ],
+      "correctAnswer": "The center is closer to the surface",
+      "explanation": "Shorter diffusion distances allow faster penetration to the center.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-1-7",
+      "type": "multiple_choice",
+      "questionText": "A student uses warm dye on small cubes and cold dye on large cubes. Which redesign isolates size?",
+      "options": [
+        "Use the same temperature and dye concentration for all sizes",
+        "Use more dye only for smaller cubes",
+        "Compare different gels at different temperatures",
+        "Repeat without measuring sizes"
+      ],
+      "correctAnswer": "Use the same temperature and dye concentration for all sizes",
+      "explanation": "Temperature and material can change the diffusion rate too.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-1-8",
+      "type": "multiple_choice",
+      "questionText": "A disease thickens the barrier between air and blood. Based on the gel model, what is most likely at the same oxygen gradient?",
+      "options": [
+        "Faster transfer because the barrier stores air",
+        "Slower oxygen transfer because the crossing distance increases",
+        "No effect because only area matters",
+        "Transfer reverses because thickness sets direction"
+      ],
+      "correctAnswer": "Slower oxygen transfer because the crossing distance increases",
+      "explanation": "A thicker barrier increases the diffusion path without reversing the gradient.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "scenario-transfer"
+      ]
+    }
+  ]
+}

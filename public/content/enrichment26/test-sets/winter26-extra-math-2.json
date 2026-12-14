@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-math-2",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Mental Math · 2",
+  "description": "Double and halve",
+  "questions": [
+    {
+      "id": "winter26-extra-math-2-1",
+      "type": "numeric",
+      "questionText": "25 × 4",
+      "correctAnswer": "100",
+      "explanation": "Four quarters make a whole hundred.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-2-2",
+      "type": "numeric",
+      "questionText": "84 ÷ 7",
+      "correctAnswer": "12",
+      "explanation": "Seven twelves make 84.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-2-3",
+      "type": "numeric",
+      "questionText": "16 × 15",
+      "correctAnswer": "240",
+      "explanation": "Halve 16 and double 15.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-2-4",
+      "type": "numeric",
+      "questionText": "36 × 5",
+      "correctAnswer": "180",
+      "explanation": "Multiply by ten and halve.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-2-5",
+      "type": "numeric",
+      "questionText": "480 ÷ 16",
+      "correctAnswer": "30",
+      "explanation": "48 divided by 16 is three.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-2-6",
+      "type": "numeric",
+      "questionText": "19 × 12",
+      "correctAnswer": "228",
+      "explanation": "Remove one dozen from 240.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-2-7",
+      "type": "numeric",
+      "questionText": "A bakery packs 144 rolls equally into 8 bags. How many rolls in 3 bags?",
+      "correctAnswer": "54",
+      "explanation": "Each bag holds 18.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-2-8",
+      "type": "numeric",
+      "questionText": "125 × 24",
+      "correctAnswer": "3000",
+      "explanation": "Use 125 times 8, then triple.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-2-9",
+      "type": "numeric",
+      "questionText": "A 96-page booklet uses 4 pages per sheet. How many sheets for 15 booklets?",
+      "correctAnswer": "360",
+      "explanation": "Multiply 24 by 15.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-2-10",
+      "type": "numeric",
+      "questionText": "A shop sells 18 packs of 14 cards and gives away 3 extra cards per pack. How many cards leave the shop?",
+      "correctAnswer": "306",
+      "explanation": "Multiply 18 by 17, including the extras.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

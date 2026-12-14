@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-sp-2",
+  "conceptId": "concept-spanish-estar-feelings-locations",
+  "title": "Spanish Recall · 2",
+  "description": "Who and where",
+  "questions": [
+    {
+      "id": "winter26-extra-sp-2-1",
+      "type": "short_text",
+      "questionText": "Yo ___ en clase. Use estar.",
+      "correctAnswer": "estoy",
+      "explanation": "Use the irregular yo form.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-2-2",
+      "type": "short_text",
+      "questionText": "Ella ___ de Perú. Use ser.",
+      "correctAnswer": "es",
+      "explanation": "Origin calls for ser.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-2-3",
+      "type": "short_text",
+      "questionText": "Tú ___ muy amable. Use ser.",
+      "correctAnswer": "eres",
+      "explanation": "Tú takes eres.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-2-4",
+      "type": "short_text",
+      "questionText": "Mis libros ___ aquí. Use estar.",
+      "correctAnswer": "están",
+      "explanation": "The subject is plural.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-2-5",
+      "type": "short_text",
+      "questionText": "Mi amiga y yo ___ en casa. Use estar.",
+      "correctAnswer": "estamos",
+      "explanation": "The speaker is in the group.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-2-6",
+      "type": "short_text",
+      "questionText": "Say I am a student: Yo ___ estudiante.",
+      "correctAnswer": "soy",
+      "explanation": "Identity uses ser.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-2-7",
+      "type": "short_text",
+      "questionText": "¿Dónde ___ tu mochila? Use estar.",
+      "correctAnswer": "está",
+      "explanation": "Mochila is singular.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-2-8",
+      "type": "short_text",
+      "questionText": "Los dos chicos ___ de Chile. Choose ser or estar for origin.",
+      "correctAnswer": "son",
+      "explanation": "Use plural ser.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-2-9",
+      "type": "short_text",
+      "questionText": "Tell one friend: ¿Cómo ___ hoy? Use estar with tú.",
+      "correctAnswer": "estás",
+      "explanation": "The tú form ends in ás.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-2-10",
+      "type": "short_text",
+      "questionText": "Change Soy de Lima to speak for my sister and me: Mi hermana y yo ___ de Lima.",
+      "correctAnswer": "somos",
+      "explanation": "Origin plus nosotros requires somos.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

@@ -233,6 +233,7 @@ export interface TestSession {
 }
 
 export interface TestAttempt {
+  enrichmentSupport?: "independent" | "help";
   understandingCheck?: TestSession["understandingCheck"];
   attemptId: string;
   studentId: string;

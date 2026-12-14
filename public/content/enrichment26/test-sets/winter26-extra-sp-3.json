@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-sp-3",
+  "conceptId": "concept-spanish-family-possessives",
+  "title": "Spanish Recall · 3",
+  "description": "Family clues",
+  "questions": [
+    {
+      "id": "winter26-extra-sp-3-1",
+      "type": "short_text",
+      "questionText": "My brother: ___ hermano. Use mi or mis.",
+      "correctAnswer": "mi",
+      "explanation": "One brother takes mi.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-3-2",
+      "type": "short_text",
+      "questionText": "My aunts: ___ tías. Use mi or mis.",
+      "correctAnswer": "mis",
+      "explanation": "More than one takes mis.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-3-3",
+      "type": "short_text",
+      "questionText": "Your sister: ___ hermana. Use tú’s possessive adjective.",
+      "correctAnswer": "tu",
+      "explanation": "The possessive tu has no accent.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-3-4",
+      "type": "short_text",
+      "questionText": "Her books: ___ libros. Use su or sus.",
+      "correctAnswer": "sus",
+      "explanation": "The books are plural.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-3-5",
+      "type": "short_text",
+      "questionText": "Our house: ___ casa. Use a form of nuestro.",
+      "correctAnswer": "nuestra",
+      "explanation": "Casa is feminine singular.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-3-6",
+      "type": "short_text",
+      "questionText": "Our grandparents: ___ abuelos. Use a form of nuestro.",
+      "correctAnswer": "nuestros",
+      "explanation": "Abuelos is masculine plural.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-3-7",
+      "type": "short_text",
+      "questionText": "My mother’s sister is my aunt: mi ___.",
+      "correctAnswer": "tía",
+      "explanation": "The accent separates the vowels.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-3-8",
+      "type": "short_text",
+      "questionText": "Rewrite for several cousins: tu primo becomes ___ primos.",
+      "correctAnswer": "tus",
+      "explanation": "Possessives agree with what is owned.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-3-9",
+      "type": "short_text",
+      "questionText": "Their family is large: ___ familia es grande. Use su or sus.",
+      "correctAnswer": "su",
+      "explanation": "Several owners still share one family.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-3-10",
+      "type": "short_text",
+      "questionText": "Two sisters and I share female friends: ___ amigas. Use a form of nuestro.",
+      "correctAnswer": "nuestras",
+      "explanation": "The noun amigas determines both endings.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

@@ -371,6 +371,7 @@ export function AppLayout() {
 
               {adminReportProfile ? <div className="sm:col-span-2"><ProgressSyncPanel student={adminReportProfile} /></div> : null}
               {adminReportProfile && <WinterReport key={"winter-" + adminReportProfile.studentId} student={adminReportProfile} />}
+              {adminReportProfile && <WinterReport extra key={"extra-" + adminReportProfile.studentId} student={adminReportProfile} />}
               {adminReportProfile ? <UnderstandingCheckReport key={adminReportProfile.studentId} student={adminReportProfile} /> : null}
               <section className="rounded-2xl border border-stone-200 bg-white p-4 sm:col-span-2">
                 <div className="text-xs font-semibold uppercase tracking-[0.2em] text-stone-500">

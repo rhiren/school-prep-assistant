@@ -16,6 +16,7 @@ export const routes: RouteObject[] = [
     element: <AppLayout />,
     children: [
       { path: "winter", element: <WinterPage /> },
+      { path: "enrichment", element: <WinterPage extra /> },
       {
         index: true,
         element: <HomePage />,

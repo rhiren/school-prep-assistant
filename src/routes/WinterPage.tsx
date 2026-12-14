@@ -2,18 +2,18 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { TestSetDates, latestNewCheckId } from "../components/TestSetDates";
 import type { StudentProfile } from "../domain/models";
-import { winterPlan, winterState, type Assignment } from "../services/winter";
+import { enrichmentPlan, winterPlan, winterState, type Assignment } from "../services/winter";
 import { summarizeUnderstandingCheck } from "../services/understandingChecks";
 import { useAppServices, useStudentProfiles, useProgressSyncStatus } from "../state/AppServicesProvider";
 
-function useAssignments(student: StudentProfile) {
+function useAssignments(student: StudentProfile, extra: boolean) {
   const { contentRepository, dataTransferService } = useAppServices();
   const sync = useProgressSyncStatus();
   async function load() {
     const { data } = await dataTransferService.exportProgressForStudent(student);
     const attempts = data.attempts.filter(a => a.studentId === student.studentId);
     const sessions = data.sessions.filter(s => s.studentId === student.studentId);
-    return Promise.all(winterPlan.map(async task => {
+    return Promise.all((extra ? enrichmentPlan : winterPlan).map(async task => {
       const test = await contentRepository.getTestSet(task.testId);
       if (!test) throw new Error("Missing assignment");
       const state = winterState(task, attempts, sessions);
@@ -32,18 +32,20 @@ function useAssignments(student: StudentProfile) {
     refresh();
     const timer = setInterval(refresh, 60000);
     return () => { active = false; clearInterval(timer); };
-  }, [student.studentId, sync, contentRepository, dataTransferService]);
+  }, [student.studentId, extra, sync, contentRepository, dataTransferService]);
   return rows;
 }
 
-export function WinterPage() {
+export function WinterPage({extra = false}: {extra?: boolean}) {
   const { activeProfile } = useStudentProfiles();
-  return activeProfile ? <Challenge key={activeProfile.studentId} student={activeProfile} /> :
+  return activeProfile ? <Challenge key={activeProfile.studentId + String(extra)} student={activeProfile} extra={extra} /> :
     <Link to="/">Choose a student</Link>;
 }
 
-function Challenge({student}: {student: StudentProfile}) {
-  const rows = useAssignments(student);
+const tracks = [...new Set(enrichmentPlan.map(t => t.stage))];
+function Challenge({student, extra}: {student: StudentProfile; extra: boolean}) {
+  const rows = useAssignments(student, extra);
+  const [track, setTrack] = useState(tracks[0]);
   const { testGenerationService } = useAppServices();
   const navigate = useNavigate();
   const [busy, setBusy] = useState(false);
@@ -57,24 +59,37 @@ function Challenge({student}: {student: StudentProfile}) {
       setError("Could not open this assignment. Refresh to check your saved progress.");
     } finally { setBusy(false); }
   }
-  if (!rows?.length) return <p role="status">{rows ? "Could not load Winter Café. Please refresh." : "Loading Winter Café..."}</p>;
+  if (!rows?.length) return <p role="status">{rows ? "Could not load assignments. Please refresh." : "Loading assignments..."}</p>;
   const done = rows.filter(r => r.completed).length;
   return <main className="mx-auto max-w-4xl space-y-6">
     <Link to="/" className="text-accent">Back to dashboard</Link>
     <header className="space-y-3">
-      <h2 className="text-3xl font-semibold">Winter Café</h2>
+      <h2 className="text-3xl font-semibold">{extra ? "Christmas Break Enrichment" : "Winter Café"}</h2>
+      <Link className="inline-block text-accent underline" to={extra ? "/winter" : "/enrichment"}>{extra ? "Winter Café" : "Optional enrichment"}</Link>
       <p>{student.displayName} · {done} of {rows.length} assignments complete</p>
       <progress className="w-full accent-teal-700" aria-label="Challenge progress" max={rows.length} value={done} />
-      {done === rows.length ? <p className="font-semibold text-teal-800">Café open! Take a guest’s order in Spanish, explain a price plan and share a science discovery.</p> :
+      {extra ? <>
+        <p>{done === rows.length ? "All sets complete! Which strategy would you teach a friend?" :
+          "Pick a short set on a study day. Save Grade 8 Readiness for the end of break. These optional sets are separate from Winter Café."}</p>
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+          {tracks.map(name => {
+            const group = rows.filter(r => r.task.stage === name);
+            return <button key={name} type="button" aria-pressed={track === name}
+              className={"rounded-lg border px-3 py-3 text-left text-sm font-semibold " + (track === name ? "bg-teal-800 text-white" : "bg-white text-ink hover:border-teal-700")}
+              onClick={() => setTrack(name)}>{name}<span className="block font-normal">{group.filter(r => r.completed).length}/{group.length} complete</span></button>;
+          })}
+        </div>
+      </> : done === rows.length ? <p className="font-semibold text-teal-800">Café open! Take a guest’s order in Spanish, explain a price plan and share a science discovery.</p> :
         <div className="space-y-2">
           <p>Start with three short sets. Finish the workshops by the sixth day of break. Each check opens seven days after the workshop or later practice on the same concept.</p>
           <p className="text-sm text-stone-600">Suggested study dates: Dec 21, 22, 23, 24 and Dec 29, 30, 31, Jan 2. Save the three finals for opening day. One submission per set.</p>
         </div>}
       {error && <p role="alert">{error}</p>}
     </header>
-    {[1,2].map(week => <section key={week}>
-      <h3 className="text-xl font-semibold">{week === 1 ? "Week 1 · Set up the café" : "Week 2 · Open for business"}</h3>
-      {rows.filter(r => Math.ceil(r.task.day / 4) === week).map(({task,test,completed,saved,locked}) =>
+    {(extra ? [0] : [1,2]).map(week => <section key={week}>
+      <h3 className="text-xl font-semibold">{extra ? track : week === 1 ? "Week 1 · Set up the café" : "Week 2 · Open for business"}</h3>
+      {extra && track === "Grade 8 Readiness" && <p className="mt-2 text-sm">Three sections, one submission each. Try them without notes. This is a practice snapshot, not a placement test.</p>}
+      {rows.filter(r => extra ? r.task.stage === track : Math.ceil(r.task.day / 4) === week).map(({task,test,completed,saved,locked}) =>
         <article key={task.testId} className="flex flex-wrap items-center justify-between gap-3 border-b border-stone-200 py-5">
           <div className="min-w-0 flex-1 basis-72">
             <p className="text-sm font-semibold text-teal-800">Day {task.day} · {task.title}
@@ -90,30 +105,32 @@ function Challenge({student}: {student: StudentProfile}) {
           </div>
           {completed ? <Link className="secondary-link" to={"/results/" + completed.attemptId}>Completed · Results</Link>
             : locked ? <span className="text-sm text-stone-600">{locked}</span> :
-            <button className="action-link" disabled={busy} onClick={() => void start(task)}>{saved ? "Resume" : "Start"} {task.subject}</button>}
+            <button className="action-link" aria-label={extra ? (saved ? "Resume " : "Start ") + task.task : undefined} disabled={busy} onClick={() => void start(task)}>{saved ? "Resume" : "Start"} {task.subject}</button>}
         </article>)}
     </section>)}
   </main>;
 }
 
-export function WinterReport({student}: {student: StudentProfile}) {
-  const rows = useAssignments(student);
+export function WinterReport({student,extra = false}: {student: StudentProfile; extra?: boolean}) {
+  const rows = useAssignments(student, extra);
   if (!rows?.length) return <p>{rows ? "Winter report unavailable." : "Loading Winter Café..."}</p>;
   return <details className="sm:col-span-2 border-t py-4">
-    <summary className="cursor-pointer font-semibold">Winter Café · {student.displayName} · {rows.filter(r => r.completed).length}/12 complete</summary>
-    <p className="my-3 text-sm">First answers count only recorded choices or committed entries. Compare the starting set with the first eight final questions. The last four are extra challenges.</p>
-    {winterPlan.filter(t => t.stage === "Start").map(t => {
-      const group = rows.filter(r => r.task.subject === t.subject);
+    <summary className="cursor-pointer font-semibold">{extra ? "Christmas Break Enrichment" : "Winter Café"} · {student.displayName} · {rows.filter(r => r.completed).length}/{rows.length} complete</summary>
+    <p className="my-3 text-sm">First answers count only recorded choices or committed entries. {extra ? "Help is self-reported. Readiness scores are not placement decisions." : "Compare the starting set with the first eight final questions. The last four are extra challenges."}</p>
+    {(extra ? tracks : winterPlan.filter(t => t.stage === "Start").map(t => t.subject)).map(name => {
+      const group = rows.filter(r => (extra ? r.task.stage : r.task.subject) === name);
       const [start,,,end] = group.map(r => r.completed);
       const score = (a: NonNullable<typeof start>) => a.results.slice(0,8).filter(r => r.isCorrect).length;
-      return <section key={t.subject} className="border-t py-3 text-sm">
-        <h4 className="font-semibold">{t.subject} · {start ? score(start) + "/8" : "Not started"} to {end ? score(end) + "/8" : "Final pending"}</h4>
+      return <section key={name} className="border-t py-3 text-sm">
+        <h4 className="font-semibold">{name} · {extra ? group.filter(r => r.completed).length + "/" + group.length + " complete" :
+          (start ? score(start) + "/8" : "Not started") + " to " + (end ? score(end) + "/8" : "Final pending")}</h4>
         {group.map(({task, completed, saved, locked, evidence, test, questions}) =>
           <div key={task.testId} className="mt-2">
-            <strong>{task.stage}: </strong>
+            <strong>{extra ? task.task : task.stage}: </strong>
             {completed && evidence ? <>
               {completed.summary.correctCount}/{test.questionCount} submitted · First answers: {evidence.observed ? evidence.firstCorrect + "/" + evidence.observed + " correct" : "unavailable"} · {new Date(completed.submittedAt).toLocaleDateString()}
               {completed.understandingCheck && " · " + (evidence.support === "help" ? "Reported help" : evidence.support === "independent" ? "Reported independent" : "Help unknown")}
+              {extra && " · " + (completed.enrichmentSupport === "independent" ? "Reported independent" : completed.enrichmentSupport === "help" ? "Reported help" : "Help unknown")}
               {completed.results.filter(r => !r.isCorrect).map(r => <details key={r.questionId} className="text-stone-600">
                 <summary className="cursor-pointer">Revisit: {questions.find(q => q.id === r.questionId)?.prompt}</summary>
                 <p className="break-words">Answer: {r.submittedAnswer} · Expected: {r.correctAnswer}</p>

@@ -440,6 +440,10 @@ export function HomePage() {
           <strong>Winter Café · Christmas break challenge</strong>
           <span className="text-sm">Math, Science &amp; Spanish →</span>
         </Link>
+        <Link className="mt-2 flex flex-wrap items-center justify-between gap-2 border-l-4 border-amber-600 bg-amber-50 p-4 text-amber-950 hover:bg-amber-100" to="/enrichment">
+          <strong>Christmas Break Enrichment</strong>
+          <span className="text-sm">Optional practice &amp; Grade 8 readiness →</span>
+        </Link>
       </div>
 
       <section className="panel panel-padding">
@@ -526,7 +530,7 @@ export function HomePage() {
           {lastSession && resumeConcept ? (
             <div className="mt-4 rounded-2xl border border-stone-200 bg-white px-4 py-4">
               <p className="text-sm text-stone-600">You were working on</p>
-              <h4 className="mt-1 text-lg font-semibold text-ink">{lastSession.testSetId?.startsWith("winter26-") ? "Winter Café" : resumeConcept.title}</h4>
+              <h4 className="mt-1 text-lg font-semibold text-ink">{lastSession.testSetId?.startsWith("winter26-extra-") ? "Christmas Break Enrichment" : lastSession.testSetId?.startsWith("winter26-") ? "Winter Café" : resumeConcept.title}</h4>
               <p className="mt-2 text-sm text-stone-600">
                 You have answered{" "}
                 {

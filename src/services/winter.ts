@@ -1,14 +1,19 @@
 import plan from "../../public/content/winter26/plan.json";
+import extras from "../../public/content/enrichment26/plan.json";
 import type { TestAttempt, TestSession } from "../domain/models";
 import { CHECK_DELAY_MS } from "./understandingChecks";
 
 export const winterPlan = plan;
 export type Assignment = typeof plan[number];
-export const winterTask = (id?: string) => plan.find(t => t.testId === id);
+export const enrichmentPlan: Assignment[] = extras;
+export const holidayPlan = [...winterPlan, ...enrichmentPlan];
+export const winterTask = (id?: string) => holidayPlan.find(t => t.testId === id);
+export const isEnrichment = (id?: string) => enrichmentPlan.some(t => t.testId === id);
 
 export function winterState(task: Assignment, attempts: TestAttempt[], sessions: TestSession[], now = Date.now()) {
   const completed = attempts.find(a => a.testSetId === task.testId);
   const saved = sessions.find(s => s.testSetId === task.testId && s.status === "in_progress");
+  if (isEnrichment(task.testId)) return { completed, saved, locked: "", priorPracticeAt: undefined };
   const subject = plan.filter(t => t.subject === task.subject);
   const previous = subject[subject.findIndex(t => t.testId === task.testId) - 1];
   const prior = previous && attempts.find(a => a.testSetId === previous.testId);

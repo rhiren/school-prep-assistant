@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-sp-6",
+  "conceptId": "concept-spanish-tener-needs-responsibilities",
+  "title": "Spanish Recall · 6",
+  "description": "Needs and plans",
+  "questions": [
+    {
+      "id": "winter26-extra-sp-6-1",
+      "type": "short_text",
+      "questionText": "I have: yo ___ (tener).",
+      "correctAnswer": "tengo",
+      "explanation": "The yo form adds g.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-6-2",
+      "type": "short_text",
+      "questionText": "We go: nosotros ___ (ir).",
+      "correctAnswer": "vamos",
+      "explanation": "Ir has an irregular present.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-6-3",
+      "type": "short_text",
+      "questionText": "Tú ___ hambre. Use tener.",
+      "correctAnswer": "tienes",
+      "explanation": "Tener changes e to ie here.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-6-4",
+      "type": "short_text",
+      "questionText": "Marta ___ a la biblioteca. Use ir.",
+      "correctAnswer": "va",
+      "explanation": "The third-person singular is va.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-6-5",
+      "type": "short_text",
+      "questionText": "We have to read: Nosotros ___ que leer.",
+      "correctAnswer": "tenemos",
+      "explanation": "Use tener que with nosotros.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-6-6",
+      "type": "short_text",
+      "questionText": "Ellos ___ al parque. Use ir.",
+      "correctAnswer": "van",
+      "explanation": "The plural form ends in n.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-6-7",
+      "type": "short_text",
+      "questionText": "I am going to run: Yo ___ a correr.",
+      "correctAnswer": "voy",
+      "explanation": "The yo form of ir is voy.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-6-8",
+      "type": "short_text",
+      "questionText": "Change to a plan: Ella estudia becomes Ella va a ___.",
+      "correctAnswer": "estudiar",
+      "explanation": "Use the infinitive after va a.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-6-9",
+      "type": "short_text",
+      "questionText": "Ask a friend informally: ¿Adónde ___ después de clase? Use ir.",
+      "correctAnswer": "vas",
+      "explanation": "One friend takes tú.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-6-10",
+      "type": "short_text",
+      "questionText": "Luis y Ana ___ que salir antes de las seis. Supply tener.",
+      "correctAnswer": "tienen",
+      "explanation": "Two people require third-person plural.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

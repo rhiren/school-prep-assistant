@@ -5,7 +5,7 @@ import { QuestionRenderer } from "../components/QuestionRenderer";
 import type { AnswerRecord, Question, TestSession } from "../domain/models";
 import { useAppServices, useStudentProfiles } from "../state/AppServicesProvider";
 import { useTestMode } from "../state/TestModeProvider";
-import { winterTask } from "../services/winter";
+import { isEnrichment, winterTask } from "../services/winter";
 
 export function TestPage() {
   const { sessionId } = useParams();
@@ -94,13 +94,24 @@ export function TestPage() {
   };
 
   const handleSelectIndex = async (index: number) => {
+    // Keep the visible enrichment question in step with the stored resume point.
+    if (isEnrichment(session.testSetId)) {
+      try {
+        await sessionService.setCurrentQuestionIndex(session.id, index);
+      } catch {
+        setSubmitError("Could not save your place. Please try again.");
+        return;
+      }
+      setSubmitError("");
+    }
     setSession((current) =>
-      current ? { ...current, currentQuestionIndex: index } : current,
+      current?.id === session.id ? { ...current, currentQuestionIndex: index } : current,
     );
-    await sessionService.setCurrentQuestionIndex(session.id, index);
+    if (!isEnrichment(session.testSetId)) await sessionService.setCurrentQuestionIndex(session.id, index);
   };
 
   const task = winterTask(session.testSetId);
+  const extra = isEnrichment(session.testSetId);
   const handleSubmit = async () => {
     if (unansweredIndexes.length > 0) {
       if (task) return handleSelectIndex(unansweredIndexes[0]);
@@ -151,8 +162,8 @@ export function TestPage() {
     <section className="space-y-6">
       <div className="grid gap-4 lg:grid-cols-[1.15fr_0.85fr]">
         <div className="panel panel-padding">
-          <Link className="text-sm font-medium text-accent" to={task ? "/winter" : `/concept/${session.conceptId}`}>
-            {task ? "Winter Café" : "Back to concept"}
+          <Link className="text-sm font-medium text-accent" to={extra ? "/enrichment" : task ? "/winter" : `/concept/${session.conceptId}`}>
+            {extra ? "Christmas Break Enrichment" : task ? "Winter Café" : "Back to concept"}
           </Link>
           <p className="mt-4 text-xs font-semibold uppercase tracking-[0.25em] text-accent">
             Question {session.currentQuestionIndex + 1} of {questions.length}
@@ -261,9 +272,9 @@ export function TestPage() {
         />
       </article>
 
-      {session.understandingCheck ? (
+      {session.understandingCheck || extra ? (
         <fieldset className="space-y-2">
-          <legend className="font-semibold">Did you have help with this check?</legend>
+          <legend className="font-semibold">{extra ? "Did you have help with this set?" : "Did you have help with this check?"}</legend>
           <label className="mr-6 inline-flex gap-2"><input type="radio" name="support" checked={support === "independent"} onChange={() => setSupport("independent")} />I worked independently</label>
           <label className="inline-flex gap-2"><input type="radio" name="support" checked={support === "help"} onChange={() => setSupport("help")} />I had help</label>
         </fieldset>

@@ -1,0 +1,210 @@
+{
+  "testId": "winter26-extra-diag-2",
+  "conceptId": "concept-body-systems-information-processing",
+  "title": "Grade 8 Readiness · Science",
+  "description": "Evidence and models",
+  "questions": [
+    {
+      "id": "winter26-extra-diag-2-1",
+      "type": "multiple_choice",
+      "questionText": "Which structure regulates movement into and out of a cell?",
+      "options": [
+        "Chromosome",
+        "Cell membrane",
+        "Heart",
+        "Leaf vein"
+      ],
+      "correctAnswer": "Cell membrane",
+      "explanation": "The membrane is a selective boundary.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "diag"
+      ],
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "recall"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-2-2",
+      "type": "multiple_choice",
+      "questionText": "A food chain begins with grass. What is its main energy source for photosynthesis?",
+      "options": [
+        "Minerals",
+        "Soil mass",
+        "Oxygen",
+        "Sunlight"
+      ],
+      "correctAnswer": "Sunlight",
+      "explanation": "Light supplies energy to build sugars.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "diag"
+      ],
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-2-3",
+      "type": "multiple_choice",
+      "questionText": "A blood sample has less oxygen after passing through active muscle. Which process used it?",
+      "options": [
+        "Photosynthesis",
+        "Sweating",
+        "Aerobic cellular respiration",
+        "Digestion in the stomach"
+      ],
+      "correctAnswer": "Aerobic cellular respiration",
+      "explanation": "Active cells use oxygen to release energy from food.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-2-4",
+      "type": "multiple_choice",
+      "questionText": "A lake receives fertilizer. Algae bloom and then die. What can lower oxygen afterward?",
+      "options": [
+        "Minerals creating oxygen",
+        "Fish stopping respiration",
+        "The lake gaining more sunlight",
+        "Decomposers respiring as dead algae decay"
+      ],
+      "correctAnswer": "Decomposers respiring as dead algae decay",
+      "explanation": "Microbial decomposition can consume dissolved oxygen.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "data-pattern"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-2-5",
+      "type": "numeric",
+      "questionText": "A population changes from 120 to 150 over 5 years. Find average net gain per year.",
+      "correctAnswer": "6",
+      "explanation": "Divide the gain of 30 by five.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "cause-effect"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-2-6",
+      "type": "multiple_choice",
+      "questionText": "Plants near a window grow taller and also receive more water. What comparison isolates water supply?",
+      "options": [
+        "Change light and water together",
+        "Vary water while matching light and plant type",
+        "Measure one plant once",
+        "Vary only light"
+      ],
+      "correctAnswer": "Vary water while matching light and plant type",
+      "explanation": "Water must be the only deliberate difference.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-2-7",
+      "type": "multiple_choice",
+      "questionText": "A population has inherited variation in coat color. After many snowy winters light coats become more common. Which evidence best supports selection?",
+      "options": [
+        "Light-coated individuals leave more surviving offspring",
+        "Every dark individual chooses to turn white",
+        "Snow changes every gene equally",
+        "All colors reproduce equally"
+      ],
+      "correctAnswer": "Light-coated individuals leave more surviving offspring",
+      "explanation": "A heritable trait can spread through greater reproductive success.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-2-8",
+      "type": "multiple_choice",
+      "questionText": "Two samples show different insect counts, but one plot is twice as large. How should a claim about abundance per area be tested?",
+      "options": [
+        "Compare counts per equal area across repeated samples",
+        "Use only the larger total",
+        "Average the two raw totals",
+        "Ignore plot size if weather matches"
+      ],
+      "correctAnswer": "Compare counts per equal area across repeated samples",
+      "explanation": "Area and sampling variation must be considered.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "scenario-transfer"
+      ]
+    }
+  ]
+}

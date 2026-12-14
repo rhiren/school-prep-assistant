@@ -13,7 +13,7 @@ import { ProgressSyncManager, type ProgressSyncClient } from "../services/fireba
 import { mergeProgressSnapshots } from "../services/progressMerge";
 import { encodeProgress, decodeProgress } from "../services/syncCodec";
 import { buildDailyParentReport, buildWeeklyParentReport } from "../services/weeklyParentReport";
-import { winterPlan } from "../services/winter";
+import { enrichmentPlan, winterPlan } from "../services/winter";
 import { CHECK_DELAY_MS } from "../services/understandingChecks";
 
 const packs = [
@@ -66,6 +66,43 @@ async function device(store: StorageService, cloud: TestCloud) {
 }
 
 describe("cross-subject learning evidence", () => {
+  it("syncs all optional sets once with help status and no Café or mastery credit", async () => {
+    vi.useFakeTimers();
+    const cloud = new TestCloud();
+    const {app, manager} = await device(new MemoryStorageService(),cloud);
+    const student = await app.studentProfileService.getActiveProfile();
+    for (const task of enrichmentPlan) {
+      const open = () => app.testGenerationService.createConceptSession(task.conceptId,task.testId);
+      const session = await open();
+      expect(session.understandingCheck).toBeUndefined();
+      expect((await open()).id).toBe(session.id);
+      await expect(app.sessionService.submitSession(session.id)).rejects.toThrow("Finish all");
+      for (const id of session.questionIds) {
+        const q = (await app.contentRepository.getQuestionById(id))!;
+        const answer = {questionId:id, answeredAt:new Date().toISOString(), inputMethod:q.choices ? "choice" as const : "text" as const};
+        if (!q.choices) await app.sessionService.saveAnswer(session.id,{...answer,response:"draft",committed:false});
+        await app.sessionService.saveAnswer(session.id,{...answer,response:q.correctAnswer,committed:true});
+      }
+      const saved = await app.sessionService.submitSession(session.id,"independent");
+      expect(saved.summary.percentage).toBe(100);
+      await expect(open()).rejects.toThrow("Already");
+    }
+    await manager.waitForIdle();
+    cloud.online = true;
+    await manager.syncNow();
+    const parent = await device(new MemoryStorageService(),cloud);
+    await parent.manager.initialize();
+    const snapshot = await parent.app.dataTransferService.exportProgressForStudent(student);
+    expect(snapshot.data.attempts).toHaveLength(22);
+    expect(snapshot.data.progress).toHaveLength(0);
+    for (const attempt of snapshot.data.attempts) {
+      expect(attempt.enrichmentSupport).toBe("independent");
+      for (const id of attempt.questionIds) expect(attempt.answerHistory?.[id]).toHaveLength(1);
+    }
+    const weekly = buildWeeklyParentReport(student,snapshot,await app.contentRepository.listCourses());
+    expect(weekly.subjects.map(s=>s.completedAttempts).sort()).toEqual([4,9,9]);
+    expect(weekly.subjects.flatMap(s=>s.conceptSummaries).every(c=>c.conceptTitle.startsWith("Enrichment"))).toBe(true);
+  },20000);
   it("recovers all one-use winter assignments on a second device without awarding mastery", async () => {
     vi.useFakeTimers();
     const cloud = new TestCloud();

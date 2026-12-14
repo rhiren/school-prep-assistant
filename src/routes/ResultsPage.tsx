@@ -63,6 +63,8 @@ export function ResultsPage() {
   const feedbackResults = attempt.results.filter((result) => result.feedbackTip);
   const isSmartRetryAttempt = attempt.smartRetry?.kind === "targeted";
   const winter = attempt.testSetId?.startsWith("winter26-");
+  const extra = attempt.testSetId?.startsWith("winter26-extra-");
+  const holidayPath = extra ? "/enrichment" : "/winter";
   const isCheck = Boolean(attempt.understandingCheck);
   const handleRetry = async () => {
     if (!attempt.conceptId) {
@@ -88,7 +90,7 @@ export function ResultsPage() {
         <div>
           <Link
             className="text-sm font-medium text-accent"
-            to={winter ? "/winter" : attempt.conceptId ? `/concept/${attempt.conceptId}` : "/progress"}
+            to={winter ? holidayPath : attempt.conceptId ? `/concept/${attempt.conceptId}` : "/progress"}
           >
             Back
           </Link>
@@ -97,7 +99,7 @@ export function ResultsPage() {
             Submitted on {formatDate(attempt.submittedAt)}
           </p>
         </div>
-        {winter ? <Link className="action-link" to="/winter">Back to Winter Café</Link> : attempt.conceptId ? (
+        {winter ? <Link className="action-link" to={holidayPath}>{extra ? "Back to enrichment" : "Back to Winter Café"}</Link> : attempt.conceptId ? (
           <button
             className="action-link"
             disabled={isRetrying}
@@ -129,7 +131,7 @@ export function ResultsPage() {
       <div className="panel panel-padding">
         <h3 className="text-lg font-semibold text-ink">Next step</h3>
         <p className="mt-2 text-sm leading-6 text-stone-600">
-          {winter ? "Explain one answer in your own words, then continue your café project." : isCheck ? "Discuss how you solved two questions, then return to your learning."
+          {extra ? "Pick one answer you found tricky. Explain it without looking at the solution." : winter ? "Explain one answer in your own words, then continue your café project." : isCheck ? "Discuss how you solved two questions, then return to your learning."
             : isSmartRetryAttempt
             ? "This short Smart Retry set is complete. Return to the dashboard and the next recommendation will explain whether you should move on or do one more focused retry."
             : attempt.summary.percentage >= 85
@@ -137,7 +139,7 @@ export function ResultsPage() {
             : "Review the explanation for each missed question, then retry this concept when you are ready."}
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
-          {winter ? <Link className="action-link" to="/winter">Continue challenge</Link> : attempt.conceptId ? (
+          {winter ? <Link className="action-link" to={holidayPath}>Continue challenge</Link> : attempt.conceptId ? (
             <>
               {isSmartRetryAttempt || isCheck ? (
                 <button className="action-link" onClick={() => navigate("/")} type="button">

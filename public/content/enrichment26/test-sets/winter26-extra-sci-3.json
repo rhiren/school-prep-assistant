@@ -1,0 +1,204 @@
+{
+  "testId": "winter26-extra-sci-3",
+  "conceptId": "concept-investigating-photosynthesis",
+  "title": "Science Detective · 3",
+  "description": "The greenhouse puzzle",
+  "questions": [
+    {
+      "id": "winter26-extra-sci-3-1",
+      "type": "multiple_choice",
+      "questionText": "A class varies hours of light and measures plant mass. Which variable is deliberately changed?",
+      "options": [
+        "Final mass",
+        "Leaf color",
+        "Hours of light",
+        "Plant age"
+      ],
+      "correctAnswer": "Hours of light",
+      "explanation": "The independent variable is the treatment.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sci"
+      ],
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "recall"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-3-2",
+      "type": "multiple_choice",
+      "questionText": "Which gas supplies carbon for building plant sugars?",
+      "options": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen gas",
+        "Hydrogen gas"
+      ],
+      "correctAnswer": "Carbon dioxide",
+      "explanation": "Plants use carbon dioxide during photosynthesis.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sci"
+      ],
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-3-3",
+      "type": "numeric",
+      "questionText": "Three equal groups receive 3, 6 or 9 hours of light and gain 2, 5 or 6 g on average, respectively. How many extra grams does the 9-hour group gain over the 6-hour group?",
+      "correctAnswer": "1",
+      "explanation": "Subtract 5 from 6.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-3-4",
+      "type": "numeric",
+      "questionText": "A plant starts at 12 g and ends at 15 g. Find percent mass increase as a number.",
+      "correctAnswer": "25",
+      "explanation": "The gain of 3 is a quarter of 12.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "data-pattern"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-3-5",
+      "type": "multiple_choice",
+      "questionText": "A pond plant releases 14 bubbles per minute in bright light and 5 in dim light. Why might bubble count misrepresent gas volume?",
+      "options": [
+        "Bubbles have no volume",
+        "Only roots release bubbles",
+        "Light prevents all gas production",
+        "Bubble sizes may vary"
+      ],
+      "correctAnswer": "Bubble sizes may vary",
+      "explanation": "Measure collected gas volume for a stronger comparison.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "cause-effect"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-3-6",
+      "type": "multiple_choice",
+      "questionText": "In a light trial the brightest lamp also warms the water. How should the trial be improved?",
+      "options": [
+        "Increase temperature only for the brightest lamp",
+        "Hold water temperature constant across treatments",
+        "Count bubbles for different durations",
+        "Remove the dim group"
+      ],
+      "correctAnswer": "Hold water temperature constant across treatments",
+      "explanation": "Control heat to isolate light intensity.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-3-7",
+      "type": "multiple_choice",
+      "questionText": "Replicate mass gains are 4, 5, 6 g in group A and 2, 5, 8 g in B. Which claim fits?",
+      "options": [
+        "A has a higher mean",
+        "B has a higher mean",
+        "Both have equal ranges",
+        "Equal means but B varies more"
+      ],
+      "correctAnswer": "Equal means but B varies more",
+      "explanation": "Both means are 5, but the ranges are 2 and 6.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-3-8",
+      "type": "multiple_choice",
+      "questionText": "A watered plant gains 20 g overnight. Why is that weak evidence for 20 g of newly made sugar?",
+      "options": [
+        "Plants cannot gain mass",
+        "All absorbed water becomes sugar",
+        "Water uptake can increase fresh mass",
+        "Plants stop respiration at night"
+      ],
+      "correctAnswer": "Water uptake can increase fresh mass",
+      "explanation": "Fresh mass includes water. Dry mass would better isolate changes in solid material.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "scenario-transfer"
+      ]
+    }
+  ]
+}
