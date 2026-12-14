@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-math-7",
+  "conceptId": "concept-compare-rates-of-change",
+  "title": "Mental Math · 7",
+  "description": "Rates and ratios",
+  "questions": [
+    {
+      "id": "winter26-extra-math-7-1",
+      "type": "numeric",
+      "questionText": "90 miles in 3 hours. Miles per hour?",
+      "correctAnswer": "30",
+      "explanation": "Divide distance by time.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-7-2",
+      "type": "numeric",
+      "questionText": "5 notebooks cost $15. Dollars per notebook?",
+      "correctAnswer": "3",
+      "explanation": "Split the price equally.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-7-3",
+      "type": "numeric",
+      "questionText": "At 12 pages per minute, how many pages in 7 minutes?",
+      "correctAnswer": "84",
+      "explanation": "Multiply rate by minutes.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-7-4",
+      "type": "numeric",
+      "questionText": "Mix red and blue in ratio 2:5. With 8 red parts, how many blue?",
+      "correctAnswer": "20",
+      "explanation": "Scale five by four.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-7-5",
+      "type": "numeric",
+      "questionText": "A 4-person recipe uses 6 cups. Cups for 10 people at the same rate?",
+      "correctAnswer": "15",
+      "explanation": "Each person needs 1.5 cups.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-7-6",
+      "type": "numeric",
+      "questionText": "A train moves 24 km in 20 minutes. Kilometers per hour at that rate?",
+      "correctAnswer": "72",
+      "explanation": "An hour holds three such intervals.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-7-7",
+      "type": "numeric",
+      "questionText": "A line rises 21 as x increases by 7. Find the slope.",
+      "correctAnswer": "3",
+      "explanation": "Rise divided by run gives three.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-7-8",
+      "type": "numeric",
+      "questionText": "Two printers make 8 and 12 pages per minute. Minutes to make 140 pages together?",
+      "correctAnswer": "7",
+      "explanation": "Divide by the combined rate of 20.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-7-9",
+      "type": "numeric",
+      "questionText": "A trip covers 60 miles in 1 hour and 60 more in 2 hours. Average miles per hour?",
+      "correctAnswer": "40",
+      "explanation": "Divide total distance by total hours.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-7-10",
+      "type": "numeric",
+      "questionText": "A 3:2 juice mix contains 30 cups. Add 6 cups to the smaller part. What percent of the new mix is the original larger part? Enter a number.",
+      "correctAnswer": "50",
+      "explanation": "The larger part is 18 of the new 36.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

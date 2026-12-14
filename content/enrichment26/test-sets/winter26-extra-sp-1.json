@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-sp-1",
+  "conceptId": "concept-spanish-greetings-introductions",
+  "title": "Spanish Recall · 1",
+  "description": "First conversations",
+  "questions": [
+    {
+      "id": "winter26-extra-sp-1-1",
+      "type": "short_text",
+      "questionText": "Hello: ___, Ana.",
+      "correctAnswer": "Hola",
+      "explanation": "Use the silent h.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-1-2",
+      "type": "short_text",
+      "questionText": "Thank you: ___.",
+      "correctAnswer": "Gracias",
+      "explanation": "A single word of thanks.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-1-3",
+      "type": "short_text",
+      "questionText": "Good morning: Buenos ___.",
+      "correctAnswer": "días",
+      "explanation": "The morning greeting uses plural días.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-1-4",
+      "type": "short_text",
+      "questionText": "Good afternoon: Buenas ___.",
+      "correctAnswer": "tardes",
+      "explanation": "Tardes agrees with buenas.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-1-5",
+      "type": "short_text",
+      "questionText": "Good night: Buenas ___.",
+      "correctAnswer": "noches",
+      "explanation": "Use the plural of noche.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-1-6",
+      "type": "short_text",
+      "questionText": "See you tomorrow: Hasta ___.",
+      "correctAnswer": "mañana",
+      "explanation": "Use ñ in mañana.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-1-7",
+      "type": "short_text",
+      "questionText": "My name is Luz: Me ___ Luz. Use llamarse.",
+      "correctAnswer": "llamo",
+      "explanation": "The yo form ends in o.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-1-8",
+      "type": "short_text",
+      "questionText": "Ask one friend’s name: ¿Cómo te ___? Use llamarse.",
+      "correctAnswer": "llamas",
+      "explanation": "The tú form ends in as.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-1-9",
+      "type": "short_text",
+      "questionText": "Reply “you’re welcome”: De ___.",
+      "correctAnswer": "nada",
+      "explanation": "De nada is the fixed expression.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-1-10",
+      "type": "short_text",
+      "questionText": "Ask two guests their names: ¿Cómo se ___ ustedes? Use llamarse.",
+      "correctAnswer": "llaman",
+      "explanation": "Ustedes takes the third-person plural.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

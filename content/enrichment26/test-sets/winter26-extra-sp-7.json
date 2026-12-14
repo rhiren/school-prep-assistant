@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-sp-7",
+  "conceptId": "concept-spanish-likes-dislikes-gustar",
+  "title": "Spanish Recall · 7",
+  "description": "Likes and questions",
+  "questions": [
+    {
+      "id": "winter26-extra-sp-7-1",
+      "type": "short_text",
+      "questionText": "I like tea: Me ___ el té. Use gustar.",
+      "correctAnswer": "gusta",
+      "explanation": "One item takes gusta.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-7-2",
+      "type": "short_text",
+      "questionText": "I like apples: Me ___ las manzanas. Use gustar.",
+      "correctAnswer": "gustan",
+      "explanation": "Several items take gustan.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-7-3",
+      "type": "short_text",
+      "questionText": "To you, informally: A ti ___ gusta leer.",
+      "correctAnswer": "te",
+      "explanation": "Use te for tú.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-7-4",
+      "type": "short_text",
+      "questionText": "To us: A nosotros ___ gustan los deportes.",
+      "correctAnswer": "nos",
+      "explanation": "The indirect object is us.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-7-5",
+      "type": "short_text",
+      "questionText": "Ask where: ¿___ está el tren?",
+      "correctAnswer": "Dónde",
+      "explanation": "Use the accented question word for location.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-7-6",
+      "type": "short_text",
+      "questionText": "Ask when: ¿___ empieza la clase?",
+      "correctAnswer": "Cuándo",
+      "explanation": "Use cuándo for time.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-7-7",
+      "type": "short_text",
+      "questionText": "Ask how many books: ¿___ libros hay?",
+      "correctAnswer": "Cuántos",
+      "explanation": "The question word agrees with libros.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-7-8",
+      "type": "short_text",
+      "questionText": "Ana likes to sing: A Ana ___ gusta cantar.",
+      "correctAnswer": "le",
+      "explanation": "One person takes le.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-7-9",
+      "type": "short_text",
+      "questionText": "Their friends like movies: A sus amigos ___ gustan las películas.",
+      "correctAnswer": "les",
+      "explanation": "The people who like movies are plural.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-7-10",
+      "type": "short_text",
+      "questionText": "A mis padres les ___ nadar. Supply gustar for one activity.",
+      "correctAnswer": "gusta",
+      "explanation": "The activity, not the parents, controls the verb.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

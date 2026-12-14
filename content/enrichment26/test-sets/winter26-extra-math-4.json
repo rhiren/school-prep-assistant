@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-math-4",
+  "conceptId": "concept-equations-rational-coefficients",
+  "title": "Mental Math · 4",
+  "description": "Fractions in action",
+  "questions": [
+    {
+      "id": "winter26-extra-math-4-1",
+      "type": "numeric",
+      "questionText": "Half of 78",
+      "correctAnswer": "39",
+      "explanation": "Split 78 into 60 and 18.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-4-2",
+      "type": "numeric",
+      "questionText": "One quarter of 92",
+      "correctAnswer": "23",
+      "explanation": "Halve twice.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-4-3",
+      "type": "numeric",
+      "questionText": "Three fourths of 64",
+      "correctAnswer": "48",
+      "explanation": "Triple one quarter of 64.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-4-4",
+      "type": "numeric",
+      "questionText": "Two thirds of 45",
+      "correctAnswer": "30",
+      "explanation": "One third is 15.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-4-5",
+      "type": "numeric",
+      "questionText": "One eighth of 120 plus one fifth of 50",
+      "correctAnswer": "25",
+      "explanation": "Add 15 and 10.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-4-6",
+      "type": "numeric",
+      "questionText": "Five sixths of a 36 km trail are open. How many km are closed?",
+      "correctAnswer": "6",
+      "explanation": "One sixth is closed.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-4-7",
+      "type": "numeric",
+      "questionText": "Which number has 18 as its three fifths?",
+      "correctAnswer": "30",
+      "explanation": "One fifth is 6.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-4-8",
+      "type": "numeric",
+      "questionText": "A tank is three quarters full with 42 liters. How many more liters fit?",
+      "correctAnswer": "14",
+      "explanation": "One quarter equals 42 divided by three.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-4-9",
+      "type": "numeric",
+      "questionText": "Spend one third of $90, then half the remainder. Dollars left?",
+      "correctAnswer": "30",
+      "explanation": "Half of the remaining 60 is 30.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-4-10",
+      "type": "numeric",
+      "questionText": "Two fifths of a class walk. Half the rest cycle. If 9 cycle, how many students in all?",
+      "correctAnswer": "30",
+      "explanation": "Nine is three tenths of the class.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

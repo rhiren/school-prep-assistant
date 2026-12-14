@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-math-1",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Mental Math · 1",
+  "description": "Make a hundred",
+  "questions": [
+    {
+      "id": "winter26-extra-math-1-1",
+      "type": "numeric",
+      "questionText": "48 + 52",
+      "correctAnswer": "100",
+      "explanation": "The ones make ten.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-1-2",
+      "type": "numeric",
+      "questionText": "100 - 37",
+      "correctAnswer": "63",
+      "explanation": "Count up 3, then 60.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-1-3",
+      "type": "numeric",
+      "questionText": "75 + 39",
+      "correctAnswer": "114",
+      "explanation": "Add 40 and take back 1.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-1-4",
+      "type": "numeric",
+      "questionText": "150 - 68",
+      "correctAnswer": "82",
+      "explanation": "Subtract 70 then restore 2.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-1-5",
+      "type": "numeric",
+      "questionText": "27 + 18 + 23",
+      "correctAnswer": "68",
+      "explanation": "Pair 27 and 23 first.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-1-6",
+      "type": "numeric",
+      "questionText": "96 - 28 + 4",
+      "correctAnswer": "72",
+      "explanation": "Move the 4 next to 96.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-1-7",
+      "type": "numeric",
+      "questionText": "How much must you add to 159 to reach 225?",
+      "correctAnswer": "66",
+      "explanation": "Go up 41 to 200, then 25.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-1-8",
+      "type": "numeric",
+      "questionText": "A team needs 200 points and scores 63 and 78. How many more points?",
+      "correctAnswer": "59",
+      "explanation": "Remove the combined 141.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-1-9",
+      "type": "numeric",
+      "questionText": "You buy two $19 books and a $27 game. Change from $100 in dollars?",
+      "correctAnswer": "35",
+      "explanation": "Subtract 38 and 27.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-1-10",
+      "type": "numeric",
+      "questionText": "A bus starts with 46 passengers. At each of 3 stops, 8 leave and 5 board. How many remain?",
+      "correctAnswer": "37",
+      "explanation": "Each stop reduces the total by three.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

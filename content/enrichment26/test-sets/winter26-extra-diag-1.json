@@ -1,0 +1,156 @@
+{
+  "testId": "winter26-extra-diag-1",
+  "conceptId": "concept-unit4-equations-systems-mixed-review",
+  "title": "Grade 8 Readiness · Math",
+  "description": "Algebra and data",
+  "questions": [
+    {
+      "id": "winter26-extra-diag-1-1",
+      "type": "numeric",
+      "questionText": "Compute -17 + 29.",
+      "correctAnswer": "12",
+      "explanation": "Move 17 to reach zero and 12 farther.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "diag"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-1-2",
+      "type": "numeric",
+      "questionText": "Find 30% of 90.",
+      "correctAnswer": "27",
+      "explanation": "Triple 10 percent of 90.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "diag"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-1-3",
+      "type": "numeric",
+      "questionText": "A line passes through (-2, 9) and (4, -3). What is its slope?",
+      "correctAnswer": "-2",
+      "explanation": "Rise is negative 12 and run is 6.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-1-4",
+      "type": "numeric",
+      "questionText": "Solve 3(x - 2) = x + 14 for x.",
+      "correctAnswer": "10",
+      "explanation": "Subtract x and add 6 to get 2x = 20.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-1-5",
+      "type": "multiple_choice",
+      "questionText": "Which table of ordered pairs is a function?",
+      "options": [
+        "(-1, 3), (0, 3), (1, 4)",
+        "(0, 2), (0, 4), (1, 6)",
+        "(2, 1), (2, 3), (4, 5)",
+        "(1, 7), (3, 8), (1, 9)"
+      ],
+      "correctAnswer": "(-1, 3), (0, 3), (1, 4)",
+      "explanation": "Each input must have one output. Outputs may repeat.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-1-6",
+      "type": "multiple_choice",
+      "questionText": "Which equation gives the same line as 3x + 2y = 12?",
+      "options": [
+        "y = 1.5x + 6",
+        "y = -1.5x + 6",
+        "y = -3x + 6",
+        "y = -1.5x + 12"
+      ],
+      "correctAnswer": "y = -1.5x + 6",
+      "explanation": "Subtract 3x then divide every term by two.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-1-7",
+      "type": "numeric",
+      "questionText": "A trend line predicts y = 4x + 3. At x = 6 the observation is 24. What is observed minus predicted?",
+      "correctAnswer": "-3",
+      "explanation": "The model gives 27, so subtract 27 from 24.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-1-8",
+      "type": "numeric",
+      "questionText": "Adult tickets cost $9 and student tickets $5. A group buys 14 tickets for $90. How many adult tickets?",
+      "correctAnswer": "5",
+      "explanation": "All student tickets would cost 70. Each upgrade adds 4, so 20 buys five upgrades.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

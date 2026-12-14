@@ -1,0 +1,144 @@
+{
+  "testId": "winter26-extra-diag-3",
+  "conceptId": "concept-spanish-conjugation-checkpoint",
+  "title": "Grade 8 Readiness · Spanish",
+  "description": "Read and respond",
+  "questions": [
+    {
+      "id": "winter26-extra-diag-3-1",
+      "type": "short_text",
+      "questionText": "I am from Spain: Yo ___ de España. Use ser.",
+      "correctAnswer": "soy",
+      "explanation": "Origin uses ser.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "diag"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-3-2",
+      "type": "short_text",
+      "questionText": "The bags are here: Las bolsas ___ aquí. Use estar.",
+      "correctAnswer": "están",
+      "explanation": "Plural location requires están.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "diag"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-3-3",
+      "type": "short_text",
+      "questionText": "Fill in the possessive for our: ___ libros son nuevos.",
+      "correctAnswer": "nuestros",
+      "explanation": "Libros is masculine plural.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-3-4",
+      "type": "short_text",
+      "questionText": "Tú ___ una clase a las diez. Use tener.",
+      "correctAnswer": "tienes",
+      "explanation": "Tener changes e to ie for tú.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-3-5",
+      "type": "short_text",
+      "questionText": "Me ___ mucho los deportes. Use gustar.",
+      "correctAnswer": "gustan",
+      "explanation": "The plural subject is los deportes.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-3-6",
+      "type": "short_text",
+      "questionText": "Read: “Marta sale a las dos y llega a las tres.” Complete: Marta llega a las ___. Write the number word.",
+      "correctAnswer": "tres",
+      "explanation": "Llega gives arrival rather than departure.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-3-7",
+      "type": "short_text",
+      "questionText": "Report “Voy a visitar a mi padre” about Julia: Julia ___ a visitar a su padre.",
+      "correctAnswer": "va",
+      "explanation": "Va is third-person singular.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-diag-3-8",
+      "type": "short_text",
+      "questionText": "Rewrite “Mis amigos comen aquí” with nosotros: Nosotros ___ aquí. Keep the same verb.",
+      "correctAnswer": "comemos",
+      "explanation": "Use the first-person plural ending emos.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "diag"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

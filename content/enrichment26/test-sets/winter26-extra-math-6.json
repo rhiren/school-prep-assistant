@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-math-6",
+  "conceptId": "concept-proportional-relationships-as-lines",
+  "title": "Mental Math · 6",
+  "description": "Percent decisions",
+  "questions": [
+    {
+      "id": "winter26-extra-math-6-1",
+      "type": "numeric",
+      "questionText": "10% of 350",
+      "correctAnswer": "35",
+      "explanation": "Divide by ten.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-6-2",
+      "type": "numeric",
+      "questionText": "25% of 76",
+      "correctAnswer": "19",
+      "explanation": "Take one fourth.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-6-3",
+      "type": "numeric",
+      "questionText": "15% of 80",
+      "correctAnswer": "12",
+      "explanation": "Add 10 percent and 5 percent.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-6-4",
+      "type": "numeric",
+      "questionText": "A $60 coat is 20% off. Price in dollars?",
+      "correctAnswer": "48",
+      "explanation": "Subtract a $12 discount.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-6-5",
+      "type": "numeric",
+      "questionText": "Raise 120 by 5%. New value?",
+      "correctAnswer": "126",
+      "explanation": "Add one twentieth of 120.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-6-6",
+      "type": "numeric",
+      "questionText": "18 is what percent of 60? Enter the percent number.",
+      "correctAnswer": "30",
+      "explanation": "18 divided by 60 is 0.30.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-6-7",
+      "type": "numeric",
+      "questionText": "A $40 meal gets a 15% tip. Total dollars?",
+      "correctAnswer": "46",
+      "explanation": "Add six dollars.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-6-8",
+      "type": "numeric",
+      "questionText": "A price after 25% off is $54. Original dollars?",
+      "correctAnswer": "72",
+      "explanation": "Three quarters cost 54.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-6-9",
+      "type": "numeric",
+      "questionText": "A $100 price rises 20% then falls 20%. Final dollars?",
+      "correctAnswer": "96",
+      "explanation": "The second change removes 24 from 120.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-6-10",
+      "type": "numeric",
+      "questionText": "A club grows from 40 to 52 members. Percent increase, as a number?",
+      "correctAnswer": "30",
+      "explanation": "Divide the increase of 12 by the original 40.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

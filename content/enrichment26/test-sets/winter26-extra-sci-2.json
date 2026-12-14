@@ -1,0 +1,204 @@
+{
+  "testId": "winter26-extra-sci-2",
+  "conceptId": "concept-gas-exchange-circulation",
+  "title": "Science Detective · 2",
+  "description": "The recovery mystery",
+  "questions": [
+    {
+      "id": "winter26-extra-sci-2-1",
+      "type": "multiple_choice",
+      "questionText": "After climbing stairs, a student counts more heartbeats per minute. What increased?",
+      "options": [
+        "Blood type",
+        "Lung surface area",
+        "Bone length",
+        "Heart rate"
+      ],
+      "correctAnswer": "Heart rate",
+      "explanation": "Pulse measures heartbeats per minute.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sci"
+      ],
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "recall"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-2-2",
+      "type": "multiple_choice",
+      "questionText": "Which gas moves from alveoli into blood during normal gas exchange?",
+      "options": [
+        "Carbon dioxide only",
+        "Oxygen",
+        "Helium",
+        "Chlorine"
+      ],
+      "correctAnswer": "Oxygen",
+      "explanation": "Oxygen diffuses toward oxygen-poor blood.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sci"
+      ],
+      "skillTags": [
+        "conceptual"
+      ],
+      "reasoningTags": [
+        "model-interpretation"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-2-3",
+      "type": "numeric",
+      "questionText": "A student counts 27 beats in 15 seconds. At that rate how many beats per minute?",
+      "correctAnswer": "108",
+      "explanation": "Multiply by four to scale to a minute.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "scenario-transfer"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-2-4",
+      "type": "numeric",
+      "questionText": "Pulse readings are 76 before exercise, 136 immediately after and 94 two minutes later. How many beats per minute above baseline is the last reading?",
+      "correctAnswer": "18",
+      "explanation": "Compare 94 with 76, not the peak.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "data-pattern"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-2-5",
+      "type": "multiple_choice",
+      "questionText": "A runner has more carbon dioxide in blood returning from muscles than entering them. What explains the difference?",
+      "options": [
+        "Lungs pump carbon dioxide into muscles",
+        "Bones turn water into carbon dioxide",
+        "Respiration in muscle cells produces carbon dioxide",
+        "Blood stops moving during exercise"
+      ],
+      "correctAnswer": "Respiration in muscle cells produces carbon dioxide",
+      "explanation": "Respiring cells release carbon dioxide into blood.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "cause-effect"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-2-6",
+      "type": "multiple_choice",
+      "questionText": "At a fixed oxygen content per liter of blood, flow doubles. How does oxygen delivered per minute change?",
+      "options": [
+        "It doubles",
+        "It halves",
+        "It stays fixed",
+        "It becomes zero"
+      ],
+      "correctAnswer": "It doubles",
+      "explanation": "Delivery equals flow times oxygen content.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "application"
+      ],
+      "reasoningTags": [
+        "misconception-check"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-2-7",
+      "type": "multiple_choice",
+      "questionText": "Group A rests seated after walking. Group B stands after running. Can a difference in recovery be credited to posture alone?",
+      "options": [
+        "Yes, posture is the only change",
+        "Yes, a larger sample removes the exercise difference",
+        "No, the exercise also differed",
+        "No, pulse cannot measure recovery"
+      ],
+      "correctAnswer": "No, the exercise also differed",
+      "explanation": "Match exercise intensity and duration before comparing posture.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "claim-evidence"
+      ]
+    },
+    {
+      "id": "winter26-extra-sci-2-8",
+      "type": "multiple_choice",
+      "questionText": "Two runners have pulses of 90 and 85 after recovery. Their starting pulses were 88 and 70 respectively. Who is closer to their own baseline and why?",
+      "options": [
+        "Second runner, lower final pulse",
+        "Second runner, 15 above baseline",
+        "Both, because both are below 100",
+        "First runner, only 2 above baseline"
+      ],
+      "correctAnswer": "First runner, only 2 above baseline",
+      "explanation": "Compare each runner with their own starting value.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sci"
+      ],
+      "skillTags": [
+        "reasoning"
+      ],
+      "reasoningTags": [
+        "scenario-transfer"
+      ]
+    }
+  ]
+}

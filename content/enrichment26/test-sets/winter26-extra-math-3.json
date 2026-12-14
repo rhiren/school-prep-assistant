@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-math-3",
+  "conceptId": "concept-solve-multi-step-equations",
+  "title": "Mental Math · 3",
+  "description": "Signed numbers",
+  "questions": [
+    {
+      "id": "winter26-extra-math-3-1",
+      "type": "numeric",
+      "questionText": "-8 + 13",
+      "correctAnswer": "5",
+      "explanation": "Move right thirteen from negative eight.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-3-2",
+      "type": "numeric",
+      "questionText": "6 - 15",
+      "correctAnswer": "-9",
+      "explanation": "Go nine below zero.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-3-3",
+      "type": "numeric",
+      "questionText": "-4 × 7",
+      "correctAnswer": "-28",
+      "explanation": "One negative factor gives a negative product.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-3-4",
+      "type": "numeric",
+      "questionText": "-42 ÷ (-6)",
+      "correctAnswer": "7",
+      "explanation": "Two negative signs cancel in division.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-3-5",
+      "type": "numeric",
+      "questionText": "-9 - (-14)",
+      "correctAnswer": "5",
+      "explanation": "Subtracting a negative adds fourteen.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-3-6",
+      "type": "numeric",
+      "questionText": "Start at -12 degrees and warm by 17 degrees. Final temperature?",
+      "correctAnswer": "5",
+      "explanation": "Twelve degrees get you to zero.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-3-7",
+      "type": "numeric",
+      "questionText": "-3 × (5 - 11)",
+      "correctAnswer": "18",
+      "explanation": "The parentheses give negative six.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-3-8",
+      "type": "numeric",
+      "questionText": "An elevator starts on floor 3, drops 8 floors and rises 2. Include floor 0. Where is it?",
+      "correctAnswer": "-3",
+      "explanation": "Subtract eight, then add two.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-3-9",
+      "type": "numeric",
+      "questionText": "A game awards 6 per win and takes 4 per loss. From -10, what is the score after 5 wins and 3 losses?",
+      "correctAnswer": "8",
+      "explanation": "Add 30 and subtract 12.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-3-10",
+      "type": "numeric",
+      "questionText": "The midpoint of two numbers is -4. One number is 9. Find the other.",
+      "correctAnswer": "-17",
+      "explanation": "Their sum must be negative eight.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

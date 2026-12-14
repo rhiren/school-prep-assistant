@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-math-8",
+  "conceptId": "concept-solve-multi-step-equations",
+  "title": "Mental Math · 8",
+  "description": "Algebra without paper",
+  "questions": [
+    {
+      "id": "winter26-extra-math-8-1",
+      "type": "numeric",
+      "questionText": "x + 17 = 41. Find x.",
+      "correctAnswer": "24",
+      "explanation": "Undo addition by subtracting 17.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-8-2",
+      "type": "numeric",
+      "questionText": "7x = 91. Find x.",
+      "correctAnswer": "13",
+      "explanation": "Divide both sides by seven.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "math"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-8-3",
+      "type": "numeric",
+      "questionText": "3x - 8 = 19. Find x.",
+      "correctAnswer": "9",
+      "explanation": "Add eight, then divide by three.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-8-4",
+      "type": "numeric",
+      "questionText": "5(x + 2) = 45. Find x.",
+      "correctAnswer": "7",
+      "explanation": "Divide by five before subtracting two.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-8-5",
+      "type": "numeric",
+      "questionText": "4x + 3 = 2x + 25. Find x.",
+      "correctAnswer": "11",
+      "explanation": "Two copies of x equal 22.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-8-6",
+      "type": "numeric",
+      "questionText": "At x = -3, evaluate 2x + 11.",
+      "correctAnswer": "5",
+      "explanation": "Add eleven to negative six.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-8-7",
+      "type": "numeric",
+      "questionText": "A number doubled and then reduced by 9 gives 25. Find it.",
+      "correctAnswer": "17",
+      "explanation": "Undo the subtraction before halving.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-8-8",
+      "type": "numeric",
+      "questionText": "Consecutive whole numbers sum to 73. Find the smaller.",
+      "correctAnswer": "36",
+      "explanation": "Remove one, then halve.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-8-9",
+      "type": "numeric",
+      "questionText": "Two numbers sum to 52 and differ by 14. Find the larger.",
+      "correctAnswer": "33",
+      "explanation": "Add the sum and difference, then halve.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-math-8-10",
+      "type": "numeric",
+      "questionText": "A rectangle has perimeter 54 and length twice its width. Find its area.",
+      "correctAnswer": "162",
+      "explanation": "The sides sum to 27, so multiply 9 by 18.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "math"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "day": 1,
+    "subject": "Math",
+    "stage": "Mental Math",
+    "task": "Make a hundred",
+    "testId": "winter26-extra-math-1",
+    "conceptId": "concept-review-equivalent-expressions",
+    "path": "content/enrichment26/test-sets/winter26-extra-math-1.json",
+    "title": "Mental Math · 1"
+  },
+  {
+    "day": 2,
+    "subject": "Math",
+    "stage": "Mental Math",
+    "task": "Double and halve",
+    "testId": "winter26-extra-math-2",
+    "conceptId": "concept-review-equivalent-expressions",
+    "path": "content/enrichment26/test-sets/winter26-extra-math-2.json",
+    "title": "Mental Math · 2"
+  },
+  {
+    "day": 3,
+    "subject": "Math",
+    "stage": "Mental Math",
+    "task": "Signed numbers",
+    "testId": "winter26-extra-math-3",
+    "conceptId": "concept-solve-multi-step-equations",
+    "path": "content/enrichment26/test-sets/winter26-extra-math-3.json",
+    "title": "Mental Math · 3"
+  },
+  {
+    "day": 4,
+    "subject": "Math",
+    "stage": "Mental Math",
+    "task": "Fractions in action",
+    "testId": "winter26-extra-math-4",
+    "conceptId": "concept-equations-rational-coefficients",
+    "path": "content/enrichment26/test-sets/winter26-extra-math-4.json",
+    "title": "Mental Math · 4"
+  },
+  {
+    "day": 5,
+    "subject": "Math",
+    "stage": "Mental Math",
+    "task": "Decimal shortcuts",
+    "testId": "winter26-extra-math-5",
+    "conceptId": "concept-equations-rational-coefficients",
+    "path": "content/enrichment26/test-sets/winter26-extra-math-5.json",
+    "title": "Mental Math · 5"
+  },
+  {
+    "day": 6,
+    "subject": "Math",
+    "stage": "Mental Math",
+    "task": "Percent decisions",
+    "testId": "winter26-extra-math-6",
+    "conceptId": "concept-proportional-relationships-as-lines",
+    "path": "content/enrichment26/test-sets/winter26-extra-math-6.json",
+    "title": "Mental Math · 6"
+  },
+  {
+    "day": 7,
+    "subject": "Math",
+    "stage": "Mental Math",
+    "task": "Rates and ratios",
+    "testId": "winter26-extra-math-7",
+    "conceptId": "concept-compare-rates-of-change",
+    "path": "content/enrichment26/test-sets/winter26-extra-math-7.json",
+    "title": "Mental Math · 7"
+  },
+  {
+    "day": 8,
+    "subject": "Math",
+    "stage": "Mental Math",
+    "task": "Algebra without paper",
+    "testId": "winter26-extra-math-8",
+    "conceptId": "concept-solve-multi-step-equations",
+    "path": "content/enrichment26/test-sets/winter26-extra-math-8.json",
+    "title": "Mental Math · 8"
+  },
+  {
+    "day": 1,
+    "subject": "Spanish",
+    "stage": "Spanish Recall",
+    "task": "First conversations",
+    "testId": "winter26-extra-sp-1",
+    "conceptId": "concept-spanish-greetings-introductions",
+    "path": "content/enrichment26/test-sets/winter26-extra-sp-1.json",
+    "title": "Spanish Recall · 1"
+  },
+  {
+    "day": 2,
+    "subject": "Spanish",
+    "stage": "Spanish Recall",
+    "task": "Who and where",
+    "testId": "winter26-extra-sp-2",
+    "conceptId": "concept-spanish-estar-feelings-locations",
+    "path": "content/enrichment26/test-sets/winter26-extra-sp-2.json",
+    "title": "Spanish Recall · 2"
+  },
+  {
+    "day": 3,
+    "subject": "Spanish",
+    "stage": "Spanish Recall",
+    "task": "Family clues",
+    "testId": "winter26-extra-sp-3",
+    "conceptId": "concept-spanish-family-possessives",
+    "path": "content/enrichment26/test-sets/winter26-extra-sp-3.json",
+    "title": "Spanish Recall · 3"
+  },
+  {
+    "day": 4,
+    "subject": "Spanish",
+    "stage": "Spanish Recall",
+    "task": "School day",
+    "testId": "winter26-extra-sp-4",
+    "conceptId": "concept-spanish-present-tense-regular-verbs",
+    "path": "content/enrichment26/test-sets/winter26-extra-sp-4.json",
+    "title": "Spanish Recall · 4"
+  },
+  {
+    "day": 5,
+    "subject": "Spanish",
+    "stage": "Spanish Recall",
+    "task": "At the counter",
+    "testId": "winter26-extra-sp-5",
+    "conceptId": "concept-spanish-food-ordering",
+    "path": "content/enrichment26/test-sets/winter26-extra-sp-5.json",
+    "title": "Spanish Recall · 5"
+  },
+  {
+    "day": 6,
+    "subject": "Spanish",
+    "stage": "Spanish Recall",
+    "task": "Needs and plans",
+    "testId": "winter26-extra-sp-6",
+    "conceptId": "concept-spanish-tener-needs-responsibilities",
+    "path": "content/enrichment26/test-sets/winter26-extra-sp-6.json",
+    "title": "Spanish Recall · 6"
+  },
+  {
+    "day": 7,
+    "subject": "Spanish",
+    "stage": "Spanish Recall",
+    "task": "Likes and questions",
+    "testId": "winter26-extra-sp-7",
+    "conceptId": "concept-spanish-likes-dislikes-gustar",
+    "path": "content/enrichment26/test-sets/winter26-extra-sp-7.json",
+    "title": "Spanish Recall · 7"
+  },
+  {
+    "day": 8,
+    "subject": "Spanish",
+    "stage": "Spanish Recall",
+    "task": "Read between the lines",
+    "testId": "winter26-extra-sp-8",
+    "conceptId": "concept-spanish-conjugation-checkpoint",
+    "path": "content/enrichment26/test-sets/winter26-extra-sp-8.json",
+    "title": "Spanish Recall · 8"
+  },
+  {
+    "day": 2,
+    "subject": "Science",
+    "stage": "Science Detective",
+    "task": "The disappearing dye",
+    "testId": "winter26-extra-sci-1",
+    "conceptId": "concept-diffusion-exchange-surfaces",
+    "path": "content/enrichment26/test-sets/winter26-extra-sci-1.json",
+    "title": "Science Detective · 1"
+  },
+  {
+    "day": 4,
+    "subject": "Science",
+    "stage": "Science Detective",
+    "task": "The recovery mystery",
+    "testId": "winter26-extra-sci-2",
+    "conceptId": "concept-gas-exchange-circulation",
+    "path": "content/enrichment26/test-sets/winter26-extra-sci-2.json",
+    "title": "Science Detective · 2"
+  },
+  {
+    "day": 6,
+    "subject": "Science",
+    "stage": "Science Detective",
+    "task": "The greenhouse puzzle",
+    "testId": "winter26-extra-sci-3",
+    "conceptId": "concept-investigating-photosynthesis",
+    "path": "content/enrichment26/test-sets/winter26-extra-sci-3.json",
+    "title": "Science Detective · 3"
+  },
+  {
+    "day": 8,
+    "subject": "Math",
+    "stage": "Grade 8 Readiness",
+    "task": "Algebra and data",
+    "testId": "winter26-extra-diag-1",
+    "conceptId": "concept-unit4-equations-systems-mixed-review",
+    "path": "content/enrichment26/test-sets/winter26-extra-diag-1.json",
+    "title": "Grade 8 Readiness · Math"
+  },
+  {
+    "day": 8,
+    "subject": "Science",
+    "stage": "Grade 8 Readiness",
+    "task": "Evidence and models",
+    "testId": "winter26-extra-diag-2",
+    "conceptId": "concept-body-systems-information-processing",
+    "path": "content/enrichment26/test-sets/winter26-extra-diag-2.json",
+    "title": "Grade 8 Readiness · Science"
+  },
+  {
+    "day": 8,
+    "subject": "Spanish",
+    "stage": "Grade 8 Readiness",
+    "task": "Read and respond",
+    "testId": "winter26-extra-diag-3",
+    "conceptId": "concept-spanish-conjugation-checkpoint",
+    "path": "content/enrichment26/test-sets/winter26-extra-diag-3.json",
+    "title": "Grade 8 Readiness · Spanish"
+  }
+]

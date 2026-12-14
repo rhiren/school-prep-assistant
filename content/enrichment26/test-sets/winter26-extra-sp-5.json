@@ -1,0 +1,178 @@
+{
+  "testId": "winter26-extra-sp-5",
+  "conceptId": "concept-spanish-food-ordering",
+  "title": "Spanish Recall · 5",
+  "description": "At the counter",
+  "questions": [
+    {
+      "id": "winter26-extra-sp-5-1",
+      "type": "short_text",
+      "questionText": "Bread: el ___ (one word).",
+      "correctAnswer": "pan",
+      "explanation": "Pan means bread.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-5-2",
+      "type": "short_text",
+      "questionText": "Milk: la ___ (one word).",
+      "correctAnswer": "leche",
+      "explanation": "Leche is feminine.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-foundation",
+        "sp"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-5-3",
+      "type": "short_text",
+      "questionText": "Coffee: el ___ (one word).",
+      "correctAnswer": "café",
+      "explanation": "The stress is on the last syllable.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-5-4",
+      "type": "short_text",
+      "questionText": "Please: por ___.",
+      "correctAnswer": "favor",
+      "explanation": "The phrase is por favor.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-5-5",
+      "type": "short_text",
+      "questionText": "A table: una ___ (furniture).",
+      "correctAnswer": "mesa",
+      "explanation": "Mesa means table.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-5-6",
+      "type": "short_text",
+      "questionText": "Two teas: dos ___. Use the plural of té.",
+      "correctAnswer": "tés",
+      "explanation": "Keep the accent when adding s.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-5-7",
+      "type": "short_text",
+      "questionText": "Ask the price: ¿Cuánto ___ el jugo? Use costar.",
+      "correctAnswer": "cuesta",
+      "explanation": "The singular form changes o to ue.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-5-8",
+      "type": "short_text",
+      "questionText": "Now ask for several prices: ¿Cuánto ___ las bebidas? Use costar.",
+      "correctAnswer": "cuestan",
+      "explanation": "The plural subject needs n.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "application"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-5-9",
+      "type": "short_text",
+      "questionText": "You want tea. Complete with querer: Yo ___ té, por favor.",
+      "correctAnswer": "quiero",
+      "explanation": "The stem changes e to ie.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "winter26-extra-sp-5-10",
+      "type": "short_text",
+      "questionText": "Change the order to include your friend: Nosotros ___ dos cafés. Use querer.",
+      "correctAnswer": "queremos",
+      "explanation": "Nosotros keeps the original stem.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "check-transfer",
+        "sp"
+      ],
+      "skillTags": [
+        "reasoning"
+      ]
+    }
+  ]
+}
