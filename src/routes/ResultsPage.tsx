@@ -62,9 +62,10 @@ export function ResultsPage() {
   const incorrectResults = attempt.results.filter((result) => !result.isCorrect);
   const feedbackResults = attempt.results.filter((result) => result.feedbackTip);
   const isSmartRetryAttempt = attempt.smartRetry?.kind === "targeted";
-  const winter = attempt.testSetId?.startsWith("winter26-");
+  const amc = attempt.testSetId?.startsWith("amc8-27-");
+  const winter = amc || attempt.testSetId?.startsWith("winter26-");
   const extra = attempt.testSetId?.startsWith("winter26-extra-");
-  const holidayPath = extra ? "/enrichment" : "/winter";
+  const holidayPath = amc ? "/amc8" : extra ? "/enrichment" : "/winter";
   const isCheck = Boolean(attempt.understandingCheck);
   const handleRetry = async () => {
     if (!attempt.conceptId) {
@@ -94,12 +95,12 @@ export function ResultsPage() {
           >
             Back
           </Link>
-          <h2 className="mt-2 text-3xl font-semibold text-ink">Results Summary</h2>
+          <h2 className="mt-2 text-3xl font-semibold text-ink">{amc ? "AMC 8 · " + attempt.summary.correctCount + "/" + attempt.summary.totalQuestions : "Results Summary"}</h2>
           <p className="mt-2 text-sm text-stone-600">
             Submitted on {formatDate(attempt.submittedAt)}
           </p>
         </div>
-        {winter ? <Link className="action-link" to={holidayPath}>{extra ? "Back to enrichment" : "Back to Winter Café"}</Link> : attempt.conceptId ? (
+        {winter ? <Link className="action-link" to={holidayPath}>{amc ? "Back to AMC 8" : extra ? "Back to enrichment" : "Back to Winter Café"}</Link> : attempt.conceptId ? (
           <button
             className="action-link"
             disabled={isRetrying}
@@ -131,7 +132,7 @@ export function ResultsPage() {
       <div className="panel panel-padding">
         <h3 className="text-lg font-semibold text-ink">Next step</h3>
         <p className="mt-2 text-sm leading-6 text-stone-600">
-          {extra ? "Pick one answer you found tricky. Explain it without looking at the solution." : winter ? "Explain one answer in your own words, then continue your café project." : isCheck ? "Discuss how you solved two questions, then return to your learning."
+          {amc ? "Solve one missed problem again on paper, then compare your reasoning with the solution." : extra ? "Pick one answer you found tricky. Explain it without looking at the solution." : winter ? "Explain one answer in your own words, then continue your café project." : isCheck ? "Discuss how you solved two questions, then return to your learning."
             : isSmartRetryAttempt
             ? "This short Smart Retry set is complete. Return to the dashboard and the next recommendation will explain whether you should move on or do one more focused retry."
             : attempt.summary.percentage >= 85

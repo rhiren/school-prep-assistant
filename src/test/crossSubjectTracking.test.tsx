@@ -13,7 +13,7 @@ import { ProgressSyncManager, type ProgressSyncClient } from "../services/fireba
 import { mergeProgressSnapshots } from "../services/progressMerge";
 import { encodeProgress, decodeProgress } from "../services/syncCodec";
 import { buildDailyParentReport, buildWeeklyParentReport } from "../services/weeklyParentReport";
-import { enrichmentPlan, winterPlan } from "../services/winter";
+import { amcPlan, enrichmentPlan, winterPlan } from "../services/winter";
 import { CHECK_DELAY_MS } from "../services/understandingChecks";
 
 const packs = [
@@ -66,6 +66,24 @@ async function device(store: StorageService, cloud: TestCloud) {
 }
 
 describe("cross-subject learning evidence", () => {
+  it("keeps the AMC clock on resume and counts blanks as zero without awarding mastery", async () => {
+    vi.useFakeTimers();
+    const {app} = await device(new MemoryStorageService(), new TestCloud());
+    const task = amcPlan[3];
+    const open = () => app.testGenerationService.createConceptSession(task.conceptId, task.testId);
+    const session = await open();
+    const answer = () => app.sessionService.saveAnswer(session.id, {
+      questionId: session.questionIds[0], response: "37", committed: true,
+      inputMethod: "choice", answeredAt: new Date().toISOString(),
+    });
+    await answer();
+    vi.setSystemTime(Date.now() + 2400000);
+    expect((await open()).createdAt).toBe(session.createdAt);
+    await expect(answer()).rejects.toThrow("Time expired");
+    const attempt = await app.sessionService.submitSession(session.id);
+    expect(attempt.summary).toMatchObject({correctCount:1, totalQuestions:25, unansweredCount:24});
+    await expect(open()).rejects.toThrow("Already");
+  });
   it("syncs all optional sets once with help status and no Café or mastery credit", async () => {
     vi.useFakeTimers();
     const cloud = new TestCloud();

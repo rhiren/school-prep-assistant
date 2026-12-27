@@ -2,7 +2,7 @@ import type { AnswerHistoryEntry, AnswerRecord, TestAttempt, TestSession } from 
 import type { ProgressService, ScoringService, SessionService } from "./contracts";
 import type { AttemptRepository, SessionRepository } from "../storage/repositories";
 import { buildRetryOutcome } from "./smartRetry";
-import { isEnrichment, winterTask } from "./winter";
+import { mockDeadline, isEnrichment, winterTask } from "./winter";
 
 function hasMeaningfulInProgressWork(session: TestSession): boolean {
   const answeredCount = Object.values(session.answers ?? {}).filter(
@@ -47,6 +47,8 @@ export class LocalSessionService implements SessionService {
 
   private async persistAnswer(sessionId: string, answer: AnswerRecord): Promise<void> {
     const session = await this.requireMutableSession(sessionId);
+    const deadline = mockDeadline(session);
+    if (deadline !== undefined && Date.parse(answer.answeredAt) >= deadline) throw new Error("Time expired.");
     const previousAnswer = session.answers[answer.questionId];
     // Preserve local edit order even when several inputs share one clock tick.
     answer = { ...answer, answeredAt: new Date(Math.max(Date.parse(answer.answeredAt), (Date.parse(previousAnswer?.answeredAt ?? "") || 0) + 1)).toISOString() };
@@ -93,7 +95,7 @@ export class LocalSessionService implements SessionService {
     const session = await this.requireMutableSession(sessionId);
     if (session.understandingCheck) session.understandingCheck = { ...session.understandingCheck, support };
     if (winterTask(session.testSetId)) {
-      if (session.questionIds.some(id => !session.answers[id]?.response.trim())) throw new Error("Finish all questions first.");
+      if (!mockDeadline(session) && session.questionIds.some(id => !session.answers[id]?.response.trim())) throw new Error("Finish all questions first.");
       if ((await this.attemptRepository.list()).some(a => a.testSetId === session.testSetId)) throw new Error("Already submitted.");
     }
     let attempt = await this.scoringService.scoreSession(session);

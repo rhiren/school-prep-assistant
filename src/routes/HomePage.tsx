@@ -436,6 +436,10 @@ export function HomePage() {
           Build confidence across subjects with structured concept practice, progress
           tracking, and mastery over time.
         </p>
+        <Link className="mt-4 flex flex-wrap items-center justify-between gap-2 border-l-4 border-indigo-700 bg-indigo-50 p-4 text-indigo-950 hover:bg-indigo-100" to="/amc8">
+          <strong>AMC 8 · 2027 competition prep</strong>
+          <span>Strategy practice &amp; timed exam</span>
+        </Link>
         <Link className="mt-4 flex flex-wrap items-center justify-between gap-2 border-l-4 border-teal-700 bg-teal-50 p-4 text-teal-900 hover:bg-teal-100" to="/winter">
           <strong>Winter Café · Christmas break challenge</strong>
           <span className="text-sm">Math, Science &amp; Spanish →</span>
@@ -530,7 +534,7 @@ export function HomePage() {
           {lastSession && resumeConcept ? (
             <div className="mt-4 rounded-2xl border border-stone-200 bg-white px-4 py-4">
               <p className="text-sm text-stone-600">You were working on</p>
-              <h4 className="mt-1 text-lg font-semibold text-ink">{lastSession.testSetId?.startsWith("winter26-extra-") ? "Christmas Break Enrichment" : lastSession.testSetId?.startsWith("winter26-") ? "Winter Café" : resumeConcept.title}</h4>
+              <h4 className="mt-1 text-lg font-semibold text-ink">{lastSession.testSetId?.startsWith("amc8-27-") ? "AMC 8 practice" : lastSession.testSetId?.startsWith("winter26-extra-") ? "Christmas Break Enrichment" : lastSession.testSetId?.startsWith("winter26-") ? "Winter Café" : resumeConcept.title}</h4>
               <p className="mt-2 text-sm text-stone-600">
                 You have answered{" "}
                 {

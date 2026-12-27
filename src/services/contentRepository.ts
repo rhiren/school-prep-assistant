@@ -20,7 +20,7 @@ import { normalizeConceptId } from "../utils/conceptIds";
 import type { ContentRepository } from "./contracts";
 import { compareQuestionAnswer } from "../utils/answerNormalization";
 import testSetHistory from "../../public/content/test-set-history.json";
-import { holidayPlan, winterTask } from "./winter";
+import { assignmentPlan, winterTask } from "./winter";
 
 const bundledManifestModules = import.meta.glob("../../public/content/**/manifest/*.json", {
   eager: true,
@@ -935,7 +935,7 @@ async function loadRuntimeQuestionBanks(
 ): Promise<Array<{ path: string; document: unknown }>> {
   const testPaths = Array.from(
     new Set([
-      ...holidayPlan.map(task => "./" + task.path),
+      ...assignmentPlan.map(task => "./" + task.path),
       ...manifest.courses.flatMap((course) =>
         course.units.flatMap((unit) =>
           unit.concepts.flatMap((concept) => {

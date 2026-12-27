@@ -5,7 +5,7 @@ import { QuestionRenderer } from "../components/QuestionRenderer";
 import type { AnswerRecord, Question, TestSession } from "../domain/models";
 import { useAppServices, useStudentProfiles } from "../state/AppServicesProvider";
 import { useTestMode } from "../state/TestModeProvider";
-import { isEnrichment, winterTask } from "../services/winter";
+import { isAmc, mockDeadline, isEnrichment, winterTask } from "../services/winter";
 
 export function TestPage() {
   const { sessionId } = useParams();
@@ -49,6 +49,16 @@ export function TestPage() {
     });
   }, [activeProfile?.studentId, contentRepository, sessionId, sessionService]);
 
+  const deadline = mockDeadline(session);
+  const [now, setNow] = useState(Date.now);
+  useEffect(() => {
+    if (!deadline) return;
+    setNow(Date.now());
+    const interval = setInterval(() => setNow(Date.now()), 500);
+    return () => clearInterval(interval);
+  }, [deadline]);
+  const remaining = deadline ? Math.max(0, Math.ceil((deadline - now) / 1000)) : 0;
+  const expired = Boolean(deadline && remaining === 0);
   const currentQuestion = useMemo(() => {
     if (!session) {
       return null;
@@ -71,6 +81,7 @@ export function TestPage() {
   }
 
   const handleAnswerChange = async (value: string, committed = false) => {
+    if (deadline && Date.now() >= deadline) return;
     const answer: AnswerRecord = {
       questionId: currentQuestion.id,
       response: value,
@@ -111,10 +122,11 @@ export function TestPage() {
   };
 
   const task = winterTask(session.testSetId);
+  const amc = isAmc(session.testSetId);
   const extra = isEnrichment(session.testSetId);
   const handleSubmit = async () => {
-    if (unansweredIndexes.length > 0) {
-      if (task) return handleSelectIndex(unansweredIndexes[0]);
+    if (unansweredIndexes.length > 0 && !expired) {
+      if (task && !deadline) return handleSelectIndex(unansweredIndexes[0]);
       const confirmed = window.confirm(
         `You still have ${unansweredIndexes.length} unanswered question${unansweredIndexes.length === 1 ? "" : "s"}. Submit anyway?`,
       );
@@ -162,15 +174,15 @@ export function TestPage() {
     <section className="space-y-6">
       <div className="grid gap-4 lg:grid-cols-[1.15fr_0.85fr]">
         <div className="panel panel-padding">
-          <Link className="text-sm font-medium text-accent" to={extra ? "/enrichment" : task ? "/winter" : `/concept/${session.conceptId}`}>
-            {extra ? "Christmas Break Enrichment" : task ? "Winter Café" : "Back to concept"}
+          <Link className="text-sm font-medium text-accent" to={amc ? "/amc8" : extra ? "/enrichment" : task ? "/winter" : `/concept/${session.conceptId}`}>
+            {amc ? "AMC 8 prep" : extra ? "Christmas Break Enrichment" : task ? "Winter Café" : "Back to concept"}
           </Link>
           <p className="mt-4 text-xs font-semibold uppercase tracking-[0.25em] text-accent">
             Question {session.currentQuestionIndex + 1} of {questions.length}
           </p>
           <h2 className="mt-2 text-3xl font-semibold text-ink">{task?.title ?? sessionTitle}</h2>
           <p className="mt-2 text-sm text-stone-600">
-            {task ? "Complete every question. You can pause and resume before your one submission." : session.smartRetry
+            {deadline ? "No calculator. The clock continues even if you leave." : task ? "Complete every question. You can pause and resume before your one submission." : session.smartRetry
               ? "This is a short 5-question targeted retry. Finish it, then return to your normal learning sequence."
               : "Autosave writes answers and current question position into local persistence."}
           </p>
@@ -263,13 +275,15 @@ export function TestPage() {
             Flagged for review before submission.
           </div>
         ) : null}
+        <fieldset disabled={expired || isSubmitting} className="min-w-0">
         <QuestionRenderer
           answer={session.answers[currentQuestion.id]}
           onAnswerChange={handleAnswerChange}
           onAnswerCommit={(value) => void handleAnswerChange(value, true)}
-          hideHint={Boolean(session.understandingCheck)}
+          hideHint={amc || Boolean(session.understandingCheck)}
           question={currentQuestion}
         />
+        </fieldset>
       </article>
 
       {session.understandingCheck || extra ? (
@@ -283,6 +297,7 @@ export function TestPage() {
         {submitError && <p role="alert" className="bg-white p-2 text-rose-700">{submitError}</p>}
         <div className="panel panel-padding flex flex-col gap-3 border-stone-300 bg-white/95 backdrop-blur sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-wrap gap-x-2 text-sm leading-6 text-stone-600">
+            {deadline && <strong className="mr-3 tabular-nums text-indigo-900" role="timer">{expired ? "Time up · Submit for your score" : Math.floor(remaining / 60) + ":" + String(remaining % 60).padStart(2, "0") + " left"}</strong>}
             <span>{answeredIds.length} answered</span>
             <span className="mx-2 hidden sm:inline">•</span>
             <span className="text-rose-700">{unansweredIndexes.length} unanswered</span>
@@ -305,7 +320,7 @@ export function TestPage() {
                 onClick={() => void handleSubmit()}
                 type="button"
               >
-                {isSubmitting ? "Submitting..." : task && unansweredIndexes.length ? "Review unanswered" : "Submit test"}
+                {isSubmitting ? "Submitting..." : task && !deadline && unansweredIndexes.length ? "Review unanswered" : "Submit test"}
               </button>
             ) : (
               <>
@@ -322,7 +337,7 @@ export function TestPage() {
                   onClick={() => void handleSubmit()}
                   type="button"
                 >
-                  {isSubmitting ? "Submitting..." : task && unansweredIndexes.length ? "Review unanswered" : "Submit test"}
+                  {isSubmitting ? "Submitting..." : task && !deadline && unansweredIndexes.length ? "Review unanswered" : "Submit test"}
                 </button>
               </>
             )}

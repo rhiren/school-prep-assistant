@@ -15,6 +15,7 @@ export const routes: RouteObject[] = [
     path: "/",
     element: <AppLayout />,
     children: [
+      { path: "amc8", element: <WinterPage competition /> },
       { path: "winter", element: <WinterPage /> },
       { path: "enrichment", element: <WinterPage extra /> },
       {

@@ -1,4 +1,4 @@
-import { holidayPlan, isEnrichment, winterTask } from "./winter";
+import { assignmentPlan, isAmc, isEnrichment, winterTask } from "./winter";
 import type { Course, ProgressRecord, StudentProfile, TestAttempt, TestSession } from "../domain/models";
 
 export interface ParentUnderstandingSignal {
@@ -151,10 +151,10 @@ function buildConceptMetadata(courses: Course[]): Record<string, ConceptMetadata
   }
 
   const metadata = Object.fromEntries(entries);
-  for (const task of holidayPlan) {
+  for (const task of assignmentPlan) {
     const anchor = metadata[task.conceptId];
     if (anchor) metadata[task.testId] = { ...anchor, conceptId: task.testId,
-      conceptTitle: (isEnrichment(task.testId) ? "Enrichment · " : "Winter Café · ") + task.title };
+      conceptTitle: (isAmc(task.testId) ? "AMC 8 · " : isEnrichment(task.testId) ? "Enrichment · " : "Winter Café · ") + task.title };
   }
   return metadata;
 }

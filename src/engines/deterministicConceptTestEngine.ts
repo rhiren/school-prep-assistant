@@ -46,7 +46,7 @@ export class DeterministicConceptTestEngine implements TestGenerationService {
     const studentId = await this.studentProfileService.getActiveStudentId();
     if (task) {
       if (task.conceptId !== conceptId || testSet?.conceptId !== conceptId || options || !this.progressService) {
-        throw new Error("Invalid Winter Café assignment.");
+        throw new Error("Invalid assignment.");
       }
       const attempts = await this.progressService.getConceptAttempts(conceptId);
       const state = winterState(task, attempts, Object.values(await this.sessionRepository.list()));
@@ -77,7 +77,7 @@ export class DeterministicConceptTestEngine implements TestGenerationService {
       throw new Error(`No questions found for concept ${conceptId}.`);
     }
 
-    if (!task && questions.some(q => q.id.startsWith("winter26-"))) throw new Error("Reserved assignment.");
+    if (!task && questions.some(q => /^(winter26-|amc8-27-)/.test(q.id))) throw new Error("Reserved assignment.");
     const targetCount = task ? questions.length : Math.min(concept.testQuestionCount ?? questions.length, questions.length);
     const selectedQuestions = questionIds
       ? questions

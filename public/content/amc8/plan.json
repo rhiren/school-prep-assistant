@@ -1,0 +1,46 @@
+[
+  {
+    "day": 1,
+    "subject": "Math",
+    "stage": "Practice",
+    "task": "Look for a shortcut before calculating.",
+    "testId": "amc8-27-numbers",
+    "conceptId": "concept-review-equivalent-expressions",
+    "path": "content/amc8/test-sets/amc8-27-numbers.json",
+    "title": "Number tricks",
+    "guide": "For 48 × 25, replace 25 with 100 ÷ 4. Divide 48 by 4 first, then multiply 12 by 100 to get 1200."
+  },
+  {
+    "day": 2,
+    "subject": "Math",
+    "stage": "Practice",
+    "task": "Organize cases without double counting.",
+    "testId": "amc8-27-count",
+    "conceptId": "concept-review-equivalent-expressions",
+    "path": "content/amc8/test-sets/amc8-27-count.json",
+    "title": "Counting & chance",
+    "guide": "With three hats and two scarves, each hat has two possible partners. That gives six outfits. For pairs of hats instead, AB and BA are the same pair: divide 3 × 2 by two."
+  },
+  {
+    "day": 3,
+    "subject": "Math",
+    "stage": "Practice",
+    "task": "Sketch the whole shape, then subtract.",
+    "testId": "amc8-27-space",
+    "conceptId": "concept-review-equivalent-expressions",
+    "path": "content/amc8/test-sets/amc8-27-space.json",
+    "title": "Geometry & visualization",
+    "guide": "A 6 by 4 rectangle loses a corner triangle with perpendicular legs 2 and 3. Subtract half of 2 × 3 from 24, leaving 21 square units."
+  },
+  {
+    "day": 4,
+    "subject": "Math",
+    "stage": "Mock",
+    "task": "25 questions in 40 minutes. No calculator. The clock continues if you leave. When time runs out, answers lock. Submit to see your score.",
+    "testId": "amc8-27-mock",
+    "conceptId": "concept-review-equivalent-expressions",
+    "path": "content/amc8/test-sets/amc8-27-mock.json",
+    "title": "AMC 8 practice exam",
+    "guide": ""
+  }
+]

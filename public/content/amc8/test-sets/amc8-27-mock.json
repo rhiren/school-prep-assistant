@@ -1,0 +1,583 @@
+{
+  "testId": "amc8-27-mock",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "AMC 8 practice exam",
+  "description": "25 questions in 40 minutes. No calculator. The clock continues if you leave. When time runs out, answers lock. Submit to see your score.",
+  "questions": [
+    {
+      "id": "amc8-27-mock-1",
+      "type": "multiple_choice",
+      "questionText": "A train leaves at 9:48 AM and arrives at 10:25 AM. How many minutes is the ride?",
+      "options": [
+        "23",
+        "33",
+        "37",
+        "43",
+        "77"
+      ],
+      "correctAnswer": "37",
+      "explanation": "It takes 12 minutes to reach 10:00 and another 25 to arrive.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2",
+      "type": "multiple_choice",
+      "questionText": "What is 99 × 17 + 17?",
+      "options": [
+        "1700",
+        "1683",
+        "1717",
+        "1699",
+        "1800"
+      ],
+      "correctAnswer": "1700",
+      "explanation": "Factor out 17. There are 99 + 1 copies.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3",
+      "type": "multiple_choice",
+      "questionText": "A table lists books read: Ana 6, Ben 9, Cam 3, Dev 12. What fraction of the total did Ben read?",
+      "options": [
+        "1/4",
+        "1/3",
+        "2/5",
+        "1/2",
+        "3/10"
+      ],
+      "correctAnswer": "3/10",
+      "explanation": "The total is 30 books. Ben read 9 of them, so simplify 9/30.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4",
+      "type": "multiple_choice",
+      "questionText": "Lemonade mixes juice and water in the ratio 2:5. How many cups of juice are in 28 cups of this mix?",
+      "options": [
+        "4",
+        "8",
+        "10",
+        "14",
+        "20"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Seven equal parts fill 28 cups, so each part is four cups. Juice takes two parts.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5",
+      "type": "multiple_choice",
+      "questionText": "Which whole number is closest to the square root of 150?",
+      "options": [
+        "10",
+        "11",
+        "13",
+        "12",
+        "15"
+      ],
+      "correctAnswer": "12",
+      "explanation": "The square of 12 is 144 and the square of 12.5 is 156.25, so the root rounds down to 12.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-6",
+      "type": "multiple_choice",
+      "questionText": "A square of side 4 and a square of side 6 share the entire shorter square's bottom edge and have no overlapping interiors. What is the perimeter of their union?",
+      "options": [
+        "24",
+        "32",
+        "36",
+        "40",
+        "44"
+      ],
+      "correctAnswer": "32",
+      "explanation": "Add perimeters 16 and 24, then remove the shared length of 4 twice.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-7",
+      "type": "multiple_choice",
+      "questionText": "A repeating light flashes red, blue, green, yellow, purple, in that order. The first flash is red. What color is flash 83?",
+      "options": [
+        "Red",
+        "Yellow",
+        "Purple",
+        "Blue",
+        "Green"
+      ],
+      "correctAnswer": "Green",
+      "explanation": "After 16 groups of five, flash 83 is the third color.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-8",
+      "type": "multiple_choice",
+      "questionText": "The mean of five numbers is 14. Removing one number makes the mean 12. What number was removed?",
+      "options": [
+        "22",
+        "18",
+        "20",
+        "24",
+        "26"
+      ],
+      "correctAnswer": "22",
+      "explanation": "The total falls from 70 to 48. The missing number is their difference.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-9",
+      "type": "multiple_choice",
+      "questionText": "A price increases by 20% and then falls by 20% of the increased price. What percent of the original price remains?",
+      "options": [
+        "80",
+        "90",
+        "96",
+        "100",
+        "104"
+      ],
+      "correctAnswer": "96",
+      "explanation": "Start at 100. The increase gives 120, and the decrease removes 24.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-10",
+      "type": "multiple_choice",
+      "questionText": "A triangle has angles in the ratio 2:3:5. How many degrees larger is the largest angle than the smallest?",
+      "options": [
+        "18",
+        "36",
+        "45",
+        "54",
+        "90"
+      ],
+      "correctAnswer": "54",
+      "explanation": "Each of ten parts is 18 degrees. The difference is three parts.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-11",
+      "type": "multiple_choice",
+      "questionText": "How many integers from 1 through 60 are divisible by 4 or 6, including those divisible by both?",
+      "options": [
+        "15",
+        "18",
+        "20",
+        "25",
+        "30"
+      ],
+      "correctAnswer": "20",
+      "explanation": "Count 15 multiples of 4 and 10 of 6. Subtract the five multiples of 12 counted twice.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-12",
+      "type": "multiple_choice",
+      "questionText": "A line through (2, 7) and (5, 16) crosses the horizontal axis at what x-coordinate?",
+      "options": [
+        "-3",
+        "1/3",
+        "1",
+        "3",
+        "-1/3"
+      ],
+      "correctAnswer": "-1/3",
+      "explanation": "The slope is 9/3 = 3. The equation is y = 3x + 1. Set y to zero.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-13",
+      "type": "multiple_choice",
+      "questionText": "A bag holds 3 red and 2 blue chips. Two chips are drawn uniformly without replacement. What is the probability they match in color?",
+      "options": [
+        "2/5",
+        "1/5",
+        "3/10",
+        "1/2",
+        "3/5"
+      ],
+      "correctAnswer": "2/5",
+      "explanation": "There are ten unordered pairs. Three red pairs and one blue pair work.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-14",
+      "type": "multiple_choice",
+      "questionText": "A cyclist rides the same route out at 6 mph and back at 12 mph with no stops. What is the average speed in mph for the whole trip?",
+      "options": [
+        "6",
+        "7",
+        "9",
+        "8",
+        "10"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Choose 12 miles each way. The two legs take two hours and one hour, so divide 24 by 3.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-15",
+      "type": "multiple_choice",
+      "questionText": "A clock reads 3:20. What is the smaller angle in degrees between its hands?",
+      "options": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50"
+      ],
+      "correctAnswer": "20",
+      "explanation": "The minute hand points 120 degrees from noon. The hour hand has moved 10 degrees beyond 90.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-16",
+      "type": "multiple_choice",
+      "questionText": "How many positive integers less than 100 have digits summing to 10?",
+      "options": [
+        "7",
+        "9",
+        "10",
+        "8",
+        "11"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Each tens digit from 1 through 9 determines exactly one valid units digit.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-17",
+      "type": "multiple_choice",
+      "questionText": "A rectangle has perimeter 34 and diagonal 13. What is its area?",
+      "options": [
+        "52",
+        "55",
+        "60",
+        "65",
+        "72"
+      ],
+      "correctAnswer": "60",
+      "explanation": "Its sides sum to 17 and their squares sum to 169. Squaring 17 gives 169 plus twice the area.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-18",
+      "type": "multiple_choice",
+      "questionText": "A row of 12 seats contains two identical reserved signs. How many placements have at least one empty seat between the signs?",
+      "options": [
+        "48",
+        "66",
+        "60",
+        "55",
+        "110"
+      ],
+      "correctAnswer": "55",
+      "explanation": "Of 12 × 11 ÷ 2 pairs, remove the 11 adjacent pairs.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-19",
+      "type": "multiple_choice",
+      "questionText": "What is the least positive integer by which 540 must be multiplied to make a perfect square?",
+      "options": [
+        "15",
+        "5",
+        "10",
+        "30",
+        "60"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Factor 540 as 36 × 15. The unpaired prime factors are 3 and 5.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-20",
+      "type": "multiple_choice",
+      "questionText": "A large cube made of 125 unit cubes is drilled straight through the centers of all three pairs of opposite faces. Each tunnel removes a full row of five cubes. How many cubes remain?",
+      "options": [
+        "110",
+        "111",
+        "113",
+        "114",
+        "112"
+      ],
+      "correctAnswer": "112",
+      "explanation": "The central cube belongs to every tunnel. Remove it once and four more per tunnel, losing 13 cubes.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-21",
+      "type": "multiple_choice",
+      "questionText": "Six friends sit around a circular table. Rotations count as the same, reflections as different. How many arrangements keep Jo and Lee apart, not in neighboring seats?",
+      "options": [
+        "72",
+        "48",
+        "60",
+        "96",
+        "120"
+      ],
+      "correctAnswer": "72",
+      "explanation": "Fix Jo to eliminate rotations. Lee has three nonadjacent seats. Arrange the other four in 24 ways.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-22",
+      "type": "multiple_choice",
+      "questionText": "For how many positive integers n is n squared plus 5n less than 200 and divisible by 6?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8",
+        "7"
+      ],
+      "correctAnswer": "7",
+      "explanation": "The inequality gives 1 through 11. The product n(n+5) is even. For a factor of 3, n must leave remainder 0 or 1 modulo 3. Exclude 2, 5, 8 and 11.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-23",
+      "type": "multiple_choice",
+      "questionText": "How many shortest routes from (0,0) to (4,4) using unit steps right or up avoid both (1,1) and (3,3)?",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18",
+        "20"
+      ],
+      "correctAnswer": "14",
+      "explanation": "There are 70 routes. Each forbidden point lies on 2 × 20 routes. Add back 2 × 6 × 2 routes counted in both groups: 70 − 80 + 24.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-24",
+      "type": "multiple_choice",
+      "questionText": "Two fair six-sided dice numbered 1 to 6 are rolled independently. Given that the product is even, what is the probability the sum is 8?",
+      "options": [
+        "1/6",
+        "4/27",
+        "5/27",
+        "1/9",
+        "2/9"
+      ],
+      "correctAnswer": "1/9",
+      "explanation": "Exclude nine odd-odd rolls, leaving 27. Only (2,6), (4,4) and (6,2) have even product and sum 8.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-25",
+      "type": "multiple_choice",
+      "questionText": "How many positive integers below 1000 have exactly three positive divisors?",
+      "options": [
+        "8",
+        "9",
+        "11",
+        "10",
+        "12"
+      ],
+      "correctAnswer": "11",
+      "explanation": "Only squares of primes have exactly three divisors. The primes up to 31 are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 and 31.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

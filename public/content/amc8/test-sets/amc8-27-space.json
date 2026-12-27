@@ -1,0 +1,123 @@
+{
+  "testId": "amc8-27-space",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Geometry & visualization",
+  "description": "Sketch the whole shape, then subtract.",
+  "questions": [
+    {
+      "id": "amc8-27-space-1",
+      "type": "multiple_choice",
+      "questionText": "A square has perimeter 28 cm. What is its area in square centimeters?",
+      "options": [
+        "28",
+        "49",
+        "56",
+        "64",
+        "196"
+      ],
+      "correctAnswer": "49",
+      "explanation": "Each side is 28 ÷ 4 = 7 cm. Square the side length.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-space-2",
+      "type": "multiple_choice",
+      "questionText": "A rectangular garden is 9 m by 12 m. How many meters shorter is a diagonal than walking along two sides between opposite corners?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correctAnswer": "6",
+      "explanation": "The diagonal is the square root of 81 + 144, or 15. The edge route is 21.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-space-3",
+      "type": "multiple_choice",
+      "questionText": "The midpoints of consecutive sides of a square of side 10 are joined to form a smaller square. What is its area?",
+      "options": [
+        "50",
+        "60",
+        "64",
+        "75",
+        "80"
+      ],
+      "correctAnswer": "50",
+      "explanation": "Each corner triangle has area 5 × 5 ÷ 2. Remove four of them from 100.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-space-4",
+      "type": "multiple_choice",
+      "questionText": "A solid 4 by 4 by 4 cube of unit cubes has its outside painted. How many unit cubes have exactly two painted faces?",
+      "options": [
+        "8",
+        "12",
+        "16",
+        "32",
+        "24"
+      ],
+      "correctAnswer": "24",
+      "explanation": "These are edge cubes except corners. Each of 12 edges contributes two.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-space-5",
+      "type": "multiple_choice",
+      "questionText": "How many rectangles that are not squares have sides on the grid lines of a grid of 2 rows and 4 columns of unit squares?",
+      "options": [
+        "15",
+        "16",
+        "19",
+        "20",
+        "30"
+      ],
+      "correctAnswer": "19",
+      "explanation": "Choose two of three horizontal lines and two of five vertical lines: 30 rectangles. Remove eight unit squares and three larger squares.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

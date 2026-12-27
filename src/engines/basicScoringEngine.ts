@@ -80,7 +80,7 @@ export class BasicScoringEngine implements ScoringService {
 
     return {
       // One stable identity even if two offline devices finish the same holiday form.
-      attemptId: session.testSetId?.startsWith("winter26-") ? "attempt-" + session.id : createId("attempt"),
+      attemptId: /^(winter26-|amc8-27-)/.test(session.testSetId ?? "") ? "attempt-" + session.id : createId("attempt"),
       studentId: session.studentId,
       sessionId: session.id,
       testSetId: session.testSetId,

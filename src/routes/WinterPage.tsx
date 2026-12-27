@@ -2,18 +2,18 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { TestSetDates, latestNewCheckId } from "../components/TestSetDates";
 import type { StudentProfile } from "../domain/models";
-import { enrichmentPlan, winterPlan, winterState, type Assignment } from "../services/winter";
+import { amcPlan, enrichmentPlan, winterPlan, winterState, type Assignment } from "../services/winter";
 import { summarizeUnderstandingCheck } from "../services/understandingChecks";
 import { useAppServices, useStudentProfiles, useProgressSyncStatus } from "../state/AppServicesProvider";
 
-function useAssignments(student: StudentProfile, extra: boolean) {
+function useAssignments(student: StudentProfile, extra: boolean, competition = false) {
   const { contentRepository, dataTransferService } = useAppServices();
   const sync = useProgressSyncStatus();
   async function load() {
     const { data } = await dataTransferService.exportProgressForStudent(student);
     const attempts = data.attempts.filter(a => a.studentId === student.studentId);
     const sessions = data.sessions.filter(s => s.studentId === student.studentId);
-    return Promise.all((extra ? enrichmentPlan : winterPlan).map(async task => {
+    return Promise.all((competition ? amcPlan : extra ? enrichmentPlan : winterPlan).map(async task => {
       const test = await contentRepository.getTestSet(task.testId);
       if (!test) throw new Error("Missing assignment");
       const state = winterState(task, attempts, sessions);
@@ -32,19 +32,19 @@ function useAssignments(student: StudentProfile, extra: boolean) {
     refresh();
     const timer = setInterval(refresh, 60000);
     return () => { active = false; clearInterval(timer); };
-  }, [student.studentId, extra, sync, contentRepository, dataTransferService]);
+  }, [student.studentId, extra, competition, sync, contentRepository, dataTransferService]);
   return rows;
 }
 
-export function WinterPage({extra = false}: {extra?: boolean}) {
+export function WinterPage({extra = false, competition = false}: {extra?: boolean; competition?: boolean}) {
   const { activeProfile } = useStudentProfiles();
-  return activeProfile ? <Challenge key={activeProfile.studentId + String(extra)} student={activeProfile} extra={extra} /> :
+  return activeProfile ? <Challenge competition={competition} key={activeProfile.studentId + String(extra) + String(competition)} student={activeProfile} extra={extra} /> :
     <Link to="/">Choose a student</Link>;
 }
 
 const tracks = [...new Set(enrichmentPlan.map(t => t.stage))];
-function Challenge({student, extra}: {student: StudentProfile; extra: boolean}) {
-  const rows = useAssignments(student, extra);
+function Challenge({student, extra, competition}: {student: StudentProfile; extra: boolean; competition: boolean}) {
+  const rows = useAssignments(student, extra, competition);
   const [track, setTrack] = useState(tracks[0]);
   const { testGenerationService } = useAppServices();
   const navigate = useNavigate();
@@ -61,6 +61,34 @@ function Challenge({student, extra}: {student: StudentProfile; extra: boolean}) 
   }
   if (!rows?.length) return <p role="status">{rows ? "Could not load assignments. Please refresh." : "Loading assignments..."}</p>;
   const done = rows.filter(r => r.completed).length;
+  if (competition) return <main className="mx-auto max-w-4xl space-y-5">
+    <Link to="/" className="text-accent">Back to dashboard</Link>
+    <header className="space-y-3 border-b border-stone-300 pb-5">
+      <p className="font-semibold text-indigo-800">January 21–27, 2027 · {student.displayName} · {done}/4 complete</p>
+      <h2 className="text-3xl font-semibold">AMC 8 competition prep</h2>
+      <p>25 questions · 40 minutes · Five choices · No calculator</p>
+      <p>One point per correct answer. No penalty for a wrong answer. Flag tricky problems and come back before time runs out.</p>
+      <p className="text-sm">Original practice, not official contest questions. One submission per set.</p>
+      {error && <p role="alert">{error}</p>}
+    </header>
+    {rows.map(({task,test,saved,completed}) => {
+      const mock = task.stage === "Mock";
+      return <section key={task.testId} className="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 pb-5">
+        <div className="min-w-0 flex-1 basis-80 space-y-1">
+          <p className="text-sm font-semibold text-indigo-800">{mock ? "Timed mock" : "Practice " + task.day + " · 5 questions · Untimed"}</p>
+          <h3 className="text-xl font-semibold">{task.title}</h3>
+          <p>{task.task}</p>
+          {task.guide && <details><summary className="cursor-pointer text-accent">Worked example</summary><p>{task.guide}</p></details>}
+          {saved && !completed && <p>{Object.values(saved.answers).filter(a => a.response.trim()).length}/{test.questionCount} saved</p>}
+          <TestSetDates testSet={test} />
+        </div>
+        {completed ? <Link className="secondary-link" to={"/results/" + completed.attemptId}>Review · {completed.summary.correctCount}/{test.questionCount}</Link> :
+          <button type="button" className="action-link" disabled={busy} onClick={() => {
+            if (!mock || saved || window.confirm("Start the 40-minute clock? It cannot be paused.")) void start(task);
+          }}>{saved ? "Resume" : mock ? "Start timed mock" : "Start practice"}</button>}
+      </section>;
+    })}
+  </main>;
   return <main className="mx-auto max-w-4xl space-y-6">
     <Link to="/" className="text-accent">Back to dashboard</Link>
     <header className="space-y-3">
