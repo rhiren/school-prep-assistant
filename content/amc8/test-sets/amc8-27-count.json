@@ -1,0 +1,123 @@
+{
+  "testId": "amc8-27-count",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Counting & chance",
+  "description": "Organize cases without double counting.",
+  "questions": [
+    {
+      "id": "amc8-27-count-1",
+      "type": "multiple_choice",
+      "questionText": "A badge uses one of four shapes and one of three colors. How many different badges are possible?",
+      "options": [
+        "7",
+        "9",
+        "12",
+        "16",
+        "24"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Each of four shapes comes in three colors. Multiply 4 by 3.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-count-2",
+      "type": "multiple_choice",
+      "questionText": "Eight players each play every other player once. How many games are played?",
+      "options": [
+        "16",
+        "21",
+        "32",
+        "56",
+        "28"
+      ],
+      "correctAnswer": "28",
+      "explanation": "Each player counts seven games, but 8 × 7 counts both players in each game. Halve 56.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-count-3",
+      "type": "multiple_choice",
+      "questionText": "Two fair six-sided dice numbered 1 to 6 are rolled independently. What is the probability their sum is 9?",
+      "options": [
+        "1/9",
+        "1/8",
+        "1/6",
+        "1/5",
+        "1/4"
+      ],
+      "correctAnswer": "1/9",
+      "explanation": "Four ordered pairs work: (3,6), (4,5), (5,4), (6,3). Divide by 36.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-count-4",
+      "type": "multiple_choice",
+      "questionText": "A robot makes exactly three right steps and two up steps in some order. How many routes avoid the point one step right and one step up from its start?",
+      "options": [
+        "2",
+        "3",
+        "6",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "4",
+      "explanation": "Choose two up positions among five for 10 routes. The forbidden point has two ways in and three ways out. Subtract 6.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-count-5",
+      "type": "multiple_choice",
+      "questionText": "How many four-digit even numbers use each of 0, 1, 2, 3 exactly once?",
+      "options": [
+        "6",
+        "10",
+        "12",
+        "14",
+        "18"
+      ],
+      "correctAnswer": "10",
+      "explanation": "Ending in 0 gives 6 arrangements. Ending in 2 leaves two possible leading digits and two orders for the rest, giving 4 more.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}
