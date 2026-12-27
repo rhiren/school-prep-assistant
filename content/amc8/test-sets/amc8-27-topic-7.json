@@ -1,0 +1,368 @@
+{
+  "testId": "amc8-27-topic-7",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Counting strategies",
+  "description": "Among five seats in a row there are ten pairs. Four pairs touch so six choices are nonadjacent.",
+  "questions": [
+    {
+      "id": "amc8-27-topic-7-1",
+      "type": "multiple_choice",
+      "questionText": "Choose one of 3 soups and one of 5 breads. How many meals?",
+      "options": [
+        "10",
+        "20",
+        "17",
+        "16",
+        "15"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Each soup pairs with every bread. Multiply the counts. Answer: 15.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-7-2",
+      "type": "multiple_choice",
+      "questionText": "How many two-letter codes use 10 possible letters with repetition?",
+      "options": [
+        "100",
+        "40",
+        "120",
+        "80",
+        "50"
+      ],
+      "correctAnswer": "100",
+      "explanation": "Both positions allow all letters. Square the count. Answer: 100.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-7-3",
+      "type": "multiple_choice",
+      "questionText": "A race has 9 runners without ties. How many possible ordered gold and silver results?",
+      "options": [
+        "79",
+        "69",
+        "72",
+        "76",
+        "65"
+      ],
+      "correctAnswer": "72",
+      "explanation": "Choose a winner then one fewer choices remain for silver. Answer: 72.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-7-4",
+      "type": "multiple_choice",
+      "questionText": "Choose two distinct cards from 10 without regard to order. How many pairs?",
+      "options": [
+        "49",
+        "45",
+        "39",
+        "43",
+        "50"
+      ],
+      "correctAnswer": "45",
+      "explanation": "Multiply consecutive counts then halve because reversing gives the same pair. Answer: 45.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-7-5",
+      "type": "multiple_choice",
+      "questionText": "Choose a snack from 7 fruits or 11 crackers, all different. How many choices?",
+      "options": [
+        "12",
+        "36",
+        "18",
+        "9",
+        "21"
+      ],
+      "correctAnswer": "18",
+      "explanation": "The groups do not overlap. Add their sizes. Answer: 18.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-7-6",
+      "type": "multiple_choice",
+      "questionText": "How many three-letter codes use 6 available letters without repetition?",
+      "options": [
+        "150",
+        "90",
+        "70",
+        "190",
+        "120"
+      ],
+      "correctAnswer": "120",
+      "explanation": "Use one fewer option after each selection. Multiply the counts. Answer: 120.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-7-7",
+      "type": "multiple_choice",
+      "questionText": "How many diagonals does a convex 7-gon have?",
+      "options": [
+        "28",
+        "11",
+        "12",
+        "14",
+        "17"
+      ],
+      "correctAnswer": "14",
+      "explanation": "Each vertex connects to all except itself and its neighbors. Divide by two for shared endpoints. Answer: 14.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-7-8",
+      "type": "multiple_choice",
+      "questionText": "How many shortest paths take 8 east steps and two north steps?",
+      "options": [
+        "51",
+        "45",
+        "42",
+        "43",
+        "41"
+      ],
+      "correctAnswer": "45",
+      "explanation": "Choose two north positions among all steps. Order within those positions does not matter. Answer: 45.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-7-9",
+      "type": "multiple_choice",
+      "questionText": "How many subsets of 7 distinct objects are nonempty?",
+      "options": [
+        "128",
+        "114",
+        "63",
+        "126",
+        "127"
+      ],
+      "correctAnswer": "127",
+      "explanation": "Each object can be in or out. Remove the empty choice. Answer: 127.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-7-10",
+      "type": "multiple_choice",
+      "questionText": "There are 6 red and 8 blue distinct beads. How many unordered same-color pairs?",
+      "options": [
+        "42",
+        "43",
+        "49",
+        "21",
+        "36"
+      ],
+      "correctAnswer": "43",
+      "explanation": "Choose two within each color then add cases. Answer: 43.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-7-11",
+      "type": "multiple_choice",
+      "questionText": "How many three-digit numbers use digits 0 through 5 without repeats?",
+      "options": [
+        "110",
+        "160",
+        "120",
+        "100",
+        "130"
+      ],
+      "correctAnswer": "100",
+      "explanation": "Zero cannot lead. The second digit can be zero but cannot repeat the first. One fewer choice remains last. Answer: 100.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-7-12",
+      "type": "multiple_choice",
+      "questionText": "Select three people from 8. How many committees with no roles?",
+      "options": [
+        "56",
+        "51",
+        "50",
+        "63",
+        "60"
+      ],
+      "correctAnswer": "56",
+      "explanation": "Multiply three falling counts and divide by six ways to order a trio. Answer: 56.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-7-13",
+      "type": "multiple_choice",
+      "questionText": "Distribute 7 identical coins into three named jars with at least one per jar. How many distributions?",
+      "options": [
+        "15",
+        "11",
+        "12",
+        "7",
+        "9"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Line up coins and put two dividers into distinct interior gaps. Answer: 15.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-7-14",
+      "type": "multiple_choice",
+      "questionText": "How many ways can two nonadjacent seats be chosen on a circle of 12 individually labeled seats?",
+      "options": [
+        "55",
+        "49",
+        "60",
+        "54",
+        "56"
+      ],
+      "correctAnswer": "54",
+      "explanation": "Subtract one adjacent pair per seat from all pairs including wraparound. Answer: 54.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-7-15",
+      "type": "multiple_choice",
+      "questionText": "How many subsets of size at least two can be made from 9 distinct cards?",
+      "options": [
+        "1004",
+        "501",
+        "502",
+        "505",
+        "497"
+      ],
+      "correctAnswer": "502",
+      "explanation": "Count all binary inclusion patterns then remove the empty set and each singleton. Answer: 502.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

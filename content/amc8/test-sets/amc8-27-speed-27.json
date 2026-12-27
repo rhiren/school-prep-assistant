@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-27",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 27",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-27-1",
+      "type": "multiple_choice",
+      "questionText": "Scores run from 6 to 32 including both. Range?",
+      "options": [
+        "26",
+        "25",
+        "19",
+        "52",
+        "28"
+      ],
+      "correctAnswer": "26",
+      "explanation": "Subtract the smallest score from the largest. Answer: 26.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-27-2",
+      "type": "multiple_choice",
+      "questionText": "If x = 8, find x(x + 1).",
+      "options": [
+        "68",
+        "74",
+        "75",
+        "72",
+        "76"
+      ],
+      "correctAnswer": "72",
+      "explanation": "Multiply the number by its successor. Answer: 72.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-27-3",
+      "type": "multiple_choice",
+      "questionText": "Compute 75 × 28 minus 25 × 20.",
+      "options": [
+        "1640",
+        "1550",
+        "1540",
+        "1570",
+        "1600"
+      ],
+      "correctAnswer": "1600",
+      "explanation": "Group fours with 75 and 25 to get 300 and 100 before subtracting. Answer: 1600.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-27-4",
+      "type": "multiple_choice",
+      "questionText": "Two independent fair dice numbered 1 through 8 are rolled. How many ordered outcomes sum to 9?",
+      "options": [
+        "6",
+        "8",
+        "11",
+        "12",
+        "15"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Every possible first number has exactly one valid partner. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-27-5",
+      "type": "multiple_choice",
+      "questionText": "Add 5 consecutive integers starting at 16. Find the sum modulo 5.",
+      "options": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "correctAnswer": "0",
+      "explanation": "Sum the residues one through 5 by pairing the ends and reduce again. Answer: 0.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-8",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 8",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-8-1",
+      "type": "multiple_choice",
+      "questionText": "Split 16 objects among three bins. Smallest possible largest bin count?",
+      "options": [
+        "4",
+        "9",
+        "6",
+        "11",
+        "0"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Even sharing leaves one extra object for a single bin. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-8-2",
+      "type": "multiple_choice",
+      "questionText": "Choose one of 6 soups and one of 8 breads. How many meals?",
+      "options": [
+        "49",
+        "48",
+        "55",
+        "45",
+        "50"
+      ],
+      "correctAnswer": "48",
+      "explanation": "Each soup pairs with every bread. Multiply the counts. Answer: 48.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-8-3",
+      "type": "multiple_choice",
+      "questionText": "Tile a 15 by 20 floor using the largest identical axis-aligned squares without cutting. Area per tile?",
+      "options": [
+        "32",
+        "24",
+        "20",
+        "25",
+        "23"
+      ],
+      "correctAnswer": "25",
+      "explanation": "The greatest common divisor is 5. Square it for area. Answer: 25.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-8-4",
+      "type": "multiple_choice",
+      "questionText": "A convex polygon has 9 sides. Interior angle sum in degrees?",
+      "options": [
+        "1260",
+        "1300",
+        "2520",
+        "1190",
+        "1240"
+      ],
+      "correctAnswer": "1260",
+      "explanation": "Draw diagonals from one vertex to form two fewer triangles than sides. Answer: 1260.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-8-5",
+      "type": "multiple_choice",
+      "questionText": "A group is 60% girls. After 8 boys join it is 50% girls. Original size?",
+      "options": [
+        "42",
+        "46",
+        "44",
+        "45",
+        "40"
+      ],
+      "correctAnswer": "40",
+      "explanation": "The gap was twenty percent of the original group. The new boys close this gap. Answer: 40.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

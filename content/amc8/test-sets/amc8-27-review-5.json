@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-review-5",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Rates & motion",
+  "description": "Fresh problems · Rates & motion",
+  "questions": [
+    {
+      "id": "amc8-27-review-5-1",
+      "type": "multiple_choice",
+      "questionText": "Walkers travel opposite ways from one point at 6 and 8 mph. Separation after 2 hours in miles?",
+      "options": [
+        "56",
+        "27",
+        "14",
+        "25",
+        "28"
+      ],
+      "correctAnswer": "28",
+      "explanation": "Add speeds because the gap grows on both sides. Then double. Answer: 28.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-5-2",
+      "type": "multiple_choice",
+      "questionText": "Two trains approach at 30 and 50 mph from 180 miles apart. Minutes to meet?",
+      "options": [
+        "149",
+        "133",
+        "140",
+        "135",
+        "139"
+      ],
+      "correctAnswer": "135",
+      "explanation": "Divide by eighty for hours then multiply by sixty. Answer: 135.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-5-3",
+      "type": "multiple_choice",
+      "questionText": "Two identical pumps fill a pool in 6 hours together. Hours for one alone?",
+      "options": [
+        "13",
+        "12",
+        "10",
+        "17",
+        "6"
+      ],
+      "correctAnswer": "12",
+      "explanation": "One pump works at half the rate so needs twice the time. Answer: 12.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-5-4",
+      "type": "multiple_choice",
+      "questionText": "A train passes a pole in 8 seconds and a 120-meter bridge in 18 seconds. Find train length in meters at constant speed.",
+      "options": [
+        "94",
+        "103",
+        "96",
+        "93",
+        "48"
+      ],
+      "correctAnswer": "96",
+      "explanation": "The extra time covers just the bridge. Divide for speed, then multiply by pole time. Answer: 96.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-5-5",
+      "type": "multiple_choice",
+      "questionText": "One machine takes 12 minutes per job, another takes 24. Minutes together for one job?",
+      "options": [
+        "8",
+        "9",
+        "13",
+        "4",
+        "11"
+      ],
+      "correctAnswer": "8",
+      "explanation": "In the longer time they finish three jobs. Divide by three. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

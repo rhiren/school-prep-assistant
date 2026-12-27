@@ -1,0 +1,608 @@
+{
+  "testId": "amc8-27-mock-4",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Practice exam 4",
+  "description": "Full-length mixed practice",
+  "questions": [
+    {
+      "id": "amc8-27-mock-4-1",
+      "type": "multiple_choice",
+      "questionText": "Which smallest digit replaces ? in 4?1 to make a multiple of 9?",
+      "options": [
+        "4",
+        "1",
+        "0",
+        "9",
+        "2"
+      ],
+      "correctAnswer": "4",
+      "explanation": "The smallest possible digit sum is nine. Subtract the known digits. Answer: 4.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-2",
+      "type": "multiple_choice",
+      "questionText": "Choose a snack from 9 fruits or 15 crackers, all different. How many choices?",
+      "options": [
+        "17",
+        "18",
+        "12",
+        "24",
+        "30"
+      ],
+      "correctAnswer": "24",
+      "explanation": "The groups do not overlap. Add their sizes. Answer: 24.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-3",
+      "type": "multiple_choice",
+      "questionText": "Three consecutive integers sum to 24. Largest?",
+      "options": [
+        "9",
+        "13",
+        "10",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Divide by three for the middle, then add one. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-4",
+      "type": "multiple_choice",
+      "questionText": "A circle has diameter 14. What number multiplies pi in its area?",
+      "options": [
+        "50",
+        "49",
+        "24",
+        "46",
+        "44"
+      ],
+      "correctAnswer": "49",
+      "explanation": "Halve the diameter and square the radius. Answer: 49.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-5",
+      "type": "multiple_choice",
+      "questionText": "A box volume is 72. Base sides are 3 and 4. Height?",
+      "options": [
+        "10",
+        "6",
+        "8",
+        "4",
+        "5"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Divide volume by the base area of twelve. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-6",
+      "type": "multiple_choice",
+      "questionText": "Last digit of 97 squared?",
+      "options": [
+        "6",
+        "7",
+        "2",
+        "9",
+        "5"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Square only the units digit and keep its last digit. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-7",
+      "type": "multiple_choice",
+      "questionText": "Split 13 objects among three bins. Smallest possible largest bin count?",
+      "options": [
+        "8",
+        "3",
+        "1",
+        "2",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Even sharing leaves one extra object for a single bin. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-8",
+      "type": "multiple_choice",
+      "questionText": "The mean of 8 values is 12. Adding one value raises the mean to 13. New value?",
+      "options": [
+        "16",
+        "22",
+        "21",
+        "25",
+        "26"
+      ],
+      "correctAnswer": "21",
+      "explanation": "Subtract the old sum from the new sum including the extra value. Answer: 21.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-9",
+      "type": "multiple_choice",
+      "questionText": "There are 8 red and 10 blue distinct beads. How many unordered same-color pairs?",
+      "options": [
+        "78",
+        "73",
+        "74",
+        "68",
+        "36"
+      ],
+      "correctAnswer": "73",
+      "explanation": "Choose two within each color then add cases. Answer: 73.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-10",
+      "type": "multiple_choice",
+      "questionText": "A cube has volume 125. If every edge doubles how much volume is added?",
+      "options": [
+        "876",
+        "875",
+        "868",
+        "874",
+        "1750"
+      ],
+      "correctAnswer": "875",
+      "explanation": "Doubling three lengths multiplies volume by eight. Subtract the original. Answer: 875.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-11",
+      "type": "multiple_choice",
+      "questionText": "A class has 5 left-handed and 15 right-handed students. How many left-handed students must join for equality?",
+      "options": [
+        "11",
+        "4",
+        "10",
+        "20",
+        "9"
+      ],
+      "correctAnswer": "10",
+      "explanation": "Keep the right-handed count fixed. Subtract the smaller group. Answer: 10.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-12",
+      "type": "multiple_choice",
+      "questionText": "Five numbers average 7. Four sum to 20. Fifth number?",
+      "options": [
+        "16",
+        "30",
+        "15",
+        "17",
+        "10"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Multiply average by five then remove the known total. Answer: 15.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-13",
+      "type": "multiple_choice",
+      "questionText": "Tile a 30 by 40 floor using the largest identical axis-aligned squares without cutting. Area per tile?",
+      "options": [
+        "200",
+        "50",
+        "150",
+        "100",
+        "70"
+      ],
+      "correctAnswer": "100",
+      "explanation": "The greatest common divisor is 10. Square it for area. Answer: 100.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-14",
+      "type": "multiple_choice",
+      "questionText": "If x leaves remainder 5 modulo 11, what remainder does 3x + 2 leave modulo 11?",
+      "options": [
+        "6",
+        "0",
+        "1",
+        "4",
+        "3"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Replace x with 5, then remove multiples of eleven. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-15",
+      "type": "multiple_choice",
+      "questionText": "How many diagonals does a convex 9-gon have?",
+      "options": [
+        "29",
+        "31",
+        "27",
+        "26",
+        "54"
+      ],
+      "correctAnswer": "27",
+      "explanation": "Each vertex connects to all except itself and its neighbors. Divide by two for shared endpoints. Answer: 27.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-16",
+      "type": "multiple_choice",
+      "questionText": "Solve 5x − 16 = 3x + 20 for x.",
+      "options": [
+        "9",
+        "13",
+        "14",
+        "21",
+        "18"
+      ],
+      "correctAnswer": "18",
+      "explanation": "Collect x terms and halve the sum of constants. Answer: 18.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-17",
+      "type": "multiple_choice",
+      "questionText": "In a row of 17 positions at most how many can be marked without marking neighbors?",
+      "options": [
+        "9",
+        "16",
+        "15",
+        "12",
+        "6"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Mark alternate positions starting at the first. Each pair allows at most one plus the end. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-18",
+      "type": "multiple_choice",
+      "questionText": "A price is cut 25%. By what percent must the reduced price rise to reach 120% of the original?",
+      "options": [
+        "63",
+        "61",
+        "65",
+        "67",
+        "60"
+      ],
+      "correctAnswer": "60",
+      "explanation": "Start at 100. Going from 75 to 120 requires 45 more, which is 60% of 75. Answer: 60.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-19",
+      "type": "multiple_choice",
+      "questionText": "A positive number of candies leaves 2 extra in groups of 5 and 1 extra in groups of 7. What is the smallest possible count?",
+      "options": [
+        "21",
+        "16",
+        "18",
+        "26",
+        "22"
+      ],
+      "correctAnswer": "22",
+      "explanation": "Test 2, 7, 12, 17 and 22. The last is three sevens plus one. Answer: 22.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-20",
+      "type": "multiple_choice",
+      "questionText": "A runner covers the first third of a route at 6 mph and the rest at 12 mph. Average speed in mph?",
+      "options": [
+        "16",
+        "9",
+        "4",
+        "13",
+        "8"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Choose 18 miles. Six miles and twelve miles each take one hour, so divide 18 by two. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-21",
+      "type": "multiple_choice",
+      "questionText": "A rectangle has integer sides, area 96 and perimeter 40. What is the square of its diagonal?",
+      "options": [
+        "208",
+        "212",
+        "214",
+        "229",
+        "416"
+      ],
+      "correctAnswer": "208",
+      "explanation": "The sides sum to 20. Subtract twice the product from 400 to get the sum of squares. Answer: 208.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-22",
+      "type": "multiple_choice",
+      "questionText": "Find the sum of all positive integers x satisfying (x − 4)(x − 9) less than zero.",
+      "options": [
+        "24",
+        "32",
+        "23",
+        "26",
+        "22"
+      ],
+      "correctAnswer": "26",
+      "explanation": "The factors have opposite signs only strictly between four and nine. Add 5, 6, 7 and 8. Answer: 26.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-23",
+      "type": "multiple_choice",
+      "questionText": "A 2 by 3 grid of unit cells is colored with two colors. How many colorings have exactly one red cell per row and at most one red cell per column?",
+      "options": [
+        "5",
+        "7",
+        "0",
+        "8",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Choose any of three columns for the first red. The other row has two choices. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-24",
+      "type": "multiple_choice",
+      "questionText": "A 6 by 6 by 6 cube is built from unit cubes. Remove every cube touching two or more exterior faces. How many remain?",
+      "options": [
+        "150",
+        "144",
+        "160",
+        "140",
+        "220"
+      ],
+      "correctAnswer": "160",
+      "explanation": "Remove eight corners and four noncorner cubes per edge. Subtract 56 from 216. Answer: 160.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-4-25",
+      "type": "multiple_choice",
+      "questionText": "How many integers from 1 through 1000 are divisible by exactly one of 6 and 10?",
+      "options": [
+        "220",
+        "150",
+        "210",
+        "200",
+        "250"
+      ],
+      "correctAnswer": "200",
+      "explanation": "There are 166 multiples of six and 100 of ten. The 33 multiples of thirty were counted twice; subtract 66. Answer: 200.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

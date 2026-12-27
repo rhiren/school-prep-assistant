@@ -1,0 +1,368 @@
+{
+  "testId": "amc8-27-topic-1",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Arithmetic shortcuts",
+  "description": "Try 32 × 125. Replace 125 by 1000 ÷ 8 and divide 32 first to get 4000.",
+  "questions": [
+    {
+      "id": "amc8-27-topic-1-1",
+      "type": "multiple_choice",
+      "questionText": "Find 99 × 5.",
+      "options": [
+        "495",
+        "489",
+        "545",
+        "491",
+        "496"
+      ],
+      "correctAnswer": "495",
+      "explanation": "Take 500 and remove one group of 5. Answer: 495.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-1-2",
+      "type": "multiple_choice",
+      "questionText": "Add 200, 250 and 300.",
+      "options": [
+        "825",
+        "750",
+        "760",
+        "790",
+        "810"
+      ],
+      "correctAnswer": "750",
+      "explanation": "The extremes balance around 250. Triple it. Answer: 750.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-1-3",
+      "type": "multiple_choice",
+      "questionText": "How many quarters make 15 dollars?",
+      "options": [
+        "56",
+        "63",
+        "58",
+        "67",
+        "60"
+      ],
+      "correctAnswer": "60",
+      "explanation": "Each dollar needs four quarters. Multiply by four. Answer: 60.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-1-4",
+      "type": "multiple_choice",
+      "questionText": "Evaluate 48 × 125.",
+      "options": [
+        "6060",
+        "6000",
+        "6050",
+        "5990",
+        "5980"
+      ],
+      "correctAnswer": "6000",
+      "explanation": "Group the first factor into eights. Each group gives 1000. Answer: 6000.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-1-5",
+      "type": "multiple_choice",
+      "questionText": "There are 7 packs of 18 and 7 packs of 12 cards. Total cards?",
+      "options": [
+        "210",
+        "231",
+        "200",
+        "220",
+        "250"
+      ],
+      "correctAnswer": "210",
+      "explanation": "Pair packets to make groups of thirty. Answer: 210.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-1-6",
+      "type": "multiple_choice",
+      "questionText": "Compute 105 × 95.",
+      "options": [
+        "9977",
+        "9975",
+        "10973",
+        "9981",
+        "9971"
+      ],
+      "correctAnswer": "9975",
+      "explanation": "These are 100 plus and minus 5. Subtract its square from 10000. Answer: 9975.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-1-7",
+      "type": "multiple_choice",
+      "questionText": "Sum all integers from 1 through 6.",
+      "options": [
+        "22",
+        "20",
+        "19",
+        "21",
+        "24"
+      ],
+      "correctAnswer": "21",
+      "explanation": "Pair the ends into 3 sums of 7. Answer: 21.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-1-8",
+      "type": "multiple_choice",
+      "questionText": "How much greater is 10 squared than 8 squared?",
+      "options": [
+        "37",
+        "38",
+        "36",
+        "42",
+        "35"
+      ],
+      "correctAnswer": "36",
+      "explanation": "Multiply the sum of the bases by their difference. Answer: 36.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-1-9",
+      "type": "multiple_choice",
+      "questionText": "How many full boxes of 12 can be packed from 179 pencils?",
+      "options": [
+        "10",
+        "9",
+        "8",
+        "14",
+        "7"
+      ],
+      "correctAnswer": "14",
+      "explanation": "One pencil short of 15 boxes means one fewer full box. Answer: 14.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-1-10",
+      "type": "multiple_choice",
+      "questionText": "Compute 75 × 32 minus 25 × 24.",
+      "options": [
+        "1800",
+        "1620",
+        "1850",
+        "1830",
+        "1740"
+      ],
+      "correctAnswer": "1800",
+      "explanation": "Group fours with 75 and 25 to get 300 and 100 before subtracting. Answer: 1800.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-1-11",
+      "type": "multiple_choice",
+      "questionText": "Sum the odd numbers from 1 through 11.",
+      "options": [
+        "35",
+        "31",
+        "32",
+        "33",
+        "36"
+      ],
+      "correctAnswer": "36",
+      "explanation": "There are 6 terms with average 6. Answer: 36.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-1-12",
+      "type": "multiple_choice",
+      "questionText": "Buy 6 items at 98 cents and 4 at 102 cents. Total cents?",
+      "options": [
+        "1096",
+        "999",
+        "996",
+        "991",
+        "994"
+      ],
+      "correctAnswer": "996",
+      "explanation": "Each pair costs 200 cents. Two extra items cost 196 cents. Answer: 996.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-1-13",
+      "type": "multiple_choice",
+      "questionText": "Find 1 − 2 + 3 − 4 + ... + 7, alternating signs.",
+      "options": [
+        "6",
+        "7",
+        "5",
+        "4",
+        "10"
+      ],
+      "correctAnswer": "4",
+      "explanation": "Each of 3 pairs gives −1. Add the last odd number. Answer: 4.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-1-14",
+      "type": "multiple_choice",
+      "questionText": "Sum all positive multiples of 8 through 80.",
+      "options": [
+        "220",
+        "880",
+        "440",
+        "420",
+        "460"
+      ],
+      "correctAnswer": "440",
+      "explanation": "Factor out 8. The remaining integers 1 through 10 sum to 55. Answer: 440.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-1-15",
+      "type": "multiple_choice",
+      "questionText": "A two-digit number and its reversal sum to 99. Their digits differ by 7. Find the larger number.",
+      "options": [
+        "86",
+        "85",
+        "77",
+        "89",
+        "81"
+      ],
+      "correctAnswer": "81",
+      "explanation": "Divide by eleven for digit sum 9. Add the difference and halve for the tens digit. The units digit is one. Answer: 81.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

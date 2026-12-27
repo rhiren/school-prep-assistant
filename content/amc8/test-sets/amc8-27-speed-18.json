@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-18",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 18",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-18-1",
+      "type": "multiple_choice",
+      "questionText": "Which smallest digit replaces ? in 6?1 to make a multiple of 9?",
+      "options": [
+        "1",
+        "3",
+        "9",
+        "8",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "explanation": "The smallest possible digit sum is nine. Subtract the known digits. Answer: 2.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-18-2",
+      "type": "multiple_choice",
+      "questionText": "A rectangle has sides 7 and 11. Find perimeter.",
+      "options": [
+        "18",
+        "36",
+        "39",
+        "42",
+        "30"
+      ],
+      "correctAnswer": "36",
+      "explanation": "Double the sum of adjacent side lengths. Answer: 36.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-18-3",
+      "type": "multiple_choice",
+      "questionText": "Red to blue is 3:5. There are 8 more blue. Total pieces?",
+      "options": [
+        "32",
+        "39",
+        "29",
+        "34",
+        "37"
+      ],
+      "correctAnswer": "32",
+      "explanation": "The difference is two parts. Find the value of eight parts. Answer: 32.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-18-4",
+      "type": "multiple_choice",
+      "questionText": "A line of slope 6 passes through (2, 19). Find its y-intercept.",
+      "options": [
+        "5",
+        "3",
+        "7",
+        "13",
+        "0"
+      ],
+      "correctAnswer": "7",
+      "explanation": "Move two steps left subtracting twice the slope. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-18-5",
+      "type": "multiple_choice",
+      "questionText": "A sequence starts 1, 3. Each later term sums the previous two. Find term 7.",
+      "options": [
+        "36",
+        "58",
+        "23",
+        "29",
+        "35"
+      ],
+      "correctAnswer": "29",
+      "explanation": "Terms three through six are 4, 7, 11, 18. Add the last two. Answer: 29.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

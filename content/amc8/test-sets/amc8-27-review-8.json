@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-review-8",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Probability",
+  "description": "Fresh problems · Probability",
+  "questions": [
+    {
+      "id": "amc8-27-review-8-1",
+      "type": "multiple_choice",
+      "questionText": "A bag has 5 red and 15 green balls. What percent are green?",
+      "options": [
+        "150",
+        "81",
+        "79",
+        "77",
+        "75"
+      ],
+      "correctAnswer": "75",
+      "explanation": "Three of every four balls are green. Answer: 75.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-8-2",
+      "type": "multiple_choice",
+      "questionText": "A game wins with probability 1/8 per round. In 64 rounds what is the expected number of wins?",
+      "options": [
+        "6",
+        "8",
+        "3",
+        "10",
+        "14"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Multiply the number of rounds by the chance per round. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-8-3",
+      "type": "multiple_choice",
+      "questionText": "Among 4 independent fair coin flips how many ordered sequences have exactly two heads?",
+      "options": [
+        "5",
+        "4",
+        "9",
+        "6",
+        "3"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Choose two head positions. All others are tails. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-8-4",
+      "type": "multiple_choice",
+      "questionText": "A player wins 8 points with probability 1/4 and loses 2 otherwise. Expected net points over 14 games?",
+      "options": [
+        "14",
+        "2",
+        "7",
+        "13",
+        "1"
+      ],
+      "correctAnswer": "7",
+      "explanation": "Over four games expect one win and three losses, net two. Scale to the game count. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-8-5",
+      "type": "multiple_choice",
+      "questionText": "A random integer from 1 through 18 is known to be even. How many remaining outcomes are multiples of three?",
+      "options": [
+        "3",
+        "7",
+        "4",
+        "0",
+        "5"
+      ],
+      "correctAnswer": "3",
+      "explanation": "An even multiple of three must be divisible by six. Answer: 3.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

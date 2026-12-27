@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-17",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 17",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-17-1",
+      "type": "multiple_choice",
+      "questionText": "A square has area 49. Find perimeter.",
+      "options": [
+        "23",
+        "27",
+        "28",
+        "29",
+        "56"
+      ],
+      "correctAnswer": "28",
+      "explanation": "Take the positive square root for side length and multiply by four. Answer: 28.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-17-2",
+      "type": "multiple_choice",
+      "questionText": "Scale 3 cups for 8 servings to 56 servings. Cups needed?",
+      "options": [
+        "27",
+        "16",
+        "25",
+        "21",
+        "14"
+      ],
+      "correctAnswer": "21",
+      "explanation": "Multiply both quantities by the same factor. Answer: 21.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-17-3",
+      "type": "multiple_choice",
+      "questionText": "The mean of 4 values is 12. Adding one value raises the mean to 13. New value?",
+      "options": [
+        "22",
+        "17",
+        "10",
+        "15",
+        "12"
+      ],
+      "correctAnswer": "17",
+      "explanation": "Subtract the old sum from the new sum including the extra value. Answer: 17.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-17-4",
+      "type": "multiple_choice",
+      "questionText": "A pattern starts at 5 and adds 7. Find term 7.",
+      "options": [
+        "50",
+        "46",
+        "45",
+        "51",
+        "47"
+      ],
+      "correctAnswer": "47",
+      "explanation": "Count jumps, one fewer than the term number. Answer: 47.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-17-5",
+      "type": "multiple_choice",
+      "questionText": "Buy 10 items at 98 cents and 8 at 102 cents. Total cents?",
+      "options": [
+        "1796",
+        "1794",
+        "1799",
+        "1616",
+        "1790"
+      ],
+      "correctAnswer": "1796",
+      "explanation": "Each pair costs 200 cents. Two extra items cost 196 cents. Answer: 1796.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-review-7",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Counting strategies",
+  "description": "Fresh problems · Counting strategies",
+  "questions": [
+    {
+      "id": "amc8-27-review-7-1",
+      "type": "multiple_choice",
+      "questionText": "How many two-letter codes use 5 possible letters with repetition?",
+      "options": [
+        "18",
+        "12",
+        "23",
+        "20",
+        "25"
+      ],
+      "correctAnswer": "25",
+      "explanation": "Both positions allow all letters. Square the count. Answer: 25.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-7-2",
+      "type": "multiple_choice",
+      "questionText": "How many diagonals does a convex 8-gon have?",
+      "options": [
+        "16",
+        "20",
+        "26",
+        "18",
+        "15"
+      ],
+      "correctAnswer": "20",
+      "explanation": "Each vertex connects to all except itself and its neighbors. Divide by two for shared endpoints. Answer: 20.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-7-3",
+      "type": "multiple_choice",
+      "questionText": "How many subsets of 8 distinct objects are nonempty?",
+      "options": [
+        "255",
+        "256",
+        "257",
+        "253",
+        "254"
+      ],
+      "correctAnswer": "255",
+      "explanation": "Each object can be in or out. Remove the empty choice. Answer: 255.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-7-4",
+      "type": "multiple_choice",
+      "questionText": "Select three people from 9. How many committees with no roles?",
+      "options": [
+        "85",
+        "76",
+        "81",
+        "84",
+        "89"
+      ],
+      "correctAnswer": "84",
+      "explanation": "Multiply three falling counts and divide by six ways to order a trio. Answer: 84.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-7-5",
+      "type": "multiple_choice",
+      "questionText": "How many subsets of size at least two can be made from 10 distinct cards?",
+      "options": [
+        "1011",
+        "1018",
+        "1013",
+        "1010",
+        "2026"
+      ],
+      "correctAnswer": "1013",
+      "explanation": "Count all binary inclusion patterns then remove the empty set and each singleton. Answer: 1013.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

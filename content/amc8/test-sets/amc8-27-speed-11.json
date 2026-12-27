@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-11",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 11",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-11-1",
+      "type": "multiple_choice",
+      "questionText": "Find the remainder when 79 is divided by 8.",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "7",
+        "0"
+      ],
+      "correctAnswer": "7",
+      "explanation": "Remove whole groups of eight until fewer than eight remain. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-11-2",
+      "type": "multiple_choice",
+      "questionText": "A cube edge is 3. Find total surface area.",
+      "options": [
+        "27",
+        "51",
+        "59",
+        "53",
+        "54"
+      ],
+      "correctAnswer": "54",
+      "explanation": "Each of six square faces has the same area. Answer: 54.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-11-3",
+      "type": "multiple_choice",
+      "questionText": "A tap adds 10 liters per minute and a leak drains 6. Minutes to gain 52 liters?",
+      "options": [
+        "12",
+        "13",
+        "6",
+        "16",
+        "17"
+      ],
+      "correctAnswer": "13",
+      "explanation": "Subtract the leak rate before dividing the required volume. Answer: 13.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-11-4",
+      "type": "multiple_choice",
+      "questionText": "There are 10 teams in a single-elimination tournament. Games until one winner remains?",
+      "options": [
+        "8",
+        "11",
+        "9",
+        "16",
+        "13"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Each game eliminates one team. Only the champion avoids elimination. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-11-5",
+      "type": "multiple_choice",
+      "questionText": "How many subsets of size at least two can be made from 7 distinct cards?",
+      "options": [
+        "120",
+        "170",
+        "190",
+        "100",
+        "90"
+      ],
+      "correctAnswer": "120",
+      "explanation": "Count all binary inclusion patterns then remove the empty set and each singleton. Answer: 120.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

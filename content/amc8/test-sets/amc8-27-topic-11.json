@@ -1,0 +1,368 @@
+{
+  "testId": "amc8-27-topic-11",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Data & coordinates",
+  "description": "From (2,5) to (6,17) the rise is 12 and run 4. Slope is 3. Go back two x units to find the intercept −1.",
+  "questions": [
+    {
+      "id": "amc8-27-topic-11-1",
+      "type": "multiple_choice",
+      "questionText": "Find the mean of 3, 5 and 7.",
+      "options": [
+        "5",
+        "4",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctAnswer": "5",
+      "explanation": "The extremes are equally far from the middle value. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-11-2",
+      "type": "multiple_choice",
+      "questionText": "Find the median: 12, 1, 8, 2, 10.",
+      "options": [
+        "15",
+        "14",
+        "8",
+        "12",
+        "13"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Sort the values and take the third of five. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-11-3",
+      "type": "multiple_choice",
+      "questionText": "Scores run from 7 to 36 including both. Range?",
+      "options": [
+        "14",
+        "29",
+        "36",
+        "25",
+        "31"
+      ],
+      "correctAnswer": "29",
+      "explanation": "Subtract the smallest score from the largest. Answer: 29.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-11-4",
+      "type": "multiple_choice",
+      "questionText": "Point (8, 6) reflects across the y-axis. New x-coordinate?",
+      "options": [
+        "-3",
+        "-8",
+        "-9",
+        "-11",
+        "-13"
+      ],
+      "correctAnswer": "-8",
+      "explanation": "A vertical mirror reverses the horizontal sign. Answer: -8.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-11-5",
+      "type": "multiple_choice",
+      "questionText": "A table shows 5 votes Monday and 15 Tuesday. What percent came Tuesday?",
+      "options": [
+        "75",
+        "72",
+        "81",
+        "82",
+        "76"
+      ],
+      "correctAnswer": "75",
+      "explanation": "Divide Tuesday votes by the two-day total. Answer: 75.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-11-6",
+      "type": "multiple_choice",
+      "questionText": "A line joins (1, 2) and (4, 14). Slope?",
+      "options": [
+        "2",
+        "1",
+        "9",
+        "4",
+        "5"
+      ],
+      "correctAnswer": "4",
+      "explanation": "Subtract y coordinates and divide by the run of three. Answer: 4.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-11-7",
+      "type": "multiple_choice",
+      "questionText": "Five numbers average 5. Four sum to 12. Fifth number?",
+      "options": [
+        "13",
+        "18",
+        "15",
+        "19",
+        "11"
+      ],
+      "correctAnswer": "13",
+      "explanation": "Multiply average by five then remove the known total. Answer: 13.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-11-8",
+      "type": "multiple_choice",
+      "questionText": "A line of slope 8 passes through (2, 25). Find its y-intercept.",
+      "options": [
+        "13",
+        "14",
+        "9",
+        "5",
+        "16"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Move two steps left subtracting twice the slope. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-11-9",
+      "type": "multiple_choice",
+      "questionText": "Find the distance from (1, 2) to (22, 30).",
+      "options": [
+        "41",
+        "37",
+        "35",
+        "70",
+        "28"
+      ],
+      "correctAnswer": "35",
+      "explanation": "Coordinate differences form legs of a scaled 3-4-5 right triangle. Answer: 35.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-11-10",
+      "type": "multiple_choice",
+      "questionText": "The mean of 6 values is 12. Adding one value raises the mean to 13. New value?",
+      "options": [
+        "20",
+        "17",
+        "38",
+        "22",
+        "19"
+      ],
+      "correctAnswer": "19",
+      "explanation": "Subtract the old sum from the new sum including the extra value. Answer: 19.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-11-11",
+      "type": "multiple_choice",
+      "questionText": "A group of 5 scores averages 8 and 10 other scores average 14. Combined mean?",
+      "options": [
+        "14",
+        "24",
+        "15",
+        "12",
+        "19"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Weight the second mean twice as heavily and divide the weighted sum by three. Answer: 12.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-11-12",
+      "type": "multiple_choice",
+      "questionText": "The midpoint of A(−2, 5) and B is (4, 3). Find the x-coordinate of B.",
+      "options": [
+        "5",
+        "10",
+        "12",
+        "7",
+        "11"
+      ],
+      "correctAnswer": "10",
+      "explanation": "Double the midpoint coordinate then subtract the known coordinate. Answer: 10.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-11-13",
+      "type": "multiple_choice",
+      "questionText": "Lines y = 2x + 3 and y = 12 − x meet. Common y-value?",
+      "options": [
+        "16",
+        "13",
+        "7",
+        "11",
+        "9"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Equate expressions, solve for x, then substitute into either equation. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-11-14",
+      "type": "multiple_choice",
+      "questionText": "A data set of 10 numbers averages 20. Removing its largest number gives mean 18. Number removed?",
+      "options": [
+        "42",
+        "32",
+        "40",
+        "38",
+        "33"
+      ],
+      "correctAnswer": "38",
+      "explanation": "Subtract eighteen times the reduced count from twenty times the original count. Answer: 38.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-11-15",
+      "type": "multiple_choice",
+      "questionText": "A triangle has vertices (0,0), (9,7), (7,9). Area?",
+      "options": [
+        "18",
+        "10",
+        "15",
+        "20",
+        "16"
+      ],
+      "correctAnswer": "16",
+      "explanation": "Enclose in a square of side 9. Subtract two right triangles with legs 7 and 9 and a corner triangle of legs two. Answer: 16.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

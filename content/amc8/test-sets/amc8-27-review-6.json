@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-review-6",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Algebra & patterns",
+  "description": "Fresh problems · Algebra & patterns",
+  "questions": [
+    {
+      "id": "amc8-27-review-6-1",
+      "type": "multiple_choice",
+      "questionText": "Solve 3x + 7 = 28 for x.",
+      "options": [
+        "5",
+        "3",
+        "13",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "7",
+      "explanation": "Subtract seven before dividing by three. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-6-2",
+      "type": "multiple_choice",
+      "questionText": "A pattern starts at 8 and adds 7. Find term 10.",
+      "options": [
+        "71",
+        "68",
+        "72",
+        "67",
+        "70"
+      ],
+      "correctAnswer": "71",
+      "explanation": "Count jumps, one fewer than the term number. Answer: 71.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-6-3",
+      "type": "multiple_choice",
+      "questionText": "If x+y = 24 and x−y = 8, find xy.",
+      "options": [
+        "126",
+        "130",
+        "122",
+        "124",
+        "128"
+      ],
+      "correctAnswer": "128",
+      "explanation": "Add the equations to find x. Subtract x from the sum for y, then multiply. Answer: 128.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-6-4",
+      "type": "multiple_choice",
+      "questionText": "If x + y = 7 and xy = 12, find x squared plus y squared.",
+      "options": [
+        "27",
+        "25",
+        "26",
+        "22",
+        "23"
+      ],
+      "correctAnswer": "25",
+      "explanation": "Square the sum and subtract twice the product. Answer: 25.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-6-5",
+      "type": "multiple_choice",
+      "questionText": "A sequence starts 1, 6. Each later term sums the previous two. Find term 7.",
+      "options": [
+        "48",
+        "46",
+        "53",
+        "58",
+        "54"
+      ],
+      "correctAnswer": "53",
+      "explanation": "Terms three through six are 7, 13, 20, 33. Add the last two. Answer: 53.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

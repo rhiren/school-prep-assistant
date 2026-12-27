@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-19",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 19",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-19-1",
+      "type": "multiple_choice",
+      "questionText": "How many two-letter codes use 8 possible letters with repetition?",
+      "options": [
+        "58",
+        "128",
+        "64",
+        "61",
+        "60"
+      ],
+      "correctAnswer": "64",
+      "explanation": "Both positions allow all letters. Square the count. Answer: 64.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-19-2",
+      "type": "multiple_choice",
+      "questionText": "Signals coincide now and repeat every 20 and 30 seconds. Seconds until the next coincidence?",
+      "options": [
+        "30",
+        "53",
+        "64",
+        "55",
+        "60"
+      ],
+      "correctAnswer": "60",
+      "explanation": "Multiply the shared factor by the least common multiple of two and three. Answer: 60.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-19-3",
+      "type": "multiple_choice",
+      "questionText": "A trapezoid has parallel sides 5 and 9 and height 7. Area?",
+      "options": [
+        "43",
+        "49",
+        "53",
+        "46",
+        "47"
+      ],
+      "correctAnswer": "49",
+      "explanation": "Average the parallel lengths and multiply by height. Answer: 49.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-19-4",
+      "type": "multiple_choice",
+      "questionText": "A class has 7 left-handed and 21 right-handed students. How many left-handed students must join for equality?",
+      "options": [
+        "19",
+        "10",
+        "15",
+        "14",
+        "12"
+      ],
+      "correctAnswer": "14",
+      "explanation": "Keep the right-handed count fixed. Subtract the smaller group. Answer: 14.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-19-5",
+      "type": "multiple_choice",
+      "questionText": "A group of 3 scores averages 8 and 6 other scores average 14. Combined mean?",
+      "options": [
+        "12",
+        "5",
+        "24",
+        "15",
+        "7"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Weight the second mean twice as heavily and divide the weighted sum by three. Answer: 12.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

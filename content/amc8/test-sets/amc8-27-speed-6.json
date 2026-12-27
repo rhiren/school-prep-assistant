@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-6",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 6",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-6-1",
+      "type": "multiple_choice",
+      "questionText": "Count multiples of 3 from 1 through 16.",
+      "options": [
+        "5",
+        "0",
+        "2",
+        "11",
+        "8"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Divide the endpoint by the step and discard the remainder. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-6-2",
+      "type": "multiple_choice",
+      "questionText": "A triangle has base 10 and height 7. Area?",
+      "options": [
+        "17",
+        "37",
+        "35",
+        "32",
+        "40"
+      ],
+      "correctAnswer": "35",
+      "explanation": "Multiply base by perpendicular height and halve. Answer: 35.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-6-3",
+      "type": "multiple_choice",
+      "questionText": "A 800-dollar fund grows 10% then falls 10%. Dollars lost overall?",
+      "options": [
+        "10",
+        "5",
+        "4",
+        "14",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "explanation": "The factors multiply to 0.99. One percent is lost. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-6-4",
+      "type": "multiple_choice",
+      "questionText": "Find the distance from (1, 2) to (13, 18).",
+      "options": [
+        "21",
+        "16",
+        "22",
+        "20",
+        "25"
+      ],
+      "correctAnswer": "20",
+      "explanation": "Coordinate differences form legs of a scaled 3-4-5 right triangle. Answer: 20.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-6-5",
+      "type": "multiple_choice",
+      "questionText": "In 7 years a parent will be twice a child's age. Their ages now sum to 40. Child's age now?",
+      "options": [
+        "6",
+        "11",
+        "15",
+        "18",
+        "9"
+      ],
+      "correctAnswer": "11",
+      "explanation": "Add both age increases. The younger age then is a third of the future sum. Subtract elapsed years. Answer: 11.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

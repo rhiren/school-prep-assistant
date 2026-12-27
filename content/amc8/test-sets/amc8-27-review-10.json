@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-review-10",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Spatial reasoning",
+  "description": "Fresh problems · Spatial reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-review-10-1",
+      "type": "multiple_choice",
+      "questionText": "A box volume is 60. Base sides are 3 and 4. Height?",
+      "options": [
+        "7",
+        "1",
+        "5",
+        "0",
+        "12"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Divide volume by the base area of twelve. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-10-2",
+      "type": "multiple_choice",
+      "questionText": "A cube has volume 64. If every edge doubles how much volume is added?",
+      "options": [
+        "448",
+        "444",
+        "451",
+        "455",
+        "453"
+      ],
+      "correctAnswer": "448",
+      "explanation": "Doubling three lengths multiplies volume by eight. Subtract the original. Answer: 448.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-10-3",
+      "type": "multiple_choice",
+      "questionText": "A solid cube of edge 9 made of unit blocks is painted outside. How many blocks have exactly one painted face?",
+      "options": [
+        "297",
+        "294",
+        "290",
+        "300",
+        "323"
+      ],
+      "correctAnswer": "294",
+      "explanation": "Remove the border of each face before counting its central square. There are six faces. Answer: 294.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-10-4",
+      "type": "multiple_choice",
+      "questionText": "A staircase has 5 columns of unit cubes of heights 1 through 5 in order, one cube deep. Total surface area including base?",
+      "options": [
+        "48",
+        "44",
+        "46",
+        "54",
+        "50"
+      ],
+      "correctAnswer": "50",
+      "explanation": "Front and back give twice a triangular number. Top and bottom each give 5. Ends and risers together give 10. Answer: 50.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-10-5",
+      "type": "multiple_choice",
+      "questionText": "A solid block 7 by 9 by 11 of unit cubes is painted outside. How many unit cubes have paint?",
+      "options": [
+        "380",
+        "375",
+        "377",
+        "378",
+        "381"
+      ],
+      "correctAnswer": "378",
+      "explanation": "Subtract the inner block, reducing each dimension by two. Answer: 378.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-25",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 25",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-25-1",
+      "type": "multiple_choice",
+      "questionText": "Evaluate 40 × 125.",
+      "options": [
+        "10000",
+        "5040",
+        "4990",
+        "5050",
+        "5000"
+      ],
+      "correctAnswer": "5000",
+      "explanation": "Group the first factor into eights. Each group gives 1000. Answer: 5000.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-25-2",
+      "type": "multiple_choice",
+      "questionText": "From 1 through 45 how many possible draws are NOT multiples of 5?",
+      "options": [
+        "35",
+        "36",
+        "43",
+        "72",
+        "41"
+      ],
+      "correctAnswer": "36",
+      "explanation": "Each block of five has four favorable draws. Answer: 36.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-25-3",
+      "type": "multiple_choice",
+      "questionText": "What is the units digit of 2^21?",
+      "options": [
+        "2",
+        "8",
+        "7",
+        "4",
+        "5"
+      ],
+      "correctAnswer": "2",
+      "explanation": "Powers of two end in 2, 4, 8, 6. Position 1 in the cycle gives the digit. Answer: 2.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-25-4",
+      "type": "multiple_choice",
+      "questionText": "A solid cube of edge 7 made of unit blocks is painted outside. How many blocks have exactly one painted face?",
+      "options": [
+        "210",
+        "170",
+        "300",
+        "150",
+        "180"
+      ],
+      "correctAnswer": "150",
+      "explanation": "Remove the border of each face before counting its central square. There are six faces. Answer: 150.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-25-5",
+      "type": "multiple_choice",
+      "questionText": "One machine takes 24 minutes per job, another takes 48. Minutes together for one job?",
+      "options": [
+        "19",
+        "32",
+        "16",
+        "21",
+        "13"
+      ],
+      "correctAnswer": "16",
+      "explanation": "In the longer time they finish three jobs. Divide by three. Answer: 16.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

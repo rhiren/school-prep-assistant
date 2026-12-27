@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-2",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 2",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-2-1",
+      "type": "multiple_choice",
+      "questionText": "Twice a number is 36. What is half that number?",
+      "options": [
+        "10",
+        "11",
+        "9",
+        "12",
+        "15"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Divide the given double by four. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-2-2",
+      "type": "multiple_choice",
+      "questionText": "Evaluate 24 × 125.",
+      "options": [
+        "3030",
+        "1500",
+        "2700",
+        "2930",
+        "3000"
+      ],
+      "correctAnswer": "3000",
+      "explanation": "Group the first factor into eights. Each group gives 1000. Answer: 3000.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-2-3",
+      "type": "multiple_choice",
+      "questionText": "Among 6 independent fair coin flips how many ordered sequences have exactly two heads?",
+      "options": [
+        "30",
+        "11",
+        "9",
+        "15",
+        "20"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Choose two head positions. All others are tails. Answer: 15.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-2-4",
+      "type": "multiple_choice",
+      "questionText": "What is the units digit of 2^25?",
+      "options": [
+        "1",
+        "2",
+        "7",
+        "9",
+        "4"
+      ],
+      "correctAnswer": "2",
+      "explanation": "Powers of two end in 2, 4, 8, 6. Position 1 in the cycle gives the digit. Answer: 2.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-2-5",
+      "type": "multiple_choice",
+      "questionText": "An open box is made by cutting unit squares from each corner of a 6 by 8 sheet and folding up the edges. Volume?",
+      "options": [
+        "24",
+        "28",
+        "20",
+        "27",
+        "25"
+      ],
+      "correctAnswer": "24",
+      "explanation": "Both base dimensions shrink by two and height is one. Answer: 24.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

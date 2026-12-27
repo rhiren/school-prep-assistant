@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-20",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 20",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-20-1",
+      "type": "multiple_choice",
+      "questionText": "Smallest odd integer larger than 14?",
+      "options": [
+        "15",
+        "19",
+        "10",
+        "16",
+        "14"
+      ],
+      "correctAnswer": "15",
+      "explanation": "The given integer is even. Its immediate successor is odd. Answer: 15.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-20-2",
+      "type": "multiple_choice",
+      "questionText": "Choose a snack from 5 fruits or 7 crackers, all different. How many choices?",
+      "options": [
+        "17",
+        "10",
+        "13",
+        "6",
+        "12"
+      ],
+      "correctAnswer": "12",
+      "explanation": "The groups do not overlap. Add their sizes. Answer: 12.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-20-3",
+      "type": "multiple_choice",
+      "questionText": "Count positive divisors of 3 × 2^7.",
+      "options": [
+        "20",
+        "12",
+        "16",
+        "21",
+        "18"
+      ],
+      "correctAnswer": "16",
+      "explanation": "Choose an exponent of two including zero, then include or omit three. Answer: 16.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-20-4",
+      "type": "multiple_choice",
+      "questionText": "A 1-unit-wide frame surrounds a square picture of side 7. Frame area?",
+      "options": [
+        "64",
+        "32",
+        "38",
+        "26",
+        "25"
+      ],
+      "correctAnswer": "32",
+      "explanation": "The outer side gains two units. Subtract the inner square from the outer. Answer: 32.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-20-5",
+      "type": "multiple_choice",
+      "questionText": "A square's side grows by 40%. By what percent does its area increase?",
+      "options": [
+        "99",
+        "95",
+        "100",
+        "96",
+        "48"
+      ],
+      "correctAnswer": "96",
+      "explanation": "Start with side ten. Square the new side and subtract the original area of 100. Answer: 96.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

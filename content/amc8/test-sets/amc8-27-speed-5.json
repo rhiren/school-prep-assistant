@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-5",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 5",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-5-1",
+      "type": "multiple_choice",
+      "questionText": "Two angles of a triangle are 15 and 70 degrees. Third angle in degrees?",
+      "options": [
+        "98",
+        "95",
+        "90",
+        "190",
+        "91"
+      ],
+      "correctAnswer": "95",
+      "explanation": "Subtract both known angles from 180 degrees. Answer: 95.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-5-2",
+      "type": "multiple_choice",
+      "questionText": "Of 35 tickets, 14 sell. What percent remain?",
+      "options": [
+        "65",
+        "120",
+        "55",
+        "60",
+        "58"
+      ],
+      "correctAnswer": "60",
+      "explanation": "Three fifths remain. Convert to hundredths. Answer: 60.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-5-3",
+      "type": "multiple_choice",
+      "questionText": "A line joins (1, 2) and (4, 23). Slope?",
+      "options": [
+        "13",
+        "2",
+        "7",
+        "14",
+        "11"
+      ],
+      "correctAnswer": "7",
+      "explanation": "Subtract y coordinates and divide by the run of three. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-5-4",
+      "type": "multiple_choice",
+      "questionText": "Solve 5x − 6 = 3x + 10 for x.",
+      "options": [
+        "15",
+        "2",
+        "9",
+        "16",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Collect x terms and halve the sum of constants. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-5-5",
+      "type": "multiple_choice",
+      "questionText": "Find 1 − 2 + 3 − 4 + ... + 13, alternating signs.",
+      "options": [
+        "7",
+        "10",
+        "3",
+        "6",
+        "14"
+      ],
+      "correctAnswer": "7",
+      "explanation": "Each of 6 pairs gives −1. Add the last odd number. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

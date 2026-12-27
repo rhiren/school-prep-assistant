@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-14",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 14",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-14-1",
+      "type": "multiple_choice",
+      "questionText": "Next term of arithmetic sequence 3, 7, 11?",
+      "options": [
+        "12",
+        "10",
+        "8",
+        "15",
+        "20"
+      ],
+      "correctAnswer": "15",
+      "explanation": "The common difference is four. Add it once. Answer: 15.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-14-2",
+      "type": "multiple_choice",
+      "questionText": "How many quarters make 11 dollars?",
+      "options": [
+        "47",
+        "49",
+        "44",
+        "40",
+        "46"
+      ],
+      "correctAnswer": "44",
+      "explanation": "Each dollar needs four quarters. Multiply by four. Answer: 44.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-14-3",
+      "type": "multiple_choice",
+      "questionText": "Spin a fair wheel numbered 1 to 10 twice independently. How many ordered pairs include at least one 1?",
+      "options": [
+        "19",
+        "20",
+        "23",
+        "18",
+        "17"
+      ],
+      "correctAnswer": "19",
+      "explanation": "Count either position containing one, subtracting double one once. Answer: 19.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-14-4",
+      "type": "multiple_choice",
+      "questionText": "Find the least integer above 9 leaving remainder 2 on division by both 8 and 9.",
+      "options": [
+        "79",
+        "70",
+        "148",
+        "67",
+        "74"
+      ],
+      "correctAnswer": "74",
+      "explanation": "Subtract the remainder. What remains must be a positive multiple of 72. Answer: 74.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-14-5",
+      "type": "multiple_choice",
+      "questionText": "A cube of edge 8 is sliced into unit cubes. By how much does total surface area increase?",
+      "options": [
+        "2692",
+        "2688",
+        "2681",
+        "2689",
+        "1344"
+      ],
+      "correctAnswer": "2688",
+      "explanation": "Each unit cube contributes six. Subtract the original six large faces. Answer: 2688.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

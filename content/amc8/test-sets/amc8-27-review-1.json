@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-review-1",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Arithmetic shortcuts",
+  "description": "Fresh problems · Arithmetic shortcuts",
+  "questions": [
+    {
+      "id": "amc8-27-review-1-1",
+      "type": "multiple_choice",
+      "questionText": "Find 99 × 6.",
+      "options": [
+        "594",
+        "591",
+        "599",
+        "653",
+        "535"
+      ],
+      "correctAnswer": "594",
+      "explanation": "Take 600 and remove one group of 6. Answer: 594.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-1-2",
+      "type": "multiple_choice",
+      "questionText": "Compute 106 × 94.",
+      "options": [
+        "9970",
+        "9958",
+        "4982",
+        "9964",
+        "9957"
+      ],
+      "correctAnswer": "9964",
+      "explanation": "These are 100 plus and minus 6. Subtract its square from 10000. Answer: 9964.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-1-3",
+      "type": "multiple_choice",
+      "questionText": "How much greater is 5 squared than 3 squared?",
+      "options": [
+        "10",
+        "22",
+        "18",
+        "12",
+        "16"
+      ],
+      "correctAnswer": "16",
+      "explanation": "Multiply the sum of the bases by their difference. Answer: 16.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-1-4",
+      "type": "multiple_choice",
+      "questionText": "Sum the odd numbers from 1 through 13.",
+      "options": [
+        "46",
+        "49",
+        "44",
+        "45",
+        "55"
+      ],
+      "correctAnswer": "49",
+      "explanation": "There are 7 terms with average 7. Answer: 49.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-1-5",
+      "type": "multiple_choice",
+      "questionText": "Sum all positive multiples of 3 through 30.",
+      "options": [
+        "182",
+        "172",
+        "165",
+        "169",
+        "330"
+      ],
+      "correctAnswer": "165",
+      "explanation": "Factor out 3. The remaining integers 1 through 10 sum to 55. Answer: 165.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

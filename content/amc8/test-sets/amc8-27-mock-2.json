@@ -1,0 +1,608 @@
+{
+  "testId": "amc8-27-mock-2",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Practice exam 2",
+  "description": "Full-length mixed practice",
+  "questions": [
+    {
+      "id": "amc8-27-mock-2-1",
+      "type": "multiple_choice",
+      "questionText": "Smallest odd integer larger than 10?",
+      "options": [
+        "13",
+        "5",
+        "8",
+        "11",
+        "6"
+      ],
+      "correctAnswer": "11",
+      "explanation": "The given integer is even. Its immediate successor is odd. Answer: 11.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-2",
+      "type": "multiple_choice",
+      "questionText": "Evaluate 64 × 125.",
+      "options": [
+        "8000",
+        "8800",
+        "8060",
+        "7200",
+        "7980"
+      ],
+      "correctAnswer": "8000",
+      "explanation": "Group the first factor into eights. Each group gives 1000. Answer: 8000.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-3",
+      "type": "multiple_choice",
+      "questionText": "A dial has 10 positions numbered 0 through 9. Advance 37 steps from 0. Final label?",
+      "options": [
+        "9",
+        "10",
+        "7",
+        "2",
+        "3"
+      ],
+      "correctAnswer": "7",
+      "explanation": "Remove three complete laps. The remaining steps give the label. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-4",
+      "type": "multiple_choice",
+      "questionText": "Scale 3 cups for 8 servings to 40 servings. Cups needed?",
+      "options": [
+        "30",
+        "15",
+        "20",
+        "13",
+        "11"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Multiply both quantities by the same factor. Answer: 15.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-5",
+      "type": "multiple_choice",
+      "questionText": "A fair coin is tossed 5 times. How many equally likely ordered sequences?",
+      "options": [
+        "31",
+        "16",
+        "32",
+        "25",
+        "27"
+      ],
+      "correctAnswer": "32",
+      "explanation": "Each independent toss doubles the list of possible sequences. Answer: 32.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-6",
+      "type": "multiple_choice",
+      "questionText": "Two angles of a triangle are 40 and 70 degrees. Third angle in degrees?",
+      "options": [
+        "68",
+        "75",
+        "35",
+        "63",
+        "70"
+      ],
+      "correctAnswer": "70",
+      "explanation": "Subtract both known angles from 180 degrees. Answer: 70.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-7",
+      "type": "multiple_choice",
+      "questionText": "A stack has 5 layers of 7 by 7 unit cubes. Total cubes?",
+      "options": [
+        "241",
+        "220",
+        "243",
+        "245",
+        "239"
+      ],
+      "correctAnswer": "245",
+      "explanation": "Count one square layer and multiply by the layer count. Answer: 245.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-8",
+      "type": "multiple_choice",
+      "questionText": "Two independent fair dice numbered 1 through 5 are rolled. How many ordered outcomes sum to 6?",
+      "options": [
+        "5",
+        "6",
+        "0",
+        "7",
+        "10"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Every possible first number has exactly one valid partner. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-9",
+      "type": "multiple_choice",
+      "questionText": "A drawer has 3 colors of marbles, many of each. Draws needed to guarantee three of one color?",
+      "options": [
+        "2",
+        "6",
+        "10",
+        "7",
+        "9"
+      ],
+      "correctAnswer": "7",
+      "explanation": "Two of every color can avoid a triple. Draw one more. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-10",
+      "type": "multiple_choice",
+      "questionText": "A right triangle has legs 18 and 24. Hypotenuse?",
+      "options": [
+        "25",
+        "32",
+        "30",
+        "29",
+        "24"
+      ],
+      "correctAnswer": "30",
+      "explanation": "Recognize the scaled 3, 4, 5 triangle or add squares and take the root. Answer: 30.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-11",
+      "type": "multiple_choice",
+      "questionText": "How many three-letter codes use 8 available letters without repetition?",
+      "options": [
+        "340",
+        "334",
+        "336",
+        "331",
+        "168"
+      ],
+      "correctAnswer": "336",
+      "explanation": "Use one fewer option after each selection. Multiply the counts. Answer: 336.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-12",
+      "type": "multiple_choice",
+      "questionText": "What is the units digit of 2^24?",
+      "options": [
+        "5",
+        "6",
+        "8",
+        "1",
+        "7"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Powers of two end in 2, 4, 8, 6. Position 4 in the cycle gives the digit. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-13",
+      "type": "multiple_choice",
+      "questionText": "A solid cube of side 5 made of unit cubes is painted outside. How many unit cubes have no paint?",
+      "options": [
+        "24",
+        "29",
+        "32",
+        "22",
+        "27"
+      ],
+      "correctAnswer": "27",
+      "explanation": "Strip a layer from both ends of every dimension. Cube the remaining side. Answer: 27.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-14",
+      "type": "multiple_choice",
+      "questionText": "A pattern starts at 3 and adds 7. Find term 5.",
+      "options": [
+        "31",
+        "34",
+        "62",
+        "25",
+        "35"
+      ],
+      "correctAnswer": "31",
+      "explanation": "Count jumps, one fewer than the term number. Answer: 31.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-15",
+      "type": "multiple_choice",
+      "questionText": "A line joins (1, 2) and (4, 20). Slope?",
+      "options": [
+        "6",
+        "11",
+        "3",
+        "7",
+        "12"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Subtract y coordinates and divide by the run of three. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-16",
+      "type": "multiple_choice",
+      "questionText": "A runner gains 6 meters per second on a leader 48 meters ahead. Seconds to catch up?",
+      "options": [
+        "12",
+        "13",
+        "1",
+        "10",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Divide the lead by the relative speed. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-17",
+      "type": "multiple_choice",
+      "questionText": "Count positive divisors of 3 × 2^5.",
+      "options": [
+        "15",
+        "11",
+        "16",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Choose an exponent of two including zero, then include or omit three. Answer: 12.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-18",
+      "type": "multiple_choice",
+      "questionText": "How many four-letter strings of A and B contain no adjacent A's?",
+      "options": [
+        "2",
+        "8",
+        "16",
+        "7",
+        "10"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Group by zero, one or two A's. There are 1, 4 and 3 possibilities. Three A's would force neighbors. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-19",
+      "type": "multiple_choice",
+      "questionText": "A positive integer has exactly six divisors. Four of them are 1, 2, 3 and 6. What is the least possible integer?",
+      "options": [
+        "8",
+        "10",
+        "13",
+        "12",
+        "6"
+      ],
+      "correctAnswer": "12",
+      "explanation": "A multiple of six is required. Six has four divisors. Twelve has 1, 2, 3, 4, 6, 12. Answer: 12.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-20",
+      "type": "multiple_choice",
+      "questionText": "A clock gains 4 minutes every 3 real hours. Set correctly at noon, it first reads 9:12 PM that evening. How many real minutes have elapsed?",
+      "options": [
+        "480",
+        "530",
+        "486",
+        "550",
+        "540"
+      ],
+      "correctAnswer": "540",
+      "explanation": "Every 180 real minutes appears as 184. The displayed 552 minutes are three such periods. Answer: 540.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-21",
+      "type": "multiple_choice",
+      "questionText": "A square of side 12 contains a triangle with vertices at its bottom left corner, the midpoint of its top edge, and its bottom right corner. What fraction of the square is outside the triangle, in percent?",
+      "options": [
+        "45",
+        "53",
+        "50",
+        "48",
+        "51"
+      ],
+      "correctAnswer": "50",
+      "explanation": "The triangle has the full base and full height, so occupies half the square. Answer: 50.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-22",
+      "type": "multiple_choice",
+      "questionText": "A fair coin is tossed four times. Given the first toss is heads, what is the probability of exactly two heads overall, expressed as a numerator over 8?",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "1",
+        "8"
+      ],
+      "correctAnswer": "3",
+      "explanation": "Of the eight equally likely endings, choose one of three places for the remaining head. Answer: 3.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-23",
+      "type": "multiple_choice",
+      "questionText": "What is the final digit of 1! + 2! + 3! + ... + 20! ?",
+      "options": [
+        "1",
+        "4",
+        "5",
+        "3",
+        "9"
+      ],
+      "correctAnswer": "3",
+      "explanation": "Every factorial from five onward ends in zero. The first four sum to 33. Answer: 3.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-24",
+      "type": "multiple_choice",
+      "questionText": "A drawer has 6 identical pairs of gloves, each with one left and one right glove. How many blind draws guarantee three usable pairs?",
+      "options": [
+        "16",
+        "9",
+        "12",
+        "3",
+        "13"
+      ],
+      "correctAnswer": "9",
+      "explanation": "In eight draws six lefts and two rights can fail. Nine force at least three of each hand. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-2-25",
+      "type": "multiple_choice",
+      "questionText": "How many paths from (0,0) to (5,4) using only unit right or up steps pass through exactly one of (1,1) and (3,2)?",
+      "options": [
+        "65",
+        "58",
+        "54",
+        "60",
+        "116"
+      ],
+      "correctAnswer": "58",
+      "explanation": "Through the first point: 2 × 35 = 70. Through the second: 10 × 6 = 60. Through both: 2 × 3 × 6 = 36. Subtract twice the overlap to obtain 58. Answer: 58.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

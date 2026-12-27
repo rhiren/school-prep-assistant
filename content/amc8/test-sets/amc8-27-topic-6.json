@@ -1,0 +1,368 @@
+{
+  "testId": "amc8-27-topic-6",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Algebra & patterns",
+  "description": "A row starts with 7 dots and grows by 4. Term 8 has 7 + 7 × 4 = 35 dots. Count the gaps to check.",
+  "questions": [
+    {
+      "id": "amc8-27-topic-6-1",
+      "type": "multiple_choice",
+      "questionText": "Solve 3x + 7 = 25 for x.",
+      "options": [
+        "3",
+        "10",
+        "6",
+        "4",
+        "7"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Subtract seven before dividing by three. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-6-2",
+      "type": "multiple_choice",
+      "questionText": "Next term of arithmetic sequence 5, 9, 13?",
+      "options": [
+        "22",
+        "15",
+        "23",
+        "8",
+        "17"
+      ],
+      "correctAnswer": "17",
+      "explanation": "The common difference is four. Add it once. Answer: 17.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-6-3",
+      "type": "multiple_choice",
+      "questionText": "Twice a number is 24. What is half that number?",
+      "options": [
+        "7",
+        "11",
+        "8",
+        "2",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Divide the given double by four. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-6-4",
+      "type": "multiple_choice",
+      "questionText": "If x = 3, find x(x + 1).",
+      "options": [
+        "19",
+        "12",
+        "13",
+        "8",
+        "5"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Multiply the number by its successor. Answer: 12.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-6-5",
+      "type": "multiple_choice",
+      "questionText": "Three consecutive integers sum to 36. Largest?",
+      "options": [
+        "13",
+        "12",
+        "14",
+        "7",
+        "18"
+      ],
+      "correctAnswer": "13",
+      "explanation": "Divide by three for the middle, then add one. Answer: 13.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-6-6",
+      "type": "multiple_choice",
+      "questionText": "A pattern starts at 7 and adds 7. Find term 9.",
+      "options": [
+        "69",
+        "126",
+        "63",
+        "68",
+        "56"
+      ],
+      "correctAnswer": "63",
+      "explanation": "Count jumps, one fewer than the term number. Answer: 63.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-6-7",
+      "type": "multiple_choice",
+      "questionText": "Solve 5x − 12 = 3x + 16 for x.",
+      "options": [
+        "19",
+        "14",
+        "9",
+        "17",
+        "20"
+      ],
+      "correctAnswer": "14",
+      "explanation": "Collect x terms and halve the sum of constants. Answer: 14.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-6-8",
+      "type": "multiple_choice",
+      "questionText": "If x+y = 21 and x−y = 7, find xy.",
+      "options": [
+        "96",
+        "49",
+        "100",
+        "98",
+        "103"
+      ],
+      "correctAnswer": "98",
+      "explanation": "Add the equations to find x. Subtract x from the sum for y, then multiply. Answer: 98.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-6-9",
+      "type": "multiple_choice",
+      "questionText": "A taxi charges 4 dollars plus 3 per mile. With 24 dollars, how many whole miles are affordable?",
+      "options": [
+        "11",
+        "12",
+        "1",
+        "6",
+        "2"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Remove the fixed charge. Discard any fractional mile. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-6-10",
+      "type": "multiple_choice",
+      "questionText": "A row of 7 adjacent unit squares shares sides. Sticks needed for all edges, counting shared edges once?",
+      "options": [
+        "20",
+        "22",
+        "27",
+        "18",
+        "26"
+      ],
+      "correctAnswer": "22",
+      "explanation": "Start with four sticks. Every additional square adds three. Answer: 22.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-6-11",
+      "type": "multiple_choice",
+      "questionText": "If x + y = 17 and xy = 72, find x squared plus y squared.",
+      "options": [
+        "290",
+        "160",
+        "140",
+        "145",
+        "138"
+      ],
+      "correctAnswer": "145",
+      "explanation": "Square the sum and subtract twice the product. Answer: 145.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-6-12",
+      "type": "multiple_choice",
+      "questionText": "A two-digit number is 63 greater than its reversal. Units digit is 1. Find the number.",
+      "options": [
+        "81",
+        "89",
+        "82",
+        "40",
+        "162"
+      ],
+      "correctAnswer": "81",
+      "explanation": "The difference is nine times the digit difference. Add one to get the tens digit. Answer: 81.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-6-13",
+      "type": "multiple_choice",
+      "questionText": "Rabbits and chickens have 24 heads and 64 legs. How many chickens?",
+      "options": [
+        "8",
+        "9",
+        "11",
+        "19",
+        "16"
+      ],
+      "correctAnswer": "16",
+      "explanation": "Give every head two legs. Each extra pair identifies a rabbit. Subtract rabbits from heads. Answer: 16.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-6-14",
+      "type": "multiple_choice",
+      "questionText": "A sequence starts 1, 5. Each later term sums the previous two. Find term 7.",
+      "options": [
+        "45",
+        "44",
+        "49",
+        "51",
+        "40"
+      ],
+      "correctAnswer": "45",
+      "explanation": "Terms three through six are 6, 11, 17, 28. Add the last two. Answer: 45.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-6-15",
+      "type": "multiple_choice",
+      "questionText": "In 4 years a parent will be twice a child's age. Their ages now sum to 28. Child's age now?",
+      "options": [
+        "3",
+        "9",
+        "8",
+        "13",
+        "6"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Add both age increases. The younger age then is a third of the future sum. Subtract elapsed years. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

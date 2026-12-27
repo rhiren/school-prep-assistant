@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-28",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 28",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-28-1",
+      "type": "multiple_choice",
+      "questionText": "Of 45 tickets, 18 sell. What percent remain?",
+      "options": [
+        "60",
+        "65",
+        "62",
+        "64",
+        "66"
+      ],
+      "correctAnswer": "60",
+      "explanation": "Three fifths remain. Convert to hundredths. Answer: 60.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-28-2",
+      "type": "multiple_choice",
+      "questionText": "Find the mean of 8, 10 and 12.",
+      "options": [
+        "6",
+        "10",
+        "5",
+        "17",
+        "12"
+      ],
+      "correctAnswer": "10",
+      "explanation": "The extremes are equally far from the middle value. Answer: 10.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-28-3",
+      "type": "multiple_choice",
+      "questionText": "Solve 5x − 10 = 3x + 14 for x.",
+      "options": [
+        "15",
+        "5",
+        "24",
+        "19",
+        "12"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Collect x terms and halve the sum of constants. Answer: 12.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-28-4",
+      "type": "multiple_choice",
+      "questionText": "How much greater is 9 squared than 7 squared?",
+      "options": [
+        "34",
+        "26",
+        "32",
+        "37",
+        "25"
+      ],
+      "correctAnswer": "32",
+      "explanation": "Multiply the sum of the bases by their difference. Answer: 32.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-28-5",
+      "type": "multiple_choice",
+      "questionText": "A fair coin is tossed 6 times. How many sequences contain both heads and tails with all heads before all tails?",
+      "options": [
+        "9",
+        "8",
+        "6",
+        "5",
+        "2"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Choose one interior gap for the shift from heads to tails. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

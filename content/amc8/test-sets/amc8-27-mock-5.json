@@ -1,0 +1,608 @@
+{
+  "testId": "amc8-27-mock-5",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Practice exam 5",
+  "description": "Full-length mixed practice",
+  "questions": [
+    {
+      "id": "amc8-27-mock-5-1",
+      "type": "multiple_choice",
+      "questionText": "Of 30 tickets, 12 sell. What percent remain?",
+      "options": [
+        "60",
+        "59",
+        "120",
+        "62",
+        "55"
+      ],
+      "correctAnswer": "60",
+      "explanation": "Three fifths remain. Convert to hundredths. Answer: 60.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-2",
+      "type": "multiple_choice",
+      "questionText": "From 1 through 30 how many possible draws are NOT multiples of 5?",
+      "options": [
+        "31",
+        "24",
+        "18",
+        "29",
+        "48"
+      ],
+      "correctAnswer": "24",
+      "explanation": "Each block of five has four favorable draws. Answer: 24.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-3",
+      "type": "multiple_choice",
+      "questionText": "There are 9 packs of 18 and 9 packs of 12 cards. Total cards?",
+      "options": [
+        "230",
+        "270",
+        "135",
+        "300",
+        "240"
+      ],
+      "correctAnswer": "270",
+      "explanation": "Pair packets to make groups of thirty. Answer: 270.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-4",
+      "type": "multiple_choice",
+      "questionText": "Find the mean of 5, 7 and 9.",
+      "options": [
+        "2",
+        "11",
+        "13",
+        "7",
+        "0"
+      ],
+      "correctAnswer": "7",
+      "explanation": "The extremes are equally far from the middle value. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-5",
+      "type": "multiple_choice",
+      "questionText": "Count multiples of 8 from 1 through 81.",
+      "options": [
+        "4",
+        "7",
+        "5",
+        "17",
+        "10"
+      ],
+      "correctAnswer": "10",
+      "explanation": "Divide the endpoint by the step and discard the remainder. Answer: 10.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-6",
+      "type": "multiple_choice",
+      "questionText": "Solve 3x + 7 = 31 for x.",
+      "options": [
+        "12",
+        "7",
+        "15",
+        "3",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Subtract seven before dividing by three. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-7",
+      "type": "multiple_choice",
+      "questionText": "Socks come in 8 colors with many of each. Blind draws needed to guarantee two of one color?",
+      "options": [
+        "11",
+        "13",
+        "15",
+        "9",
+        "2"
+      ],
+      "correctAnswer": "9",
+      "explanation": "One per color can fail. One more forces a repeat. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-8",
+      "type": "multiple_choice",
+      "questionText": "Two identical pumps fill a pool in 7 hours together. Hours for one alone?",
+      "options": [
+        "20",
+        "14",
+        "13",
+        "15",
+        "8"
+      ],
+      "correctAnswer": "14",
+      "explanation": "One pump works at half the rate so needs twice the time. Answer: 14.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-9",
+      "type": "multiple_choice",
+      "questionText": "Sum all integers from 1 through 10.",
+      "options": [
+        "60",
+        "62",
+        "55",
+        "110",
+        "27"
+      ],
+      "correctAnswer": "55",
+      "explanation": "Pair the ends into 5 sums of 11. Answer: 55.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-10",
+      "type": "multiple_choice",
+      "questionText": "A 1-unit-wide frame surrounds a square picture of side 5. Frame area?",
+      "options": [
+        "28",
+        "24",
+        "21",
+        "19",
+        "17"
+      ],
+      "correctAnswer": "24",
+      "explanation": "The outer side gains two units. Subtract the inner square from the outer. Answer: 24.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-11",
+      "type": "multiple_choice",
+      "questionText": "A solid cube of edge 10 made of unit blocks is painted outside. How many blocks have exactly one painted face?",
+      "options": [
+        "388",
+        "422",
+        "387",
+        "384",
+        "390"
+      ],
+      "correctAnswer": "384",
+      "explanation": "Remove the border of each face before counting its central square. There are six faces. Answer: 384.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-12",
+      "type": "multiple_choice",
+      "questionText": "Red to blue is 3:5. There are 16 more blue. Total pieces?",
+      "options": [
+        "59",
+        "57",
+        "64",
+        "62",
+        "69"
+      ],
+      "correctAnswer": "64",
+      "explanation": "The difference is two parts. Find the value of eight parts. Answer: 64.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-13",
+      "type": "multiple_choice",
+      "questionText": "A bag has 8 red and 10 black numbered tokens, all distinct. How many ordered draws of two without replacement give red twice?",
+      "options": [
+        "50",
+        "112",
+        "56",
+        "57",
+        "54"
+      ],
+      "correctAnswer": "56",
+      "explanation": "Count red choices first and one fewer red for the next. Answer: 56.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-14",
+      "type": "multiple_choice",
+      "questionText": "How many cuts across one rope, one strand at a time, produce 27 pieces?",
+      "options": [
+        "26",
+        "23",
+        "30",
+        "20",
+        "21"
+      ],
+      "correctAnswer": "26",
+      "explanation": "Each cut increases the piece count by one. Answer: 26.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-15",
+      "type": "multiple_choice",
+      "questionText": "What remainder does 62 × 43 leave on division by 5?",
+      "options": [
+        "0",
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "correctAnswer": "1",
+      "explanation": "Multiply residues two and three and remove five. Answer: 1.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-16",
+      "type": "multiple_choice",
+      "questionText": "A solid 11 by 11 by 11 unit cube array is painted outside. How many blocks have exactly two painted faces?",
+      "options": [
+        "115",
+        "110",
+        "103",
+        "107",
+        "108"
+      ],
+      "correctAnswer": "108",
+      "explanation": "Count noncorner cubes on each of twelve edges. Answer: 108.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-17",
+      "type": "multiple_choice",
+      "questionText": "A tap adds 8 liters per minute and a leak drains 4. Minutes to gain 36 liters?",
+      "options": [
+        "12",
+        "11",
+        "9",
+        "6",
+        "15"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Subtract the leak rate before dividing the required volume. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-18",
+      "type": "multiple_choice",
+      "questionText": "What is the sum of all three-digit numbers formed using each of 2, 4, 7 once?",
+      "options": [
+        "2886",
+        "2882",
+        "2892",
+        "2880",
+        "2884"
+      ],
+      "correctAnswer": "2886",
+      "explanation": "Each digit appears twice in every place. Multiply 2 × 13 by 111. Answer: 2886.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-19",
+      "type": "multiple_choice",
+      "questionText": "An isosceles right triangle has hypotenuse 10. A square is built on each leg. What is the sum of the areas of both squares?",
+      "options": [
+        "120",
+        "60",
+        "200",
+        "140",
+        "100"
+      ],
+      "correctAnswer": "100",
+      "explanation": "The two areas add to the hypotenuse squared by the Pythagorean theorem. Answer: 100.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-20",
+      "type": "multiple_choice",
+      "questionText": "A bag contains four red and three blue balls. Three are drawn uniformly without replacement. How many unordered selections have a majority of blue, treating balls as distinct?",
+      "options": [
+        "13",
+        "16",
+        "18",
+        "20",
+        "12"
+      ],
+      "correctAnswer": "13",
+      "explanation": "Two blues and one red give 3 × 4 ways. Add one all-blue selection. Answer: 13.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-21",
+      "type": "multiple_choice",
+      "questionText": "A line passes through (2,9) and (5,3). What is four times the area of the triangle bounded by this line and the coordinate axes?",
+      "options": [
+        "170",
+        "186",
+        "169",
+        "338",
+        "84"
+      ],
+      "correctAnswer": "169",
+      "explanation": "The slope is −2 and intercept is 13. Twice the product of intercepts 13 and 6.5 gives four times the area. Answer: 169.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-22",
+      "type": "multiple_choice",
+      "questionText": "Four distinct whole numbers are chosen from 1 through 9. What is the largest possible sum if no two may sum to 10?",
+      "options": [
+        "33",
+        "25",
+        "36",
+        "30",
+        "31"
+      ],
+      "correctAnswer": "30",
+      "explanation": "Take 6, 7, 8, 9. No pair sums to ten and these are the largest available numbers. Answer: 30.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-23",
+      "type": "multiple_choice",
+      "questionText": "Find the last two digits of 3 raised to the 20th power, as an integer.",
+      "options": [
+        "2",
+        "5",
+        "7",
+        "1",
+        "4"
+      ],
+      "correctAnswer": "1",
+      "explanation": "The tenth power is 59049. Squaring its last two digits gives 2401. Keep the last two digits. Answer: 1.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-24",
+      "type": "multiple_choice",
+      "questionText": "Five labeled friends stand in a row. How many orders put Amy somewhere before Ben and Cal somewhere before Dee?",
+      "options": [
+        "30",
+        "36",
+        "28",
+        "29",
+        "23"
+      ],
+      "correctAnswer": "30",
+      "explanation": "Swap each designated pair independently. Exactly a quarter of 120 orders meet both requirements. Answer: 30.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-5-25",
+      "type": "multiple_choice",
+      "questionText": "Two taps together fill a tank in 12 minutes. One alone takes 20 minutes. With both running and a drain emptying a full tank in 60 minutes, how many minutes from empty to full?",
+      "options": [
+        "17",
+        "15",
+        "22",
+        "13",
+        "20"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Per minute the taps add five sixtieths and the drain removes one. Four sixtieths per minute fills the tank in fifteen minutes. Answer: 15.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

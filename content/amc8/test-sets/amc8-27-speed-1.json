@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-1",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 1",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-1-1",
+      "type": "multiple_choice",
+      "questionText": "Find 99 × 8.",
+      "options": [
+        "794",
+        "797",
+        "1584",
+        "789",
+        "792"
+      ],
+      "correctAnswer": "792",
+      "explanation": "Take 800 and remove one group of 8. Answer: 792.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-1-2",
+      "type": "multiple_choice",
+      "questionText": "A card numbered 1 through 16 is drawn uniformly. How many possible even results?",
+      "options": [
+        "8",
+        "14",
+        "9",
+        "3",
+        "6"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Exactly one in each consecutive pair is even. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-1-3",
+      "type": "multiple_choice",
+      "questionText": "What remainder does 72 × 53 leave on division by 5?",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "1",
+      "explanation": "Multiply residues two and three and remove five. Answer: 1.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-1-4",
+      "type": "multiple_choice",
+      "questionText": "Glue 7 unit cubes end to end in a straight line. Exposed surface area?",
+      "options": [
+        "15",
+        "30",
+        "31",
+        "34",
+        "32"
+      ],
+      "correctAnswer": "30",
+      "explanation": "Four long strips and two square ends are visible. Answer: 30.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-1-5",
+      "type": "multiple_choice",
+      "questionText": "A train passes a pole in 4 seconds and a 72-meter bridge in 10 seconds. Find train length in meters at constant speed.",
+      "options": [
+        "46",
+        "43",
+        "51",
+        "48",
+        "52"
+      ],
+      "correctAnswer": "48",
+      "explanation": "The extra time covers just the bridge. Divide for speed, then multiply by pole time. Answer: 48.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

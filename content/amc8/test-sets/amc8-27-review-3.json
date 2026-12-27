@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-review-3",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Cycles & remainders",
+  "description": "Fresh problems · Cycles & remainders",
+  "questions": [
+    {
+      "id": "amc8-27-review-3-1",
+      "type": "multiple_choice",
+      "questionText": "How much must be added to 108 to reach the next multiple of 10?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "7",
+        "5"
+      ],
+      "correctAnswer": "2",
+      "explanation": "Subtract the units digit from ten. Answer: 2.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-3-2",
+      "type": "multiple_choice",
+      "questionText": "What remainder does 52 × 33 leave on division by 5?",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "4",
+        "2"
+      ],
+      "correctAnswer": "1",
+      "explanation": "Multiply residues two and three and remove five. Answer: 1.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-3-3",
+      "type": "multiple_choice",
+      "questionText": "Find the least integer above 9 leaving remainder 5 on division by both 8 and 9.",
+      "options": [
+        "79",
+        "81",
+        "77",
+        "84",
+        "38"
+      ],
+      "correctAnswer": "77",
+      "explanation": "Subtract the remainder. What remains must be a positive multiple of 72. Answer: 77.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-3-4",
+      "type": "multiple_choice",
+      "questionText": "Find the smallest positive integer leaving remainder 2 modulo 7 and 3 modulo 8.",
+      "options": [
+        "56",
+        "45",
+        "53",
+        "44",
+        "51"
+      ],
+      "correctAnswer": "51",
+      "explanation": "Add sevens to the first remainder. Each seven decreases the residue modulo eight by one. Seven additions work. Answer: 51.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-3-5",
+      "type": "multiple_choice",
+      "questionText": "Find the remainder of 1 + 2 + ... + 87 modulo 7.",
+      "options": [
+        "1",
+        "0",
+        "5",
+        "6",
+        "3"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Whole blocks sum to multiples of seven. Add residues one, two and three. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

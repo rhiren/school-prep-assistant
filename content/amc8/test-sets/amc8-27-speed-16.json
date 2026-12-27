@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-16",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 16",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-16-1",
+      "type": "multiple_choice",
+      "questionText": "Divide 30 in ratio 2:3. Find the smaller share.",
+      "options": [
+        "18",
+        "11",
+        "19",
+        "12",
+        "16"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Five parts make the total. Take two parts. Answer: 12.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-16-2",
+      "type": "multiple_choice",
+      "questionText": "Find the median: 10, 1, 6, 2, 8.",
+      "options": [
+        "6",
+        "0",
+        "3",
+        "7",
+        "10"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Sort the values and take the third of five. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-16-3",
+      "type": "multiple_choice",
+      "questionText": "If x+y = 15 and x−y = 5, find xy.",
+      "options": [
+        "45",
+        "46",
+        "50",
+        "57",
+        "52"
+      ],
+      "correctAnswer": "50",
+      "explanation": "Add the equations to find x. Subtract x from the sum for y, then multiply. Answer: 50.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-16-4",
+      "type": "multiple_choice",
+      "questionText": "How many full boxes of 12 can be packed from 131 pencils?",
+      "options": [
+        "20",
+        "10",
+        "7",
+        "11",
+        "6"
+      ],
+      "correctAnswer": "10",
+      "explanation": "One pencil short of 11 boxes means one fewer full box. Answer: 10.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-16-5",
+      "type": "multiple_choice",
+      "questionText": "Two fair dice numbered 1 to 16 are rolled independently. How many ordered outcomes give an even product?",
+      "options": [
+        "199",
+        "189",
+        "190",
+        "185",
+        "192"
+      ],
+      "correctAnswer": "192",
+      "explanation": "Only two odds give an odd product. Subtract the square of the odd count from all outcomes. Answer: 192.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}
