@@ -1,8 +1,12 @@
 import amc from "../../public/content/amc8/plan.json";
 export const amcPlan: Assignment[] = amc;
 export const isAmc = (id?: string) => amc.some(t => t.testId === id);
+export function timedMinutes(id?: string) {
+  const stage = amc.find(t => t.testId === id)?.stage;
+  return stage === "Mock" ? 40 : stage === "Speed" ? 10 : 0;
+}
 export const mockDeadline = (s?: Pick<TestSession, "testSetId" | "createdAt"> | null) =>
-  s?.testSetId === "amc8-27-mock" ? Date.parse(s.createdAt) + 40 * 60000 : undefined;
+  s && timedMinutes(s.testSetId) ? Date.parse(s.createdAt) + timedMinutes(s.testSetId) * 60000 : undefined;
 
 import plan from "../../public/content/winter26/plan.json";
 import extras from "../../public/content/enrichment26/plan.json";

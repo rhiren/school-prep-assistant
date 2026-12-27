@@ -1,0 +1,368 @@
+{
+  "testId": "amc8-27-topic-2",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Factors & divisibility",
+  "description": "Bells ring every 12 and 18 minutes. From 4 × 3 and 2 × 9 take 4 × 9 = 36 minutes, not 216.",
+  "questions": [
+    {
+      "id": "amc8-27-topic-2-1",
+      "type": "multiple_choice",
+      "questionText": "Count multiples of 6 from 1 through 49.",
+      "options": [
+        "10",
+        "9",
+        "8",
+        "1",
+        "15"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Divide the endpoint by the step and discard the remainder. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-2-2",
+      "type": "multiple_choice",
+      "questionText": "Find the greatest common divisor of 15 and 25.",
+      "options": [
+        "5",
+        "10",
+        "2",
+        "1",
+        "3"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Remove the shared multiplier. Three and five are coprime. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-2-3",
+      "type": "multiple_choice",
+      "questionText": "Signals coincide now and repeat every 12 and 18 seconds. Seconds until the next coincidence?",
+      "options": [
+        "36",
+        "31",
+        "18",
+        "29",
+        "34"
+      ],
+      "correctAnswer": "36",
+      "explanation": "Multiply the shared factor by the least common multiple of two and three. Answer: 36.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-2-4",
+      "type": "multiple_choice",
+      "questionText": "How many positive divisors does 2^3 have?",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "0",
+        "11"
+      ],
+      "correctAnswer": "4",
+      "explanation": "Use each exponent from zero through 3. Answer: 4.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-2-5",
+      "type": "multiple_choice",
+      "questionText": "Which smallest digit replaces ? in 8?1 to make a multiple of 9?",
+      "options": [
+        "6",
+        "0",
+        "7",
+        "1",
+        "3"
+      ],
+      "correctAnswer": "0",
+      "explanation": "The smallest possible digit sum is nine. Subtract the known digits. Answer: 0.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-2-6",
+      "type": "multiple_choice",
+      "questionText": "Count positive divisors of 3 × 2^9.",
+      "options": [
+        "18",
+        "20",
+        "24",
+        "14",
+        "26"
+      ],
+      "correctAnswer": "20",
+      "explanation": "Choose an exponent of two including zero, then include or omit three. Answer: 20.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-2-7",
+      "type": "multiple_choice",
+      "questionText": "Tile a 24 by 32 floor using the largest identical axis-aligned squares without cutting. Area per tile?",
+      "options": [
+        "58",
+        "60",
+        "57",
+        "64",
+        "32"
+      ],
+      "correctAnswer": "64",
+      "explanation": "The greatest common divisor is 8. Square it for area. Answer: 64.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-2-8",
+      "type": "multiple_choice",
+      "questionText": "How many integers from 1 to 150 are divisible by 3 but not 5?",
+      "options": [
+        "47",
+        "36",
+        "37",
+        "80",
+        "40"
+      ],
+      "correctAnswer": "40",
+      "explanation": "Remove multiples of fifteen from the multiples of three. Answer: 40.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-2-9",
+      "type": "multiple_choice",
+      "questionText": "How many zeros end 20! (factorial)?",
+      "options": [
+        "5",
+        "11",
+        "4",
+        "3",
+        "1"
+      ],
+      "correctAnswer": "4",
+      "explanation": "Count multiples of five and an extra five per multiple of 25. There are enough twos. Answer: 4.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-2-10",
+      "type": "multiple_choice",
+      "questionText": "Find the smallest perfect square divisible by 54.",
+      "options": [
+        "648",
+        "320",
+        "322",
+        "162",
+        "324"
+      ],
+      "correctAnswer": "324",
+      "explanation": "After removing a square factor of 9, pair the remaining primes two and three. Answer: 324.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-2-11",
+      "type": "multiple_choice",
+      "questionText": "How many multiples of 6 are strictly between 48 and 144?",
+      "options": [
+        "8",
+        "7",
+        "14",
+        "18",
+        "15"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Divide endpoints by six. Count integers strictly between them. Answer: 15.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-2-12",
+      "type": "multiple_choice",
+      "questionText": "Two positive integers have GCD 7 and LCM 84. One is 21. Find the other.",
+      "options": [
+        "22",
+        "28",
+        "35",
+        "31",
+        "25"
+      ],
+      "correctAnswer": "28",
+      "explanation": "Their product equals GCD times LCM. Divide by the known integer. Answer: 28.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-2-13",
+      "type": "multiple_choice",
+      "questionText": "Find the smallest positive multiple of 12 with an odd number of divisors.",
+      "options": [
+        "36",
+        "29",
+        "39",
+        "42",
+        "40"
+      ],
+      "correctAnswer": "36",
+      "explanation": "Factor pairs match except at the square root of a square. Test squares for divisibility. Answer: 36.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-2-14",
+      "type": "multiple_choice",
+      "questionText": "How many integers from 1 through 150 share no prime factor with 30?",
+      "options": [
+        "38",
+        "20",
+        "41",
+        "40",
+        "39"
+      ],
+      "correctAnswer": "40",
+      "explanation": "Each block allows residues 1, 7, 11, 13, 17, 19, 23 and 29. Answer: 40.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-2-15",
+      "type": "multiple_choice",
+      "questionText": "How many ordered positive pairs have GCD 4 and LCM 120?",
+      "options": [
+        "12",
+        "4",
+        "13",
+        "8",
+        "3"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Divide out the GCD. Assign each of the three remaining primes entirely to one side or the other. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

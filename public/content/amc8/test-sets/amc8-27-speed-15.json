@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-15",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 15",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-15-1",
+      "type": "multiple_choice",
+      "questionText": "Point (6, 4) reflects across the y-axis. New x-coordinate?",
+      "options": [
+        "1",
+        "0",
+        "-12",
+        "-9",
+        "-6"
+      ],
+      "correctAnswer": "-6",
+      "explanation": "A vertical mirror reverses the horizontal sign. Answer: -6.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-15-2",
+      "type": "multiple_choice",
+      "questionText": "Three consecutive integers sum to 30. Largest?",
+      "options": [
+        "18",
+        "9",
+        "11",
+        "12",
+        "8"
+      ],
+      "correctAnswer": "11",
+      "explanation": "Divide by three for the middle, then add one. Answer: 11.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-15-3",
+      "type": "multiple_choice",
+      "questionText": "Compute 109 × 91.",
+      "options": [
+        "9919",
+        "9926",
+        "9924",
+        "4959",
+        "9921"
+      ],
+      "correctAnswer": "9919",
+      "explanation": "These are 100 plus and minus 9. Subtract its square from 10000. Answer: 9919.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-15-4",
+      "type": "multiple_choice",
+      "questionText": "A bag has 4 red and 6 black numbered tokens, all distinct. How many ordered draws of two without replacement give red twice?",
+      "options": [
+        "15",
+        "12",
+        "17",
+        "6",
+        "10"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Count red choices first and one fewer red for the next. Answer: 12.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-15-5",
+      "type": "multiple_choice",
+      "questionText": "Find the smallest positive integer leaving remainder 5 modulo 7 and 6 modulo 8.",
+      "options": [
+        "61",
+        "60",
+        "59",
+        "54",
+        "56"
+      ],
+      "correctAnswer": "54",
+      "explanation": "Add sevens to the first remainder. Each seven decreases the residue modulo eight by one. Seven additions work. Answer: 54.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

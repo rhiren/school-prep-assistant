@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-4",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 4",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-4-1",
+      "type": "multiple_choice",
+      "questionText": "What is 15% of 160?",
+      "options": [
+        "31",
+        "24",
+        "26",
+        "17",
+        "28"
+      ],
+      "correctAnswer": "24",
+      "explanation": "Add ten percent and half of ten percent. Answer: 24.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-4-2",
+      "type": "multiple_choice",
+      "questionText": "Scores run from 4 to 24 including both. Range?",
+      "options": [
+        "10",
+        "17",
+        "25",
+        "20",
+        "22"
+      ],
+      "correctAnswer": "20",
+      "explanation": "Subtract the smallest score from the largest. Answer: 20.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-4-3",
+      "type": "multiple_choice",
+      "questionText": "A taxi charges 4 dollars plus 3 per mile. With 33 dollars, how many whole miles are affordable?",
+      "options": [
+        "13",
+        "5",
+        "9",
+        "14",
+        "11"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Remove the fixed charge. Discard any fractional mile. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-4-4",
+      "type": "multiple_choice",
+      "questionText": "Compute 75 × 20 minus 25 × 12.",
+      "options": [
+        "1200",
+        "1170",
+        "1130",
+        "1190",
+        "1270"
+      ],
+      "correctAnswer": "1200",
+      "explanation": "Group fours with 75 and 25 to get 300 and 100 before subtracting. Answer: 1200.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-4-5",
+      "type": "multiple_choice",
+      "questionText": "A random integer from 1 through 30 is known to be even. How many remaining outcomes are multiples of three?",
+      "options": [
+        "8",
+        "3",
+        "11",
+        "12",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "explanation": "An even multiple of three must be divisible by six. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

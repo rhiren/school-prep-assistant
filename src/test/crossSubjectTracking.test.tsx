@@ -14,6 +14,7 @@ import { mergeProgressSnapshots } from "../services/progressMerge";
 import { encodeProgress, decodeProgress } from "../services/syncCodec";
 import { buildDailyParentReport, buildWeeklyParentReport } from "../services/weeklyParentReport";
 import { amcPlan, enrichmentPlan, winterPlan } from "../services/winter";
+import { reviewPriorities } from "../services/amcReview";
 import { CHECK_DELAY_MS } from "../services/understandingChecks";
 
 const packs = [
@@ -66,6 +67,25 @@ async function device(store: StorageService, cloud: TestCloud) {
 }
 
 describe("cross-subject learning evidence", () => {
+  it("locks sprints after ten minutes and recommends only answered misses", async () => {
+    vi.useFakeTimers();
+    const {app} = await device(new MemoryStorageService(),new TestCloud());
+    const t=amcPlan.find(t=>t.stage==="Speed")!;
+    const open=()=>app.testGenerationService.createConceptSession(t.conceptId,t.testId);
+    const session=await open();
+    const q=(await app.contentRepository.getQuestionById(session.questionIds[0]))!;
+    const answer=()=>app.sessionService.saveAnswer(session.id,{
+      questionId:q.id,response:q.choices!.find(c=>c.value!==q.correctAnswer)!.value,
+      committed:true,inputMethod:"choice",answeredAt:new Date().toISOString()
+    });
+    await answer();
+    vi.setSystemTime(Date.now()+600000);
+    expect((await open()).createdAt).toBe(session.createdAt);
+    await expect(answer()).rejects.toThrow("Time expired");
+    const attempt=await app.sessionService.submitSession(session.id);
+    expect(attempt.summary.unansweredCount).toBe(4);
+    expect([...reviewPriorities([attempt])]).toEqual([["Arithmetic shortcuts",1]]);
+  });
   it("keeps the AMC clock on resume and counts blanks as zero without awarding mastery", async () => {
     vi.useFakeTimers();
     const {app} = await device(new MemoryStorageService(), new TestCloud());

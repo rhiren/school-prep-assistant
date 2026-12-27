@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-3",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 3",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-3-1",
+      "type": "multiple_choice",
+      "questionText": "A table shows 8 votes Monday and 24 Tuesday. What percent came Tuesday?",
+      "options": [
+        "81",
+        "72",
+        "150",
+        "75",
+        "83"
+      ],
+      "correctAnswer": "75",
+      "explanation": "Divide Tuesday votes by the two-day total. Answer: 75.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-3-2",
+      "type": "multiple_choice",
+      "questionText": "Solve 3x + 7 = 16 for x.",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1",
+        "6"
+      ],
+      "correctAnswer": "3",
+      "explanation": "Subtract seven before dividing by three. Answer: 3.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-3-3",
+      "type": "multiple_choice",
+      "questionText": "Sum all integers from 1 through 12.",
+      "options": [
+        "39",
+        "77",
+        "73",
+        "82",
+        "78"
+      ],
+      "correctAnswer": "78",
+      "explanation": "Pair the ends into 6 sums of 13. Answer: 78.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-3-4",
+      "type": "multiple_choice",
+      "questionText": "A game wins with probability 1/10 per round. In 80 rounds what is the expected number of wins?",
+      "options": [
+        "13",
+        "12",
+        "8",
+        "11",
+        "2"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Multiply the number of rounds by the chance per round. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-3-5",
+      "type": "multiple_choice",
+      "questionText": "How many integers from 1 through 70 have a square ending in 6?",
+      "options": [
+        "14",
+        "10",
+        "9",
+        "19",
+        "16"
+      ],
+      "correctAnswer": "14",
+      "explanation": "Only four and six square to a number ending in six. Count two per decade. Answer: 14.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

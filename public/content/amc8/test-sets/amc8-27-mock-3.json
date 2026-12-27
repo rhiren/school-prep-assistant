@@ -1,0 +1,608 @@
+{
+  "testId": "amc8-27-mock-3",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Practice exam 3",
+  "description": "Full-length mixed practice",
+  "questions": [
+    {
+      "id": "amc8-27-mock-3-1",
+      "type": "multiple_choice",
+      "questionText": "Point (10, 8) reflects across the y-axis. New x-coordinate?",
+      "options": [
+        "-7",
+        "-5",
+        "-8",
+        "-20",
+        "-10"
+      ],
+      "correctAnswer": "-10",
+      "explanation": "A vertical mirror reverses the horizontal sign. Answer: -10.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-2",
+      "type": "multiple_choice",
+      "questionText": "Choose two distinct cards from 12 without regard to order. How many pairs?",
+      "options": [
+        "68",
+        "59",
+        "66",
+        "33",
+        "60"
+      ],
+      "correctAnswer": "66",
+      "explanation": "Multiply consecutive counts then halve because reversing gives the same pair. Answer: 66.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-3",
+      "type": "multiple_choice",
+      "questionText": "How many positive divisors does 2^5 have?",
+      "options": [
+        "6",
+        "13",
+        "11",
+        "2",
+        "0"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Use each exponent from zero through 5. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-4",
+      "type": "multiple_choice",
+      "questionText": "If x = 5, find x(x + 1).",
+      "options": [
+        "24",
+        "32",
+        "60",
+        "36",
+        "30"
+      ],
+      "correctAnswer": "30",
+      "explanation": "Multiply the number by its successor. Answer: 30.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-5",
+      "type": "multiple_choice",
+      "questionText": "How many minutes for a car at 60 mph to cover 70 miles?",
+      "options": [
+        "70",
+        "74",
+        "140",
+        "76",
+        "64"
+      ],
+      "correctAnswer": "70",
+      "explanation": "At sixty mph each mile takes one minute. Answer: 70.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-6",
+      "type": "multiple_choice",
+      "questionText": "A table shows 7 votes Monday and 21 Tuesday. What percent came Tuesday?",
+      "options": [
+        "70",
+        "83",
+        "79",
+        "75",
+        "81"
+      ],
+      "correctAnswer": "75",
+      "explanation": "Divide Tuesday votes by the two-day total. Answer: 75.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-7",
+      "type": "multiple_choice",
+      "questionText": "Walkers travel opposite ways from one point at 7 and 9 mph. Separation after 2 hours in miles?",
+      "options": [
+        "37",
+        "32",
+        "35",
+        "28",
+        "27"
+      ],
+      "correctAnswer": "32",
+      "explanation": "Add speeds because the gap grows on both sides. Then double. Answer: 32.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-8",
+      "type": "multiple_choice",
+      "questionText": "After a 20% raise pay is 30 dollars. Original pay in dollars?",
+      "options": [
+        "25",
+        "31",
+        "24",
+        "21",
+        "29"
+      ],
+      "correctAnswer": "25",
+      "explanation": "Six parts now correspond to five parts before. Answer: 25.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-9",
+      "type": "multiple_choice",
+      "questionText": "Compute 107 × 93.",
+      "options": [
+        "9952",
+        "9951",
+        "9953",
+        "9947",
+        "9949"
+      ],
+      "correctAnswer": "9951",
+      "explanation": "These are 100 plus and minus 7. Subtract its square from 10000. Answer: 9951.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-10",
+      "type": "multiple_choice",
+      "questionText": "Among 5 independent fair coin flips how many ordered sequences have exactly two heads?",
+      "options": [
+        "8",
+        "15",
+        "17",
+        "10",
+        "20"
+      ],
+      "correctAnswer": "10",
+      "explanation": "Choose two head positions. All others are tails. Answer: 10.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-11",
+      "type": "multiple_choice",
+      "questionText": "Two trains approach at 30 and 50 mph from 200 miles apart. Minutes to meet?",
+      "options": [
+        "90",
+        "130",
+        "150",
+        "180",
+        "120"
+      ],
+      "correctAnswer": "150",
+      "explanation": "Divide by eighty for hours then multiply by sixty. Answer: 150.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-12",
+      "type": "multiple_choice",
+      "questionText": "Compute 75 × 40 minus 25 × 32.",
+      "options": [
+        "2170",
+        "2140",
+        "2230",
+        "2270",
+        "2200"
+      ],
+      "correctAnswer": "2200",
+      "explanation": "Group fours with 75 and 25 to get 300 and 100 before subtracting. Answer: 2200.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-13",
+      "type": "multiple_choice",
+      "questionText": "Find the least integer above 9 leaving remainder 6 on division by both 8 and 9.",
+      "options": [
+        "78",
+        "74",
+        "79",
+        "76",
+        "39"
+      ],
+      "correctAnswer": "78",
+      "explanation": "Subtract the remainder. What remains must be a positive multiple of 72. Answer: 78.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-14",
+      "type": "multiple_choice",
+      "questionText": "Each move adds 3 or 5 starting at zero. Fewest moves to reach 28?",
+      "options": [
+        "11",
+        "8",
+        "12",
+        "10",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Use 5 fives and one three. Fewer moves cannot reach the target. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-15",
+      "type": "multiple_choice",
+      "questionText": "A row of 11 adjacent unit squares shares sides. Sticks needed for all edges, counting shared edges once?",
+      "options": [
+        "27",
+        "34",
+        "38",
+        "36",
+        "35"
+      ],
+      "correctAnswer": "34",
+      "explanation": "Start with four sticks. Every additional square adds three. Answer: 34.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-16",
+      "type": "multiple_choice",
+      "questionText": "Find the smallest perfect square divisible by 150.",
+      "options": [
+        "810",
+        "870",
+        "850",
+        "900",
+        "940"
+      ],
+      "correctAnswer": "900",
+      "explanation": "After removing a square factor of 25, pair the remaining primes two and three. Answer: 900.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-17",
+      "type": "multiple_choice",
+      "questionText": "A square has diagonal 16. What is its area?",
+      "options": [
+        "256",
+        "124",
+        "121",
+        "128",
+        "125"
+      ],
+      "correctAnswer": "128",
+      "explanation": "The diagonal squared equals twice the side squared. Halve it. Answer: 128.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-18",
+      "type": "multiple_choice",
+      "questionText": "A collection contains only 5-cent and 10-cent coins worth 135 cents. There are 17 coins. How many are dimes?",
+      "options": [
+        "4",
+        "9",
+        "7",
+        "13",
+        "10"
+      ],
+      "correctAnswer": "10",
+      "explanation": "Seventeen nickels total 85 cents. Each replacement adds five cents, so ten replacements are needed. Answer: 10.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-19",
+      "type": "multiple_choice",
+      "questionText": "Five distinct positive integers have median 7 and mean 8. How large can the largest integer be?",
+      "options": [
+        "18",
+        "23",
+        "22",
+        "27",
+        "11"
+      ],
+      "correctAnswer": "22",
+      "explanation": "Minimize the other four as 1, 2, 7, 8. Their sum is 18, leaving 22 from 40. Answer: 22.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-20",
+      "type": "multiple_choice",
+      "questionText": "A solid 3 by 3 by 3 cube of unit cubes loses all eight corner cubes. Find its new surface area.",
+      "options": [
+        "48",
+        "61",
+        "58",
+        "54",
+        "49"
+      ],
+      "correctAnswer": "54",
+      "explanation": "Each removed corner hides three outside faces and exposes three new faces. The surface area is unchanged. Answer: 54.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-21",
+      "type": "multiple_choice",
+      "questionText": "A tank is one-third full. After 12 liters are added, it is three-fifths full. Capacity in liters?",
+      "options": [
+        "45",
+        "41",
+        "22",
+        "48",
+        "43"
+      ],
+      "correctAnswer": "45",
+      "explanation": "The change is four fifteenths. Divide twelve by four then multiply by fifteen. Answer: 45.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-22",
+      "type": "multiple_choice",
+      "questionText": "How many positive factors of 360 are perfect squares?",
+      "options": [
+        "11",
+        "2",
+        "4",
+        "1",
+        "10"
+      ],
+      "correctAnswer": "4",
+      "explanation": "The factorization is 2 cubed times 3 squared times 5. Choose exponent zero or two for each of 2 and 3, and zero for 5. Answer: 4.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-23",
+      "type": "multiple_choice",
+      "questionText": "How many arrangements of the letters in LEVEL have the two L's together?",
+      "options": [
+        "13",
+        "14",
+        "12",
+        "9",
+        "15"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Treat LL as one block alongside E, E and V. Divide 24 orders by two for the identical E's. Answer: 12.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-24",
+      "type": "multiple_choice",
+      "questionText": "Two fair standard dice are rolled. Given their sum is even, how many of the possible ordered outcomes have a product divisible by 4?",
+      "options": [
+        "16",
+        "9",
+        "6",
+        "12",
+        "15"
+      ],
+      "correctAnswer": "9",
+      "explanation": "An even sum requires equal parity. Odd pairs fail; every even pair works. There are three choices per die. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-mock-3-25",
+      "type": "multiple_choice",
+      "questionText": "Each move adds one to exactly two of three counters starting at 0, 0, 0. What is the minimum number of moves that makes all three equal and at least 11?",
+      "options": [
+        "23",
+        "18",
+        "9",
+        "12",
+        "24"
+      ],
+      "correctAnswer": "18",
+      "explanation": "The total stays even, so the equal value must be even. Twelve each takes 18 moves. Select each pair six times. Answer: 18.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

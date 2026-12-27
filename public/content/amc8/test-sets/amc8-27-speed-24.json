@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-24",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 24",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-24-1",
+      "type": "multiple_choice",
+      "questionText": "A card numbered 1 through 8 is drawn uniformly. How many possible even results?",
+      "options": [
+        "7",
+        "2",
+        "4",
+        "11",
+        "1"
+      ],
+      "correctAnswer": "4",
+      "explanation": "Exactly one in each consecutive pair is even. Answer: 4.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-24-2",
+      "type": "multiple_choice",
+      "questionText": "How much must be added to 86 to reach the next multiple of 10?",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "9",
+        "4"
+      ],
+      "correctAnswer": "4",
+      "explanation": "Subtract the units digit from ten. Answer: 4.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-24-3",
+      "type": "multiple_choice",
+      "questionText": "Glue 3 unit cubes end to end in a straight line. Exposed surface area?",
+      "options": [
+        "13",
+        "14",
+        "20",
+        "7",
+        "17"
+      ],
+      "correctAnswer": "14",
+      "explanation": "Four long strips and two square ends are visible. Answer: 14.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-24-4",
+      "type": "multiple_choice",
+      "questionText": "Two trains approach at 30 and 50 mph from 140 miles apart. Minutes to meet?",
+      "options": [
+        "110",
+        "99",
+        "210",
+        "105",
+        "98"
+      ],
+      "correctAnswer": "105",
+      "explanation": "Divide by eighty for hours then multiply by sixty. Answer: 105.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-24-5",
+      "type": "multiple_choice",
+      "questionText": "How many distinct integers from 1 through 14 guarantee two that sum to 15?",
+      "options": [
+        "8",
+        "12",
+        "11",
+        "4",
+        "2"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Pair smallest and largest then continue inward. One more than the number of pairs forces a match. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

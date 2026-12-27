@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-10",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 10",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-10-1",
+      "type": "multiple_choice",
+      "questionText": "A stack has 6 layers of 8 by 8 unit cubes. Total cubes?",
+      "options": [
+        "381",
+        "387",
+        "384",
+        "768",
+        "346"
+      ],
+      "correctAnswer": "384",
+      "explanation": "Count one square layer and multiply by the layer count. Answer: 384.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-10-2",
+      "type": "multiple_choice",
+      "questionText": "Walkers travel opposite ways from one point at 8 and 10 mph. Separation after 2 hours in miles?",
+      "options": [
+        "42",
+        "72",
+        "43",
+        "18",
+        "36"
+      ],
+      "correctAnswer": "36",
+      "explanation": "Add speeds because the gap grows on both sides. Then double. Answer: 36.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-10-3",
+      "type": "multiple_choice",
+      "questionText": "A drawer has 4 colors of marbles, many of each. Draws needed to guarantee three of one color?",
+      "options": [
+        "9",
+        "3",
+        "5",
+        "7",
+        "16"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Two of every color can avoid a triple. Draw one more. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-10-4",
+      "type": "multiple_choice",
+      "questionText": "How many diagonals does a convex 10-gon have?",
+      "options": [
+        "41",
+        "33",
+        "32",
+        "35",
+        "17"
+      ],
+      "correctAnswer": "35",
+      "explanation": "Each vertex connects to all except itself and its neighbors. Divide by two for shared endpoints. Answer: 35.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-10-5",
+      "type": "multiple_choice",
+      "questionText": "Find the smallest positive multiple of 6 with an odd number of divisors.",
+      "options": [
+        "35",
+        "36",
+        "30",
+        "42",
+        "29"
+      ],
+      "correctAnswer": "36",
+      "explanation": "Factor pairs match except at the square root of a square. Test squares for divisibility. Answer: 36.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

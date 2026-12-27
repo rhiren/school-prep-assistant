@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-review-9",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Plane geometry",
+  "description": "Fresh problems · Plane geometry",
+  "questions": [
+    {
+      "id": "amc8-27-review-9-1",
+      "type": "multiple_choice",
+      "questionText": "Two angles of a triangle are 35 and 70 degrees. Third angle in degrees?",
+      "options": [
+        "75",
+        "78",
+        "80",
+        "37",
+        "83"
+      ],
+      "correctAnswer": "75",
+      "explanation": "Subtract both known angles from 180 degrees. Answer: 75.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-9-2",
+      "type": "multiple_choice",
+      "questionText": "A trapezoid has parallel sides 8 and 12 and height 10. Area?",
+      "options": [
+        "90",
+        "80",
+        "60",
+        "100",
+        "70"
+      ],
+      "correctAnswer": "100",
+      "explanation": "Average the parallel lengths and multiply by height. Answer: 100.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-9-3",
+      "type": "multiple_choice",
+      "questionText": "A right triangle has legs 15 and 20. Hypotenuse?",
+      "options": [
+        "28",
+        "25",
+        "24",
+        "27",
+        "30"
+      ],
+      "correctAnswer": "25",
+      "explanation": "Recognize the scaled 3, 4, 5 triangle or add squares and take the root. Answer: 25.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-9-4",
+      "type": "multiple_choice",
+      "questionText": "A right triangle has legs 15 and 20. Radius of its inscribed circle?",
+      "options": [
+        "11",
+        "2",
+        "4",
+        "10",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Split from the circle center. Area equals radius times half the perimeter. Divide 150 by 30. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-9-5",
+      "type": "multiple_choice",
+      "questionText": "An isosceles triangle has sides 25, 25 and base 30. Find area.",
+      "options": [
+        "280",
+        "250",
+        "300",
+        "270",
+        "370"
+      ],
+      "correctAnswer": "300",
+      "explanation": "Bisect the base. Each half forms a scaled 3-4-5 triangle. Use height 20 with the full base. Answer: 300.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

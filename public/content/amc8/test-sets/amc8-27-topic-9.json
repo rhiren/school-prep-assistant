@@ -1,0 +1,368 @@
+{
+  "testId": "amc8-27-topic-9",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Plane geometry",
+  "description": "A 10 by 6 rectangle loses a corner triangle with legs 4 and 3. Subtract 4 × 3 ÷ 2 from 60 to get 54.",
+  "questions": [
+    {
+      "id": "amc8-27-topic-9-1",
+      "type": "multiple_choice",
+      "questionText": "A rectangle has sides 3 and 7. Find perimeter.",
+      "options": [
+        "23",
+        "17",
+        "15",
+        "20",
+        "24"
+      ],
+      "correctAnswer": "20",
+      "explanation": "Double the sum of adjacent side lengths. Answer: 20.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-9-2",
+      "type": "multiple_choice",
+      "questionText": "A triangle has base 16 and height 10. Area?",
+      "options": [
+        "77",
+        "79",
+        "81",
+        "73",
+        "80"
+      ],
+      "correctAnswer": "80",
+      "explanation": "Multiply base by perpendicular height and halve. Answer: 80.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-9-3",
+      "type": "multiple_choice",
+      "questionText": "A square has area 81. Find perimeter.",
+      "options": [
+        "31",
+        "36",
+        "39",
+        "38",
+        "42"
+      ],
+      "correctAnswer": "36",
+      "explanation": "Take the positive square root for side length and multiply by four. Answer: 36.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-9-4",
+      "type": "multiple_choice",
+      "questionText": "Two angles of a triangle are 30 and 70 degrees. Third angle in degrees?",
+      "options": [
+        "77",
+        "76",
+        "80",
+        "75",
+        "87"
+      ],
+      "correctAnswer": "80",
+      "explanation": "Subtract both known angles from 180 degrees. Answer: 80.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-9-5",
+      "type": "multiple_choice",
+      "questionText": "A circle has diameter 10. What number multiplies pi in its area?",
+      "options": [
+        "12",
+        "27",
+        "32",
+        "18",
+        "25"
+      ],
+      "correctAnswer": "25",
+      "explanation": "Halve the diameter and square the radius. Answer: 25.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-9-6",
+      "type": "multiple_choice",
+      "questionText": "A right triangle has legs 12 and 16. Hypotenuse?",
+      "options": [
+        "17",
+        "19",
+        "22",
+        "20",
+        "16"
+      ],
+      "correctAnswer": "20",
+      "explanation": "Recognize the scaled 3, 4, 5 triangle or add squares and take the root. Answer: 20.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-9-7",
+      "type": "multiple_choice",
+      "questionText": "A 1-unit-wide frame surrounds a square picture of side 3. Frame area?",
+      "options": [
+        "16",
+        "12",
+        "22",
+        "13",
+        "32"
+      ],
+      "correctAnswer": "16",
+      "explanation": "The outer side gains two units. Subtract the inner square from the outer. Answer: 16.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-9-8",
+      "type": "multiple_choice",
+      "questionText": "A convex polygon has 12 sides. Interior angle sum in degrees?",
+      "options": [
+        "1870",
+        "1750",
+        "1800",
+        "900",
+        "1770"
+      ],
+      "correctAnswer": "1800",
+      "explanation": "Draw diagonals from one vertex to form two fewer triangles than sides. Answer: 1800.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-9-9",
+      "type": "multiple_choice",
+      "questionText": "A trapezoid has parallel sides 7 and 11 and height 9. Area?",
+      "options": [
+        "80",
+        "77",
+        "81",
+        "87",
+        "89"
+      ],
+      "correctAnswer": "81",
+      "explanation": "Average the parallel lengths and multiply by height. Answer: 81.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-9-10",
+      "type": "multiple_choice",
+      "questionText": "A square has diagonal 12. What is its area?",
+      "options": [
+        "78",
+        "72",
+        "65",
+        "69",
+        "67"
+      ],
+      "correctAnswer": "72",
+      "explanation": "The diagonal squared equals twice the side squared. Halve it. Answer: 72.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-9-11",
+      "type": "multiple_choice",
+      "questionText": "Similar triangles have sides in ratio 2:3. Smaller area is 20. Larger area?",
+      "options": [
+        "39",
+        "47",
+        "46",
+        "90",
+        "45"
+      ],
+      "correctAnswer": "45",
+      "explanation": "Square the length ratio for area ratio four to nine. Answer: 45.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-9-12",
+      "type": "multiple_choice",
+      "questionText": "An isosceles triangle has sides 20, 20 and base 24. Find area.",
+      "options": [
+        "192",
+        "193",
+        "189",
+        "211",
+        "190"
+      ],
+      "correctAnswer": "192",
+      "explanation": "Bisect the base. Each half forms a scaled 3-4-5 triangle. Use height 16 with the full base. Answer: 192.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-9-13",
+      "type": "multiple_choice",
+      "questionText": "A rectangle of perimeter 20 has positive integer sides. Maximum area?",
+      "options": [
+        "25",
+        "18",
+        "21",
+        "32",
+        "31"
+      ],
+      "correctAnswer": "25",
+      "explanation": "For fixed sum moving sides closer increases their product. The square wins. Answer: 25.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-9-14",
+      "type": "multiple_choice",
+      "questionText": "A right triangle has legs 30 and 40. Radius of its inscribed circle?",
+      "options": [
+        "13",
+        "10",
+        "17",
+        "14",
+        "5"
+      ],
+      "correctAnswer": "10",
+      "explanation": "Split from the circle center. Area equals radius times half the perimeter. Divide 600 by 60. Answer: 10.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-9-15",
+      "type": "multiple_choice",
+      "questionText": "A square of side 14 has each corner cut off by joining midpoints of adjacent sides. Area left?",
+      "options": [
+        "92",
+        "93",
+        "104",
+        "98",
+        "88"
+      ],
+      "correctAnswer": "98",
+      "explanation": "Each removed triangle has legs 7. Subtract four half-squares from the whole. Answer: 98.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

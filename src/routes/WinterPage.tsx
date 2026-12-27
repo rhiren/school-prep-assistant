@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
+import { reviewPriorities } from "../services/amcReview";
+import { timedMinutes } from "../services/winter";
 import { TestSetDates, latestNewCheckId } from "../components/TestSetDates";
 import type { StudentProfile } from "../domain/models";
 import { amcPlan, enrichmentPlan, winterPlan, winterState, type Assignment } from "../services/winter";
@@ -46,6 +48,7 @@ const tracks = [...new Set(enrichmentPlan.map(t => t.stage))];
 function Challenge({student, extra, competition}: {student: StudentProfile; extra: boolean; competition: boolean}) {
   const rows = useAssignments(student, extra, competition);
   const [track, setTrack] = useState(tracks[0]);
+  const [search] = useSearchParams();
   const { testGenerationService } = useAppServices();
   const navigate = useNavigate();
   const [busy, setBusy] = useState(false);
@@ -61,34 +64,64 @@ function Challenge({student, extra, competition}: {student: StudentProfile; extr
   }
   if (!rows?.length) return <p role="status">{rows ? "Could not load assignments. Please refresh." : "Loading assignments..."}</p>;
   const done = rows.filter(r => r.completed).length;
-  if (competition) return <main className="mx-auto max-w-4xl space-y-5">
-    <Link to="/" className="text-accent">Back to dashboard</Link>
-    <header className="space-y-3 border-b border-stone-300 pb-5">
-      <p className="font-semibold text-indigo-800">January 21–27, 2027 · {student.displayName} · {done}/4 complete</p>
-      <h2 className="text-3xl font-semibold">AMC 8 competition prep</h2>
-      <p>25 questions · 40 minutes · Five choices · No calculator</p>
-      <p>One point per correct answer. No penalty for a wrong answer. Flag tricky problems and come back before time runs out.</p>
-      <p className="text-sm">Original practice, not official contest questions. One submission per set.</p>
-      {error && <p role="alert">{error}</p>}
-    </header>
-    {rows.map(({task,test,saved,completed}) => {
-      const mock = task.stage === "Mock";
-      return <section key={task.testId} className="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 pb-5">
-        <div className="min-w-0 flex-1 basis-80 space-y-1">
-          <p className="text-sm font-semibold text-indigo-800">{mock ? "Timed mock" : "Practice " + task.day + " · 5 questions · Untimed"}</p>
-          <h3 className="text-xl font-semibold">{task.title}</h3>
-          <p>{task.task}</p>
-          {task.guide && <details><summary className="cursor-pointer text-accent">Worked example</summary><p>{task.guide}</p></details>}
-          {saved && !completed && <p>{Object.values(saved.answers).filter(a => a.response.trim()).length}/{test.questionCount} saved</p>}
-          <TestSetDates testSet={test} />
-        </div>
-        {completed ? <Link className="secondary-link" to={"/results/" + completed.attemptId}>Review · {completed.summary.correctCount}/{test.questionCount}</Link> :
-          <button type="button" className="action-link" disabled={busy} onClick={() => {
-            if (!mock || saved || window.confirm("Start the 40-minute clock? It cannot be paused.")) void start(task);
-          }}>{saved ? "Resume" : mock ? "Start timed mock" : "Start practice"}</button>}
-      </section>;
-    })}
-  </main>;
+  if (competition) {
+    const groups = [["Topic","Lessons"],["Speed","Daily sprints"],["Mock","Mock exams"],["Review","Targeted review"],["Practice","Warmups"]];
+    const missed = reviewPriorities(rows.flatMap(r => r.completed ? [r.completed] : []));
+    const priority = (title: string) => missed.get(title) ?? 0;
+    const suggested = rows.filter(r => r.task.stage === "Review" && !r.completed && priority(r.task.title))
+      .sort((a,b) => priority(b.task.title)-priority(a.task.title))[0];
+    const active = groups.find(([stage]) => stage === search.get("stage"))?.[0] ??
+      rows.find(r => r.saved && !r.completed)?.task.stage ?? "Topic";
+    const visible = rows.filter(r => r.task.stage === active);
+    if (active === "Review") visible.sort((a,b) => priority(b.task.title)-priority(a.task.title));
+    const next = visible.find(r=>r.saved && !r.completed) ?? visible.find(r=>!r.completed);
+    return <main className="mx-auto max-w-4xl space-y-5">
+      <Link to="/" className="text-accent">Back to dashboard</Link>
+      <header className="space-y-2">
+        <p className="font-semibold text-indigo-800">January 21–27, 2027 · {student.displayName} · {done}/{rows.length} complete</p>
+        <h2 className="text-3xl font-semibold">AMC 8 competition prep</h2>
+        <p>Exam: 25 questions · 40 minutes · Five choices · No calculator</p>
+        <p className="text-sm">One point per correct answer. No penalty for a wrong answer. Original practice, one submission per set.</p>
+        {suggested && active !== "Review" && <Link to="?stage=Review" className="block border-l-4 border-teal-700 bg-teal-50 p-3 font-semibold text-teal-900">
+          Suggested review: {suggested.task.title} · 5 fresh questions
+        </Link>}
+        {error && <p role="alert">{error}</p>}
+      </header>
+      <nav aria-label="Practice tracks" className="flex flex-wrap gap-2">
+        {groups.map(([stage,label]) => {
+          const group = rows.filter(r=>r.task.stage===stage);
+          return <Link key={stage} to={"?stage="+stage} aria-current={active===stage?"page":undefined}
+            className={"rounded-md px-3 py-2 text-sm font-semibold "+(active===stage?"bg-teal-800 text-white":"bg-white text-teal-900 hover:bg-teal-50")}>
+            {label} {group.filter(r=>r.completed).length}/{group.length}
+          </Link>;
+        })}
+      </nav>
+      {active==="Speed" && <p>One mixed sprint per study day. Flag hard problems and return before time runs out.</p>}
+      {active==="Review" && <p>Topics with the most missed answers come first. Skipped questions don’t count toward this order.</p>}
+      {[...visible].sort((a,b)=>Number(Boolean(a.completed))-Number(Boolean(b.completed))).map(row=>{
+        const {task,test,saved,completed}=row;
+        const minutes=timedMinutes(task.testId);
+        const lesson=active==="Review" ? amcPlan.find(t=>t.stage==="Topic" && t.title===task.title) : undefined;
+        return <section key={task.testId} className="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 pb-5">
+          <div className="min-w-0 flex-1 basis-80 space-y-1">
+            <p className="text-sm font-semibold text-indigo-800">{row===next ? "Up next · " : ""}{test.questionCount} questions · {minutes ? minutes+" minutes" : "Untimed"}</p>
+            <h3 className="text-xl font-semibold">{task.title}</h3>
+            {active==="Topic" || lesson ? <details open={row===next}>
+              <summary className="cursor-pointer text-accent">Strategy &amp; worked example</summary>
+              <p className="my-2">{lesson?.guide ?? task.guide}</p>
+              <p className="border-l-2 border-amber-500 pl-3">{lesson?.task ?? task.task}</p>
+            </details> : active==="Practice" ? <details><summary>{task.task}</summary>{task.guide}</details> : null}
+            {saved && !completed && <p>{Object.values(saved.answers).filter(a=>a.response.trim()).length}/{test.questionCount} saved</p>}
+            <TestSetDates testSet={test} />
+          </div>
+          {completed ? <Link className="secondary-link" to={"/results/"+completed.attemptId}>Review · {completed.summary.correctCount}/{test.questionCount}</Link> :
+            <button type="button" className="action-link" disabled={busy} onClick={()=>{
+              if (!minutes || saved || window.confirm("Start the "+minutes+"-minute clock? It continues if you leave. Answers lock when time runs out.")) void start(task);
+            }}>{saved?"Resume":minutes?"Start timer":"Start practice"}</button>}
+        </section>;
+      })}
+    </main>;
+  }
   return <main className="mx-auto max-w-4xl space-y-6">
     <Link to="/" className="text-accent">Back to dashboard</Link>
     <header className="space-y-3">

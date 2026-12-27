@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-review-12",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Logic & constraints",
+  "description": "Fresh problems · Logic & constraints",
+  "questions": [
+    {
+      "id": "amc8-27-review-12-1",
+      "type": "multiple_choice",
+      "questionText": "A queue has 6 people ahead of Mia and 8 behind. Total people?",
+      "options": [
+        "7",
+        "12",
+        "9",
+        "15",
+        "21"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Include Mia as well as both groups. Answer: 15.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-12-2",
+      "type": "multiple_choice",
+      "questionText": "In a row of 15 positions at most how many can be marked without marking neighbors?",
+      "options": [
+        "8",
+        "9",
+        "11",
+        "16",
+        "3"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Mark alternate positions starting at the first. Each pair allows at most one plus the end. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-12-3",
+      "type": "multiple_choice",
+      "questionText": "There are 7 teams in a single-elimination tournament. Games until one winner remains?",
+      "options": [
+        "2",
+        "3",
+        "8",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Each game eliminates one team. Only the champion avoids elimination. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-12-4",
+      "type": "multiple_choice",
+      "questionText": "A row has 8 red flags separated by at least two blue flags each time. Fewest flags total?",
+      "options": [
+        "15",
+        "44",
+        "22",
+        "17",
+        "18"
+      ],
+      "correctAnswer": "22",
+      "explanation": "Put two blues in each gap between successive reds. No end flags are needed. Answer: 22.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-12-5",
+      "type": "multiple_choice",
+      "questionText": "A box contains 5 red, 7 green and 9 blue counters. Blind draws to guarantee at least two of each color?",
+      "options": [
+        "22",
+        "18",
+        "23",
+        "25",
+        "9"
+      ],
+      "correctAnswer": "18",
+      "explanation": "The longest failure takes every counter of both larger colors and one of the smallest. Add one draw. Answer: 18.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

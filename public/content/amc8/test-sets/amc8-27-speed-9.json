@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-9",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 9",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-9-1",
+      "type": "multiple_choice",
+      "questionText": "At 20 km per hour, how many km in 45 minutes?",
+      "options": [
+        "16",
+        "10",
+        "22",
+        "8",
+        "15"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Take three quarters of the hourly distance. Answer: 15.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-9-2",
+      "type": "multiple_choice",
+      "questionText": "A fence has 9 equally spaced posts in a straight line, 3 meters apart. Length between end posts in meters?",
+      "options": [
+        "12",
+        "20",
+        "24",
+        "21",
+        "29"
+      ],
+      "correctAnswer": "24",
+      "explanation": "There is one fewer gap than posts. Multiply gaps by three. Answer: 24.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-9-3",
+      "type": "multiple_choice",
+      "questionText": "How many subsets of 4 distinct objects are nonempty?",
+      "options": [
+        "15",
+        "17",
+        "30",
+        "7",
+        "10"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Each object can be in or out. Remove the empty choice. Answer: 15.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-9-4",
+      "type": "multiple_choice",
+      "questionText": "Find the smallest perfect square divisible by 216.",
+      "options": [
+        "1303",
+        "1289",
+        "1290",
+        "1296",
+        "1426"
+      ],
+      "correctAnswer": "1296",
+      "explanation": "After removing a square factor of 36, pair the remaining primes two and three. Answer: 1296.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-9-5",
+      "type": "multiple_choice",
+      "questionText": "Similar triangles have sides in ratio 2:3. Smaller area is 32. Larger area?",
+      "options": [
+        "70",
+        "72",
+        "79",
+        "71",
+        "66"
+      ],
+      "correctAnswer": "72",
+      "explanation": "Square the length ratio for area ratio four to nine. Answer: 72.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

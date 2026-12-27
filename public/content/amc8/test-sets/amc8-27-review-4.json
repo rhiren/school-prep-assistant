@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-review-4",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Ratios & percentages",
+  "description": "Fresh problems · Ratios & percentages",
+  "questions": [
+    {
+      "id": "amc8-27-review-4-1",
+      "type": "multiple_choice",
+      "questionText": "Scale 3 cups for 8 servings to 32 servings. Cups needed?",
+      "options": [
+        "10",
+        "17",
+        "11",
+        "18",
+        "12"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Multiply both quantities by the same factor. Answer: 12.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-4-2",
+      "type": "multiple_choice",
+      "questionText": "A map uses 2 cm for 5 km. How many km does 14 cm represent?",
+      "options": [
+        "37",
+        "35",
+        "36",
+        "42",
+        "34"
+      ],
+      "correctAnswer": "35",
+      "explanation": "Count pairs of centimeters and multiply by five. Answer: 35.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-4-3",
+      "type": "multiple_choice",
+      "questionText": "After a 20% raise pay is 60 dollars. Original pay in dollars?",
+      "options": [
+        "43",
+        "52",
+        "54",
+        "50",
+        "100"
+      ],
+      "correctAnswer": "50",
+      "explanation": "Six parts now correspond to five parts before. Answer: 50.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-4-4",
+      "type": "multiple_choice",
+      "questionText": "A group is 60% girls. After 6 boys join it is 50% girls. Original size?",
+      "options": [
+        "29",
+        "25",
+        "30",
+        "34",
+        "27"
+      ],
+      "correctAnswer": "30",
+      "explanation": "The gap was twenty percent of the original group. The new boys close this gap. Answer: 30.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-4-5",
+      "type": "multiple_choice",
+      "questionText": "A 100-liter mixture is 30% juice. How many liters of water bring it to 20%?",
+      "options": [
+        "50",
+        "53",
+        "43",
+        "47",
+        "100"
+      ],
+      "correctAnswer": "50",
+      "explanation": "Divide the unchanged juice volume by 0.2. Subtract the original volume. Answer: 50.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

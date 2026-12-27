@@ -1,0 +1,368 @@
+{
+  "testId": "amc8-27-topic-10",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Spatial reasoning",
+  "description": "Check: 8 corners + 12 × 3 edge cubes + 6 × 9 face cubes + 27 hidden cubes = 125.",
+  "questions": [
+    {
+      "id": "amc8-27-topic-10-1",
+      "type": "multiple_choice",
+      "questionText": "How many unit cubes fill a box 6 by 2 by 3?",
+      "options": [
+        "43",
+        "34",
+        "33",
+        "36",
+        "18"
+      ],
+      "correctAnswer": "36",
+      "explanation": "Count six cubes per layer along the first dimension. Answer: 36.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-10-2",
+      "type": "multiple_choice",
+      "questionText": "A cube edge is 5. Find total surface area.",
+      "options": [
+        "170",
+        "150",
+        "220",
+        "165",
+        "160"
+      ],
+      "correctAnswer": "150",
+      "explanation": "Each of six square faces has the same area. Answer: 150.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-10-3",
+      "type": "multiple_choice",
+      "questionText": "A cube has edge 6. Sum of all edge lengths?",
+      "options": [
+        "72",
+        "66",
+        "68",
+        "74",
+        "77"
+      ],
+      "correctAnswer": "72",
+      "explanation": "There are four edges in each of three directions. Answer: 72.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-10-4",
+      "type": "multiple_choice",
+      "questionText": "A stack has 3 layers of 5 by 5 unit cubes. Total cubes?",
+      "options": [
+        "70",
+        "82",
+        "69",
+        "75",
+        "79"
+      ],
+      "correctAnswer": "75",
+      "explanation": "Count one square layer and multiply by the layer count. Answer: 75.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-10-5",
+      "type": "multiple_choice",
+      "questionText": "A box volume is 120. Base sides are 3 and 4. Height?",
+      "options": [
+        "6",
+        "10",
+        "9",
+        "4",
+        "11"
+      ],
+      "correctAnswer": "10",
+      "explanation": "Divide volume by the base area of twelve. Answer: 10.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-10-6",
+      "type": "multiple_choice",
+      "questionText": "A solid cube of side 9 made of unit cubes is painted outside. How many unit cubes have no paint?",
+      "options": [
+        "342",
+        "337",
+        "343",
+        "341",
+        "338"
+      ],
+      "correctAnswer": "343",
+      "explanation": "Strip a layer from both ends of every dimension. Cube the remaining side. Answer: 343.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-10-7",
+      "type": "multiple_choice",
+      "questionText": "A solid cube of edge 8 made of unit blocks is painted outside. How many blocks have exactly one painted face?",
+      "options": [
+        "194",
+        "213",
+        "217",
+        "211",
+        "216"
+      ],
+      "correctAnswer": "216",
+      "explanation": "Remove the border of each face before counting its central square. There are six faces. Answer: 216.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-10-8",
+      "type": "multiple_choice",
+      "questionText": "A solid 9 by 9 by 9 unit cube array is painted outside. How many blocks have exactly two painted faces?",
+      "options": [
+        "82",
+        "91",
+        "84",
+        "79",
+        "86"
+      ],
+      "correctAnswer": "84",
+      "explanation": "Count noncorner cubes on each of twelve edges. Answer: 84.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-10-9",
+      "type": "multiple_choice",
+      "questionText": "Glue 4 unit cubes end to end in a straight line. Exposed surface area?",
+      "options": [
+        "13",
+        "18",
+        "11",
+        "12",
+        "24"
+      ],
+      "correctAnswer": "18",
+      "explanation": "Four long strips and two square ends are visible. Answer: 18.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-10-10",
+      "type": "multiple_choice",
+      "questionText": "A cube has volume 27. If every edge doubles how much volume is added?",
+      "options": [
+        "194",
+        "184",
+        "195",
+        "187",
+        "189"
+      ],
+      "correctAnswer": "189",
+      "explanation": "Doubling three lengths multiplies volume by eight. Subtract the original. Answer: 189.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-10-11",
+      "type": "multiple_choice",
+      "questionText": "A cube of edge 10 is sliced into unit cubes. By how much does total surface area increase?",
+      "options": [
+        "5440",
+        "5350",
+        "5460",
+        "5400",
+        "5430"
+      ],
+      "correctAnswer": "5400",
+      "explanation": "Each unit cube contributes six. Subtract the original six large faces. Answer: 5400.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-10-12",
+      "type": "multiple_choice",
+      "questionText": "An open box is made by cutting unit squares from each corner of a 9 by 11 sheet and folding up the edges. Volume?",
+      "options": [
+        "63",
+        "68",
+        "67",
+        "65",
+        "66"
+      ],
+      "correctAnswer": "63",
+      "explanation": "Both base dimensions shrink by two and height is one. Answer: 63.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-10-13",
+      "type": "multiple_choice",
+      "questionText": "A solid block 6 by 8 by 10 of unit cubes is painted outside. How many unit cubes have paint?",
+      "options": [
+        "281",
+        "290",
+        "259",
+        "289",
+        "288"
+      ],
+      "correctAnswer": "288",
+      "explanation": "Subtract the inner block, reducing each dimension by two. Answer: 288.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-10-14",
+      "type": "multiple_choice",
+      "questionText": "Two perpendicular one-cube-wide straight tunnels cross at the center of a solid 11 by 11 by 11 unit cube array, each spanning opposite faces. Cubes left?",
+      "options": [
+        "1310",
+        "1441",
+        "1240",
+        "1300",
+        "1320"
+      ],
+      "correctAnswer": "1310",
+      "explanation": "Remove two full rows but restore the shared center once. Answer: 1310.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-10-15",
+      "type": "multiple_choice",
+      "questionText": "A staircase has 4 columns of unit cubes of heights 1 through 4 in order, one cube deep. Total surface area including base?",
+      "options": [
+        "38",
+        "29",
+        "36",
+        "33",
+        "35"
+      ],
+      "correctAnswer": "36",
+      "explanation": "Front and back give twice a triangular number. Top and bottom each give 4. Ends and risers together give 8. Answer: 36.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

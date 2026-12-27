@@ -6,6 +6,8 @@ import type { Question, TestAttempt } from "../domain/models";
 import { useAppServices, useStudentProfiles } from "../state/AppServicesProvider";
 import { useTestMode } from "../state/TestModeProvider";
 import { formatDate } from "../utils/format";
+import { reviewPriorities } from "../services/amcReview";
+import { winterTask } from "../services/winter";
 
 export function ResultsPage() {
   const { attemptId } = useParams();
@@ -65,7 +67,8 @@ export function ResultsPage() {
   const amc = attempt.testSetId?.startsWith("amc8-27-");
   const winter = amc || attempt.testSetId?.startsWith("winter26-");
   const extra = attempt.testSetId?.startsWith("winter26-extra-");
-  const holidayPath = amc ? "/amc8" : extra ? "/enrichment" : "/winter";
+  const holidayPath = amc ? "/amc8?stage="+winterTask(attempt.testSetId)?.stage : extra ? "/enrichment" : "/winter";
+  const gaps = amc ? [...reviewPriorities([attempt]).keys()] : [];
   const isCheck = Boolean(attempt.understandingCheck);
   const handleRetry = async () => {
     if (!attempt.conceptId) {
@@ -127,6 +130,9 @@ export function ResultsPage() {
           ) : null}
         </div>
         <ScoreSummary summary={attempt.summary} />
+        {gaps.length > 0 && <Link to="/amc8?stage=Review" className="block py-3 font-semibold text-accent">
+          Targeted review: {gaps.join(", ")}
+        </Link>}
       </div>
 
       <div className="panel panel-padding">

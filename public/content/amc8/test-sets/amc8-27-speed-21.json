@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-21",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 21",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-21-1",
+      "type": "multiple_choice",
+      "questionText": "A bike covers 30 miles in 3 hours. Miles per hour?",
+      "options": [
+        "12",
+        "14",
+        "8",
+        "10",
+        "15"
+      ],
+      "correctAnswer": "10",
+      "explanation": "Divide distance by hours traveled. Answer: 10.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-21-2",
+      "type": "multiple_choice",
+      "questionText": "A queue has 4 people ahead of Mia and 6 behind. Total people?",
+      "options": [
+        "10",
+        "18",
+        "15",
+        "4",
+        "11"
+      ],
+      "correctAnswer": "11",
+      "explanation": "Include Mia as well as both groups. Answer: 11.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-21-3",
+      "type": "multiple_choice",
+      "questionText": "How many shortest paths take 7 east steps and two north steps?",
+      "options": [
+        "31",
+        "36",
+        "40",
+        "34",
+        "41"
+      ],
+      "correctAnswer": "36",
+      "explanation": "Choose two north positions among all steps. Order within those positions does not matter. Answer: 36.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-21-4",
+      "type": "multiple_choice",
+      "questionText": "How many zeros end 15! (factorial)?",
+      "options": [
+        "3",
+        "4",
+        "9",
+        "10",
+        "5"
+      ],
+      "correctAnswer": "3",
+      "explanation": "Count multiples of five and an extra five per multiple of 25. There are enough twos. Answer: 3.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-21-5",
+      "type": "multiple_choice",
+      "questionText": "A square of side 12 has each corner cut off by joining midpoints of adjacent sides. Area left?",
+      "options": [
+        "79",
+        "69",
+        "72",
+        "68",
+        "71"
+      ],
+      "correctAnswer": "72",
+      "explanation": "Each removed triangle has legs 6. Subtract four half-squares from the whole. Answer: 72.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

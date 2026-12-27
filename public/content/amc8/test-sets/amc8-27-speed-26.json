@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-26",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 26",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-26-1",
+      "type": "multiple_choice",
+      "questionText": "Solve 3x + 7 = 22 for x.",
+      "options": [
+        "5",
+        "12",
+        "9",
+        "6",
+        "2"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Subtract seven before dividing by three. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-26-2",
+      "type": "multiple_choice",
+      "questionText": "Add 175, 225 and 275.",
+      "options": [
+        "682",
+        "670",
+        "679",
+        "669",
+        "675"
+      ],
+      "correctAnswer": "675",
+      "explanation": "The extremes balance around 225. Triple it. Answer: 675.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-26-3",
+      "type": "multiple_choice",
+      "questionText": "A game wins with probability 1/6 per round. In 48 rounds what is the expected number of wins?",
+      "options": [
+        "4",
+        "14",
+        "8",
+        "15",
+        "11"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Multiply the number of rounds by the chance per round. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-26-4",
+      "type": "multiple_choice",
+      "questionText": "Count integers from 1 to 77 leaving remainder 4 modulo 9.",
+      "options": [
+        "6",
+        "9",
+        "13",
+        "18",
+        "12"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Each full block contributes once, and so does the final partial block. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-26-5",
+      "type": "multiple_choice",
+      "questionText": "A staircase has 3 columns of unit cubes of heights 1 through 3 in order, one cube deep. Total surface area including base?",
+      "options": [
+        "17",
+        "27",
+        "22",
+        "24",
+        "18"
+      ],
+      "correctAnswer": "24",
+      "explanation": "Front and back give twice a triangular number. Top and bottom each give 3. Ends and risers together give 6. Answer: 24.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

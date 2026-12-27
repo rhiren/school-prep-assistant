@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-13",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 13",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-13-1",
+      "type": "multiple_choice",
+      "questionText": "There are 5 packs of 18 and 5 packs of 12 cards. Total cards?",
+      "options": [
+        "150",
+        "80",
+        "135",
+        "210",
+        "220"
+      ],
+      "correctAnswer": "150",
+      "explanation": "Pair packets to make groups of thirty. Answer: 150.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-13-2",
+      "type": "multiple_choice",
+      "questionText": "A fair spinner has 40 equal sectors, 4 gold. Percent chance of gold?",
+      "options": [
+        "20",
+        "16",
+        "4",
+        "3",
+        "10"
+      ],
+      "correctAnswer": "10",
+      "explanation": "Divide favorable sectors by all sectors and multiply by 100. Answer: 10.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-13-3",
+      "type": "multiple_choice",
+      "questionText": "If x leaves remainder 7 modulo 11, what remainder does 3x + 2 leave modulo 11?",
+      "options": [
+        "8",
+        "2",
+        "1",
+        "7",
+        "5"
+      ],
+      "correctAnswer": "1",
+      "explanation": "Replace x with 7, then remove multiples of eleven. Answer: 1.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-13-4",
+      "type": "multiple_choice",
+      "questionText": "A solid 7 by 7 by 7 unit cube array is painted outside. How many blocks have exactly two painted faces?",
+      "options": [
+        "59",
+        "64",
+        "53",
+        "60",
+        "62"
+      ],
+      "correctAnswer": "60",
+      "explanation": "Count noncorner cubes on each of twelve edges. Answer: 60.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-13-5",
+      "type": "multiple_choice",
+      "questionText": "On a 96-meter loop two runners start together at 5 and 3 m/s in the same direction. Seconds to lap the slower twice?",
+      "options": [
+        "102",
+        "96",
+        "48",
+        "100",
+        "94"
+      ],
+      "correctAnswer": "96",
+      "explanation": "Gain two laps at two meters per second. Answer: 96.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

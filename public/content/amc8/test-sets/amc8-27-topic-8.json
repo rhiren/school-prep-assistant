@@ -1,0 +1,368 @@
+{
+  "testId": "amc8-27-topic-8",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Probability",
+  "description": "With 3 blue and 2 red chips the chance of two blue is 3/5 × 2/4 = 3/10. For at least one red subtract from 1.",
+  "questions": [
+    {
+      "id": "amc8-27-topic-8-1",
+      "type": "multiple_choice",
+      "questionText": "A fair spinner has 60 equal sectors, 6 gold. Percent chance of gold?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "5",
+        "9"
+      ],
+      "correctAnswer": "10",
+      "explanation": "Divide favorable sectors by all sectors and multiply by 100. Answer: 10.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-8-2",
+      "type": "multiple_choice",
+      "questionText": "A card numbered 1 through 10 is drawn uniformly. How many possible even results?",
+      "options": [
+        "5",
+        "3",
+        "1",
+        "4",
+        "9"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Exactly one in each consecutive pair is even. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-8-3",
+      "type": "multiple_choice",
+      "questionText": "A bag has 4 red and 12 green balls. What percent are green?",
+      "options": [
+        "80",
+        "77",
+        "37",
+        "75",
+        "71"
+      ],
+      "correctAnswer": "75",
+      "explanation": "Three of every four balls are green. Answer: 75.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-8-4",
+      "type": "multiple_choice",
+      "questionText": "A fair coin is tossed 3 times. How many equally likely ordered sequences?",
+      "options": [
+        "9",
+        "4",
+        "3",
+        "8",
+        "10"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Each independent toss doubles the list of possible sequences. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-8-5",
+      "type": "multiple_choice",
+      "questionText": "From 1 through 50 how many possible draws are NOT multiples of 5?",
+      "options": [
+        "47",
+        "38",
+        "42",
+        "46",
+        "40"
+      ],
+      "correctAnswer": "40",
+      "explanation": "Each block of five has four favorable draws. Answer: 40.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-8-6",
+      "type": "multiple_choice",
+      "questionText": "Two independent fair dice numbered 1 through 9 are rolled. How many ordered outcomes sum to 10?",
+      "options": [
+        "6",
+        "9",
+        "14",
+        "2",
+        "5"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Every possible first number has exactly one valid partner. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-8-7",
+      "type": "multiple_choice",
+      "questionText": "A bag has 6 red and 8 black numbered tokens, all distinct. How many ordered draws of two without replacement give red twice?",
+      "options": [
+        "30",
+        "25",
+        "26",
+        "34",
+        "29"
+      ],
+      "correctAnswer": "30",
+      "explanation": "Count red choices first and one fewer red for the next. Answer: 30.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-8-8",
+      "type": "multiple_choice",
+      "questionText": "A game wins with probability 1/7 per round. In 56 rounds what is the expected number of wins?",
+      "options": [
+        "14",
+        "6",
+        "8",
+        "5",
+        "13"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Multiply the number of rounds by the chance per round. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-8-9",
+      "type": "multiple_choice",
+      "questionText": "Spin a fair wheel numbered 1 to 6 twice independently. How many ordered pairs include at least one 1?",
+      "options": [
+        "10",
+        "15",
+        "11",
+        "4",
+        "16"
+      ],
+      "correctAnswer": "11",
+      "explanation": "Count either position containing one, subtracting double one once. Answer: 11.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-8-10",
+      "type": "multiple_choice",
+      "questionText": "Among 3 independent fair coin flips how many ordered sequences have exactly two heads?",
+      "options": [
+        "5",
+        "3",
+        "7",
+        "1",
+        "9"
+      ],
+      "correctAnswer": "3",
+      "explanation": "Choose two head positions. All others are tails. Answer: 3.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-8-11",
+      "type": "multiple_choice",
+      "questionText": "A random integer from 1 through 48 is known to be even. How many remaining outcomes are multiples of three?",
+      "options": [
+        "4",
+        "11",
+        "6",
+        "15",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "explanation": "An even multiple of three must be divisible by six. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-8-12",
+      "type": "multiple_choice",
+      "questionText": "Two independent spins each give 1 through 11 uniformly. How many ordered outcomes have first strictly larger?",
+      "options": [
+        "62",
+        "52",
+        "110",
+        "57",
+        "55"
+      ],
+      "correctAnswer": "55",
+      "explanation": "Discard ties and halve by symmetry between greater and less. Answer: 55.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-8-13",
+      "type": "multiple_choice",
+      "questionText": "A player wins 8 points with probability 1/4 and loses 2 otherwise. Expected net points over 12 games?",
+      "options": [
+        "1",
+        "6",
+        "3",
+        "12",
+        "0"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Over four games expect one win and three losses, net two. Scale to the game count. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-8-14",
+      "type": "multiple_choice",
+      "questionText": "A fair coin is tossed 7 times. How many sequences contain both heads and tails with all heads before all tails?",
+      "options": [
+        "10",
+        "8",
+        "2",
+        "6",
+        "11"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Choose one interior gap for the shift from heads to tails. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-8-15",
+      "type": "multiple_choice",
+      "questionText": "Two fair dice numbered 1 to 8 are rolled independently. How many ordered outcomes give an even product?",
+      "options": [
+        "48",
+        "41",
+        "46",
+        "96",
+        "42"
+      ],
+      "correctAnswer": "48",
+      "explanation": "Only two odds give an odd product. Subtract the square of the odd count from all outcomes. Answer: 48.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

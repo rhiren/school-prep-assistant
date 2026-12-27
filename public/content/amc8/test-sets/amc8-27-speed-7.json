@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-7",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 7",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-7-1",
+      "type": "multiple_choice",
+      "questionText": "A race has 6 runners without ties. How many possible ordered gold and silver results?",
+      "options": [
+        "26",
+        "30",
+        "24",
+        "29",
+        "34"
+      ],
+      "correctAnswer": "30",
+      "explanation": "Choose a winner then one fewer choices remain for silver. Answer: 30.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-7-2",
+      "type": "multiple_choice",
+      "questionText": "How many positive divisors does 2^6 have?",
+      "options": [
+        "4",
+        "2",
+        "14",
+        "9",
+        "7"
+      ],
+      "correctAnswer": "7",
+      "explanation": "Use each exponent from zero through 6. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-7-3",
+      "type": "multiple_choice",
+      "questionText": "A square has diagonal 6. What is its area?",
+      "options": [
+        "18",
+        "20",
+        "21",
+        "14",
+        "24"
+      ],
+      "correctAnswer": "18",
+      "explanation": "The diagonal squared equals twice the side squared. Halve it. Answer: 18.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-7-4",
+      "type": "multiple_choice",
+      "questionText": "After a 20% raise pay is 36 dollars. Original pay in dollars?",
+      "options": [
+        "60",
+        "35",
+        "23",
+        "30",
+        "15"
+      ],
+      "correctAnswer": "30",
+      "explanation": "Six parts now correspond to five parts before. Answer: 30.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-7-5",
+      "type": "multiple_choice",
+      "questionText": "The midpoint of A(−2, 5) and B is (7, 3). Find the x-coordinate of B.",
+      "options": [
+        "12",
+        "11",
+        "16",
+        "21",
+        "14"
+      ],
+      "correctAnswer": "16",
+      "explanation": "Double the midpoint coordinate then subtract the known coordinate. Answer: 16.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

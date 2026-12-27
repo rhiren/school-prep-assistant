@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-22",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 22",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-22-1",
+      "type": "multiple_choice",
+      "questionText": "A cube has edge 5. Sum of all edge lengths?",
+      "options": [
+        "61",
+        "60",
+        "30",
+        "56",
+        "62"
+      ],
+      "correctAnswer": "60",
+      "explanation": "There are four edges in each of three directions. Answer: 60.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-22-2",
+      "type": "multiple_choice",
+      "questionText": "How many minutes for a car at 60 mph to cover 49 miles?",
+      "options": [
+        "48",
+        "47",
+        "52",
+        "55",
+        "49"
+      ],
+      "correctAnswer": "49",
+      "explanation": "At sixty mph each mile takes one minute. Answer: 49.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-22-3",
+      "type": "multiple_choice",
+      "questionText": "Each move adds 3 or 5 starting at zero. Fewest moves to reach 43?",
+      "options": [
+        "5",
+        "14",
+        "9",
+        "3",
+        "2"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Use 8 fives and one three. Fewer moves cannot reach the target. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-22-4",
+      "type": "multiple_choice",
+      "questionText": "How many three-letter codes use 5 available letters without repetition?",
+      "options": [
+        "65",
+        "58",
+        "56",
+        "60",
+        "63"
+      ],
+      "correctAnswer": "60",
+      "explanation": "Use one fewer option after each selection. Multiply the counts. Answer: 60.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-22-5",
+      "type": "multiple_choice",
+      "questionText": "Two positive integers have GCD 6 and LCM 72. One is 18. Find the other.",
+      "options": [
+        "24",
+        "28",
+        "31",
+        "19",
+        "22"
+      ],
+      "correctAnswer": "24",
+      "explanation": "Their product equals GCD times LCM. Divide by the known integer. Answer: 24.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-12",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 12",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-12-1",
+      "type": "multiple_choice",
+      "questionText": "A bag has 8 red and 24 green balls. What percent are green?",
+      "options": [
+        "80",
+        "83",
+        "72",
+        "77",
+        "75"
+      ],
+      "correctAnswer": "75",
+      "explanation": "Three of every four balls are green. Answer: 75.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-12-2",
+      "type": "multiple_choice",
+      "questionText": "A dial has 6 positions numbered 0 through 5. Advance 21 steps from 0. Final label?",
+      "options": [
+        "3",
+        "5",
+        "9",
+        "4",
+        "1"
+      ],
+      "correctAnswer": "3",
+      "explanation": "Remove three complete laps. The remaining steps give the label. Answer: 3.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-12-3",
+      "type": "multiple_choice",
+      "questionText": "A cube has volume 343. If every edge doubles how much volume is added?",
+      "options": [
+        "2407",
+        "2161",
+        "2404",
+        "2401",
+        "1200"
+      ],
+      "correctAnswer": "2401",
+      "explanation": "Doubling three lengths multiplies volume by eight. Subtract the original. Answer: 2401.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-12-4",
+      "type": "multiple_choice",
+      "questionText": "A runner gains 8 meters per second on a leader 80 meters ahead. Seconds to catch up?",
+      "options": [
+        "11",
+        "10",
+        "15",
+        "20",
+        "14"
+      ],
+      "correctAnswer": "10",
+      "explanation": "Divide the lead by the relative speed. Answer: 10.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-12-5",
+      "type": "multiple_choice",
+      "questionText": "A row has 5 red flags separated by at least two blue flags each time. Fewest flags total?",
+      "options": [
+        "26",
+        "11",
+        "13",
+        "14",
+        "10"
+      ],
+      "correctAnswer": "13",
+      "explanation": "Put two blues in each gap between successive reds. No end flags are needed. Answer: 13.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

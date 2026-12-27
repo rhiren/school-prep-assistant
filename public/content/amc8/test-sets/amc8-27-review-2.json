@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-review-2",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Factors & divisibility",
+  "description": "Fresh problems · Factors & divisibility",
+  "questions": [
+    {
+      "id": "amc8-27-review-2-1",
+      "type": "multiple_choice",
+      "questionText": "Find the greatest common divisor of 18 and 30.",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "13",
+        "1"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Remove the shared multiplier. Three and five are coprime. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-2-2",
+      "type": "multiple_choice",
+      "questionText": "Tile a 27 by 36 floor using the largest identical axis-aligned squares without cutting. Area per tile?",
+      "options": [
+        "84",
+        "81",
+        "76",
+        "74",
+        "40"
+      ],
+      "correctAnswer": "81",
+      "explanation": "The greatest common divisor is 9. Square it for area. Answer: 81.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-2-3",
+      "type": "multiple_choice",
+      "questionText": "How many zeros end 25! (factorial)?",
+      "options": [
+        "8",
+        "2",
+        "3",
+        "6",
+        "13"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Count multiples of five and an extra five per multiple of 25. There are enough twos. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-2-4",
+      "type": "multiple_choice",
+      "questionText": "Two positive integers have GCD 8 and LCM 96. One is 24. Find the other.",
+      "options": [
+        "25",
+        "16",
+        "32",
+        "34",
+        "33"
+      ],
+      "correctAnswer": "32",
+      "explanation": "Their product equals GCD times LCM. Divide by the known integer. Answer: 32.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-2-5",
+      "type": "multiple_choice",
+      "questionText": "How many ordered positive pairs have GCD 5 and LCM 150?",
+      "options": [
+        "15",
+        "5",
+        "9",
+        "12",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Divide out the GCD. Assign each of the three remaining primes entirely to one side or the other. Answer: 8.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

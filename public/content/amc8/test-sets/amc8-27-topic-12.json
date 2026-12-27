@@ -1,0 +1,368 @@
+{
+  "testId": "amc8-27-topic-12",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Logic & constraints",
+  "description": "With four sock colors, four draws can all differ. The fifth forces a matching pair. This proves both that five works and four is insufficient.",
+  "questions": [
+    {
+      "id": "amc8-27-topic-12-1",
+      "type": "multiple_choice",
+      "questionText": "Socks come in 6 colors with many of each. Blind draws needed to guarantee two of one color?",
+      "options": [
+        "7",
+        "14",
+        "13",
+        "3",
+        "0"
+      ],
+      "correctAnswer": "7",
+      "explanation": "One per color can fail. One more forces a repeat. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-12-2",
+      "type": "multiple_choice",
+      "questionText": "A queue has 5 people ahead of Mia and 7 behind. Total people?",
+      "options": [
+        "13",
+        "10",
+        "9",
+        "20",
+        "18"
+      ],
+      "correctAnswer": "13",
+      "explanation": "Include Mia as well as both groups. Answer: 13.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-12-3",
+      "type": "multiple_choice",
+      "questionText": "A fence has 6 equally spaced posts in a straight line, 3 meters apart. Length between end posts in meters?",
+      "options": [
+        "19",
+        "22",
+        "12",
+        "15",
+        "9"
+      ],
+      "correctAnswer": "15",
+      "explanation": "There is one fewer gap than posts. Multiply gaps by three. Answer: 15.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-12-4",
+      "type": "multiple_choice",
+      "questionText": "Smallest odd integer larger than 6?",
+      "options": [
+        "1",
+        "11",
+        "3",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "7",
+      "explanation": "The given integer is even. Its immediate successor is odd. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-12-5",
+      "type": "multiple_choice",
+      "questionText": "Split 25 objects among three bins. Smallest possible largest bin count?",
+      "options": [
+        "14",
+        "9",
+        "8",
+        "18",
+        "11"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Even sharing leaves one extra object for a single bin. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-12-6",
+      "type": "multiple_choice",
+      "questionText": "A drawer has 7 colors of marbles, many of each. Draws needed to guarantee three of one color?",
+      "options": [
+        "14",
+        "15",
+        "12",
+        "22",
+        "18"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Two of every color can avoid a triple. Draw one more. Answer: 15.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-12-7",
+      "type": "multiple_choice",
+      "questionText": "In a row of 13 positions at most how many can be marked without marking neighbors?",
+      "options": [
+        "0",
+        "8",
+        "10",
+        "2",
+        "7"
+      ],
+      "correctAnswer": "7",
+      "explanation": "Mark alternate positions starting at the first. Each pair allows at most one plus the end. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-12-8",
+      "type": "multiple_choice",
+      "questionText": "How many cuts across one rope, one strand at a time, produce 21 pieces?",
+      "options": [
+        "17",
+        "18",
+        "10",
+        "20",
+        "15"
+      ],
+      "correctAnswer": "20",
+      "explanation": "Each cut increases the piece count by one. Answer: 20.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-12-9",
+      "type": "multiple_choice",
+      "questionText": "There are 6 teams in a single-elimination tournament. Games until one winner remains?",
+      "options": [
+        "5",
+        "6",
+        "10",
+        "2",
+        "12"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Each game eliminates one team. Only the champion avoids elimination. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-12-10",
+      "type": "multiple_choice",
+      "questionText": "Each move adds 3 or 5 starting at zero. Fewest moves to reach 18?",
+      "options": [
+        "9",
+        "6",
+        "4",
+        "0",
+        "2"
+      ],
+      "correctAnswer": "4",
+      "explanation": "Use 3 fives and one three. Fewer moves cannot reach the target. Answer: 4.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-12-11",
+      "type": "multiple_choice",
+      "questionText": "How many distinct integers from 1 through 16 guarantee two that sum to 17?",
+      "options": [
+        "10",
+        "14",
+        "9",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Pair smallest and largest then continue inward. One more than the number of pairs forces a match. Answer: 9.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-12-12",
+      "type": "multiple_choice",
+      "questionText": "A row has 7 red flags separated by at least two blue flags each time. Fewest flags total?",
+      "options": [
+        "16",
+        "19",
+        "21",
+        "26",
+        "20"
+      ],
+      "correctAnswer": "19",
+      "explanation": "Put two blues in each gap between successive reds. No end flags are needed. Answer: 19.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-12-13",
+      "type": "multiple_choice",
+      "questionText": "Choose distinct integers from 1 to 18. How many guarantee two whose difference is divisible by 6?",
+      "options": [
+        "9",
+        "8",
+        "7",
+        "13",
+        "14"
+      ],
+      "correctAnswer": "7",
+      "explanation": "Group by remainder. One per group can fail but one more forces equal remainders. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-12-14",
+      "type": "multiple_choice",
+      "questionText": "In a circle of 11 chairs what is the greatest number of occupied chairs with no two occupants adjacent?",
+      "options": [
+        "2",
+        "1",
+        "6",
+        "12",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Each occupied chair needs a different empty successor. Alternate and leave the extra chair empty. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-12-15",
+      "type": "multiple_choice",
+      "questionText": "A box contains 4 red, 6 green and 8 blue counters. Blind draws to guarantee at least two of each color?",
+      "options": [
+        "23",
+        "13",
+        "8",
+        "17",
+        "16"
+      ],
+      "correctAnswer": "16",
+      "explanation": "The longest failure takes every counter of both larger colors and one of the smallest. Add one draw. Answer: 16.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-review-11",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Data & coordinates",
+  "description": "Fresh problems · Data & coordinates",
+  "questions": [
+    {
+      "id": "amc8-27-review-11-1",
+      "type": "multiple_choice",
+      "questionText": "Find the mean of 4, 6 and 8.",
+      "options": [
+        "0",
+        "6",
+        "13",
+        "2",
+        "7"
+      ],
+      "correctAnswer": "6",
+      "explanation": "The extremes are equally far from the middle value. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-11-2",
+      "type": "multiple_choice",
+      "questionText": "A line joins (1, 2) and (4, 17). Slope?",
+      "options": [
+        "1",
+        "11",
+        "7",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Subtract y coordinates and divide by the run of three. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-11-3",
+      "type": "multiple_choice",
+      "questionText": "A line of slope 3 passes through (2, 10). Find its y-intercept.",
+      "options": [
+        "4",
+        "9",
+        "10",
+        "2",
+        "7"
+      ],
+      "correctAnswer": "4",
+      "explanation": "Move two steps left subtracting twice the slope. Answer: 4.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-11-4",
+      "type": "multiple_choice",
+      "questionText": "A group of 6 scores averages 8 and 12 other scores average 14. Combined mean?",
+      "options": [
+        "10",
+        "13",
+        "8",
+        "7",
+        "12"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Weight the second mean twice as heavily and divide the weighted sum by three. Answer: 12.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-review-11-5",
+      "type": "multiple_choice",
+      "questionText": "A data set of 5 numbers averages 20. Removing its largest number gives mean 18. Number removed?",
+      "options": [
+        "14",
+        "56",
+        "28",
+        "33",
+        "21"
+      ],
+      "correctAnswer": "28",
+      "explanation": "Subtract eighteen times the reduced count from twenty times the original count. Answer: 28.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "testId": "amc8-27-topic-5",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Rates & motion",
+  "description": "Take 12 miles each way at 4 and 12 mph. Times are 3 and 1 hours. Average speed is 24 ÷ 4 = 6 mph.",
+  "questions": [
+    {
+      "id": "amc8-27-topic-5-1",
+      "type": "multiple_choice",
+      "questionText": "A bike covers 15 miles in 3 hours. Miles per hour?",
+      "options": [
+        "0",
+        "12",
+        "5",
+        "2",
+        "10"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Divide distance by hours traveled. Answer: 5.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-5-2",
+      "type": "multiple_choice",
+      "questionText": "At 32 km per hour, how many km in 45 minutes?",
+      "options": [
+        "19",
+        "24",
+        "28",
+        "20",
+        "48"
+      ],
+      "correctAnswer": "24",
+      "explanation": "Take three quarters of the hourly distance. Answer: 24.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-5-3",
+      "type": "multiple_choice",
+      "questionText": "A printer makes 7 pages per minute. Seconds for 21 pages?",
+      "options": [
+        "190",
+        "90",
+        "140",
+        "180",
+        "360"
+      ],
+      "correctAnswer": "180",
+      "explanation": "Divide for minutes then multiply by sixty. Answer: 180.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-5-4",
+      "type": "multiple_choice",
+      "questionText": "How many minutes for a car at 60 mph to cover 56 miles?",
+      "options": [
+        "58",
+        "50",
+        "57",
+        "56",
+        "51"
+      ],
+      "correctAnswer": "56",
+      "explanation": "At sixty mph each mile takes one minute. Answer: 56.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-5-5",
+      "type": "multiple_choice",
+      "questionText": "Walkers travel opposite ways from one point at 5 and 7 mph. Separation after 2 hours in miles?",
+      "options": [
+        "24",
+        "12",
+        "25",
+        "26",
+        "23"
+      ],
+      "correctAnswer": "24",
+      "explanation": "Add speeds because the gap grows on both sides. Then double. Answer: 24.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-5-6",
+      "type": "multiple_choice",
+      "questionText": "A runner gains 4 meters per second on a leader 24 meters ahead. Seconds to catch up?",
+      "options": [
+        "11",
+        "6",
+        "13",
+        "2",
+        "12"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Divide the lead by the relative speed. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-5-7",
+      "type": "multiple_choice",
+      "questionText": "Two identical pumps fill a pool in 5 hours together. Hours for one alone?",
+      "options": [
+        "10",
+        "11",
+        "9",
+        "13",
+        "7"
+      ],
+      "correctAnswer": "10",
+      "explanation": "One pump works at half the rate so needs twice the time. Answer: 10.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-5-8",
+      "type": "multiple_choice",
+      "questionText": "A tap adds 12 liters per minute and a leak drains 8. Minutes to gain 68 liters?",
+      "options": [
+        "17",
+        "13",
+        "34",
+        "10",
+        "15"
+      ],
+      "correctAnswer": "17",
+      "explanation": "Subtract the leak rate before dividing the required volume. Answer: 17.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-5-9",
+      "type": "multiple_choice",
+      "questionText": "Round trip: 14 mph out and 42 mph back over equal distances. Average mph?",
+      "options": [
+        "15",
+        "42",
+        "20",
+        "19",
+        "21"
+      ],
+      "correctAnswer": "21",
+      "explanation": "Choose 42 miles each way. Times are three and one hours. Divide total miles by four. Answer: 21.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-5-10",
+      "type": "multiple_choice",
+      "questionText": "Two trains approach at 30 and 50 mph from 160 miles apart. Minutes to meet?",
+      "options": [
+        "70",
+        "100",
+        "190",
+        "140",
+        "120"
+      ],
+      "correctAnswer": "120",
+      "explanation": "Divide by eighty for hours then multiply by sixty. Answer: 120.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-5-11",
+      "type": "multiple_choice",
+      "questionText": "A boat travels downstream at 21 mph and upstream at 7 mph. Current speed in mph?",
+      "options": [
+        "11",
+        "8",
+        "13",
+        "7",
+        "3"
+      ],
+      "correctAnswer": "7",
+      "explanation": "The difference counts the current twice. Halve it. Answer: 7.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-5-12",
+      "type": "multiple_choice",
+      "questionText": "A trip of 36 miles takes an hour longer at 12 mph than at a faster speed. Faster speed in mph?",
+      "options": [
+        "11",
+        "18",
+        "24",
+        "9",
+        "12"
+      ],
+      "correctAnswer": "18",
+      "explanation": "The slow trip takes three hours. Divide the route by two hours. Answer: 18.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-5-13",
+      "type": "multiple_choice",
+      "questionText": "One machine takes 9 minutes per job, another takes 18. Minutes together for one job?",
+      "options": [
+        "5",
+        "0",
+        "6",
+        "9",
+        "7"
+      ],
+      "correctAnswer": "6",
+      "explanation": "In the longer time they finish three jobs. Divide by three. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-5-14",
+      "type": "multiple_choice",
+      "questionText": "On a 120-meter loop two runners start together at 5 and 3 m/s in the same direction. Seconds to lap the slower twice?",
+      "options": [
+        "150",
+        "50",
+        "120",
+        "170",
+        "180"
+      ],
+      "correctAnswer": "120",
+      "explanation": "Gain two laps at two meters per second. Answer: 120.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-topic-5-15",
+      "type": "multiple_choice",
+      "questionText": "A train passes a pole in 7 seconds and a 108-meter bridge in 16 seconds. Find train length in meters at constant speed.",
+      "options": [
+        "92",
+        "76",
+        "86",
+        "89",
+        "84"
+      ],
+      "correctAnswer": "84",
+      "explanation": "The extra time covers just the bridge. Divide for speed, then multiply by pole time. Answer: 84.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

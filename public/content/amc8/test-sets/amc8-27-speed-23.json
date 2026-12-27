@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-speed-23",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Daily sprint 23",
+  "description": "Mixed mental math and reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-speed-23-1",
+      "type": "multiple_choice",
+      "questionText": "Last digit of 64 squared?",
+      "options": [
+        "5",
+        "8",
+        "1",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Square only the units digit and keep its last digit. Answer: 6.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-23-2",
+      "type": "multiple_choice",
+      "questionText": "How many unit cubes fill a box 5 by 2 by 3?",
+      "options": [
+        "34",
+        "25",
+        "30",
+        "35",
+        "15"
+      ],
+      "correctAnswer": "30",
+      "explanation": "Count six cubes per layer along the first dimension. Answer: 30.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-23-3",
+      "type": "multiple_choice",
+      "questionText": "Two identical pumps fill a pool in 10 hours together. Hours for one alone?",
+      "options": [
+        "20",
+        "24",
+        "23",
+        "14",
+        "10"
+      ],
+      "correctAnswer": "20",
+      "explanation": "One pump works at half the rate so needs twice the time. Answer: 20.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-23-4",
+      "type": "multiple_choice",
+      "questionText": "How many cuts across one rope, one strand at a time, produce 18 pieces?",
+      "options": [
+        "8",
+        "17",
+        "14",
+        "34",
+        "24"
+      ],
+      "correctAnswer": "17",
+      "explanation": "Each cut increases the piece count by one. Answer: 17.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-speed-23-5",
+      "type": "multiple_choice",
+      "questionText": "How many ways can two nonadjacent seats be chosen on a circle of 11 individually labeled seats?",
+      "options": [
+        "45",
+        "22",
+        "48",
+        "44",
+        "41"
+      ],
+      "correctAnswer": "44",
+      "explanation": "Subtract one adjacent pair per seat from all pairs including wraparound. Answer: 44.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

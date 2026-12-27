@@ -174,7 +174,7 @@ export function TestPage() {
     <section className="space-y-6">
       <div className="grid gap-4 lg:grid-cols-[1.15fr_0.85fr]">
         <div className="panel panel-padding">
-          <Link className="text-sm font-medium text-accent" to={amc ? "/amc8" : extra ? "/enrichment" : task ? "/winter" : `/concept/${session.conceptId}`}>
+          <Link className="text-sm font-medium text-accent" to={amc ? "/amc8?stage="+task?.stage : extra ? "/enrichment" : task ? "/winter" : `/concept/${session.conceptId}`}>
             {amc ? "AMC 8 prep" : extra ? "Christmas Break Enrichment" : task ? "Winter Café" : "Back to concept"}
           </Link>
           <p className="mt-4 text-xs font-semibold uppercase tracking-[0.25em] text-accent">
