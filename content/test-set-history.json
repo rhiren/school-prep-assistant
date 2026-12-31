@@ -1,4 +1,32 @@
 {
+  "amc8-27-advanced-1": {
+    "addedOn": "2026-12-30",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-advanced-2": {
+    "addedOn": "2026-12-30",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-advanced-3": {
+    "addedOn": "2026-12-26",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-advanced-4": {
+    "addedOn": "2026-12-26",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-advanced-5": {
+    "addedOn": "2026-12-30",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-challenge-1": {
+    "addedOn": "2026-12-30",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-challenge-2": {
+    "addedOn": "2026-12-30",
+    "updatedOn": "2026-12-30"
+  },
   "amc8-27-count": {
     "addedOn": "2026-12-26",
     "updatedOn": "2026-12-26"
@@ -22,6 +50,54 @@
   "amc8-27-mock": {
     "addedOn": "2026-12-26",
     "updatedOn": "2026-12-26"
+  },
+  "amc8-27-notebook-1": {
+    "addedOn": "2026-12-26",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-notebook-10": {
+    "addedOn": "2026-12-30",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-notebook-11": {
+    "addedOn": "2026-12-26",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-notebook-12": {
+    "addedOn": "2026-12-30",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-notebook-2": {
+    "addedOn": "2026-12-26",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-notebook-3": {
+    "addedOn": "2026-12-26",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-notebook-4": {
+    "addedOn": "2026-12-26",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-notebook-5": {
+    "addedOn": "2026-12-30",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-notebook-6": {
+    "addedOn": "2026-12-26",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-notebook-7": {
+    "addedOn": "2026-12-30",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-notebook-8": {
+    "addedOn": "2026-12-26",
+    "updatedOn": "2026-12-30"
+  },
+  "amc8-27-notebook-9": {
+    "addedOn": "2026-12-30",
+    "updatedOn": "2026-12-30"
   },
   "amc8-27-numbers": {
     "addedOn": "2026-12-26",

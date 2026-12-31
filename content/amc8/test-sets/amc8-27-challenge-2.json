@@ -1,0 +1,608 @@
+{
+  "testId": "amc8-27-challenge-2",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Challenge exam 2",
+  "description": "Mixed contest problems",
+  "questions": [
+    {
+      "id": "amc8-27-challenge-2-1",
+      "type": "multiple_choice",
+      "questionText": "A clock shows 10:48. How many minutes until 12:15 on the same day?",
+      "options": [
+        "87",
+        "90",
+        "85",
+        "86",
+        "82"
+      ],
+      "correctAnswer": "87",
+      "explanation": "Count twelve minutes to eleven, then another seventy-five.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-2",
+      "type": "multiple_choice",
+      "questionText": "A list has mean 18. Subtract 3 from each value and then double each result. New mean?",
+      "options": [
+        "24",
+        "28",
+        "30",
+        "23",
+        "36"
+      ],
+      "correctAnswer": "30",
+      "explanation": "These operations act on the mean in the same order. Double fifteen.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-3",
+      "type": "multiple_choice",
+      "questionText": "Which positive integer is both the largest factor of 42 below 20 and a factor of 70?",
+      "options": [
+        "21",
+        "14",
+        "20",
+        "10",
+        "8"
+      ],
+      "correctAnswer": "14",
+      "explanation": "The largest proper factor is 21, which is too large. Fourteen divides both.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-4",
+      "type": "multiple_choice",
+      "questionText": "Two squares of side 5 share one full edge without overlapping. Perimeter of their union?",
+      "options": [
+        "26",
+        "27",
+        "34",
+        "33",
+        "30"
+      ],
+      "correctAnswer": "30",
+      "explanation": "Two perimeters total forty. Remove the shared length twice.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-5",
+      "type": "multiple_choice",
+      "questionText": "Four identical machines make 36 parts in three minutes. Parts made by five in four minutes?",
+      "options": [
+        "66",
+        "30",
+        "60",
+        "65",
+        "61"
+      ],
+      "correctAnswer": "60",
+      "explanation": "Each machine makes three per minute. Multiply by twenty machine-minutes.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-6",
+      "type": "multiple_choice",
+      "questionText": "The sum of a number and one third of it is 52. Find the number.",
+      "options": [
+        "46",
+        "40",
+        "32",
+        "39",
+        "33"
+      ],
+      "correctAnswer": "39",
+      "explanation": "Four equal thirds make 52. Three thirds make 39.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-7",
+      "type": "multiple_choice",
+      "questionText": "The digits 1, 2, 3, 4, 5 repeat in order. Find the sum of digits in positions 48 through 52.",
+      "options": [
+        "15",
+        "18",
+        "9",
+        "21",
+        "17"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Five consecutive positions always cover a full cycle.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-8",
+      "type": "multiple_choice",
+      "questionText": "A class has twice as many girls as boys. After six boys join there are equal numbers. Original class size?",
+      "options": [
+        "18",
+        "9",
+        "13",
+        "15",
+        "24"
+      ],
+      "correctAnswer": "18",
+      "explanation": "The gap is one original group of boys, so there were six boys and twelve girls.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-9",
+      "type": "multiple_choice",
+      "questionText": "How many arrangements of NORTH have N and H at opposite ends?",
+      "options": [
+        "8",
+        "13",
+        "24",
+        "12",
+        "19"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Two orders of the end letters each allow six orders inside.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-10",
+      "type": "multiple_choice",
+      "questionText": "A closed box has dimensions 2, 3 and 7. What is the area of its smallest pair of opposite faces combined?",
+      "options": [
+        "7",
+        "13",
+        "12",
+        "24",
+        "14"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Each smallest face measures two by three. Count both.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-11",
+      "type": "multiple_choice",
+      "questionText": "A spinner has four equally likely numbers 1 to 4. In two independent spins, how many ordered results have sum greater than product?",
+      "options": [
+        "13",
+        "8",
+        "5",
+        "7",
+        "9"
+      ],
+      "correctAnswer": "7",
+      "explanation": "Either spin must be one. Count four choices in each position minus the repeated pair of ones.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-12",
+      "type": "multiple_choice",
+      "questionText": "Two angles of a triangle differ by 18 degrees. The third angle is 60 degrees. Larger of the first two angles in degrees?",
+      "options": [
+        "72",
+        "69",
+        "68",
+        "64",
+        "70"
+      ],
+      "correctAnswer": "69",
+      "explanation": "The first two sum to 120. Add their difference and halve.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-13",
+      "type": "multiple_choice",
+      "questionText": "Sum all positive two-digit integers with digit sum 5.",
+      "options": [
+        "156",
+        "166",
+        "165",
+        "160",
+        "80"
+      ],
+      "correctAnswer": "160",
+      "explanation": "The possibilities are 14, 23, 32, 41 and 50. Their mean is 32 and there are five.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-14",
+      "type": "multiple_choice",
+      "questionText": "How many multiples of 8 from 1 to 200 have an odd quotient when divided by 8?",
+      "options": [
+        "16",
+        "9",
+        "18",
+        "17",
+        "13"
+      ],
+      "correctAnswer": "13",
+      "explanation": "The quotients run from one to 25. Thirteen of them are odd.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-15",
+      "type": "multiple_choice",
+      "questionText": "A line passes through (−3, 7) and (5, −9). At which x-coordinate does it meet y = 13?",
+      "options": [
+        "-11",
+        "-12",
+        "-3",
+        "-6",
+        "-9"
+      ],
+      "correctAnswer": "-6",
+      "explanation": "The slope is minus two. Rising six means moving left three.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-16",
+      "type": "multiple_choice",
+      "questionText": "How many integers from 1 through 100 leave the same remainder when divided by 4 and by 6?",
+      "options": [
+        "35",
+        "36",
+        "70",
+        "42",
+        "17"
+      ],
+      "correctAnswer": "35",
+      "explanation": "Residues zero through three modulo twelve work. Eight complete blocks give 32 and 97, 98, 99 add three.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-17",
+      "type": "multiple_choice",
+      "questionText": "The product of two consecutive positive integers is 42 more than the square of the smaller one. What is their sum?",
+      "options": [
+        "79",
+        "85",
+        "92",
+        "81",
+        "82"
+      ],
+      "correctAnswer": "85",
+      "explanation": "Subtracting the smaller square leaves the smaller number itself. Add 42 and 43.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-18",
+      "type": "multiple_choice",
+      "questionText": "A square has area 144. A point inside lies 3 and 5 units from two adjacent sides. What is the sum of the areas of the two triangles formed by joining the point to both endpoints of each of the other sides?",
+      "options": [
+        "103",
+        "96",
+        "48",
+        "91",
+        "102"
+      ],
+      "correctAnswer": "96",
+      "explanation": "The opposite distances are nine and seven. Both triangles have base twelve, giving six times sixteen.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-19",
+      "type": "multiple_choice",
+      "questionText": "How many ways can six different books be split into three unlabeled pairs?",
+      "options": [
+        "11",
+        "22",
+        "15",
+        "9",
+        "16"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Pair the first book in five ways. Pick the first remaining book and choose its partner in three ways. The rest pair automatically.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-20",
+      "type": "multiple_choice",
+      "questionText": "Water enters an empty tank at 6 liters per minute. After 5 minutes a drain opens at 2 liters per minute. The tank fills in 17 minutes total. How many minutes would the drain alone take to empty the full tank?",
+      "options": [
+        "33",
+        "39",
+        "38",
+        "34",
+        "46"
+      ],
+      "correctAnswer": "39",
+      "explanation": "The first stage supplies thirty liters. The next twelve minutes add 48 net. Halve the capacity 78.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-21",
+      "type": "multiple_choice",
+      "questionText": "Four independent fair coin flips are known to contain at least one head and one tail. How many of the remaining equally likely sequences have exactly two changes between consecutive flips?",
+      "options": [
+        "5",
+        "9",
+        "8",
+        "4",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Pick two of three boundaries for changes and either starting face. Both faces then occur.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-22",
+      "type": "multiple_choice",
+      "questionText": "How many ordered positive integer pairs have product 360 and GCD 3?",
+      "options": [
+        "4",
+        "8",
+        "11",
+        "6",
+        "3"
+      ],
+      "correctAnswer": "4",
+      "explanation": "Divide both entries by three. Their product becomes 40 and they must be coprime. Assign each of 8 and 5 independently to one side.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-23",
+      "type": "multiple_choice",
+      "questionText": "A 4 by 4 by 4 cube of unit blocks is painted outside. Remove all blocks with exactly three painted faces. How many remaining blocks now have exactly three exposed faces including newly exposed faces?",
+      "options": [
+        "31",
+        "25",
+        "24",
+        "18",
+        "27"
+      ],
+      "correctAnswer": "24",
+      "explanation": "Each of the twelve edges has two noncorner blocks. Each gains one exposed face from a corner. No face-interior block touches a corner by a face.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-24",
+      "type": "multiple_choice",
+      "questionText": "Select distinct integers from 1 to 30 with no two having sum divisible by 5. What is the maximum possible size?",
+      "options": [
+        "14",
+        "18",
+        "15",
+        "12",
+        "13"
+      ],
+      "correctAnswer": "13",
+      "explanation": "At most one multiple of five works. From each complementary residue pair choose all six of just one class. Classes one and two plus five achieve thirteen.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-2-25",
+      "type": "multiple_choice",
+      "questionText": "A robot moves from (0,0) to (5,5) using only unit right and up steps. How many routes avoid both (2,2) and (4,3)?",
+      "options": [
+        "83",
+        "88",
+        "80",
+        "74",
+        "81"
+      ],
+      "correctAnswer": "81",
+      "explanation": "Start with 252. Remove 6 × 20 through the first and 35 × 3 through the second. Restore 6 × 3 × 3 through both.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

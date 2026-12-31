@@ -1,0 +1,608 @@
+{
+  "testId": "amc8-27-challenge-1",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Challenge exam 1",
+  "description": "Mixed contest problems",
+  "questions": [
+    {
+      "id": "amc8-27-challenge-1-1",
+      "type": "multiple_choice",
+      "questionText": "A book has 120 pages. Reading starts on page 17 and ends after page 40. How many pages were read?",
+      "options": [
+        "24",
+        "31",
+        "19",
+        "17",
+        "28"
+      ],
+      "correctAnswer": "24",
+      "explanation": "Include both endpoints. Subtract 16 pages from 40.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-2",
+      "type": "multiple_choice",
+      "questionText": "A recipe for 6 uses 9 eggs. Eggs needed for 14 at the same rate?",
+      "options": [
+        "22",
+        "19",
+        "15",
+        "21",
+        "14"
+      ],
+      "correctAnswer": "21",
+      "explanation": "Every two servings use three eggs. Seven pairs use 21.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-3",
+      "type": "multiple_choice",
+      "questionText": "The middle value of 3, 8, 11, 16, 21 is removed. What is the new median?",
+      "options": [
+        "17",
+        "13",
+        "12",
+        "8",
+        "24"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Average the remaining middle pair eight and sixteen.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-4",
+      "type": "multiple_choice",
+      "questionText": "A rectangle of width 7 has perimeter 38. Area?",
+      "options": [
+        "91",
+        "88",
+        "84",
+        "42",
+        "79"
+      ],
+      "correctAnswer": "84",
+      "explanation": "The side lengths sum to 19. Multiply seven by twelve.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-5",
+      "type": "multiple_choice",
+      "questionText": "The pattern ABCDCB repeats. Which letter number, with A=1 through D=4, appears in position 53?",
+      "options": [
+        "5",
+        "3",
+        "1",
+        "10",
+        "2"
+      ],
+      "correctAnswer": "3",
+      "explanation": "Remove eight six-letter blocks. The fifth letter is C.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-6",
+      "type": "multiple_choice",
+      "questionText": "A bus goes 24 miles in 36 minutes at constant speed. Minutes needed for 50 miles?",
+      "options": [
+        "79",
+        "37",
+        "70",
+        "80",
+        "75"
+      ],
+      "correctAnswer": "75",
+      "explanation": "Each two miles take three minutes. Scale to 25 pairs.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-7",
+      "type": "multiple_choice",
+      "questionText": "The least common multiple of 12 and a positive integer x is 60. What is the smallest x?",
+      "options": [
+        "4",
+        "5",
+        "2",
+        "0",
+        "10"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Twelve supplies the twos and three. Only five is missing.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-8",
+      "type": "multiple_choice",
+      "questionText": "How many three-digit palindromes have an even hundreds digit?",
+      "options": [
+        "45",
+        "20",
+        "40",
+        "46",
+        "38"
+      ],
+      "correctAnswer": "40",
+      "explanation": "Four nonzero even starts and ten centers determine the number.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-9",
+      "type": "multiple_choice",
+      "questionText": "A $48 bill is shared equally. With two more people each would pay $2 less. Original number of people?",
+      "options": [
+        "11",
+        "6",
+        "12",
+        "13",
+        "9"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Six pay eight each and eight pay six. The saving decreases with more people, so this is unique.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-10",
+      "type": "multiple_choice",
+      "questionText": "A wire traces all edges of a cube once as separate pieces totaling 72 cm. Volume in cubic centimeters?",
+      "options": [
+        "223",
+        "432",
+        "222",
+        "221",
+        "216"
+      ],
+      "correctAnswer": "216",
+      "explanation": "Each of twelve edges is six centimeters. Cube six.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-11",
+      "type": "multiple_choice",
+      "questionText": "A bag contains 5 white and 3 black chips. Two are drawn uniformly without replacement. How many of the 28 equally likely unordered pairs have different colors?",
+      "options": [
+        "9",
+        "14",
+        "15",
+        "13",
+        "21"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Match any of five whites with any of three blacks.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-12",
+      "type": "multiple_choice",
+      "questionText": "Find the sum of the digits of 10000 minus 1234.",
+      "options": [
+        "25",
+        "34",
+        "32",
+        "33",
+        "27"
+      ],
+      "correctAnswer": "27",
+      "explanation": "Subtract to get 8766. Add its four digits.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-13",
+      "type": "multiple_choice",
+      "questionText": "A circle fits exactly inside a square of perimeter 48. What is the radius of a circle twice its diameter?",
+      "options": [
+        "19",
+        "8",
+        "6",
+        "12",
+        "17"
+      ],
+      "correctAnswer": "12",
+      "explanation": "The first diameter is twelve. Doubling and then halving gives twelve.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-14",
+      "type": "multiple_choice",
+      "questionText": "An elevator moves up 4 or down 3 floors per ride, starting on floor 10. Minimum rides to floor 11?",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "2",
+      "explanation": "One ride cannot give a gain of one. Up four then down three works.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-15",
+      "type": "multiple_choice",
+      "questionText": "A fruit loses 20% of its mass while drying, then loses 25% of what remains. Percent of the original mass left?",
+      "options": [
+        "56",
+        "120",
+        "60",
+        "57",
+        "63"
+      ],
+      "correctAnswer": "60",
+      "explanation": "Keep four fifths then three quarters. The product is three fifths.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-16",
+      "type": "multiple_choice",
+      "questionText": "Four distinct positive integers have mean 12 and median 10. What is the largest possible range?",
+      "options": [
+        "32",
+        "27",
+        "22",
+        "26",
+        "13"
+      ],
+      "correctAnswer": "26",
+      "explanation": "Middle values total 20. Extremes total 28. Use 1 and 27 with middle values 9 and 11.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-17",
+      "type": "multiple_choice",
+      "questionText": "How many four-digit strings using 1, 2, 3 contain all three digits and start and end differently?",
+      "options": [
+        "30",
+        "24",
+        "34",
+        "15",
+        "32"
+      ],
+      "correctAnswer": "30",
+      "explanation": "Of 81 strings remove three sets of 16 and restore three constant strings, leaving 36. Six have equal ends and both other digits inside.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-18",
+      "type": "multiple_choice",
+      "questionText": "A lock code is the smallest positive integer whose product with 72 is both a square and a cube. Find the code.",
+      "options": [
+        "647",
+        "654",
+        "650",
+        "648",
+        "651"
+      ],
+      "correctAnswer": "648",
+      "explanation": "A sixth power needs exponents divisible by six. Raise 2³ × 3² to exponents six by multiplying by 2³ × 3⁴.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-19",
+      "type": "multiple_choice",
+      "questionText": "On a 10 by 8 rectangle, a triangle joins the bottom left corner, the midpoint of the top edge and a point 2 above the bottom right corner on the right edge. Find its area.",
+      "options": [
+        "70",
+        "33",
+        "28",
+        "35",
+        "38"
+      ],
+      "correctAnswer": "35",
+      "explanation": "Subtract the three corner triangles of areas 20, 15 and 10 from 80.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-20",
+      "type": "multiple_choice",
+      "questionText": "What is the smallest positive integer that leaves 3 modulo 5, 4 modulo 6 and 5 modulo 7?",
+      "options": [
+        "208",
+        "201",
+        "209",
+        "212",
+        "215"
+      ],
+      "correctAnswer": "208",
+      "explanation": "Adding two gives a multiple of five, six and seven. Their least common multiple is 210.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Cycles & remainders"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-21",
+      "type": "multiple_choice",
+      "questionText": "Two fair standard dice are rolled. Given their sum is a multiple of 3, how many ordered outcomes have at least one 6?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "8",
+        "5"
+      ],
+      "correctAnswer": "3",
+      "explanation": "A six requires the partner to be three or six. Include both orders with three and count double six once.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Probability"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-22",
+      "type": "multiple_choice",
+      "questionText": "Positive integers x and y satisfy xy = 48. What is the minimum value of 2x + y?",
+      "options": [
+        "23",
+        "18",
+        "25",
+        "19",
+        "20"
+      ],
+      "correctAnswer": "20",
+      "explanation": "Test factor pairs near the balance point: x = 4 or 6 gives 20. For x at most three or at least eight the sum is larger.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-23",
+      "type": "multiple_choice",
+      "questionText": "A solid 5 by 5 by 5 cube loses a one-unit-wide tunnel along each of its three central axes. Find the exposed surface area including tunnel walls.",
+      "options": [
+        "191",
+        "199",
+        "384",
+        "195",
+        "192"
+      ],
+      "correctAnswer": "192",
+      "explanation": "The outside loses six squares from 150. Each of twelve removed noncentral tunnel cubes exposes four walls. The center exposes none.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-24",
+      "type": "multiple_choice",
+      "questionText": "In a group of 20 people, 14 play chess, 12 play tennis and 11 play piano. At least how many play all three if exactly 3 play none?",
+      "options": [
+        "9",
+        "3",
+        "6",
+        "2",
+        "10"
+      ],
+      "correctAnswer": "3",
+      "explanation": "There are 37 memberships among 17 people. Two each account for 34. Three triple members suffice: the other fourteen omit chess, tennis or piano in groups of 3, 5 and 6.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-challenge-1-25",
+      "type": "multiple_choice",
+      "questionText": "How many shortest paths of four east and four north steps never rise above the line y = x and begin with exactly two consecutive east steps before the first north step?",
+      "options": [
+        "4",
+        "5",
+        "12",
+        "7",
+        "2"
+      ],
+      "correctAnswer": "5",
+      "explanation": "After EEN the next step is E or N. From EENE there are three ways to place the last east before falling behind. From EENN the balanced ending has two choices.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

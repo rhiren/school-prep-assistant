@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-notebook-2",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Factors & divisibility",
+  "description": "Delayed practice: Factors & divisibility",
+  "questions": [
+    {
+      "id": "amc8-27-notebook-2-1",
+      "type": "multiple_choice",
+      "questionText": "How many positive proper divisors of 28 are there, excluding 28?",
+      "options": [
+        "5",
+        "0",
+        "1",
+        "2",
+        "10"
+      ],
+      "correctAnswer": "5",
+      "explanation": "List 1, 2, 4, 7 and 14. Exclude the number itself.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-2-2",
+      "type": "multiple_choice",
+      "questionText": "What smallest positive factor turns 75 into a square when multiplied by it?",
+      "options": [
+        "8",
+        "4",
+        "1",
+        "3",
+        "2"
+      ],
+      "correctAnswer": "3",
+      "explanation": "Write 75 as 25 times three. Pair the unpaired three.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-2-3",
+      "type": "multiple_choice",
+      "questionText": "What is the largest prime dividing both 154 and 231?",
+      "options": [
+        "18",
+        "13",
+        "7",
+        "10",
+        "11"
+      ],
+      "correctAnswer": "11",
+      "explanation": "Their GCD is 77. Its prime factors are seven and eleven.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-2-4",
+      "type": "multiple_choice",
+      "questionText": "How many integers from 1 to 90 divide 90 and are odd multiples of three?",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "10",
+        "3"
+      ],
+      "correctAnswer": "4",
+      "explanation": "Discard the two. From 45 choose one or two threes and optionally a five.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-2-5",
+      "type": "multiple_choice",
+      "questionText": "How many integers from 50 through 200 have exactly three positive divisors?",
+      "options": [
+        "5",
+        "2",
+        "4",
+        "9",
+        "6"
+      ],
+      "correctAnswer": "2",
+      "explanation": "Only prime squares work. The primes between the square roots are 11 and 13.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

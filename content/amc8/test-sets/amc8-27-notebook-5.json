@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-notebook-5",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Rates & motion",
+  "description": "Delayed practice: Rates & motion",
+  "questions": [
+    {
+      "id": "amc8-27-notebook-5-1",
+      "type": "multiple_choice",
+      "questionText": "At 15 meters per second, seconds to travel 360 meters?",
+      "options": [
+        "26",
+        "18",
+        "27",
+        "24",
+        "48"
+      ],
+      "correctAnswer": "24",
+      "explanation": "Divide distance by distance per second.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-5-2",
+      "type": "multiple_choice",
+      "questionText": "A car goes 35 miles in 42 minutes. Average mph?",
+      "options": [
+        "47",
+        "50",
+        "56",
+        "46",
+        "57"
+      ],
+      "correctAnswer": "50",
+      "explanation": "Forty-two minutes is seven tenths of an hour. Divide 35 by 0.7.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-5-3",
+      "type": "multiple_choice",
+      "questionText": "A slow clock loses 2 minutes every real hour. Minutes displayed as elapsed after 5 hours?",
+      "options": [
+        "296",
+        "288",
+        "290",
+        "283",
+        "294"
+      ],
+      "correctAnswer": "290",
+      "explanation": "Each hour registers 58 minutes. Multiply by five.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-5-4",
+      "type": "multiple_choice",
+      "questionText": "Two cyclists start together at 9 and 13 mph on the same route. Minutes until 10 miles apart?",
+      "options": [
+        "150",
+        "153",
+        "300",
+        "156",
+        "155"
+      ],
+      "correctAnswer": "150",
+      "explanation": "The gap grows by four miles per hour. Convert 2.5 hours to minutes.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-5-5",
+      "type": "multiple_choice",
+      "questionText": "A tap fills a pool in 8 hours. A drain empties it in 12. Hours to fill from empty with both open?",
+      "options": [
+        "31",
+        "21",
+        "12",
+        "30",
+        "24"
+      ],
+      "correctAnswer": "24",
+      "explanation": "In 24 hours the tap supplies three pools and the drain removes two.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Rates & motion"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

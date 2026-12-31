@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-advanced-1",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Divisibility tests",
+  "description": "5324 passes the test for 11 because 5 − 3 + 2 − 4 = 0. Its last two digits are divisible by four, but its digit sum rules out three.",
+  "questions": [
+    {
+      "id": "amc8-27-advanced-1-1",
+      "type": "multiple_choice",
+      "questionText": "Which digit makes 47? divisible by 9?",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "7",
+        "8"
+      ],
+      "correctAnswer": "7",
+      "explanation": "The known digits sum to 11. Reach the next multiple, 18.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-1-2",
+      "type": "multiple_choice",
+      "questionText": "Find the smallest positive multiple of 15 ending in 5 greater than 100.",
+      "options": [
+        "99",
+        "104",
+        "108",
+        "110",
+        "105"
+      ],
+      "correctAnswer": "105",
+      "explanation": "Check 105 first. Its digit sum is six and it ends in five.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-1-3",
+      "type": "multiple_choice",
+      "questionText": "How many digits can replace ? in 32?4 so that 12 divides it?",
+      "options": [
+        "3",
+        "8",
+        "2",
+        "7",
+        "9"
+      ],
+      "correctAnswer": "2",
+      "explanation": "The tens digit must be even for divisibility by four. The digit sum is 9 plus that digit, leaving 0 and 6.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-1-4",
+      "type": "multiple_choice",
+      "questionText": "What is the largest four-digit multiple of 11 of the form 5ab2 with a and b distinct digits?",
+      "options": [
+        "5962",
+        "6032",
+        "6022",
+        "2981",
+        "5902"
+      ],
+      "correctAnswer": "5962",
+      "explanation": "Alternating sum 3 − a + b must be 0 or 11. For the largest possible a, choose 9 and then b = 6.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-1-5",
+      "type": "multiple_choice",
+      "questionText": "How many different multiples of 36 can use the digits 0, 2, 3, 4 exactly once as a four-digit number?",
+      "options": [
+        "4",
+        "8",
+        "13",
+        "5",
+        "15"
+      ],
+      "correctAnswer": "8",
+      "explanation": "Digit sum nine guarantees divisibility by nine. Endings 04 and 20 allow two leading orders each, 24 and 32 allow one each, and 40 allows two. That gives eight.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

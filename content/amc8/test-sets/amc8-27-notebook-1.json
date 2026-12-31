@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-notebook-1",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Arithmetic shortcuts",
+  "description": "Delayed practice: Arithmetic shortcuts",
+  "questions": [
+    {
+      "id": "amc8-27-notebook-1-1",
+      "type": "multiple_choice",
+      "questionText": "How many cents are saved buying 8 stamps at 47 cents rather than 50 cents each?",
+      "options": [
+        "20",
+        "24",
+        "19",
+        "26",
+        "23"
+      ],
+      "correctAnswer": "24",
+      "explanation": "Each stamp saves three cents. Count eight such differences.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-1-2",
+      "type": "multiple_choice",
+      "questionText": "Find 202 × 49 − 202 × 39.",
+      "options": [
+        "2090",
+        "2000",
+        "1010",
+        "2020",
+        "2060"
+      ],
+      "correctAnswer": "2020",
+      "explanation": "Factor out 202 and multiply by the difference of ten.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-1-3",
+      "type": "multiple_choice",
+      "questionText": "How much larger is 51 squared than 50 squared?",
+      "options": [
+        "99",
+        "95",
+        "101",
+        "106",
+        "103"
+      ],
+      "correctAnswer": "101",
+      "explanation": "The extra row and column contain 50 each plus a corner.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-1-4",
+      "type": "multiple_choice",
+      "questionText": "Find the sum of all two-digit multiples of 11.",
+      "options": [
+        "495",
+        "492",
+        "494",
+        "502",
+        "500"
+      ],
+      "correctAnswer": "495",
+      "explanation": "Pair 11 with 99 through 44 with 66. Add the middle 55.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-1-5",
+      "type": "multiple_choice",
+      "questionText": "What is the sum of the digits of 999 × 997?",
+      "options": [
+        "26",
+        "33",
+        "34",
+        "31",
+        "27"
+      ],
+      "correctAnswer": "27",
+      "explanation": "Use 997000 minus 997 to get 996003. Add its digits.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Arithmetic shortcuts"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-notebook-9",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Plane geometry",
+  "description": "Delayed practice: Plane geometry",
+  "questions": [
+    {
+      "id": "amc8-27-notebook-9-1",
+      "type": "multiple_choice",
+      "questionText": "A square has area 81. How long is one side?",
+      "options": [
+        "4",
+        "7",
+        "16",
+        "8",
+        "9"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Choose the positive square root of the area.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-9-2",
+      "type": "multiple_choice",
+      "questionText": "A regular hexagon has perimeter 54. Perimeter of an equilateral triangle with the same side length?",
+      "options": [
+        "27",
+        "33",
+        "26",
+        "21",
+        "28"
+      ],
+      "correctAnswer": "27",
+      "explanation": "A triangle uses half as many equal sides.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-9-3",
+      "type": "multiple_choice",
+      "questionText": "A triangle has exterior angle 125 degrees. One remote interior angle is 53 degrees. Other remote angle in degrees?",
+      "options": [
+        "67",
+        "77",
+        "72",
+        "78",
+        "69"
+      ],
+      "correctAnswer": "72",
+      "explanation": "The remote angles sum to the exterior angle. Subtract 53.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-9-4",
+      "type": "multiple_choice",
+      "questionText": "A rectangle has area 60 and width 5. Find its diagonal.",
+      "options": [
+        "12",
+        "13",
+        "16",
+        "26",
+        "11"
+      ],
+      "correctAnswer": "13",
+      "explanation": "The other side is 12. Apply the 5-12-13 triangle.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-9-5",
+      "type": "multiple_choice",
+      "questionText": "A square of side 8 has an inscribed circle. What is the coefficient of pi in the area of a semicircle with twice that circle's radius?",
+      "options": [
+        "64",
+        "34",
+        "36",
+        "32",
+        "30"
+      ],
+      "correctAnswer": "32",
+      "explanation": "The first radius is four. Double it to eight and halve its square.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Plane geometry"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

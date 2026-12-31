@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-notebook-4",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Ratios & percentages",
+  "description": "Delayed practice: Ratios & percentages",
+  "questions": [
+    {
+      "id": "amc8-27-notebook-4-1",
+      "type": "multiple_choice",
+      "questionText": "A $50 game costs $42 on sale. Discount percent?",
+      "options": [
+        "21",
+        "16",
+        "20",
+        "11",
+        "8"
+      ],
+      "correctAnswer": "16",
+      "explanation": "Divide the eight dollars saved by the original fifty.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-4-2",
+      "type": "multiple_choice",
+      "questionText": "Purple paint uses 4 red parts to 7 blue. How many red parts in 55 parts of paint?",
+      "options": [
+        "20",
+        "25",
+        "14",
+        "17",
+        "19"
+      ],
+      "correctAnswer": "20",
+      "explanation": "Eleven parts scale to 55 by a factor of five. Scale four likewise.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-4-3",
+      "type": "multiple_choice",
+      "questionText": "A 25% rise takes a price to $90. Original dollar price?",
+      "options": [
+        "71",
+        "67",
+        "36",
+        "72",
+        "79"
+      ],
+      "correctAnswer": "72",
+      "explanation": "Divide ninety by five then take four of those shares.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-4-4",
+      "type": "multiple_choice",
+      "questionText": "A price falls 20%. What percent rise restores it?",
+      "options": [
+        "27",
+        "29",
+        "25",
+        "28",
+        "24"
+      ],
+      "correctAnswer": "25",
+      "explanation": "From 100 to 80 the loss is 20, a quarter of the new base.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-4-5",
+      "type": "multiple_choice",
+      "questionText": "A mix has 18 liters of milk and 6 of water. How many liters of pure milk make it 80% milk?",
+      "options": [
+        "13",
+        "8",
+        "0",
+        "9",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Six liters of water must become one fifth of the total. Increase 24 to 30.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Ratios & percentages"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

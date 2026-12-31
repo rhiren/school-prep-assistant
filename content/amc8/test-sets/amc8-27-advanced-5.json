@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-advanced-5",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Factorials & trailing zeros",
+  "description": "In 30! the six multiples of five include 25. Count its second five to get seven zeros. Removing a factor of 25 costs two fives.",
+  "questions": [
+    {
+      "id": "amc8-27-advanced-5-1",
+      "type": "multiple_choice",
+      "questionText": "Compute 8! divided by 6!.",
+      "options": [
+        "51",
+        "49",
+        "55",
+        "56",
+        "60"
+      ],
+      "correctAnswer": "56",
+      "explanation": "Cancel the first six factors. Only seven and eight remain.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-5-2",
+      "type": "multiple_choice",
+      "questionText": "How many trailing zeros does 24! have?",
+      "options": [
+        "1",
+        "4",
+        "3",
+        "7",
+        "10"
+      ],
+      "correctAnswer": "4",
+      "explanation": "Only 5, 10, 15 and 20 supply fives. There are more twos.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-5-3",
+      "type": "multiple_choice",
+      "questionText": "What is the largest exponent k for which 5^k divides 80!?",
+      "options": [
+        "19",
+        "38",
+        "15",
+        "21",
+        "25"
+      ],
+      "correctAnswer": "19",
+      "explanation": "Count sixteen multiples of five and three multiples of 25.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-5-4",
+      "type": "multiple_choice",
+      "questionText": "What is the smallest n such that n! has at least 12 terminal zeros?",
+      "options": [
+        "43",
+        "47",
+        "50",
+        "56",
+        "100"
+      ],
+      "correctAnswer": "50",
+      "explanation": "At 49 there are nine plus one fives. Fifty adds two more.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-5-5",
+      "type": "multiple_choice",
+      "questionText": "How many zeros end the integer 100! divided by (50! × 50!)?",
+      "options": [
+        "3",
+        "7",
+        "2",
+        "1",
+        "0"
+      ],
+      "correctAnswer": "0",
+      "explanation": "There are 24 fives above and twice 12 below. None remain after cancellation.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

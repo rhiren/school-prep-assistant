@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-notebook-6",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Algebra & patterns",
+  "description": "Delayed practice: Algebra & patterns",
+  "questions": [
+    {
+      "id": "amc8-27-notebook-6-1",
+      "type": "multiple_choice",
+      "questionText": "A number plus its double equals 39. Find the number.",
+      "options": [
+        "12",
+        "13",
+        "17",
+        "15",
+        "9"
+      ],
+      "correctAnswer": "13",
+      "explanation": "Three identical shares total 39. Divide by three.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-6-2",
+      "type": "multiple_choice",
+      "questionText": "A staircase has rows of 3, 5, 7 and so on. Blocks in row 12?",
+      "options": [
+        "32",
+        "12",
+        "23",
+        "25",
+        "20"
+      ],
+      "correctAnswer": "25",
+      "explanation": "Add eleven jumps of two to the first three.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-6-3",
+      "type": "multiple_choice",
+      "questionText": "A rectangle is 5 longer than wide and has perimeter 46. Width?",
+      "options": [
+        "9",
+        "2",
+        "8",
+        "5",
+        "11"
+      ],
+      "correctAnswer": "9",
+      "explanation": "Half the perimeter is 23. Remove the extra five and halve.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-6-4",
+      "type": "multiple_choice",
+      "questionText": "If x + y = 14 and x − y = 6, what is x² − y²?",
+      "options": [
+        "83",
+        "78",
+        "84",
+        "85",
+        "90"
+      ],
+      "correctAnswer": "84",
+      "explanation": "Multiply the given sum and difference directly.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-6-5",
+      "type": "multiple_choice",
+      "questionText": "A sequence starts 3, 8. Each next term equals twice the previous term minus the term before that. Find term 20.",
+      "options": [
+        "103",
+        "104",
+        "105",
+        "100",
+        "98"
+      ],
+      "correctAnswer": "98",
+      "explanation": "The difference between neighbors stays five. Add nineteen differences to three.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Algebra & patterns"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

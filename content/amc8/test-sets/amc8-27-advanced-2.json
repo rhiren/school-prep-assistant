@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-advanced-2",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Prime powers & squares",
+  "description": "For 72 = 2³ × 3², multiply by 2 for a square or by 3 for a cube. The two goals require different missing factors.",
+  "questions": [
+    {
+      "id": "amc8-27-advanced-2-1",
+      "type": "multiple_choice",
+      "questionText": "Find the sum of distinct prime factors of 84.",
+      "options": [
+        "17",
+        "19",
+        "9",
+        "16",
+        "12"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Use 84 = 2 × 2 × 3 × 7 and add each prime just once.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-2-2",
+      "type": "multiple_choice",
+      "questionText": "What is the largest square factor of 200?",
+      "options": [
+        "95",
+        "100",
+        "200",
+        "96",
+        "97"
+      ],
+      "correctAnswer": "100",
+      "explanation": "Pair two factors of two and two factors of five. The leftover two cannot help.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-2-3",
+      "type": "multiple_choice",
+      "questionText": "What least positive integer times 108 gives a perfect cube?",
+      "options": [
+        "2",
+        "0",
+        "6",
+        "8",
+        "4"
+      ],
+      "correctAnswer": "2",
+      "explanation": "Write 108 as 4 × 27. One extra two completes a cube.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-2-4",
+      "type": "multiple_choice",
+      "questionText": "How many positive integers below 150 are both squares and cubes?",
+      "options": [
+        "3",
+        "6",
+        "2",
+        "0",
+        "5"
+      ],
+      "correctAnswer": "2",
+      "explanation": "Exponents must be multiples of six. Only 1 and 64 fit before 729.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-2-5",
+      "type": "multiple_choice",
+      "questionText": "Find the least square divisible by 18 and 40. What is its positive square root?",
+      "options": [
+        "54",
+        "53",
+        "30",
+        "60",
+        "62"
+      ],
+      "correctAnswer": "60",
+      "explanation": "The LCM is 2³ × 3² × 5. Round exponents up to even values and halve them for the root: 4 × 3 × 5.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}
