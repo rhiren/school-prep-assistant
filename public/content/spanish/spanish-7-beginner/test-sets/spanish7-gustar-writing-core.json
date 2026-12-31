@@ -1,0 +1,249 @@
+{
+  "id": "spanish7-gustar-writing-core",
+  "testId": "spanish7-gustar-writing-core",
+  "conceptId": "concept-spanish-gustar-writing",
+  "title": "Writing with Gustar Practice",
+  "description": "Match the person, the thing or the activity. Use the present tense of gustar.",
+  "questions": [
+    {
+      "id": "spanish7-gustar-writing-core-q01",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A mí me ___ la sopa. Fill the blank only.",
+      "correctAnswer": "gusta",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "La sopa is one dish."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q02",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A ti te ___ las uvas. Fill the blank only.",
+      "correctAnswer": "gustan",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Las uvas is plural."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q03",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A Luis le ___ leer. Fill the blank only.",
+      "correctAnswer": "gusta",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Reading is one activity."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q04",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A nosotras nos ___ el parque. Fill the blank only.",
+      "correctAnswer": "gusta",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Nos tells who likes it. El parque is singular."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q05",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A ellas les ___ los lápices. Fill the blank only.",
+      "correctAnswer": "gustan",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Los lápices is plural."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q06",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A mí me ___ las clases de arte. Fill the blank only.",
+      "correctAnswer": "gustan",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Count the classes, even though arte is singular."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q07",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A Ana ___ gusta el té. Fill the blank only.",
+      "correctAnswer": "le",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ana is one person, so use le."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q08",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A mis amigos ___ gusta correr. Fill the blank only.",
+      "correctAnswer": "les",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Mis amigos names several people. Use les before gusta."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q09",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A ti ___ gustan los deportes. Fill the blank only.",
+      "correctAnswer": "te",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A ti pairs with te."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q10",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A mi prima y a mí ___ gusta cantar. Fill the blank only.",
+      "correctAnswer": "nos",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "My cousin and I form a group that includes me."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q11",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A mí no ___ gusta el queso. Fill the blank only.",
+      "correctAnswer": "me",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A mí pairs with me, even after no."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q12",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A usted ___ gustan las flores. Fill the blank only.",
+      "correctAnswer": "le",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "One formal listener takes le. Flores controls gustan."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q13",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A ustedes ___ gusta bailar. Fill the blank only.",
+      "correctAnswer": "les",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Several listeners take les. The activity takes gusta."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q14",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A Eva le ___ dibujar animales. Fill the blank only.",
+      "correctAnswer": "gusta",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Dibujar is the activity. Animales tells what she draws."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q15",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A los chicos no les ___ la tarea de ciencias. Fill the blank only.",
+      "correctAnswer": "gusta",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "La tarea is singular even when several people dislike it."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q16",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A mi hermana y a mí ___ los cuentos. Fill the blank only.",
+      "correctAnswer": "nos gustan",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Use nos for us and gustan for plural stories."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q17",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A mis primas ___ escribir cartas. Fill the blank only.",
+      "correctAnswer": "les gusta",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Les refers to the cousins. Writing letters is one activity."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q18",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A la profesora ___ los libros de aventuras. Fill the blank only.",
+      "correctAnswer": "le gustan",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "One teacher takes le. Several books take gustan."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q19",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. ¿A ti ___ visitar museos? Fill the blank only.",
+      "correctAnswer": "te gusta",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Tú takes te. Visiting museums is an activity."
+    },
+    {
+      "id": "spanish7-gustar-writing-core-q20",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A mí no ___ los días de lluvia. Fill the blank only.",
+      "correctAnswer": "me gustan",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Me goes with a mí. Días is plural even though lluvia is singular."
+    }
+  ]
+}

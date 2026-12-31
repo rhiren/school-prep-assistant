@@ -1,0 +1,153 @@
+{
+  "id": "spanish7-agreement-writing-review",
+  "testId": "spanish7-agreement-writing-review",
+  "conceptId": "concept-spanish-agreement-writing",
+  "title": "Subject and Verb Agreement Review",
+  "description": "Match verbs to names, groups and changing speakers in the present tense.",
+  "questions": [
+    {
+      "id": "spanish7-agreement-writing-review-q01",
+      "type": "short_text",
+      "questionText": "Elena ___ un cuento. (leer) Fill the blank only.",
+      "correctAnswer": "lee",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Le- plus -e gives lee."
+    },
+    {
+      "id": "spanish7-agreement-writing-review-q02",
+      "type": "short_text",
+      "questionText": "Nosotros ___ juntos. (comer) Fill the blank only.",
+      "correctAnswer": "comemos",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Present tense we takes -emos for comer."
+    },
+    {
+      "id": "spanish7-agreement-writing-review-q03",
+      "type": "short_text",
+      "questionText": "Tú ___ poemas. (escribir) Fill the blank only.",
+      "correctAnswer": "escribes",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The tú form of escribir ends in -es."
+    },
+    {
+      "id": "spanish7-agreement-writing-review-q04",
+      "type": "short_text",
+      "questionText": "Mis padres ___ al mercado. (ir) Fill the blank only.",
+      "correctAnswer": "van",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Both parents take van."
+    },
+    {
+      "id": "spanish7-agreement-writing-review-q05",
+      "type": "short_text",
+      "questionText": "Mi prima se ___ Pilar. (llamarse) Fill the blank only.",
+      "correctAnswer": "llama",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "One cousin takes llama after se."
+    },
+    {
+      "id": "spanish7-agreement-writing-review-q06",
+      "type": "short_text",
+      "questionText": "Usted ___ dos entradas. (tener) Fill the blank only.",
+      "correctAnswer": "tiene",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "One formal listener takes tiene."
+    },
+    {
+      "id": "spanish7-agreement-writing-review-q07",
+      "type": "short_text",
+      "questionText": "El profesor y yo ___ de México. (ser) Fill the blank only.",
+      "correctAnswer": "somos",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The group includes me, so use somos."
+    },
+    {
+      "id": "spanish7-agreement-writing-review-q08",
+      "type": "short_text",
+      "questionText": "Las amigas de Julia ___ inglés. (hablar) Fill the blank only.",
+      "correctAnswer": "hablan",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Amigas is plural. Julia is one name inside a description."
+    },
+    {
+      "id": "spanish7-agreement-writing-review-q09",
+      "type": "short_text",
+      "questionText": "El mapa de las ciudades ___ aquí. (estar) Fill the blank only.",
+      "correctAnswer": "está",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "One map takes está even if it shows several cities."
+    },
+    {
+      "id": "spanish7-agreement-writing-review-q10",
+      "type": "short_text",
+      "questionText": "¿Adónde vas? Reply just for yourself. ___ al museo. (ir) Fill the blank only.",
+      "correctAnswer": "Voy",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "The reply switches to the yo form of ir."
+    },
+    {
+      "id": "spanish7-agreement-writing-review-q11",
+      "type": "short_text",
+      "questionText": "¿Son ustedes estudiantes? Reply for your group. Sí, ___ estudiantes. (ser) Fill the blank only.",
+      "correctAnswer": "somos",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Use we when you answer for your group."
+    },
+    {
+      "id": "spanish7-agreement-writing-review-q12",
+      "type": "short_text",
+      "questionText": "Mi hermano y yo ___ hoy. Use tener que with estudiar. Fill the blank only.",
+      "correctAnswer": "tenemos que estudiar",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "The group includes yo. Use tenemos que and leave estudiar unchanged."
+    }
+  ]
+}

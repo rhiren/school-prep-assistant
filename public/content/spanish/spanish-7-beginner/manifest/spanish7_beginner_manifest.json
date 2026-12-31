@@ -1049,6 +1049,173 @@
               ]
             }
           ]
+        },
+        {
+          "id": "spanish7-unit-written-practice",
+          "title": "Spanish Writing Practice",
+          "description": "Write answers from memory, then try a fresh mixed assessment.",
+          "order": 6,
+          "concepts": [
+            {
+              "id": "concept-spanish-gustar-writing",
+              "title": "Writing with Gustar",
+              "description": "Match the person, the thing or the activity. Use the present tense of gustar.",
+              "tags": [
+                "spanish",
+                "writing",
+                "gustar-writing"
+              ],
+              "skillTags": [
+                "application",
+                "reasoning"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "7"
+              ],
+              "programPathways": [
+                "beginner"
+              ],
+              "standardsFrameworks": [
+                "ACTFL Communication",
+                "ACTFL Comparisons"
+              ],
+              "order": 1,
+              "testQuestionCount": 32,
+              "tutorial": "./content/tutorials/concept-spanish-gustar-writing.md",
+              "tests": [
+                {
+                  "id": "spanish7-gustar-writing-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/spanish7-gustar-writing-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "spanish7-gustar-writing-review",
+                  "type": "review",
+                  "path": "./content/test-sets/spanish7-gustar-writing-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                }
+              ]
+            },
+            {
+              "id": "concept-spanish-agreement-writing",
+              "title": "Subject and Verb Agreement",
+              "description": "Match verbs to names, groups and changing speakers in the present tense.",
+              "tags": [
+                "spanish",
+                "writing",
+                "agreement-writing"
+              ],
+              "skillTags": [
+                "application",
+                "reasoning"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "7"
+              ],
+              "programPathways": [
+                "beginner"
+              ],
+              "standardsFrameworks": [
+                "ACTFL Communication",
+                "ACTFL Comparisons"
+              ],
+              "order": 2,
+              "testQuestionCount": 32,
+              "tutorial": "./content/tutorials/concept-spanish-agreement-writing.md",
+              "tests": [
+                {
+                  "id": "spanish7-agreement-writing-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/spanish7-agreement-writing-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "spanish7-agreement-writing-review",
+                  "type": "review",
+                  "path": "./content/test-sets/spanish7-agreement-writing-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                }
+              ]
+            },
+            {
+              "id": "concept-spanish-written-recall",
+              "title": "Written Recall and Mixed Assessment",
+              "description": "Practice spelling and sentence building, then combine all three skills.",
+              "tags": [
+                "spanish",
+                "writing",
+                "written-recall"
+              ],
+              "skillTags": [
+                "application",
+                "reasoning"
+              ],
+              "meta": {
+                "type": "core",
+                "assessable": true
+              },
+              "instructionalGrades": [
+                "7"
+              ],
+              "programPathways": [
+                "beginner"
+              ],
+              "standardsFrameworks": [
+                "ACTFL Communication",
+                "ACTFL Comparisons"
+              ],
+              "order": 3,
+              "testQuestionCount": 44,
+              "tutorial": "./content/tutorials/concept-spanish-written-recall.md",
+              "tests": [
+                {
+                  "id": "spanish7-written-recall-core",
+                  "type": "concept",
+                  "path": "./content/test-sets/spanish7-written-recall-core.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                },
+                {
+                  "id": "spanish7-written-recall-review",
+                  "type": "review",
+                  "path": "./content/test-sets/spanish7-written-recall-review.json",
+                  "difficultyProfile": {
+                    "scaffold": true,
+                    "standard": true,
+                    "challenge": true
+                  }
+                }
+              ]
+            }
+          ]
         }
       ]
     }
