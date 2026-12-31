@@ -14,16 +14,20 @@ export function checkAvailability(attempts: TestAttempt[], testSet: TestSet, now
   return { ready: now >= due, label: now >= due ? "Start understanding check" : `Available ${new Date(due).toLocaleDateString()}`, priorPracticeAt: prior };
 }
 
+export function firstRecordedAnswer(attempt: TestAttempt, id: string) {
+  const entries = (attempt.answerHistory?.[id] ?? []).filter(e =>
+    e.response.trim() && (e.inputMethod === "choice" || e.committed === true));
+  // A missing beginning or multiple starts cannot establish the first response.
+  const starts = entries.filter(e => e.previousResponse === null || e.previousResponse === "");
+  return starts.length === 1 && starts[0] === entries[0] ? entries[0] : undefined;
+}
+
 export function summarizeUnderstandingCheck(attempt: TestAttempt, questions: Question[]) {
   let observed = 0, firstCorrect = 0;
   const groups = { foundation: { correct: 0, total: 0 }, transfer: { correct: 0, total: 0 } };
   for (const question of questions) {
-    const entries = attempt.answerHistory?.[question.id] ?? [];
-    const first = entries.find(e => e.response.trim() && (e.inputMethod === "choice" || e.committed === true));
-    const starts = entries.filter(e => e.response.trim() && (e.inputMethod === "choice" || e.committed === true)
-      && (e.previousResponse === null || e.previousResponse === ""));
-    // A history starting mid-answer is incomplete, not evidence of a first response.
-    if (first && starts.length === 1 && (first.previousResponse === null || first.previousResponse === "")) {
+    const first = firstRecordedAnswer(attempt, question.id);
+    if (first) {
       observed++;
       if (compareQuestionAnswer(question, first.response).isCorrect) firstCorrect++;
     }

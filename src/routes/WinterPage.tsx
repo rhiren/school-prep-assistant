@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { reviewPriorities } from "../services/amcReview";
-import { timedMinutes, amcTopics } from "../services/winter";
+import { timedMinutes, notebookEntry } from "../services/winter";
 import { TestSetDates, latestNewCheckId } from "../components/TestSetDates";
 import type { StudentProfile } from "../domain/models";
 import { amcPlan, enrichmentPlan, winterPlan, winterState, type Assignment } from "../services/winter";
@@ -66,15 +66,20 @@ function Challenge({student, extra, competition}: {student: StudentProfile; extr
   const done = rows.filter(r => r.completed).length;
   if (competition) {
     const groups = [["Topic","Lessons"],["Advanced","Number theory"],["Notebook","Mistake notebook"],["Challenge","Challenge exams"],["Speed","Daily sprints"],["Mock","Mock exams"],["Review","Targeted review"],["Practice","Warmups"]];
-    const missed = reviewPriorities(rows.flatMap(r => r.completed ? [r.completed] : []));
+    const attempts = rows.flatMap(r => r.completed ? [r.completed] : []);
+    const missed = reviewPriorities(attempts);
+    const corrected = reviewPriorities(attempts, "reinforce");
+    const total = (counts: Map<string,number>) => [...counts.values()].reduce((sum,n)=>sum+n,0);
+    const reinforce = search.get("view")==="reinforce" || (!search.has("view") && !missed.size && corrected.size>0);
     const priority = (title: string) => missed.get(title) ?? 0;
     const suggested = rows.filter(r => r.task.stage === "Review" && !r.completed && priority(r.task.title))
       .sort((a,b) => priority(b.task.title)-priority(a.task.title))[0];
     const active = groups.find(([stage]) => stage === search.get("stage"))?.[0] ??
       rows.find(r => r.saved && !r.completed)?.task.stage ?? "Topic";
-    const available = rows.filter(r=>r.task.stage!=="Notebook" || priority(r.task.title) || r.saved || r.completed);
-    const visible = available.filter(r => r.task.stage === active);
-    if(active==="Notebook") visible.sort((a,b)=>Number(!!a.locked)-Number(!!b.locked)||priority(b.task.title)-priority(a.task.title));
+    const available = rows.filter(r=>r.task.stage!=="Notebook" || priority(r.task.title) || corrected.has(r.task.title) || r.saved || r.completed);
+    const count = (title:string) => (reinforce ? corrected : missed).get(title) ?? 0;
+    const visible = available.filter(r => r.task.stage === active && (active!=="Notebook" || count(r.task.title)));
+    if(active==="Notebook") visible.sort((a,b)=>Number(!!a.locked)-Number(!!b.locked)||count(b.task.title)-count(a.task.title));
     if (active === "Review") visible.sort((a,b) => priority(b.task.title)-priority(a.task.title));
     const next = visible.find(r=>r.saved && !r.completed) ?? visible.find(r=>!r.completed && !r.locked);
     return <main className="mx-auto max-w-4xl space-y-5">
@@ -98,7 +103,18 @@ function Challenge({student, extra, competition}: {student: StudentProfile; extr
           </Link>;
         })}
       </nav>
-      {active==="Notebook" && <p>{visible.length ? "One fresh set opens 72 hours after the first missed answer in each topic. Skipped questions are separate." : "No missed answers yet."}</p>}
+      {active==="Notebook" && <>
+        <nav aria-label="Notebook category" className="flex flex-wrap gap-3 border-b border-stone-300">
+          {([false,true] as const).map(flag=><Link key={String(flag)}
+            to={"?stage=Notebook&view="+(flag?"reinforce":"missed")}
+            aria-current={reinforce===flag?"page":undefined}
+            className={"border-b-2 px-1 pb-2 font-semibold "+(reinforce===flag?"border-teal-700 text-teal-800":"border-transparent text-stone-600")}>
+            {flag?"Needs Reinforcement":"Missed"} · {total(flag?corrected:missed)}
+          </Link>)}
+        </nav>
+        <p>{reinforce ? "You corrected these before submitting. Can you explain what changed?" : "These answers were incorrect at submission."}</p>
+        <p className="text-sm text-stone-600">{visible.length ? "Both lists share one practice set per topic. It opens 72 hours after the first missed or corrected submission." : reinforce ? "No recorded corrections yet." : "No missed answers yet."}</p>
+      </>}
       {active==="Challenge" && <details>
         <summary className="cursor-pointer font-semibold text-teal-800">Compare with past AMC 8 papers</summary>
         <p className="mt-2">Try a released paper in 40 minutes without a calculator. Compare the first 15 and last 10 separately. These original exams follow the format but scores are not interchangeable.</p>
@@ -116,13 +132,16 @@ function Challenge({student, extra, competition}: {student: StudentProfile; extr
             <p className="text-sm font-semibold text-indigo-800">{row===next ? "Up next · " : ""}{test.questionCount} questions · {minutes ? minutes+" minutes" : "Untimed"}</p>
             <h3 className="text-xl font-semibold">{task.title}</h3>
             {active==="Notebook" && <details>
-              <summary className="cursor-pointer font-semibold text-teal-800">{priority(task.title)} missed · Review solutions</summary>
+              <summary className="cursor-pointer font-semibold text-teal-800">{count(task.title)} {reinforce?"corrected":"missed"} · Review solutions</summary>
               {rows.flatMap(({completed:a,questions,task:source})=>a ? a.results.flatMap((result,i)=>{
-                if(result.isCorrect || !result.submittedAnswer?.trim() || amcTopics[result.questionId]!==task.title) return [];
+                const entry=notebookEntry(a,result);
+                if(entry?.topic!==task.title || entry.kind!==(reinforce?"reinforce":"missed")) return [];
                 const q=questions.find(q=>q.id===result.questionId);
                 return <article key={result.questionId} className="space-y-2 border-l-2 border-amber-500 pl-3 my-4">
                   <p className="text-sm text-stone-600">{source.title} · Q{i+1} · {new Date(a.submittedAt).toLocaleDateString()}</p>
-                  <p>{q?.prompt}</p><p>Your answer: {result.submittedAnswer}</p>
+                  <p>{q?.prompt}</p>
+                  {entry.kind==="reinforce" && <p>First choice: {entry.first}</p>}
+                  <p>Final answer: {result.submittedAnswer}</p>
                   <details><summary className="cursor-pointer text-accent">Check your reasoning</summary>
                     <p>Answer: {result.correctAnswer}. {q?.explanation}</p>
                   </details>

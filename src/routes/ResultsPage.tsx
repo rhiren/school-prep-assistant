@@ -69,6 +69,7 @@ export function ResultsPage() {
   const extra = attempt.testSetId?.startsWith("winter26-extra-");
   const holidayPath = amc ? "/amc8?stage="+winterTask(attempt.testSetId)?.stage : extra ? "/enrichment" : "/winter";
   const gaps = amc ? [...reviewPriorities([attempt]).keys()] : [];
+  const corrections = amc ? [...reviewPriorities([attempt],"reinforce").keys()] : [];
   const isCheck = Boolean(attempt.understandingCheck);
   const handleRetry = async () => {
     if (!attempt.conceptId) {
@@ -133,7 +134,10 @@ export function ResultsPage() {
         {winterTask(attempt.testSetId)?.stage==="Challenge" && <p>
           First 15: {attempt.results.slice(0,15).filter(r=>r.isCorrect).length}/15 · Final 10: {attempt.results.slice(15).filter(r=>r.isCorrect).length}/10
         </p>}
-        {gaps.length > 0 && <Link to="/amc8?stage=Notebook" className="block py-3 font-semibold text-accent">
+        {corrections.length > 0 && <Link to="/amc8?stage=Notebook&view=reinforce" className="block py-3 font-semibold text-accent">
+          Needs Reinforcement: {corrections.join(", ")}
+        </Link>}
+        {gaps.length > 0 && <Link to="/amc8?stage=Notebook&view=missed" className="block py-3 font-semibold text-accent">
           Mistake notebook: {gaps.join(", ")}
         </Link>}
       </div>

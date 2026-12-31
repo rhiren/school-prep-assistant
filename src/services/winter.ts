@@ -13,7 +13,7 @@ export const mockDeadline = (s?: Pick<TestSession, "testSetId" | "createdAt"> | 
 import plan from "../../public/content/winter26/plan.json";
 import extras from "../../public/content/enrichment26/plan.json";
 import type { TestAttempt, TestSession } from "../domain/models";
-import { CHECK_DELAY_MS } from "./understandingChecks";
+import { CHECK_DELAY_MS, firstRecordedAnswer } from "./understandingChecks";
 
 export const winterPlan = plan;
 export type Assignment = typeof plan[number] | (typeof amc[number] & {tutorial?: undefined});
@@ -23,9 +23,19 @@ export const assignmentPlan = [...holidayPlan, ...amcPlan];
 export const winterTask = (id?: string) => assignmentPlan.find(t => t.testId === id);
 export const isEnrichment = (id?: string) => enrichmentPlan.some(t => t.testId === id);
 
+export function notebookEntry(a: TestAttempt, r: TestAttempt["results"][number]) {
+  const topic = amcTopics[r.questionId];
+  if (!topic || !isAmc(a.testSetId) || !r.submittedAnswer?.trim()) return;
+  if (!r.isCorrect) return { topic, kind: "missed" as const };
+  // All AMC banks are choice-only. Use exact option identity, not numeric equivalence.
+  const first = firstRecordedAnswer(a, r.questionId);
+  if (first?.inputMethod === "choice" && first.response.trim() !== r.correctAnswer.trim()) {
+    return { topic, kind: "reinforce" as const, first: first.response };
+  }
+}
+
 export function notebookDue(title:string, attempts:TestAttempt[]) {
-  const misses = attempts.filter(a => isAmc(a.testSetId) && a.results.some(r =>
-    !r.isCorrect && r.submittedAnswer?.trim() && amcTopics[r.questionId] === title));
+  const misses = attempts.filter(a => a.results.some(r => notebookEntry(a,r)?.topic === title));
   const first = Math.min(...misses.map(a=>Date.parse(a.submittedAt)).filter(Number.isFinite));
   return Number.isFinite(first) ? first + 72 * 3600000 : null;
 }
@@ -35,7 +45,7 @@ export function winterState(task: Assignment, attempts: TestAttempt[], sessions:
   const saved = sessions.find(s => s.testSetId === task.testId && s.status === "in_progress");
   if (task.stage === "Notebook") {
     const due = notebookDue(task.title, attempts);
-    const locked = due === null ? "No missed answers" : due > now ?
+    const locked = due === null ? "No missed or corrected answers" : due > now ?
       "Opens " + new Date(due).toLocaleString([], {month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}) : "";
     return { completed, saved, locked: saved || completed ? "" : locked, priorPracticeAt: undefined };
   }
