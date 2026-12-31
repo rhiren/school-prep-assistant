@@ -1,0 +1,297 @@
+{
+  "id": "spanish7-written-recall-review",
+  "testId": "spanish7-written-recall-review",
+  "conceptId": "concept-spanish-written-recall",
+  "title": "Fresh Mixed Assessment",
+  "description": "Write answers without notes. Mix gustar, agreement, spelling and sentence rewrites.",
+  "questions": [
+    {
+      "id": "spanish7-written-recall-review-q01",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A Pedro le ___ los tomates. Fill the blank only.",
+      "correctAnswer": "gustan",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Plural tomatoes take gustan."
+    },
+    {
+      "id": "spanish7-written-recall-review-q02",
+      "type": "short_text",
+      "questionText": "Lola y yo ___ cerca del lago. (vivir) Fill the blank only.",
+      "correctAnswer": "vivimos",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The speaker belongs to the group, so use -imos."
+    },
+    {
+      "id": "spanish7-written-recall-review-q03",
+      "type": "short_text",
+      "questionText": "Our folders. Use nuestro in the matching form. ___ carpetas. Fill the blank only.",
+      "correctAnswer": "Nuestras",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Match feminine plural carpetas."
+    },
+    {
+      "id": "spanish7-written-recall-review-q04",
+      "type": "short_text",
+      "questionText": "¿Usted ___ francés? (hablar) Fill the blank only.",
+      "correctAnswer": "habla",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Usted uses the same form as ella."
+    },
+    {
+      "id": "spanish7-written-recall-review-q05",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A mis vecinos ___ gusta la música. Fill the blank only.",
+      "correctAnswer": "les",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Vecinos names several people, so use les."
+    },
+    {
+      "id": "spanish7-written-recall-review-q06",
+      "type": "short_text",
+      "questionText": "The pencil. El ___. Fill the blank only.",
+      "correctAnswer": "lápiz",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Lápiz takes an accent on á and ends in z."
+    },
+    {
+      "id": "spanish7-written-recall-review-q07",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A ellas les ___ preparar ensaladas. Fill the blank only.",
+      "correctAnswer": "gusta",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Preparing salads is one activity."
+    },
+    {
+      "id": "spanish7-written-recall-review-q08",
+      "type": "short_text",
+      "questionText": "Los amigos de Rosa ___ a la playa. (ir) Fill the blank only.",
+      "correctAnswer": "van",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Friends are going, so use van."
+    },
+    {
+      "id": "spanish7-written-recall-review-q09",
+      "type": "short_text",
+      "questionText": "My uncle. Mi ___. Fill the blank only.",
+      "correctAnswer": "tío",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Write the accent over í."
+    },
+    {
+      "id": "spanish7-written-recall-review-q10",
+      "type": "short_text",
+      "questionText": "El hermano de los músicos ___ estudiante. (ser) Fill the blank only.",
+      "correctAnswer": "es",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "One brother takes es for identity."
+    },
+    {
+      "id": "spanish7-written-recall-review-q11",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A mí no ___ lavar platos. Fill the blank only.",
+      "correctAnswer": "me gusta",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Use me and treat washing dishes as an activity."
+    },
+    {
+      "id": "spanish7-written-recall-review-q12",
+      "type": "short_text",
+      "questionText": "I am hot. Use tener. Yo ___. Fill the blank only.",
+      "correctAnswer": "tengo calor",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Use tener with calor for feeling hot."
+    },
+    {
+      "id": "spanish7-written-recall-review-q13",
+      "type": "short_text",
+      "questionText": "Mi prima y yo ___ dos perros. (tener) Fill the blank only.",
+      "correctAnswer": "tenemos",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "We have is tenemos."
+    },
+    {
+      "id": "spanish7-written-recall-review-q14",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A tu hermana ___ las películas de viajes. Fill the blank only.",
+      "correctAnswer": "le gustan",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "One sister takes le. The movies are plural."
+    },
+    {
+      "id": "spanish7-written-recall-review-q15",
+      "type": "short_text",
+      "questionText": "¿Dónde están ustedes? Answer for your team. ___ en el parque. (estar) Fill the blank only.",
+      "correctAnswer": "Estamos",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Reply with we, so use estamos."
+    },
+    {
+      "id": "spanish7-written-recall-review-q16",
+      "type": "short_text",
+      "questionText": "She is going to sing. Use ir a. Ella ___. Fill the blank only.",
+      "correctAnswer": "va a cantar",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Va matches ella and cantar stays unchanged."
+    },
+    {
+      "id": "spanish7-written-recall-review-q17",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A mis abuelos y a mí no ___ el ruido de los coches. Fill the blank only.",
+      "correctAnswer": "nos gusta",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Use nos for the group including me. Ruido is singular."
+    },
+    {
+      "id": "spanish7-written-recall-review-q18",
+      "type": "short_text",
+      "questionText": "Mis dos perros se ___ Coco y Max. (llamarse) Fill the blank only.",
+      "correctAnswer": "llaman",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Two dogs take the plural form llaman."
+    },
+    {
+      "id": "spanish7-written-recall-review-q19",
+      "type": "short_text",
+      "questionText": "Make “Tú tienes que escribir” negative. Keep all the words and add no. Write the full sentence.",
+      "correctAnswer": "Tú no tienes que escribir",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Put no before tienes and keep que escribir."
+    },
+    {
+      "id": "spanish7-written-recall-review-q20",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. ¿A ti ___ las clases de música? Fill the blank only.",
+      "correctAnswer": "te gustan",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Use te for one friend. Clases takes gustan."
+    },
+    {
+      "id": "spanish7-written-recall-review-q21",
+      "type": "short_text",
+      "questionText": "Rewrite “Yo voy a bailar” for a group including you. Start with Nosotras and keep bailar.",
+      "correctAnswer": "Nosotras vamos a bailar",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Change voy to vamos and keep a bailar."
+    },
+    {
+      "id": "spanish7-written-recall-review-q22",
+      "type": "short_text",
+      "questionText": "Use present-tense gustar. A los niños ___ contar historias. Fill the blank only.",
+      "correctAnswer": "les gusta",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Les refers to the children. Telling stories is one activity."
+    },
+    {
+      "id": "spanish7-written-recall-review-q23",
+      "type": "short_text",
+      "questionText": "Rewrite “Ella está en la biblioteca” for the two girls. Start with Ellas and keep the place.",
+      "correctAnswer": "Ellas están en la biblioteca",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Use están for the girls and keep the accent."
+    },
+    {
+      "id": "spanish7-written-recall-review-q24",
+      "type": "short_text",
+      "questionText": "Change “A mí me gusta la canción” to several songs. Keep A mí and write the full sentence with las canciones.",
+      "correctAnswer": "A mí me gustan las canciones",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "The listener stays the same. With several songs, gusta changes to gustan."
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "id": "spanish7-written-recall-core",
+  "testId": "spanish7-written-recall-core",
+  "conceptId": "concept-spanish-written-recall",
+  "title": "Written Recall Practice",
+  "description": "Practice spelling and sentence building, then combine all three skills.",
+  "questions": [
+    {
+      "id": "spanish7-written-recall-core-q01",
+      "type": "short_text",
+      "questionText": "Good morning. Buenos ___. Fill the blank only.",
+      "correctAnswer": "días",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Días has an accent on í."
+    },
+    {
+      "id": "spanish7-written-recall-core-q02",
+      "type": "short_text",
+      "questionText": "Good afternoon. Buenas ___. Fill the blank only.",
+      "correctAnswer": "tardes",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Write tar followed by des."
+    },
+    {
+      "id": "spanish7-written-recall-core-q03",
+      "type": "short_text",
+      "questionText": "See you tomorrow. Hasta ___. Fill the blank only.",
+      "correctAnswer": "mañana",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Use ñ in mañana."
+    },
+    {
+      "id": "spanish7-written-recall-core-q04",
+      "type": "short_text",
+      "questionText": "My aunt. Mi ___. Fill the blank only.",
+      "correctAnswer": "tía",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The accent belongs on í."
+    },
+    {
+      "id": "spanish7-written-recall-core-q05",
+      "type": "short_text",
+      "questionText": "The coffee. El ___. Fill the blank only.",
+      "correctAnswer": "café",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The last syllable carries the accent."
+    },
+    {
+      "id": "spanish7-written-recall-core-q06",
+      "type": "short_text",
+      "questionText": "Our cousins. Use nuestra in the matching form. ___ primas. Fill the blank only.",
+      "correctAnswer": "Nuestras",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Primas is feminine and plural."
+    },
+    {
+      "id": "spanish7-written-recall-core-q07",
+      "type": "short_text",
+      "questionText": "Our books. Use nuestro in the matching form. ___ libros. Fill the blank only.",
+      "correctAnswer": "Nuestros",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Libros is masculine and plural."
+    },
+    {
+      "id": "spanish7-written-recall-core-q08",
+      "type": "short_text",
+      "questionText": "I read every day. Yo ___ todos los días. (leer) Fill the blank only.",
+      "correctAnswer": "leo",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Add -o to the stem le- just once."
+    },
+    {
+      "id": "spanish7-written-recall-core-q09",
+      "type": "short_text",
+      "questionText": "I am sleepy. Use tener. Yo ___. Fill the blank only.",
+      "correctAnswer": "tengo sueño",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Spanish uses tener with sueño. Keep ñ."
+    },
+    {
+      "id": "spanish7-written-recall-core-q10",
+      "type": "short_text",
+      "questionText": "She feels cold. Use tener. Ella ___. Fill the blank only.",
+      "correctAnswer": "tiene frío",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Frío keeps its shape with tener. Write the accent on í."
+    },
+    {
+      "id": "spanish7-written-recall-core-q11",
+      "type": "short_text",
+      "questionText": "We are thirsty. Use tener. Nosotros ___. Fill the blank only.",
+      "correctAnswer": "tenemos sed",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Use tenemos for we. Sed means thirst."
+    },
+    {
+      "id": "spanish7-written-recall-core-q12",
+      "type": "short_text",
+      "questionText": "I am going to eat. Use ir a. Yo ___. Fill the blank only.",
+      "correctAnswer": "voy a comer",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Keep the connector a and the infinitive comer."
+    },
+    {
+      "id": "spanish7-written-recall-core-q13",
+      "type": "short_text",
+      "questionText": "You have to read. Use tener que. Tú ___. Fill the blank only.",
+      "correctAnswer": "tienes que leer",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tú takes tienes. Leer stays unchanged."
+    },
+    {
+      "id": "spanish7-written-recall-core-q14",
+      "type": "short_text",
+      "questionText": "To the park. Combine a + el in Vamos ___ parque. Fill the blank only.",
+      "correctAnswer": "al",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "A and el contract to al."
+    },
+    {
+      "id": "spanish7-written-recall-core-q15",
+      "type": "short_text",
+      "questionText": "We are going to write. Use ir a. Nosotras ___. Fill the blank only.",
+      "correctAnswer": "vamos a escribir",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Only ir changes. Escribir stays in the dictionary form."
+    },
+    {
+      "id": "spanish7-written-recall-core-q16",
+      "type": "short_text",
+      "questionText": "Write the whole negative sentence. Keep every word of “Yo estudio hoy” and insert no.",
+      "correctAnswer": "Yo no estudio hoy",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Put no immediately before estudio."
+    },
+    {
+      "id": "spanish7-written-recall-core-q17",
+      "type": "short_text",
+      "questionText": "Rewrite “Tú vas a lees” in full. Keep tú and fix the last verb.",
+      "correctAnswer": "Tú vas a leer",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "After vas a, use leer."
+    },
+    {
+      "id": "spanish7-written-recall-core-q18",
+      "type": "short_text",
+      "questionText": "Change “Yo tengo hambre” to we. Start with Nosotros and keep hambre.",
+      "correctAnswer": "Nosotros tenemos hambre",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Change tengo to tenemos. Hambre stays singular."
+    },
+    {
+      "id": "spanish7-written-recall-core-q19",
+      "type": "short_text",
+      "questionText": "Write “I am at home” using Yo + estar + en casa. Keep Yo.",
+      "correctAnswer": "Yo estoy en casa",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Use estoy for my location."
+    },
+    {
+      "id": "spanish7-written-recall-core-q20",
+      "type": "short_text",
+      "questionText": "Make “Ella está cansada” plural. Write the full sentence. Start with Ellas and keep the same adjective, matching it to the group.",
+      "correctAnswer": "Ellas están cansadas",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Both están and cansadas must match ellas."
+    }
+  ]
+}

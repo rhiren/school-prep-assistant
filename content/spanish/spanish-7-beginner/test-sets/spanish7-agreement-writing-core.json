@@ -1,0 +1,249 @@
+{
+  "id": "spanish7-agreement-writing-core",
+  "testId": "spanish7-agreement-writing-core",
+  "conceptId": "concept-spanish-agreement-writing",
+  "title": "Subject and Verb Agreement Practice",
+  "description": "Match verbs to names, groups and changing speakers in the present tense.",
+  "questions": [
+    {
+      "id": "spanish7-agreement-writing-core-q01",
+      "type": "short_text",
+      "questionText": "Yo ___ con Elena. (hablar) Fill the blank only.",
+      "correctAnswer": "hablo",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Yo takes the ending -o."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q02",
+      "type": "short_text",
+      "questionText": "Tú ___ leche. (beber) Fill the blank only.",
+      "correctAnswer": "bebes",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Tú takes -es with beber."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q03",
+      "type": "short_text",
+      "questionText": "Mi amigo ___ en Lima. (vivir) Fill the blank only.",
+      "correctAnswer": "vive",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "One friend takes the él form, vive."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q04",
+      "type": "short_text",
+      "questionText": "Nosotras ___ en casa. (leer) Fill the blank only.",
+      "correctAnswer": "leemos",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Keep le- and add -emos to make leemos."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q05",
+      "type": "short_text",
+      "questionText": "Ustedes ___ cartas. (escribir) Fill the blank only.",
+      "correctAnswer": "escriben",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Ustedes takes the plural ending -en."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q06",
+      "type": "short_text",
+      "questionText": "Las chicas ___ en el patio. (estar) Fill the blank only.",
+      "correctAnswer": "están",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "They are in the yard. Use están with an accent."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q07",
+      "type": "short_text",
+      "questionText": "Sofía y yo ___ al cine. (ir) Fill the blank only.",
+      "correctAnswer": "vamos",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Sofía and I means we."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q08",
+      "type": "short_text",
+      "questionText": "Tú ___ a la tienda. (ir) Fill the blank only.",
+      "correctAnswer": "vas",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "One friend takes vas."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q09",
+      "type": "short_text",
+      "questionText": "Mi clase ___ un examen. (tener) Fill the blank only.",
+      "correctAnswer": "tiene",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "La clase is one group, so use tiene."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q10",
+      "type": "short_text",
+      "questionText": "Mis hermanos ___ frío. (tener) Fill the blank only.",
+      "correctAnswer": "tienen",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Several brothers take tienen."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q11",
+      "type": "short_text",
+      "questionText": "¿Usted ___ en la oficina? (estar) Fill the blank only.",
+      "correctAnswer": "está",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Formal usted uses está. Keep the accent."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q12",
+      "type": "short_text",
+      "questionText": "¿Ustedes ___ de Chile? (ser) Fill the blank only.",
+      "correctAnswer": "son",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Several listeners take son for origin."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q13",
+      "type": "short_text",
+      "questionText": "¿Cómo te ___ tú? (llamarse) Fill the blank only.",
+      "correctAnswer": "llamas",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Te is supplied. The tú verb ends in -as."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q14",
+      "type": "short_text",
+      "questionText": "Las gemelas se ___ Luz y Sol. (llamarse) Fill the blank only.",
+      "correctAnswer": "llaman",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "The twins are two people. Se stays and llaman ends in n."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q15",
+      "type": "short_text",
+      "questionText": "Mi amiga y yo ___ listas. (estar) Fill the blank only.",
+      "correctAnswer": "estamos",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "application"
+      ],
+      "explanation": "Include the speaker and switch to estamos."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q16",
+      "type": "short_text",
+      "questionText": "La madre de mis amigos ___ aquí. (trabajar) Fill the blank only.",
+      "correctAnswer": "trabaja",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "The mother works. Amigos tells whose mother."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q17",
+      "type": "short_text",
+      "questionText": "Los libros de mi hermano ___ aquí. (estar) Fill the blank only.",
+      "correctAnswer": "están",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "The books are here. Hermano describes their owner."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q18",
+      "type": "short_text",
+      "questionText": "¿Dónde viven ustedes? Answer for your family and yourself. ___ en Quito. (vivir) Fill the blank only.",
+      "correctAnswer": "Vivimos",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "The question says you all. Your reply says we, with -imos."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q19",
+      "type": "short_text",
+      "questionText": "¿Tienes tarea? Answer for yourself. Sí, ___ tarea. (tener) Fill the blank only.",
+      "correctAnswer": "tengo",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "Switch from tú to yo when you reply."
+    },
+    {
+      "id": "spanish7-agreement-writing-core-q20",
+      "type": "short_text",
+      "questionText": "Mis amigas y yo ___ hoy. Use ir a with correr. Fill the blank only.",
+      "correctAnswer": "vamos a correr",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "skillTags": [
+        "reasoning"
+      ],
+      "explanation": "We takes vamos. Keep a and the unchanged verb correr."
+    }
+  ]
+}
