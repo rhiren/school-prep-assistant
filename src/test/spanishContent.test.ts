@@ -50,7 +50,7 @@ describe("Spanish complete concept packs", () => {
             expect(writtenPrompts.has(q.prompt), q.id).toBe(false);
             writtenPrompts.add(q.prompt);
             const answer = keys[prompts.size - 1];
-            const formatted = answer.toUpperCase().normalize("NFD").replaceAll(" ", "  ");
+            const formatted = answer.toUpperCase().normalize("NFD").replace(/ /g, "  ");
             expect(compareQuestionAnswer(q, ` ¡${formatted}! `).isCorrect, q.id).toBe(true);
             const wrong = answer.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
             expect(compareQuestionAnswer(q, wrong === answer ? answer + "s" : wrong).isCorrect, q.id).toBe(false);
