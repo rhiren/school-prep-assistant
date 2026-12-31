@@ -1,8 +1,5 @@
-import topics from "../../public/content/amc8/topics.json";
 import type { TestAttempt } from "../domain/models";
-import { isAmc } from "./winter";
-
-const topicById: Record<string,string> = topics;
+import { isAmc, amcTopics as topicById } from "./winter";
 
 // A skipped item is pacing evidence, not a wrong strategy.
 export function reviewPriorities(attempts: TestAttempt[]) {

@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-notebook-10",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Spatial reasoning",
+  "description": "Delayed practice: Spatial reasoning",
+  "questions": [
+    {
+      "id": "amc8-27-notebook-10-1",
+      "type": "multiple_choice",
+      "questionText": "How many faces meet at a corner of a rectangular box?",
+      "options": [
+        "8",
+        "3",
+        "0",
+        "4",
+        "1"
+      ],
+      "correctAnswer": "3",
+      "explanation": "One horizontal and two vertical faces meet there.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-10-2",
+      "type": "multiple_choice",
+      "questionText": "A cube has surface area 150. Volume?",
+      "options": [
+        "130",
+        "128",
+        "250",
+        "119",
+        "125"
+      ],
+      "correctAnswer": "125",
+      "explanation": "Each face has area 25. Cube its side length five.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-10-3",
+      "type": "multiple_choice",
+      "questionText": "A box 8 by 6 by 4 is packed with cubes of side two. How many fit exactly?",
+      "options": [
+        "20",
+        "18",
+        "28",
+        "24",
+        "25"
+      ],
+      "correctAnswer": "24",
+      "explanation": "Count four by three by two cubes in the three directions.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-10-4",
+      "type": "multiple_choice",
+      "questionText": "A painted solid cube made of 216 unit cubes is split apart. How many cubes have no paint?",
+      "options": [
+        "64",
+        "69",
+        "71",
+        "63",
+        "68"
+      ],
+      "correctAnswer": "64",
+      "explanation": "The outer side is six. Remove both outside layers, leaving four cubed.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-10-5",
+      "type": "multiple_choice",
+      "questionText": "A solid 4 by 5 by 6 block of unit cubes is painted outside. How many cubes have exactly two painted faces?",
+      "options": [
+        "31",
+        "72",
+        "36",
+        "42",
+        "18"
+      ],
+      "correctAnswer": "36",
+      "explanation": "Four edges per direction contribute 2, 3 and 4 noncorner cubes each.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Spatial reasoning"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

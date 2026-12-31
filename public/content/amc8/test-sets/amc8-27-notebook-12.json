@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-notebook-12",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Logic & constraints",
+  "description": "Delayed practice: Logic & constraints",
+  "questions": [
+    {
+      "id": "amc8-27-notebook-12-1",
+      "type": "multiple_choice",
+      "questionText": "How many months must be represented by 13 birthdays at minimum if any number can share a month?",
+      "options": [
+        "4",
+        "7",
+        "2",
+        "3",
+        "1"
+      ],
+      "correctAnswer": "1",
+      "explanation": "All thirteen birthdays can occur in the same month.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-12-2",
+      "type": "multiple_choice",
+      "questionText": "How many students guarantee two birthdays in the same calendar month?",
+      "options": [
+        "20",
+        "13",
+        "7",
+        "16",
+        "19"
+      ],
+      "correctAnswer": "13",
+      "explanation": "Twelve can occupy different months. The next must repeat one.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-12-3",
+      "type": "multiple_choice",
+      "questionText": "A switch begins off and is toggled 137 times. How many more off-to-on moves than on-to-off moves occur?",
+      "options": [
+        "1",
+        "8",
+        "6",
+        "0",
+        "4"
+      ],
+      "correctAnswer": "1",
+      "explanation": "Pairs cancel, leaving a single final move to on.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-12-4",
+      "type": "multiple_choice",
+      "questionText": "How many integers from 1 to 20 must be chosen without replacement to ensure two consecutive numbers?",
+      "options": [
+        "8",
+        "15",
+        "11",
+        "5",
+        "4"
+      ],
+      "correctAnswer": "11",
+      "explanation": "Ten odds avoid neighbors. Eleven force a full pair among ten consecutive pairs.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-12-5",
+      "type": "multiple_choice",
+      "questionText": "A move turns over exactly two of six cards. Starting all face down, how many distinct numbers of face-up cards are reachable, including zero?",
+      "options": [
+        "2",
+        "11",
+        "3",
+        "4",
+        "1"
+      ],
+      "correctAnswer": "4",
+      "explanation": "Parity stays even. Flip successive disjoint pairs to reach zero, two, four and six.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Logic & constraints"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

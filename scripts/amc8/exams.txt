@@ -1,0 +1,50 @@
+1|A book has 120 pages. Reading starts on page 17 and ends after page 40. How many pages were read?|24|Include both endpoints. Subtract 16 pages from 40.
+4|A recipe for 6 uses 9 eggs. Eggs needed for 14 at the same rate?|21|Every two servings use three eggs. Seven pairs use 21.
+11|The middle value of 3, 8, 11, 16, 21 is removed. What is the new median?|12|Average the remaining middle pair eight and sixteen.
+9|A rectangle of width 7 has perimeter 38. Area?|84|The side lengths sum to 19. Multiply seven by twelve.
+3|The pattern ABCDCB repeats. Which letter number, with A=1 through D=4, appears in position 53?|3|Remove eight six-letter blocks. The fifth letter is C.
+5|A bus goes 24 miles in 36 minutes at constant speed. Minutes needed for 50 miles?|75|Each two miles take three minutes. Scale to 25 pairs.
+2|The least common multiple of 12 and a positive integer x is 60. What is the smallest x?|5|Twelve supplies the twos and three. Only five is missing.
+7|How many three-digit palindromes have an even hundreds digit?|40|Four nonzero even starts and ten centers determine the number.
+6|A $48 bill is shared equally. With two more people each would pay $2 less. Original number of people?|6|Six pay eight each and eight pay six. The saving decreases with more people, so this is unique.
+10|A wire traces all edges of a cube once as separate pieces totaling 72 cm. Volume in cubic centimeters?|216|Each of twelve edges is six centimeters. Cube six.
+8|A bag contains 5 white and 3 black chips. Two are drawn uniformly without replacement. How many of the 28 equally likely unordered pairs have different colors?|15|Match any of five whites with any of three blacks.
+1|Find the sum of the digits of 10000 minus 1234.|27|Subtract to get 8766. Add its four digits.
+9|A circle fits exactly inside a square of perimeter 48. What is the radius of a circle twice its diameter?|12|The first diameter is twelve. Doubling and then halving gives twelve.
+12|An elevator moves up 4 or down 3 floors per ride, starting on floor 10. Minimum rides to floor 11?|2|One ride cannot give a gain of one. Up four then down three works.
+4|A fruit loses 20% of its mass while drying, then loses 25% of what remains. Percent of the original mass left?|60|Keep four fifths then three quarters. The product is three fifths.
+11|Four distinct positive integers have mean 12 and median 10. What is the largest possible range?|26|Middle values total 20. Extremes total 28. Use 1 and 27 with middle values 9 and 11.
+7|How many four-digit strings using 1, 2, 3 contain all three digits and start and end differently?|30|Of 81 strings remove three sets of 16 and restore three constant strings, leaving 36. Six have equal ends and both other digits inside.
+2|A lock code is the smallest positive integer whose product with 72 is both a square and a cube. Find the code.|648|A sixth power needs exponents divisible by six. Raise 2³ × 3² to exponents six by multiplying by 2³ × 3⁴.
+9|On a 10 by 8 rectangle, a triangle joins the bottom left corner, the midpoint of the top edge and a point 2 above the bottom right corner on the right edge. Find its area.|35|Subtract the three corner triangles of areas 20, 15 and 10 from 80.
+3|What is the smallest positive integer that leaves 3 modulo 5, 4 modulo 6 and 5 modulo 7?|208|Adding two gives a multiple of five, six and seven. Their least common multiple is 210.
+8|Two fair standard dice are rolled. Given their sum is a multiple of 3, how many ordered outcomes have at least one 6?|3|A six requires the partner to be three or six. Include both orders with three and count double six once.
+6|Positive integers x and y satisfy xy = 48. What is the minimum value of 2x + y?|20|Test factor pairs near the balance point: x = 4 or 6 gives 20. For x at most three or at least eight the sum is larger.
+10|A solid 5 by 5 by 5 cube loses a one-unit-wide tunnel along each of its three central axes. Find the exposed surface area including tunnel walls.|192|The outside loses six squares from 150. Each of twelve removed noncentral tunnel cubes exposes four walls. The center exposes none.
+12|In a group of 20 people, 14 play chess, 12 play tennis and 11 play piano. At least how many play all three if exactly 3 play none?|3|There are 37 memberships among 17 people. Two each account for 34. Three triple members suffice: the other fourteen omit chess, tennis or piano in groups of 3, 5 and 6.
+7|How many shortest paths of four east and four north steps never rise above the line y = x and begin with exactly two consecutive east steps before the first north step?|5|After EEN the next step is E or N. From EENE there are three ways to place the last east before falling behind. From EENN the balanced ending has two choices.
+1|A clock shows 10:48. How many minutes until 12:15 on the same day?|87|Count twelve minutes to eleven, then another seventy-five.
+11|A list has mean 18. Subtract 3 from each value and then double each result. New mean?|30|These operations act on the mean in the same order. Double fifteen.
+2|Which positive integer is both the largest factor of 42 below 20 and a factor of 70?|14|The largest proper factor is 21, which is too large. Fourteen divides both.
+9|Two squares of side 5 share one full edge without overlapping. Perimeter of their union?|30|Two perimeters total forty. Remove the shared length twice.
+5|Four identical machines make 36 parts in three minutes. Parts made by five in four minutes?|60|Each machine makes three per minute. Multiply by twenty machine-minutes.
+6|The sum of a number and one third of it is 52. Find the number.|39|Four equal thirds make 52. Three thirds make 39.
+3|The digits 1, 2, 3, 4, 5 repeat in order. Find the sum of digits in positions 48 through 52.|15|Five consecutive positions always cover a full cycle.
+4|A class has twice as many girls as boys. After six boys join there are equal numbers. Original class size?|18|The gap is one original group of boys, so there were six boys and twelve girls.
+7|How many arrangements of NORTH have N and H at opposite ends?|12|Two orders of the end letters each allow six orders inside.
+10|A closed box has dimensions 2, 3 and 7. What is the area of its smallest pair of opposite faces combined?|12|Each smallest face measures two by three. Count both.
+8|A spinner has four equally likely numbers 1 to 4. In two independent spins, how many ordered results have sum greater than product?|7|Either spin must be one. Count four choices in each position minus the repeated pair of ones.
+9|Two angles of a triangle differ by 18 degrees. The third angle is 60 degrees. Larger of the first two angles in degrees?|69|The first two sum to 120. Add their difference and halve.
+1|Sum all positive two-digit integers with digit sum 5.|160|The possibilities are 14, 23, 32, 41 and 50. Their mean is 32 and there are five.
+2|How many multiples of 8 from 1 to 200 have an odd quotient when divided by 8?|13|The quotients run from one to 25. Thirteen of them are odd.
+11|A line passes through (−3, 7) and (5, −9). At which x-coordinate does it meet y = 13?|-6|The slope is minus two. Rising six means moving left three.
+3|How many integers from 1 through 100 leave the same remainder when divided by 4 and by 6?|35|Residues zero through three modulo twelve work. Eight complete blocks give 32 and 97, 98, 99 add three.
+6|The product of two consecutive positive integers is 42 more than the square of the smaller one. What is their sum?|85|Subtracting the smaller square leaves the smaller number itself. Add 42 and 43.
+9|A square has area 144. A point inside lies 3 and 5 units from two adjacent sides. What is the sum of the areas of the two triangles formed by joining the point to both endpoints of each of the other sides?|96|The opposite distances are nine and seven. Both triangles have base twelve, giving six times sixteen.
+7|How many ways can six different books be split into three unlabeled pairs?|15|Pair the first book in five ways. Pick the first remaining book and choose its partner in three ways. The rest pair automatically.
+5|Water enters an empty tank at 6 liters per minute. After 5 minutes a drain opens at 2 liters per minute. The tank fills in 17 minutes total. How many minutes would the drain alone take to empty the full tank?|39|The first stage supplies thirty liters. The next twelve minutes add 48 net. Halve the capacity 78.
+8|Four independent fair coin flips are known to contain at least one head and one tail. How many of the remaining equally likely sequences have exactly two changes between consecutive flips?|6|Pick two of three boundaries for changes and either starting face. Both faces then occur.
+2|How many ordered positive integer pairs have product 360 and GCD 3?|4|Divide both entries by three. Their product becomes 40 and they must be coprime. Assign each of 8 and 5 independently to one side.
+10|A 4 by 4 by 4 cube of unit blocks is painted outside. Remove all blocks with exactly three painted faces. How many remaining blocks now have exactly three exposed faces including newly exposed faces?|24|Each of the twelve edges has two noncorner blocks. Each gains one exposed face from a corner. No face-interior block touches a corner by a face.
+12|Select distinct integers from 1 to 30 with no two having sum divisible by 5. What is the maximum possible size?|13|At most one multiple of five works. From each complementary residue pair choose all six of just one class. Classes one and two plus five achieve thirteen.
+7|A robot moves from (0,0) to (5,5) using only unit right and up steps. How many routes avoid both (2,2) and (4,3)?|81|Start with 252. Remove 6 × 20 through the first and 35 × 3 through the second. Restore 6 × 3 × 3 through both.

@@ -79,5 +79,41 @@ for(let day=1;day<=28;day++){
   const items=[0,0,1,1,2].map((d,k)=>[((day-1)*5+k*7)%12,5*d+((day-1)*2+k)%5]);
   await bank("Speed",day,items,3+Math.floor((day-1)/10));
 }
+const lines=async name=>(await readFile(new URL(name+".txt",import.meta.url),"utf8")).trim().split("\n");
+async function extension(stage,day,title,guide,task,rows){
+  const testId="amc8-27-"+stage.toLowerCase()+"-"+day;
+  const conceptId=plan[0].conceptId;
+  const key=slots(rows.length);
+  const exam=stage==="Challenge";
+  const questions=rows.map((line,index)=>{
+    const [topic,questionText,correctAnswer,explanation]=line.split("|");
+    const x=Number(correctAnswer);
+    if(!Number.isInteger(x)||!explanation||seen.has(questionText)) throw Error(line);
+    seen.add(questionText);
+    const id=testId+"-"+(index+1);
+    topics[id]=lessons[Number(topic)-1].title;
+    const step=x>=1000?10:1;
+    const pool=[...new Set([x-step,x+step,x*2,Math.floor(x/2),...range(6).flatMap(k=>[x+(k+2)*step,x-(k+2)*step])])];
+    const options=shuffle(pool.filter(y=>y!==x&&(x<0?y<0:y>=0))).slice(0,4).map(String);
+    options.splice(Number(key[index]),0,correctAnswer);
+    return {id,type:"multiple_choice",questionText,options,correctAnswer,explanation,answerType:"number",
+      difficulty:index<(exam?6:1)?"scaffold":index<(exam?15:3)?"standard":"challenge",
+      eligibleForMixed:false,tags:["amc8",topics[id]],skillTags:["conceptual"]};
+  });
+  plan.push({day,subject:"Math",stage,task,testId,conceptId,path:"content/amc8/test-sets/"+testId+".json",title,guide});
+  await save("test-sets/"+testId,{testId,conceptId,title,description:task,questions});
+}
+const advanced=await lines("advanced"), retry=await lines("retry"), exams=await lines("exams");
+const coaching=await lines("coaching");
+for(const i of range(5)){
+  const [title,guide,example]=advanced[i*6].split("|");
+  await extension("Advanced",i+1,title,guide,example,advanced.slice(i*6+1,i*6+6));
+}
+for(const [i,l] of lessons.entries()){
+  await extension("Notebook",i+1,l.title,coaching[i],"Delayed practice: "+l.title,retry.slice(i*5,i*5+5));
+}
+for(const i of range(2)){
+  await extension("Challenge",i+1,"Challenge exam "+(i+1),"","Mixed contest problems",exams.slice(i*25,i*25+25));
+}
 await save("topics",topics);
 await save("plan",plan);

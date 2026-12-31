@@ -130,8 +130,11 @@ export function ResultsPage() {
           ) : null}
         </div>
         <ScoreSummary summary={attempt.summary} />
-        {gaps.length > 0 && <Link to="/amc8?stage=Review" className="block py-3 font-semibold text-accent">
-          Targeted review: {gaps.join(", ")}
+        {winterTask(attempt.testSetId)?.stage==="Challenge" && <p>
+          First 15: {attempt.results.slice(0,15).filter(r=>r.isCorrect).length}/15 · Final 10: {attempt.results.slice(15).filter(r=>r.isCorrect).length}/10
+        </p>}
+        {gaps.length > 0 && <Link to="/amc8?stage=Notebook" className="block py-3 font-semibold text-accent">
+          Mistake notebook: {gaps.join(", ")}
         </Link>}
       </div>
 

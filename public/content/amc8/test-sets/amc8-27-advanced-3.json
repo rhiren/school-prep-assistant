@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-advanced-3",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Divisor counting",
+  "description": "Among the twelve divisors of 200, multiples of ten need a positive exponent of each prime. Three rows and two columns remain, so six work.",
+  "questions": [
+    {
+      "id": "amc8-27-advanced-3-1",
+      "type": "multiple_choice",
+      "questionText": "How many positive divisors does 45 have?",
+      "options": [
+        "12",
+        "10",
+        "4",
+        "6",
+        "9"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Choose zero, one or two threes and optionally a five.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-3-2",
+      "type": "multiple_choice",
+      "questionText": "How many even positive divisors of 48 are there?",
+      "options": [
+        "12",
+        "8",
+        "11",
+        "16",
+        "7"
+      ],
+      "correctAnswer": "8",
+      "explanation": "In 2⁴ × 3, use one through four twos and optionally a three.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-3-3",
+      "type": "multiple_choice",
+      "questionText": "How many factors of 180 are multiples of 6? Count positive factors only.",
+      "options": [
+        "10",
+        "5",
+        "8",
+        "6",
+        "9"
+      ],
+      "correctAnswer": "8",
+      "explanation": "From 2² × 3² × 5 use at least one two and one three. Each exponent has two choices.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-3-4",
+      "type": "multiple_choice",
+      "questionText": "What is the smallest positive integer with exactly 9 divisors?",
+      "options": [
+        "36",
+        "38",
+        "33",
+        "39",
+        "29"
+      ],
+      "correctAnswer": "36",
+      "explanation": "Either one prime has exponent eight or two have exponent two. Compare 256 with 4 × 9.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-advanced-3-5",
+      "type": "multiple_choice",
+      "questionText": "How many positive divisors of 900 are neither squares nor multiples of 5?",
+      "options": [
+        "3",
+        "12",
+        "10",
+        "8",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Removing five leaves divisors of 36. Of nine such factors four are squares: 1, 4, 9 and 36.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Factors & divisibility"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

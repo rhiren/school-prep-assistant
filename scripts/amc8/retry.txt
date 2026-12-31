@@ -1,0 +1,60 @@
+1|How many cents are saved buying 8 stamps at 47 cents rather than 50 cents each?|24|Each stamp saves three cents. Count eight such differences.
+1|Find 202 × 49 − 202 × 39.|2020|Factor out 202 and multiply by the difference of ten.
+1|How much larger is 51 squared than 50 squared?|101|The extra row and column contain 50 each plus a corner.
+1|Find the sum of all two-digit multiples of 11.|495|Pair 11 with 99 through 44 with 66. Add the middle 55.
+1|What is the sum of the digits of 999 × 997?|27|Use 997000 minus 997 to get 996003. Add its digits.
+2|How many positive proper divisors of 28 are there, excluding 28?|5|List 1, 2, 4, 7 and 14. Exclude the number itself.
+2|What smallest positive factor turns 75 into a square when multiplied by it?|3|Write 75 as 25 times three. Pair the unpaired three.
+2|What is the largest prime dividing both 154 and 231?|11|Their GCD is 77. Its prime factors are seven and eleven.
+2|How many integers from 1 to 90 divide 90 and are odd multiples of three?|4|Discard the two. From 45 choose one or two threes and optionally a five.
+2|How many integers from 50 through 200 have exactly three positive divisors?|2|Only prime squares work. The primes between the square roots are 11 and 13.
+3|What is the next number after 70 leaving remainder 2 when divided by 6?|74|The next multiple is 72. Add two to it.
+3|A light alternates 3 seconds on, 2 seconds off starting on. Seconds lit in the first 22 seconds?|14|Four full periods give twelve seconds, then two more lit seconds.
+3|What units digit ends 17 raised to the 34th power?|9|The units run 7, 9, 3, 1. Exponent 34 has position two.
+3|Find the least positive n such that 5n leaves remainder 1 modulo 8.|5|The first four residues are 5, 2, 7, 4. The next product is 25.
+3|What remainder does 2 + 4 + 8 + ... + 2^15 leave modulo 7?|0|Residues 2, 4, 1 repeat five times. Each triple sums to seven.
+4|A $50 game costs $42 on sale. Discount percent?|16|Divide the eight dollars saved by the original fifty.
+4|Purple paint uses 4 red parts to 7 blue. How many red parts in 55 parts of paint?|20|Eleven parts scale to 55 by a factor of five. Scale four likewise.
+4|A 25% rise takes a price to $90. Original dollar price?|72|Divide ninety by five then take four of those shares.
+4|A price falls 20%. What percent rise restores it?|25|From 100 to 80 the loss is 20, a quarter of the new base.
+4|A mix has 18 liters of milk and 6 of water. How many liters of pure milk make it 80% milk?|6|Six liters of water must become one fifth of the total. Increase 24 to 30.
+5|At 15 meters per second, seconds to travel 360 meters?|24|Divide distance by distance per second.
+5|A car goes 35 miles in 42 minutes. Average mph?|50|Forty-two minutes is seven tenths of an hour. Divide 35 by 0.7.
+5|A slow clock loses 2 minutes every real hour. Minutes displayed as elapsed after 5 hours?|290|Each hour registers 58 minutes. Multiply by five.
+5|Two cyclists start together at 9 and 13 mph on the same route. Minutes until 10 miles apart?|150|The gap grows by four miles per hour. Convert 2.5 hours to minutes.
+5|A tap fills a pool in 8 hours. A drain empties it in 12. Hours to fill from empty with both open?|24|In 24 hours the tap supplies three pools and the drain removes two.
+6|A number plus its double equals 39. Find the number.|13|Three identical shares total 39. Divide by three.
+6|A staircase has rows of 3, 5, 7 and so on. Blocks in row 12?|25|Add eleven jumps of two to the first three.
+6|A rectangle is 5 longer than wide and has perimeter 46. Width?|9|Half the perimeter is 23. Remove the extra five and halve.
+6|If x + y = 14 and x − y = 6, what is x² − y²?|84|Multiply the given sum and difference directly.
+6|A sequence starts 3, 8. Each next term equals twice the previous term minus the term before that. Find term 20.|98|The difference between neighbors stays five. Add nineteen differences to three.
+7|Three coats and five hats make how many coat-and-hat outfits?|15|Every coat can be paired with any of five hats.
+7|How many rearrangements of MAMA are distinct?|6|Choose two of the four slots for M. The rest are fixed.
+7|Four friends line up. How many orders put Jo first or last if Jo is one of them?|12|Two end choices each allow six orders for the rest.
+7|How many strings of five A or B letters contain exactly three A letters?|10|Choose the two positions for B. There are 5 × 4 ordered placements, then halve.
+7|How many three-digit odd numbers use distinct digits from 0, 1, 2, 3, 4?|18|Choose one of two odd endings. Three nonzero starts remain and three choices for the middle.
+8|A fair die labeled 1 through 6 is rolled. How many results are prime?|3|Only two, three and five are prime. One is not.
+8|Two independent fair coin flips are made. Percent chance of at least one head?|75|Only two tails fails among four equally likely outcomes.
+8|A box contains three red and two green balls. Draw two without replacement uniformly. Percent chance both are red?|30|Multiply three fifths by two fourths and convert to percent.
+8|Two standard dice are rolled. How many ordered pairs have difference exactly 2 in absolute value?|8|There are four possible smaller numbers and two orders for each.
+8|Three independent fair coins are flipped. Given that at least one is heads, what is the numerator over 7 for the probability of exactly one head?|3|Seven outcomes remain after removing all tails. Three choices put a single head.
+9|A square has area 81. How long is one side?|9|Choose the positive square root of the area.
+9|A regular hexagon has perimeter 54. Perimeter of an equilateral triangle with the same side length?|27|A triangle uses half as many equal sides.
+9|A triangle has exterior angle 125 degrees. One remote interior angle is 53 degrees. Other remote angle in degrees?|72|The remote angles sum to the exterior angle. Subtract 53.
+9|A rectangle has area 60 and width 5. Find its diagonal.|13|The other side is 12. Apply the 5-12-13 triangle.
+9|A square of side 8 has an inscribed circle. What is the coefficient of pi in the area of a semicircle with twice that circle's radius?|32|The first radius is four. Double it to eight and halve its square.
+10|How many faces meet at a corner of a rectangular box?|3|One horizontal and two vertical faces meet there.
+10|A cube has surface area 150. Volume?|125|Each face has area 25. Cube its side length five.
+10|A box 8 by 6 by 4 is packed with cubes of side two. How many fit exactly?|24|Count four by three by two cubes in the three directions.
+10|A painted solid cube made of 216 unit cubes is split apart. How many cubes have no paint?|64|The outer side is six. Remove both outside layers, leaving four cubed.
+10|A solid 4 by 5 by 6 block of unit cubes is painted outside. How many cubes have exactly two painted faces?|36|Four edges per direction contribute 2, 3 and 4 noncorner cubes each.
+11|The range of 4, 8, 10, x is 15 and x is largest. Find x.|19|Add fifteen to the minimum value four.
+11|Reflect (3, −7) across the horizontal axis. New y-coordinate?|7|The horizontal mirror reverses only the vertical coordinate.
+11|A line through (1,5) and (4,11) reaches y = 19. Find x.|8|The slope is two. Eight more vertical units require four horizontal units.
+11|The mean of six scores is 15. Replacing a 9 with a 21 changes the mean to what?|17|Divide the twelve-point gain among six scores and add two.
+11|A triangle has corners (2,3), (8,3), (5,10). What is twice the area?|42|Use the horizontal base six and perpendicular height seven. Their product is twice the area.
+12|How many months must be represented by 13 birthdays at minimum if any number can share a month?|1|All thirteen birthdays can occur in the same month.
+12|How many students guarantee two birthdays in the same calendar month?|13|Twelve can occupy different months. The next must repeat one.
+12|A switch begins off and is toggled 137 times. How many more off-to-on moves than on-to-off moves occur?|1|Pairs cancel, leaving a single final move to on.
+12|How many integers from 1 to 20 must be chosen without replacement to ensure two consecutive numbers?|11|Ten odds avoid neighbors. Eleven force a full pair among ten consecutive pairs.
+12|A move turns over exactly two of six cards. Starting all face down, how many distinct numbers of face-up cards are reachable, including zero?|4|Parity stays even. Flip successive disjoint pairs to reach zero, two, four and six.

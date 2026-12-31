@@ -1,0 +1,30 @@
+Divisibility tests|For a multiple of 12, test both 3 and 4. Testing 2 and 6 instead misses a factor of two: 18 passes both but fails 12. For 11, alternate plus and minus signs on the digits. A total of zero or a multiple of 11 works.|5324 passes the test for 11 because 5 − 3 + 2 − 4 = 0. Its last two digits are divisible by four, but its digit sum rules out three.
+2|Which digit makes 47? divisible by 9?|7|The known digits sum to 11. Reach the next multiple, 18.
+2|Find the smallest positive multiple of 15 ending in 5 greater than 100.|105|Check 105 first. Its digit sum is six and it ends in five.
+2|How many digits can replace ? in 32?4 so that 12 divides it?|2|The tens digit must be even for divisibility by four. The digit sum is 9 plus that digit, leaving 0 and 6.
+2|What is the largest four-digit multiple of 11 of the form 5ab2 with a and b distinct digits?|5962|Alternating sum 3 − a + b must be 0 or 11. For the largest possible a, choose 9 and then b = 6.
+2|How many different multiples of 36 can use the digits 0, 2, 3, 4 exactly once as a four-digit number?|8|Digit sum nine guarantees divisibility by nine. Endings 04 and 20 allow two leading orders each, 24 and 32 allow one each, and 40 allows two. That gives eight.
+Prime powers & squares|Pair equal primes to form a square root. For a cube, group primes in threes. Separate the question of which primes occur from how often each occurs. Multiplying can only add prime factors; dividing removes them.|For 72 = 2³ × 3², multiply by 2 for a square or by 3 for a cube. The two goals require different missing factors.
+2|Find the sum of distinct prime factors of 84.|12|Use 84 = 2 × 2 × 3 × 7 and add each prime just once.
+2|What is the largest square factor of 200?|100|Pair two factors of two and two factors of five. The leftover two cannot help.
+2|What least positive integer times 108 gives a perfect cube?|2|Write 108 as 4 × 27. One extra two completes a cube.
+2|How many positive integers below 150 are both squares and cubes?|2|Exponents must be multiples of six. Only 1 and 64 fit before 729.
+2|Find the least square divisible by 18 and 40. What is its positive square root?|60|The LCM is 2³ × 3² × 5. Round exponents up to even values and halve them for the root: 4 × 3 × 5.
+Divisor counting|Every factor of 2³ × 5² has a unique pair of exponents. Draw four rows for the powers of two and three columns for the powers of five. Restrictions remove rows or columns. For a fixed divisor count, assign larger exponents to smaller primes to minimize the number.|Among the twelve divisors of 200, multiples of ten need a positive exponent of each prime. Three rows and two columns remain, so six work.
+2|How many positive divisors does 45 have?|6|Choose zero, one or two threes and optionally a five.
+2|How many even positive divisors of 48 are there?|8|In 2⁴ × 3, use one through four twos and optionally a three.
+2|How many factors of 180 are multiples of 6? Count positive factors only.|8|From 2² × 3² × 5 use at least one two and one three. Each exponent has two choices.
+2|What is the smallest positive integer with exactly 9 divisors?|36|Either one prime has exponent eight or two have exponent two. Compare 256 with 4 × 9.
+2|How many positive divisors of 900 are neither squares nor multiples of 5?|5|Removing five leaves divisors of 36. Of nine such factors four are squares: 1, 4, 9 and 36.
+Remainders beyond one cycle|Replace large numbers by small residues before adding or multiplying. For two different remainder conditions, list one progression and check it against the other. Once a match appears, both conditions repeat every least common multiple.|For remainder 1 modulo 4 and 2 modulo 5, try 1, 5, 9, 13, 17. The first fit is 17, followed by 37. Never treat the two remainders as one shared offset.
+3|What is the remainder of 98 × 99 divided by 10?|2|Multiply the last digits and keep the units digit of 72.
+3|When x leaves 5 on division by 7, what remainder does x squared leave?|4|Square five and subtract three sevens.
+3|Find the last digit of 3 raised to the 101st power plus 2 raised to the 102nd power.|7|Both cycles have length four. Use the first power of three and second power of two.
+3|How many positive integers below 100 leave 1 modulo 4 and 2 modulo 3?|8|The first is five and repeats every twelve. The last below 100 is 89.
+3|What is the remainder when 1² + 2² + ... + 50² is divided by 5?|0|Each block has residues 1, 4, 4, 1, 0. Their sum is ten and there are ten complete blocks.
+Factorials & trailing zeros|In a factorial, one terminal zero requires a pair of factors two and five. Fives usually run out first. Count multiples of five, then multiples of 25 for their second five, and so on. For a quotient, subtract the prime counts before pairing.|In 30! the six multiples of five include 25. Count its second five to get seven zeros. Removing a factor of 25 costs two fives.
+2|Compute 8! divided by 6!.|56|Cancel the first six factors. Only seven and eight remain.
+2|How many trailing zeros does 24! have?|4|Only 5, 10, 15 and 20 supply fives. There are more twos.
+2|What is the largest exponent k for which 5^k divides 80!?|19|Count sixteen multiples of five and three multiples of 25.
+2|What is the smallest n such that n! has at least 12 terminal zeros?|50|At 49 there are nine plus one fives. Fifty adds two more.
+2|How many zeros end the integer 100! divided by (50! × 50!)?|0|There are 24 fives above and twice 12 below. None remain after cancellation.

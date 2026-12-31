@@ -1,0 +1,12 @@
+Estimate first. For 98 × 42, start with 4200 and remove two groups of 42. A result above 4200 means the correction went in the wrong direction. Check by splitting 42 into 40 and 2.
+Try listing factor pairs before using a formula. For 36 the pairs start with 1, 2, 3, 4 and 6. The last pair repeats 6, so there are nine divisors, not ten. Can you explain why only squares have this exception?
+Write the first cycle with positions beginning at one. For a period of six, position 24 is the last item, not the first. Check your answer by moving forward one step to 25 and backward one to 23.
+Label the quantity worth 100% before calculating. A $15 discount on a $60 jacket is 25%, but increasing the $45 sale price by 25% adds only $11.25. Which price did you use as your denominator?
+Make a distance, rate and time table with one row per leg. A 30-mile trip out at 30 mph and back at 60 mph takes 1.5 hours. Divide 60 miles by 1.5, not by two. Check that the answer is closer to the slower speed.
+Test a small case before extending a pattern. A row of two adjacent squares has seven edges, not eight. A third adds three. Substitute both small cases into your proposed formula before using a large index.
+List a tiny version and mark duplicates. For three friends there are six ordered pairs but only three handshakes. Reverse a pair: if the outcome changes, keep both orders; otherwise divide by two.
+Draw a tree with a fresh denominator on every branch. With two green and one red token, two greens without replacement have probability 2/3 times 1/2. The second draw cannot use the first token again.
+Mark perpendicular heights before computing areas. If two triangles share a base of eight and heights three and five, their combined area is 32. Check by replacing them with one triangle of height eight.
+Draw one slice at a time. In a painted cube of side four, the two inner slices each contain a hidden two-by-two center. Count eight hidden cubes and check that this agrees with removing one layer on every side.
+Check which quantity is fixed. If a class of ten averages 14, the sum is 140. One extra score of 25 changes both the numerator and the count: 165 divided by 11 is 15. The new mean must lie between 14 and 25.
+To prove a minimum, show both that one fewer can fail and that the proposed number always works. With three colors, six draws can give two of each. A seventh must give a third of one color.

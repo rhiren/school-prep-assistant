@@ -1,9 +1,11 @@
 import amc from "../../public/content/amc8/plan.json";
+import topics from "../../public/content/amc8/topics.json";
+export const amcTopics: Record<string,string> = topics;
 export const amcPlan: Assignment[] = amc;
 export const isAmc = (id?: string) => amc.some(t => t.testId === id);
 export function timedMinutes(id?: string) {
   const stage = amc.find(t => t.testId === id)?.stage;
-  return stage === "Mock" ? 40 : stage === "Speed" ? 10 : 0;
+  return stage === "Mock" || stage === "Challenge" ? 40 : stage === "Speed" ? 10 : 0;
 }
 export const mockDeadline = (s?: Pick<TestSession, "testSetId" | "createdAt"> | null) =>
   s && timedMinutes(s.testSetId) ? Date.parse(s.createdAt) + timedMinutes(s.testSetId) * 60000 : undefined;
@@ -21,9 +23,22 @@ export const assignmentPlan = [...holidayPlan, ...amcPlan];
 export const winterTask = (id?: string) => assignmentPlan.find(t => t.testId === id);
 export const isEnrichment = (id?: string) => enrichmentPlan.some(t => t.testId === id);
 
+export function notebookDue(title:string, attempts:TestAttempt[]) {
+  const misses = attempts.filter(a => isAmc(a.testSetId) && a.results.some(r =>
+    !r.isCorrect && r.submittedAnswer?.trim() && amcTopics[r.questionId] === title));
+  const first = Math.min(...misses.map(a=>Date.parse(a.submittedAt)).filter(Number.isFinite));
+  return Number.isFinite(first) ? first + 72 * 3600000 : null;
+}
+
 export function winterState(task: Assignment, attempts: TestAttempt[], sessions: TestSession[], now = Date.now()) {
   const completed = attempts.find(a => a.testSetId === task.testId);
   const saved = sessions.find(s => s.testSetId === task.testId && s.status === "in_progress");
+  if (task.stage === "Notebook") {
+    const due = notebookDue(task.title, attempts);
+    const locked = due === null ? "No missed answers" : due > now ?
+      "Opens " + new Date(due).toLocaleString([], {month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}) : "";
+    return { completed, saved, locked: saved || completed ? "" : locked, priorPracticeAt: undefined };
+  }
   if (isEnrichment(task.testId) || isAmc(task.testId)) return { completed, saved, locked: "", priorPracticeAt: undefined };
   const subject = plan.filter(t => t.subject === task.subject);
   const previous = subject[subject.findIndex(t => t.testId === task.testId) - 1];

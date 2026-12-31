@@ -85,6 +85,18 @@ describe("cross-subject learning evidence", () => {
     const attempt=await app.sessionService.submitSession(session.id);
     expect(attempt.summary.unansweredCount).toBe(4);
     expect([...reviewPriorities([attempt])]).toEqual([["Arithmetic shortcuts",1]]);
+    const retry=amcPlan.find(t=>t.stage==="Notebook" && t.title==="Arithmetic shortcuts")!;
+    const start=()=>app.testGenerationService.createConceptSession(retry.conceptId,retry.testId);
+    vi.setSystemTime(Date.parse(attempt.submittedAt)+72*3600000-1);
+    await expect(start()).rejects.toThrow("Opens");
+    vi.setSystemTime(Date.now()+1);
+    const fresh=await start();
+    expect(fresh.questionIds).toHaveLength(5);
+    expect(fresh.questionIds.some(id=>session.questionIds.includes(id))).toBe(false);
+    expect((await start()).id).toBe(fresh.id);
+    const other=amcPlan.find(t=>t.stage==="Notebook" && t.title==="Probability")!;
+    await expect(app.testGenerationService.createConceptSession(other.conceptId,other.testId)).rejects.toThrow("No missed");
+    expect(await app.progressService.getConceptProgress(t.conceptId)).toBeNull();
   });
   it("keeps the AMC clock on resume and counts blanks as zero without awarding mastery", async () => {
     vi.useFakeTimers();

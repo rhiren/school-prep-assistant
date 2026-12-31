@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-notebook-7",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Counting strategies",
+  "description": "Delayed practice: Counting strategies",
+  "questions": [
+    {
+      "id": "amc8-27-notebook-7-1",
+      "type": "multiple_choice",
+      "questionText": "Three coats and five hats make how many coat-and-hat outfits?",
+      "options": [
+        "19",
+        "15",
+        "21",
+        "30",
+        "9"
+      ],
+      "correctAnswer": "15",
+      "explanation": "Every coat can be paired with any of five hats.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-7-2",
+      "type": "multiple_choice",
+      "questionText": "How many rearrangements of MAMA are distinct?",
+      "options": [
+        "1",
+        "12",
+        "13",
+        "11",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "explanation": "Choose two of the four slots for M. The rest are fixed.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-7-3",
+      "type": "multiple_choice",
+      "questionText": "Four friends line up. How many orders put Jo first or last if Jo is one of them?",
+      "options": [
+        "24",
+        "5",
+        "12",
+        "6",
+        "8"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Two end choices each allow six orders for the rest.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-7-4",
+      "type": "multiple_choice",
+      "questionText": "How many strings of five A or B letters contain exactly three A letters?",
+      "options": [
+        "10",
+        "14",
+        "15",
+        "20",
+        "17"
+      ],
+      "correctAnswer": "10",
+      "explanation": "Choose the two positions for B. There are 5 × 4 ordered placements, then halve.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-7-5",
+      "type": "multiple_choice",
+      "questionText": "How many three-digit odd numbers use distinct digits from 0, 1, 2, 3, 4?",
+      "options": [
+        "24",
+        "11",
+        "21",
+        "18",
+        "36"
+      ],
+      "correctAnswer": "18",
+      "explanation": "Choose one of two odd endings. Three nonzero starts remain and three choices for the middle.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Counting strategies"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

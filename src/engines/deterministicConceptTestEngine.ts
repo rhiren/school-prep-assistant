@@ -49,7 +49,8 @@ export class DeterministicConceptTestEngine implements TestGenerationService {
         throw new Error("Invalid assignment.");
       }
       const attempts = await this.progressService.getConceptAttempts(conceptId);
-      const state = winterState(task, attempts, Object.values(await this.sessionRepository.list()));
+      const state = winterState(task, attempts.filter(a=>a.studentId===studentId),
+        Object.values(await this.sessionRepository.list()).filter(s=>s.studentId===studentId));
       if (state.completed || state.locked) throw new Error(state.locked || "Already completed");
       if (state.saved) return state.saved;
       if (task.stage === "Understanding Check" && state.priorPracticeAt) {

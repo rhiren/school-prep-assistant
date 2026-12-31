@@ -1,0 +1,128 @@
+{
+  "testId": "amc8-27-notebook-11",
+  "conceptId": "concept-review-equivalent-expressions",
+  "title": "Data & coordinates",
+  "description": "Delayed practice: Data & coordinates",
+  "questions": [
+    {
+      "id": "amc8-27-notebook-11-1",
+      "type": "multiple_choice",
+      "questionText": "The range of 4, 8, 10, x is 15 and x is largest. Find x.",
+      "options": [
+        "24",
+        "9",
+        "12",
+        "23",
+        "19"
+      ],
+      "correctAnswer": "19",
+      "explanation": "Add fifteen to the minimum value four.",
+      "answerType": "number",
+      "difficulty": "scaffold",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-11-2",
+      "type": "multiple_choice",
+      "questionText": "Reflect (3, −7) across the horizontal axis. New y-coordinate?",
+      "options": [
+        "9",
+        "7",
+        "1",
+        "0",
+        "13"
+      ],
+      "correctAnswer": "7",
+      "explanation": "The horizontal mirror reverses only the vertical coordinate.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-11-3",
+      "type": "multiple_choice",
+      "questionText": "A line through (1,5) and (4,11) reaches y = 19. Find x.",
+      "options": [
+        "8",
+        "4",
+        "12",
+        "5",
+        "15"
+      ],
+      "correctAnswer": "8",
+      "explanation": "The slope is two. Eight more vertical units require four horizontal units.",
+      "answerType": "number",
+      "difficulty": "standard",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-11-4",
+      "type": "multiple_choice",
+      "questionText": "The mean of six scores is 15. Replacing a 9 with a 21 changes the mean to what?",
+      "options": [
+        "12",
+        "21",
+        "18",
+        "17",
+        "24"
+      ],
+      "correctAnswer": "17",
+      "explanation": "Divide the twelve-point gain among six scores and add two.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "amc8-27-notebook-11-5",
+      "type": "multiple_choice",
+      "questionText": "A triangle has corners (2,3), (8,3), (5,10). What is twice the area?",
+      "options": [
+        "38",
+        "47",
+        "42",
+        "44",
+        "21"
+      ],
+      "correctAnswer": "42",
+      "explanation": "Use the horizontal base six and perpendicular height seven. Their product is twice the area.",
+      "answerType": "number",
+      "difficulty": "challenge",
+      "eligibleForMixed": false,
+      "tags": [
+        "amc8",
+        "Data & coordinates"
+      ],
+      "skillTags": [
+        "conceptual"
+      ]
+    }
+  ]
+}

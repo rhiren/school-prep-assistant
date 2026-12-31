@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { reviewPriorities } from "../services/amcReview";
-import { timedMinutes } from "../services/winter";
+import { timedMinutes, amcTopics } from "../services/winter";
 import { TestSetDates, latestNewCheckId } from "../components/TestSetDates";
 import type { StudentProfile } from "../domain/models";
 import { amcPlan, enrichmentPlan, winterPlan, winterState, type Assignment } from "../services/winter";
@@ -65,20 +65,22 @@ function Challenge({student, extra, competition}: {student: StudentProfile; extr
   if (!rows?.length) return <p role="status">{rows ? "Could not load assignments. Please refresh." : "Loading assignments..."}</p>;
   const done = rows.filter(r => r.completed).length;
   if (competition) {
-    const groups = [["Topic","Lessons"],["Speed","Daily sprints"],["Mock","Mock exams"],["Review","Targeted review"],["Practice","Warmups"]];
+    const groups = [["Topic","Lessons"],["Advanced","Number theory"],["Notebook","Mistake notebook"],["Challenge","Challenge exams"],["Speed","Daily sprints"],["Mock","Mock exams"],["Review","Targeted review"],["Practice","Warmups"]];
     const missed = reviewPriorities(rows.flatMap(r => r.completed ? [r.completed] : []));
     const priority = (title: string) => missed.get(title) ?? 0;
     const suggested = rows.filter(r => r.task.stage === "Review" && !r.completed && priority(r.task.title))
       .sort((a,b) => priority(b.task.title)-priority(a.task.title))[0];
     const active = groups.find(([stage]) => stage === search.get("stage"))?.[0] ??
       rows.find(r => r.saved && !r.completed)?.task.stage ?? "Topic";
-    const visible = rows.filter(r => r.task.stage === active);
+    const available = rows.filter(r=>r.task.stage!=="Notebook" || priority(r.task.title) || r.saved || r.completed);
+    const visible = available.filter(r => r.task.stage === active);
+    if(active==="Notebook") visible.sort((a,b)=>Number(!!a.locked)-Number(!!b.locked)||priority(b.task.title)-priority(a.task.title));
     if (active === "Review") visible.sort((a,b) => priority(b.task.title)-priority(a.task.title));
-    const next = visible.find(r=>r.saved && !r.completed) ?? visible.find(r=>!r.completed);
+    const next = visible.find(r=>r.saved && !r.completed) ?? visible.find(r=>!r.completed && !r.locked);
     return <main className="mx-auto max-w-4xl space-y-5">
       <Link to="/" className="text-accent">Back to dashboard</Link>
       <header className="space-y-2">
-        <p className="font-semibold text-indigo-800">January 21–27, 2027 · {student.displayName} · {done}/{rows.length} complete</p>
+        <p className="font-semibold text-indigo-800">January 21–27, 2027 · {student.displayName} · {done}/{available.length} complete</p>
         <h2 className="text-3xl font-semibold">AMC 8 competition prep</h2>
         <p>Exam: 25 questions · 40 minutes · Five choices · No calculator</p>
         <p className="text-sm">One point per correct answer. No penalty for a wrong answer. Original practice, one submission per set.</p>
@@ -89,32 +91,56 @@ function Challenge({student, extra, competition}: {student: StudentProfile; extr
       </header>
       <nav aria-label="Practice tracks" className="flex flex-wrap gap-2">
         {groups.map(([stage,label]) => {
-          const group = rows.filter(r=>r.task.stage===stage);
+          const group = available.filter(r=>r.task.stage===stage);
           return <Link key={stage} to={"?stage="+stage} aria-current={active===stage?"page":undefined}
             className={"rounded-md px-3 py-2 text-sm font-semibold "+(active===stage?"bg-teal-800 text-white":"bg-white text-teal-900 hover:bg-teal-50")}>
             {label} {group.filter(r=>r.completed).length}/{group.length}
           </Link>;
         })}
       </nav>
+      {active==="Notebook" && <p>{visible.length ? "One fresh set opens 72 hours after the first missed answer in each topic. Skipped questions are separate." : "No missed answers yet."}</p>}
+      {active==="Challenge" && <details>
+        <summary className="cursor-pointer font-semibold text-teal-800">Compare with past AMC 8 papers</summary>
+        <p className="mt-2">Try a released paper in 40 minutes without a calculator. Compare the first 15 and last 10 separately. These original exams follow the format but scores are not interchangeable.</p>
+        <p className="mt-2"><a className="text-accent underline" href="https://www.wukongsch.com/learn-math/knowledge/past-papers/amc-8/2022/paper/" target="_blank" rel="noreferrer">2022 paper</a> · Compare timing and case counting in questions 22–25 with Challenge 2.</p>
+        <p><a className="text-accent underline" href="https://maa.org/wp-content/uploads/2024/08/2023-Problems-AMC8-PDF.pdf" target="_blank" rel="noreferrer">2023 paper</a> · Compare spatial reasoning and data constraints in questions 17–20 with Challenge 1.</p>
+      </details>}
       {active==="Speed" && <p>One mixed sprint per study day. Flag hard problems and return before time runs out.</p>}
       {active==="Review" && <p>Topics with the most missed answers come first. Skipped questions don’t count toward this order.</p>}
       {[...visible].sort((a,b)=>Number(Boolean(a.completed))-Number(Boolean(b.completed))).map(row=>{
-        const {task,test,saved,completed}=row;
+        const {task,test,saved,completed,locked}=row;
         const minutes=timedMinutes(task.testId);
-        const lesson=active==="Review" ? amcPlan.find(t=>t.stage==="Topic" && t.title===task.title) : undefined;
+        const lesson=active==="Review" || active==="Notebook" ? amcPlan.find(t=>t.stage==="Topic" && t.title===task.title) : undefined;
         return <section key={task.testId} className="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 pb-5">
           <div className="min-w-0 flex-1 basis-80 space-y-1">
             <p className="text-sm font-semibold text-indigo-800">{row===next ? "Up next · " : ""}{test.questionCount} questions · {minutes ? minutes+" minutes" : "Untimed"}</p>
             <h3 className="text-xl font-semibold">{task.title}</h3>
-            {active==="Topic" || lesson ? <details open={row===next}>
+            {active==="Notebook" && <details>
+              <summary className="cursor-pointer font-semibold text-teal-800">{priority(task.title)} missed · Review solutions</summary>
+              {rows.flatMap(({completed:a,questions,task:source})=>a ? a.results.flatMap((result,i)=>{
+                if(result.isCorrect || !result.submittedAnswer?.trim() || amcTopics[result.questionId]!==task.title) return [];
+                const q=questions.find(q=>q.id===result.questionId);
+                return <article key={result.questionId} className="space-y-2 border-l-2 border-amber-500 pl-3 my-4">
+                  <p className="text-sm text-stone-600">{source.title} · Q{i+1} · {new Date(a.submittedAt).toLocaleDateString()}</p>
+                  <p>{q?.prompt}</p><p>Your answer: {result.submittedAnswer}</p>
+                  <details><summary className="cursor-pointer text-accent">Check your reasoning</summary>
+                    <p>Answer: {result.correctAnswer}. {q?.explanation}</p>
+                  </details>
+                </article>;
+              }) : [])}
+            </details>}
+            {active==="Challenge" && completed && <p>First 15: {completed.results.slice(0,15).filter(r=>r.isCorrect).length}/15 · Final 10: {completed.results.slice(15).filter(r=>r.isCorrect).length}/10</p>}
+            {active==="Topic" || active==="Advanced" || lesson ? <details open={row===next}>
               <summary className="cursor-pointer text-accent">Strategy &amp; worked example</summary>
               <p className="my-2">{lesson?.guide ?? task.guide}</p>
               <p className="border-l-2 border-amber-500 pl-3">{lesson?.task ?? task.task}</p>
+              {active==="Notebook" && <p className="mt-3">{task.guide}</p>}
             </details> : active==="Practice" ? <details><summary>{task.task}</summary>{task.guide}</details> : null}
             {saved && !completed && <p>{Object.values(saved.answers).filter(a=>a.response.trim()).length}/{test.questionCount} saved</p>}
             <TestSetDates testSet={test} />
           </div>
           {completed ? <Link className="secondary-link" to={"/results/"+completed.attemptId}>Review · {completed.summary.correctCount}/{test.questionCount}</Link> :
+            locked ? <span className="text-sm font-semibold text-stone-600">{locked}</span> :
             <button type="button" className="action-link" disabled={busy} onClick={()=>{
               if (!minutes || saved || window.confirm("Start the "+minutes+"-minute clock? It continues if you leave. Answers lock when time runs out.")) void start(task);
             }}>{saved?"Resume":minutes?"Start timer":"Start practice"}</button>}
