@@ -8,6 +8,7 @@ import { useTestMode } from "../state/TestModeProvider";
 import { formatDate } from "../utils/format";
 import { reviewPriorities } from "../services/amcReview";
 import { winterTask } from "../services/winter";
+import { classifyAnswer } from "../services/subjectNotebook";
 
 export function ResultsPage() {
   const { attemptId } = useParams();
@@ -18,6 +19,7 @@ export function ResultsPage() {
   const [attempt, setAttempt] = useState<TestAttempt | null>(null);
   const [questionsById, setQuestionsById] = useState<Record<string, Question>>({});
   const [testSetTitle, setTestSetTitle] = useState<string | null>(null);
+  const [subject, setSubject] = useState("");
   const [isRetrying, setIsRetrying] = useState(false);
 
   useEffect(() => {
@@ -36,6 +38,7 @@ export function ResultsPage() {
       }
 
       setAttempt(loadedAttempt);
+      setSubject((await contentRepository.getCourse(loadedAttempt.courseId))?.subjectId ?? "");
       const pairs = await Promise.all(
         loadedAttempt.questionIds.map(async (questionId) => {
           const question = await contentRepository.getQuestionById(questionId);
@@ -70,6 +73,7 @@ export function ResultsPage() {
   const holidayPath = amc ? "/amc8?stage="+winterTask(attempt.testSetId)?.stage : extra ? "/enrichment" : "/winter";
   const gaps = amc ? [...reviewPriorities([attempt]).keys()] : [];
   const corrections = amc ? [...reviewPriorities([attempt],"reinforce").keys()] : [];
+  const notebook = amc ? [] : Object.values(questionsById).map(q=>classifyAnswer(attempt,q)?.kind);
   const isCheck = Boolean(attempt.understandingCheck);
   const handleRetry = async () => {
     if (!attempt.conceptId) {
@@ -131,6 +135,10 @@ export function ResultsPage() {
           ) : null}
         </div>
         <ScoreSummary summary={attempt.summary} />
+        {(["missed","reinforce"] as const).map(kind=>notebook.includes(kind) && <Link key={kind}
+          to={"/notebook?subject="+subject+"&view="+kind} className="block py-3 font-semibold text-accent">
+          {kind==="missed"?"Mistake Notebook":"Needs Reinforcement"} · {notebook.filter(k=>k===kind).length}
+        </Link>)}
         {winterTask(attempt.testSetId)?.stage==="Challenge" && <p>
           First 15: {attempt.results.slice(0,15).filter(r=>r.isCorrect).length}/15 · Final 10: {attempt.results.slice(15).filter(r=>r.isCorrect).length}/10
         </p>}

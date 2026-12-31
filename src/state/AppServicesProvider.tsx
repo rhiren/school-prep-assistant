@@ -61,6 +61,7 @@ import type {
 } from "../services/contracts";
 
 export interface AppServices {
+  listNotebookAttempts: AttemptRepository["list"];
   contentRepository: ContentRepository;
   testGenerationService: TestGenerationService;
   sessionService: SessionService;
@@ -163,6 +164,7 @@ export async function createAppServices(
     : localDataTransferService;
 
   return {
+    listNotebookAttempts: () => attemptRepository.list(),
     contentRepository,
     testGenerationService,
     sessionService,

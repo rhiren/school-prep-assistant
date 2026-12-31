@@ -436,6 +436,10 @@ export function HomePage() {
           Build confidence across subjects with structured concept practice, progress
           tracking, and mastery over time.
         </p>
+        <Link className="mt-4 flex flex-wrap items-center justify-between gap-2 border-l-4 border-teal-700 bg-teal-50 p-4 text-teal-950 hover:bg-teal-100" to="/notebook">
+          <strong>Mistake Notebook</strong>
+          <span>Math, Science &amp; Spanish →</span>
+        </Link>
         <Link className="mt-4 flex flex-wrap items-center justify-between gap-2 border-l-4 border-indigo-700 bg-indigo-50 p-4 text-indigo-950 hover:bg-indigo-100" to="/amc8">
           <strong>AMC 8 · 2027 competition prep</strong>
           <span>Strategy practice &amp; timed exam</span>

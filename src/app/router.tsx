@@ -5,6 +5,7 @@ import { ConceptTutorialPage } from "../routes/ConceptTutorialPage";
 import { CoursePage } from "../routes/CoursePage";
 import { CoursesPage } from "../routes/CoursesPage";
 import { HomePage } from "../routes/HomePage";
+import { NotebookPage } from "../routes/NotebookPage";
 import { ProgressPage } from "../routes/ProgressPage";
 import { ResultsPage } from "../routes/ResultsPage";
 import { TestPage } from "../routes/TestPage";
@@ -15,6 +16,7 @@ export const routes: RouteObject[] = [
     path: "/",
     element: <AppLayout />,
     children: [
+      { path: "notebook", element: <NotebookPage /> },
       { path: "amc8", element: <WinterPage competition /> },
       { path: "winter", element: <WinterPage /> },
       { path: "enrichment", element: <WinterPage extra /> },

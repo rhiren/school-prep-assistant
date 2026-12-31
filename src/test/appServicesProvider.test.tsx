@@ -73,6 +73,7 @@ describe("AppServicesProvider", () => {
     };
 
     const services: AppServices = {
+      listNotebookAttempts: async () => [],
       contentRepository: {} as AppServices["contentRepository"],
       testGenerationService: {} as AppServices["testGenerationService"],
       sessionService: {} as AppServices["sessionService"],
